@@ -113,6 +113,15 @@
 @media (min-width: 600px) { .cand .snip { flex-basis: auto; margin-left: auto; max-width: 52%; text-align: right; } }
 .entry { padding-top: 12px; }
 
+
+/* 英語の説明（外国につながる子のため。English の切り替えで出す） */
+.hit .sense .en { display: none; font-size: 0.92rem; color: var(--ink-soft); line-height: 1.7; }
+body.show-en .hit .sense .en { display: block; }
+.cand .snip-en { display: none; font-size: 0.85rem; color: var(--ink-soft); flex-basis: 100%; }
+body.show-en .cand .snip-en { display: block; }
+body.show-en .cand .snip { display: none; }
+@media (min-width: 600px) { body.show-en .cand .snip-en { flex-basis: auto; margin-left: auto; max-width: 52%; text-align: right; } }
+
 /* 漢字1字のとき */
 .kanji-card { display: grid; grid-template-columns: 96px 1fr; gap: 16px; padding: 16px 4px; border-bottom: 1px solid var(--line); align-items: start; }
 .kanji-card .glyph {

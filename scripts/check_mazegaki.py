@@ -120,7 +120,14 @@ for e in last.values():
             t = s
             for v in vkeys:
                 if v in t and e['hyoki'] != v:
-                    t = t.replace(v, variants[v])
+                    # かなで始まる変種（かい物・たい気）は、直前がひらがなだと別の語の一部（やわらかい物・泣きたい気持ち）
+                    if not KANJI.match(v[0]):
+                        t2 = re.sub(r'(?<![ぁ-ゟ])' + re.escape(v), variants[v], t)
+                    else:
+                        t2 = t.replace(v, variants[v])
+                    if t2 == t:
+                        continue
+                    t = t2
                     found[v] += 1
                     if len(examples[v]) < 3:
                         examples[v].append(f"{e['hyoki']}: {s[:30]}")

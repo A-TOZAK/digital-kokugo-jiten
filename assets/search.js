@@ -7,7 +7,7 @@ const GEMINI_URL = "https://gemini.google.com/app";
 
 const words = DATA.words.map((r) => ({
   id: r[0], hyoki: r[1], yomi: r[2], sortKey: r[3], row: r[4], grade: r[5], pos: r[6], theme: r[7],
-  tags: r[8] ? r[8].split(",") : [], kgrade: r[9], imi: r[10], reibun: r[11], kanren: r[12], hyokiRuby: r[13], note: r[14],
+  tags: r[8] ? r[8].split(",") : [], kgrade: r[9], imi: r[10], reibun: r[11], kanren: r[12], hyokiRuby: r[13], note: r[14], en: r[15] || [],
 }));
 words.sort((a, b) => (a.sortKey < b.sortKey ? -1 : a.sortKey > b.sortKey ? 1 : 0));
 const byId = new Map(words.map((w) => [w.id, w]));
@@ -88,6 +88,10 @@ const ASK_KINDS = [
 function askText(w, kind) {
   const g = w.grade, name = `${w.hyoki}（${w.yomi}）`;
   const imi = stripRuby(w.imi[0] || "");
+  const tail = document.body.classList.contains("show-en") ? "\nわたしは日本語がまだあまり分かりません。やさしい日本語と、かんたんな英語の両方で答えてください。" : "";
+  return askBody(w, kind, g, name, imi) + tail;
+}
+function askBody(w, kind, g, name, imi) {
   if (kind === "quiz") {
     return `わたしは小学${g}年生です。国語の言葉「${name}」をおぼえたいです。この辞典には「${imi}」と書いてあります。\nこの言葉のクイズを1問ずつ出してください（意味をえらぶ問題、文のあなうめ、正しい使い方をえらぶ問題など）。わたしが答えたら、合っているかを教えてから、次の問題を出してください。3問で終わりにしてください。`;
   }
@@ -102,6 +106,7 @@ function senseHtml(w) {
   return w.imi.map((s, i) => `
     <div class="sense">
       <p class="imi">${w.imi.length > 1 ? `<span class="num">${"①②③④⑤"[i]}</span>` : ""}${rubyHtml(s)}</p>
+      ${w.en[i] ? `<p class="en">${esc(w.en[i])}</p>` : ""}
       ${w.reibun[i] ? `<p class="rei">${rubyHtml(w.reibun[i])}</p>` : ""}
     </div>`).join("");
 }
@@ -150,6 +155,7 @@ function candHtml(w) {
       <span class="grade">${w.grade}年</span>
       ${w.note ? `<span class="note">${rubyHtml(w.note)}</span>` : ""}
       <span class="snip">${esc(snip.length > 26 ? snip.slice(0, 26) + "…" : snip)}</span>
+      ${w.en[0] ? `<span class="snip-en">${esc(w.en[0])}</span>` : ""}
     </button>
   </li>`;
 }
@@ -285,6 +291,15 @@ function init() {
     const b = e.target.closest("[data-try]"); if (b) setQuery(b.dataset.try);
   });
   document.querySelector("#more").addEventListener("click", () => { state.shown += PAGE * 2; render(); });
+  const enToggle = document.querySelector("#enToggle");
+  enToggle.addEventListener("change", (e) => {
+    document.body.classList.toggle("show-en", e.target.checked);
+    try { localStorage.setItem("kokugo-en", e.target.checked ? "1" : "0"); } catch (err) { /* そのまま */ }
+    render();
+  });
+  try {
+    if (localStorage.getItem("kokugo-en") === "1") { enToggle.checked = true; document.body.classList.add("show-en"); }
+  } catch (err) { /* そのまま */ }
   document.querySelector("#rubyToggle").addEventListener("change", (e) => {
     document.body.classList.toggle("no-ruby", !e.target.checked);
     try { localStorage.setItem("kokugo-ruby", e.target.checked ? "1" : "0"); } catch (err) { /* 保存できなくてもよい */ }

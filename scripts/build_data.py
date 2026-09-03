@@ -10,7 +10,7 @@ data/words.js の形：
     config:{editionLabel, count, built},
     themes:[{id,label}], pos:[...], grades:[1..6],
     words:[ [id, hyoki, yomi, sortKey, initialRow, grade, posLabel, themeId, tagsCsv, kgrade,
-             imiRuby[], reibunRuby[], kanren[], hyokiRuby, note], ... ]
+             imiRuby[], reibunRuby[], kanren[], hyokiRuby, note, en[]], ... ]
   }
   文字列の中の 漢字{よみ} は画面側で <ruby> に展開する。
 """
@@ -104,6 +104,17 @@ for h in head['words']:
 def _has_okurigana(s):
     return bool(re.search(r'[一-鿿々][ぁ-ゟ]|[ぁ-ゟ][一-鿿々]', s))
 
+# 英語の説明（外国につながる子のため）: work/en/en_*.jsonl … {"id":…, "en":[…]}（意味と同じ数）
+EN = {}
+for f in sorted((WORK / 'en').glob('en_*.jsonl')) if (WORK / 'en').exists() else []:
+    for line in f.read_text(encoding='utf-8').splitlines():
+        if line.strip():
+            try:
+                e = json.loads(line)
+            except json.JSONDecodeError:
+                continue
+            if e.get('id') and isinstance(e.get('en'), list):
+                EN[ID_MAP.get(e['id'], e['id'])] = [str(x).strip() for x in e['en']]
 rows = []
 dropped_kanren = collections.Counter()
 INCLUDE_MISSING = '--include-missing' in sys.argv
@@ -140,9 +151,12 @@ for h in head['words']:
     if h['hyoki'] != h['yomi'] and re.search(r'[一-鿿々]', h['hyoki']):
         hyoki_ruby = f"{h['hyoki']}{{{h['yomi']}}}" if not _has_okurigana(h['hyoki']) else hyoki_ruby
     yomi_out = to_hira(h['yomi'])
+    en = EN.get(h['id'], [])
+    if len(en) != len(imi):
+        en = en[:len(imi)] + [''] * max(0, len(imi) - len(en)) if en else []
     rows.append([
         h['id'], h['hyoki'], yomi_out, h['sortKey'], h['row'], h['grade'], h['pos'], h['theme'],
-        ','.join(h.get('tags', [])), h.get('kgrade', 0), imi, rei, kan, hyoki_ruby, h.get('note', ''),
+        ','.join(h.get('tags', [])), h.get('kgrade', 0), imi, rei, kan, hyoki_ruby, h.get('note', ''), en,
     ])
 
 out = {
