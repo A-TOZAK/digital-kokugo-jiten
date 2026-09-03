@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="小学校で習う漢字1026字を学年別に。読み方・画数・部首と、その漢字を使う言葉（国語ことば辞典）につながります。">
+    <title>学年別漢字表 | 国語ことば辞典</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Klee+One:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/styles.css?v=1">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <p class="brand-line"><span class="brand">School Stock</span><span class="edition">付録</span></p>
+        <div>
+          <h1>学年別<span class="accent">漢字</span>表</h1>
+          <p class="lead ja-phrase">小学校で習う漢字<strong>1026字</strong>を学年ごとに。<strong>読み方・画数・部首と、その漢字を使う言葉。</strong></p>
+        </div>
+        <nav class="page-nav" aria-label="ページ">
+          <a href="./">ことば辞典</a>
+          <a href="kanji.html" class="current">学年別漢字表</a>
+        </nav>
+      </div>
+    </header>
+
+    <div class="search-band">
+      <div class="search-inner">
+        <label class="search-box">
+          <span class="visually-hidden">漢字か読みでさがす</span>
+          <input id="kanjiSearch" type="search" placeholder="例: 学、がく、まなぶ" autocomplete="off">
+        </label>
+        <div class="grade-chips" role="group" aria-label="学年">
+          <button class="chip active" data-grade="all">すべて</button>
+          <button class="chip" data-grade="1">1年</button>
+          <button class="chip" data-grade="2">2年</button>
+          <button class="chip" data-grade="3">3年</button>
+          <button class="chip" data-grade="4">4年</button>
+          <button class="chip" data-grade="5">5年</button>
+          <button class="chip" data-grade="6">6年</button>
+        </div>
+        <div class="grade-chips" role="group" aria-label="並べ方">
+          <button class="chip active" data-sort="haito">配当表の順</button>
+          <button class="chip" data-sort="strokes">画数の順</button>
+        </div>
+      </div>
+    </div>
+
+    <main class="inner" style="margin-top:26px;margin-bottom:60px">
+      <div class="results-head">
+        <p class="count"><span id="kanjiCount">0</span><small>字</small></p>
+        <span id="gradeNote" style="font-size:.85rem;color:var(--ink-soft)"></span>
+      </div>
+      <div class="kanji-grid" id="kanjiGrid"></div>
+      <p class="empty-state" id="kanjiEmpty" hidden>見つかりませんでした。</p>
+
+      <h2 class="section-title">とくべつな読み方（小学校で習うもの）</h2>
+      <p class="ja-phrase" style="font-size:.92rem;color:var(--ink-soft);margin-bottom:12px">漢字を一字ずつ読まずに、言葉のまとまりで読む読み方です。</p>
+      <ul class="tokubetsu-list" id="tokubetsuList"></ul>
+    </main>
+
+    <section class="teacher-band">
+      <div class="teacher-inner">
+        <h2>先生・おうちの方へ</h2>
+        <div>
+          <p class="ja-phrase">字種と学年は、小学校学習指導要領（平成29年告示）別表「学年別漢字配当表」の1026字です。読み方は文部科学省「音訓の小・中・高等学校段階別割り振り表」（平成29年3月）に従い、小学校で習う読みと、中学校以上で習う読みを分けて出しています。画数と部首は KANJIDIC2（EDRDG）を参照しました。</p>
+          <p class="ja-phrase">「この漢字を使う言葉」は、国語ことば辞典に載っている言葉から自動で集めています。</p>
+        </div>
+      </div>
+    </section>
+
+    <dialog class="term-dialog" id="kanjiDialog">
+      <div class="dialog-body">
+        <button class="close-button" id="closeKanjiDialog" type="button" aria-label="閉じる">×</button>
+        <div id="kanjiDialogContent"></div>
+      </div>
+    </dialog>
+
+    <footer class="site-footer">
+      <div class="inner">
+        <p>国語ことば辞典 付録 学年別漢字表</p>
+        <p>© School Stock</p>
+      </div>
+    </footer>
+
+    <script src="data/kanji.js?v=1"></script>
+    <script src="data/words.js?v=1" defer></script>
+    <script src="assets/kanji_app.js?v=1" defer></script>
+  </body>
+</html>

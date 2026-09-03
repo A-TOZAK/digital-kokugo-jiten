@@ -1,0 +1,5 @@
+# 大きい一次資料はリポジトリに入れない（work/sources/README.md に入手先）
+work/sources/BCCWJ_frequencylist_suw_ver1_0.tsv
+work/sources/kanjidic2.xml*
+.DS_Store
+work/entries/*.bak

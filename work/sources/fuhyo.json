@@ -1,0 +1,664 @@
+[
+{
+"word": "明日",
+"reading": "あす",
+"stage": "小"
+},
+{
+"word": "小豆",
+"reading": "あずき",
+"stage": "中"
+},
+{
+"word": "海女",
+"reading": "あま",
+"stage": "高",
+"variants": [
+"海士"
+]
+},
+{
+"word": "硫黄",
+"reading": "いおう",
+"stage": "中"
+},
+{
+"word": "意気地",
+"reading": "いくじ",
+"stage": "中"
+},
+{
+"word": "田舎",
+"reading": "いなか",
+"stage": "中"
+},
+{
+"word": "息吹",
+"reading": "いぶき",
+"stage": "高"
+},
+{
+"word": "海原",
+"reading": "うなばら",
+"stage": "中"
+},
+{
+"word": "乳母",
+"reading": "うば",
+"stage": "中"
+},
+{
+"word": "浮気",
+"reading": "うわき",
+"stage": "高"
+},
+{
+"word": "浮つく",
+"reading": "うわつく",
+"stage": "中"
+},
+{
+"word": "笑顔",
+"reading": "えがお",
+"stage": "中"
+},
+{
+"word": "叔父",
+"reading": "おじ",
+"stage": "中",
+"variants": [
+"伯父"
+]
+},
+{
+"word": "大人",
+"reading": "おとな",
+"stage": "小"
+},
+{
+"word": "乙女",
+"reading": "おとめ",
+"stage": "中"
+},
+{
+"word": "叔母",
+"reading": "おば",
+"stage": "中",
+"variants": [
+"伯母"
+]
+},
+{
+"word": "お巡りさん",
+"reading": "おまわりさん",
+"stage": "中"
+},
+{
+"word": "お神酒",
+"reading": "おみき",
+"stage": "高"
+},
+{
+"word": "母屋",
+"reading": "おもや",
+"stage": "高",
+"variants": [
+"母家"
+]
+},
+{
+"word": "母さん",
+"reading": "かあさん",
+"stage": "小"
+},
+{
+"word": "神楽",
+"reading": "かぐら",
+"stage": "高"
+},
+{
+"word": "河岸",
+"reading": "かし",
+"stage": "高"
+},
+{
+"word": "鍛冶",
+"reading": "かじ",
+"stage": "中"
+},
+{
+"word": "風邪",
+"reading": "かぜ",
+"stage": "中"
+},
+{
+"word": "固唾",
+"reading": "かたず",
+"stage": "中"
+},
+{
+"word": "仮名",
+"reading": "かな",
+"stage": "中"
+},
+{
+"word": "蚊帳",
+"reading": "かや",
+"stage": "高"
+},
+{
+"word": "為替",
+"reading": "かわせ",
+"stage": "中"
+},
+{
+"word": "河原",
+"reading": "かわら",
+"stage": "小",
+"variants": [
+"川原"
+]
+},
+{
+"word": "昨日",
+"reading": "きのう",
+"stage": "小"
+},
+{
+"word": "今日",
+"reading": "きょう",
+"stage": "小"
+},
+{
+"word": "果物",
+"reading": "くだもの",
+"stage": "小"
+},
+{
+"word": "玄人",
+"reading": "くろうと",
+"stage": "高"
+},
+{
+"word": "今朝",
+"reading": "けさ",
+"stage": "小"
+},
+{
+"word": "景色",
+"reading": "けしき",
+"stage": "小"
+},
+{
+"word": "心地",
+"reading": "ここち",
+"stage": "中"
+},
+{
+"word": "居士",
+"reading": "こじ",
+"stage": "高"
+},
+{
+"word": "今年",
+"reading": "ことし",
+"stage": "小"
+},
+{
+"word": "早乙女",
+"reading": "さおとめ",
+"stage": "中"
+},
+{
+"word": "雑魚",
+"reading": "ざこ",
+"stage": "高"
+},
+{
+"word": "桟敷",
+"reading": "さじき",
+"stage": "高"
+},
+{
+"word": "差し支える",
+"reading": "さしつかえる",
+"stage": "中"
+},
+{
+"word": "五月",
+"reading": "さつき",
+"stage": "中"
+},
+{
+"word": "早苗",
+"reading": "さなえ",
+"stage": "中"
+},
+{
+"word": "五月雨",
+"reading": "さみだれ",
+"stage": "中"
+},
+{
+"word": "時雨",
+"reading": "しぐれ",
+"stage": "中"
+},
+{
+"word": "尻尾",
+"reading": "しっぽ",
+"stage": "中"
+},
+{
+"word": "竹刀",
+"reading": "しない",
+"stage": "中"
+},
+{
+"word": "老舗",
+"reading": "しにせ",
+"stage": "中"
+},
+{
+"word": "芝生",
+"reading": "しばふ",
+"stage": "中"
+},
+{
+"word": "清水",
+"reading": "しみず",
+"stage": "小"
+},
+{
+"word": "三味線",
+"reading": "しゃみせん",
+"stage": "中"
+},
+{
+"word": "砂利",
+"reading": "じゃり",
+"stage": "中"
+},
+{
+"word": "数珠",
+"reading": "じゅず",
+"stage": "高"
+},
+{
+"word": "上手",
+"reading": "じょうず",
+"stage": "小"
+},
+{
+"word": "白髪",
+"reading": "しらが",
+"stage": "中"
+},
+{
+"word": "素人",
+"reading": "しろうと",
+"stage": "高",
+"variants": [
+"師走"
+]
+},
+{
+"word": "数寄屋",
+"reading": "すきや",
+"stage": "高",
+"variants": [
+"数奇屋"
+]
+},
+{
+"word": "相撲",
+"reading": "すもう",
+"stage": "中"
+},
+{
+"word": "草履",
+"reading": "ぞうり",
+"stage": "中"
+},
+{
+"word": "山車",
+"reading": "だし",
+"stage": "高"
+},
+{
+"word": "太刀",
+"reading": "たち",
+"stage": "中"
+},
+{
+"word": "立ち退く",
+"reading": "たちのく",
+"stage": "中"
+},
+{
+"word": "七夕",
+"reading": "たなばた",
+"stage": "小"
+},
+{
+"word": "足袋",
+"reading": "たび",
+"stage": "中"
+},
+{
+"word": "稚児",
+"reading": "ちご",
+"stage": "高"
+},
+{
+"word": "一日",
+"reading": "ついたち",
+"stage": "小"
+},
+{
+"word": "築山",
+"reading": "つきやま",
+"stage": "高"
+},
+{
+"word": "梅雨",
+"reading": "つゆ",
+"stage": "中"
+},
+{
+"word": "凸凹",
+"reading": "でこぼこ",
+"stage": "中"
+},
+{
+"word": "手伝う",
+"reading": "てつだう",
+"stage": "小"
+},
+{
+"word": "伝馬船",
+"reading": "てんません",
+"stage": "高"
+},
+{
+"word": "投網",
+"reading": "とあみ",
+"stage": "高"
+},
+{
+"word": "父さん",
+"reading": "とうさん",
+"stage": "小"
+},
+{
+"word": "十重二十重",
+"reading": "とえはたえ",
+"stage": "高"
+},
+{
+"word": "読経",
+"reading": "どきょう",
+"stage": "高"
+},
+{
+"word": "時計",
+"reading": "とけい",
+"stage": "小"
+},
+{
+"word": "友達",
+"reading": "ともだち",
+"stage": "小"
+},
+{
+"word": "仲人",
+"reading": "なこうど",
+"stage": "高"
+},
+{
+"word": "名残",
+"reading": "なごり",
+"stage": "中"
+},
+{
+"word": "雪崩",
+"reading": "なだれ",
+"stage": "中"
+},
+{
+"word": "兄さん",
+"reading": "にいさん",
+"stage": "小"
+},
+{
+"word": "姉さん",
+"reading": "ねえさん",
+"stage": "小"
+},
+{
+"word": "野良",
+"reading": "のら",
+"stage": "高"
+},
+{
+"word": "祝詞",
+"reading": "のりと",
+"stage": "高"
+},
+{
+"word": "博士",
+"reading": "はかせ",
+"stage": "小"
+},
+{
+"word": "二十",
+"reading": "はたち",
+"stage": "中",
+"variants": [
+"二十歳"
+]
+},
+{
+"word": "二十日",
+"reading": "はつか",
+"stage": "小"
+},
+{
+"word": "波止場",
+"reading": "はとば",
+"stage": "中"
+},
+{
+"word": "一人",
+"reading": "ひとり",
+"stage": "小"
+},
+{
+"word": "日和",
+"reading": "ひより",
+"stage": "中"
+},
+{
+"word": "二人",
+"reading": "ふたり",
+"stage": "小"
+},
+{
+"word": "二日",
+"reading": "ふつか",
+"stage": "小"
+},
+{
+"word": "吹雪",
+"reading": "ふぶき",
+"stage": "中"
+},
+{
+"word": "下手",
+"reading": "へた",
+"stage": "小"
+},
+{
+"word": "部屋",
+"reading": "へや",
+"stage": "小"
+},
+{
+"word": "迷子",
+"reading": "まいご",
+"stage": "小"
+},
+{
+"word": "真面目",
+"reading": "まじめ",
+"stage": "小"
+},
+{
+"word": "真っ赤",
+"reading": "まっか",
+"stage": "小"
+},
+{
+"word": "真っ青",
+"reading": "まっさお",
+"stage": "小"
+},
+{
+"word": "土産",
+"reading": "みやげ",
+"stage": "中"
+},
+{
+"word": "息子",
+"reading": "むすこ",
+"stage": "中"
+},
+{
+"word": "眼鏡",
+"reading": "めがね",
+"stage": "小"
+},
+{
+"word": "猛者",
+"reading": "もさ",
+"stage": "高"
+},
+{
+"word": "紅葉",
+"reading": "もみじ",
+"stage": "中"
+},
+{
+"word": "木綿",
+"reading": "もめん",
+"stage": "中"
+},
+{
+"word": "最寄り",
+"reading": "もより",
+"stage": "中"
+},
+{
+"word": "八百長",
+"reading": "やおちょう",
+"stage": "高"
+},
+{
+"word": "八百屋",
+"reading": "やおや",
+"stage": "小"
+},
+{
+"word": "大和",
+"reading": "やまと",
+"stage": "中"
+},
+{
+"word": "弥生",
+"reading": "やよい",
+"stage": "中"
+},
+{
+"word": "浴衣",
+"reading": "ゆかた",
+"stage": "高"
+},
+{
+"word": "行方",
+"reading": "ゆくえ",
+"stage": "中"
+},
+{
+"word": "寄席",
+"reading": "よせ",
+"stage": "高"
+},
+{
+"word": "若人",
+"reading": "わこうど",
+"stage": "中",
+"variants": [
+"漢　字"
+]
+},
+{
+"word": "愛媛",
+"reading": "えひめ",
+"stage": "小"
+},
+{
+"word": "茨城",
+"reading": "いばらき",
+"stage": "小"
+},
+{
+"word": "岐阜",
+"reading": "ぎふ",
+"stage": "小"
+},
+{
+"word": "鹿児島",
+"reading": "かごしま",
+"stage": "小"
+},
+{
+"word": "滋賀",
+"reading": "しが",
+"stage": "小"
+},
+{
+"word": "宮城",
+"reading": "みやぎ",
+"stage": "小"
+},
+{
+"word": "神奈川",
+"reading": "かながわ",
+"stage": "小"
+},
+{
+"word": "鳥取",
+"reading": "とっとり",
+"stage": "小"
+},
+{
+"word": "大阪",
+"reading": "おおさか",
+"stage": "小"
+},
+{
+"word": "富山",
+"reading": "とやま",
+"stage": "小"
+},
+{
+"word": "大分",
+"reading": "おおいた",
+"stage": "小"
+},
+{
+"word": "奈良",
+"reading": "なら",
+"stage": "小"
+}
+]

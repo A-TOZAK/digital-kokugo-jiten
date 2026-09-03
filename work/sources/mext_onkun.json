@@ -1,0 +1,18418 @@
+{
+"愛": {
+"kanji": "愛",
+"grade": 4,
+"readings": [
+{
+"r": "アイ",
+"stage": "小",
+"special": false
+}
+]
+},
+"悪": {
+"kanji": "悪",
+"grade": 3,
+"readings": [
+{
+"r": "アク",
+"stage": "小",
+"special": false
+},
+{
+"r": "オ",
+"stage": "高",
+"special": false
+},
+{
+"r": "わるい",
+"stage": "小",
+"special": false
+}
+]
+},
+"圧": {
+"kanji": "圧",
+"grade": 5,
+"readings": [
+{
+"r": "アツ",
+"stage": "小",
+"special": false
+}
+]
+},
+"安": {
+"kanji": "安",
+"grade": 3,
+"readings": [
+{
+"r": "アン",
+"stage": "小",
+"special": false
+},
+{
+"r": "やすい",
+"stage": "小",
+"special": false
+}
+]
+},
+"案": {
+"kanji": "案",
+"grade": 4,
+"readings": [
+{
+"r": "アン",
+"stage": "小",
+"special": false
+}
+]
+},
+"暗": {
+"kanji": "暗",
+"grade": 3,
+"readings": [
+{
+"r": "アン",
+"stage": "小",
+"special": false
+},
+{
+"r": "くらい",
+"stage": "小",
+"special": false
+}
+]
+},
+"以": {
+"kanji": "以",
+"grade": 4,
+"readings": [
+{
+"r": "イ",
+"stage": "小",
+"special": false
+}
+]
+},
+"衣": {
+"kanji": "衣",
+"grade": 4,
+"readings": [
+{
+"r": "イ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ころも",
+"stage": "中",
+"special": false
+}
+]
+},
+"位": {
+"kanji": "位",
+"grade": 4,
+"readings": [
+{
+"r": "イ",
+"stage": "小",
+"special": false
+},
+{
+"r": "くらい",
+"stage": "小",
+"special": false
+}
+]
+},
+"囲": {
+"kanji": "囲",
+"grade": 5,
+"readings": [
+{
+"r": "イ",
+"stage": "小",
+"special": false
+},
+{
+"r": "かこむ",
+"stage": "小",
+"special": false
+},
+{
+"r": "かこう",
+"stage": "小",
+"special": false
+}
+]
+},
+"医": {
+"kanji": "医",
+"grade": 3,
+"readings": [
+{
+"r": "イ",
+"stage": "小",
+"special": false
+}
+]
+},
+"委": {
+"kanji": "委",
+"grade": 3,
+"readings": [
+{
+"r": "イ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ゆだねる",
+"stage": "小",
+"special": false
+}
+]
+},
+"胃": {
+"kanji": "胃",
+"grade": 6,
+"readings": [
+{
+"r": "イ",
+"stage": "小",
+"special": false
+}
+]
+},
+"異": {
+"kanji": "異",
+"grade": 6,
+"readings": [
+{
+"r": "イ",
+"stage": "小",
+"special": false
+},
+{
+"r": "こと",
+"stage": "小",
+"special": false
+}
+]
+},
+"移": {
+"kanji": "移",
+"grade": 5,
+"readings": [
+{
+"r": "イ",
+"stage": "小",
+"special": false
+},
+{
+"r": "うつる",
+"stage": "小",
+"special": false
+},
+{
+"r": "うつす",
+"stage": "小",
+"special": false
+}
+]
+},
+"意": {
+"kanji": "意",
+"grade": 3,
+"readings": [
+{
+"r": "イ",
+"stage": "小",
+"special": false
+}
+]
+},
+"遺": {
+"kanji": "遺",
+"grade": 6,
+"readings": [
+{
+"r": "イ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ユイ",
+"stage": "中",
+"special": true
+}
+]
+},
+"域": {
+"kanji": "域",
+"grade": 6,
+"readings": [
+{
+"r": "イキ",
+"stage": "小",
+"special": false
+}
+]
+},
+"育": {
+"kanji": "育",
+"grade": 3,
+"readings": [
+{
+"r": "イク",
+"stage": "小",
+"special": false
+},
+{
+"r": "そだつ",
+"stage": "小",
+"special": false
+},
+{
+"r": "そだてる",
+"stage": "小",
+"special": false
+},
+{
+"r": "はぐくむ",
+"stage": "小",
+"special": false
+}
+]
+},
+"一": {
+"kanji": "一",
+"grade": 1,
+"readings": [
+{
+"r": "イチ",
+"stage": "小",
+"special": false
+},
+{
+"r": "イツ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ひと",
+"stage": "小",
+"special": false
+},
+{
+"r": "ひとつ",
+"stage": "小",
+"special": false
+}
+]
+},
+"茨": {
+"kanji": "茨",
+"grade": 4,
+"readings": [
+{
+"r": "いばら",
+"stage": "小",
+"special": false
+}
+]
+},
+"引": {
+"kanji": "引",
+"grade": 2,
+"readings": [
+{
+"r": "イン",
+"stage": "小",
+"special": false
+},
+{
+"r": "ひく",
+"stage": "小",
+"special": false
+},
+{
+"r": "ひける",
+"stage": "小",
+"special": false
+}
+]
+},
+"印": {
+"kanji": "印",
+"grade": 4,
+"readings": [
+{
+"r": "イン",
+"stage": "小",
+"special": false
+},
+{
+"r": "しるし",
+"stage": "小",
+"special": false
+}
+]
+},
+"因": {
+"kanji": "因",
+"grade": 5,
+"readings": [
+{
+"r": "イン",
+"stage": "小",
+"special": false
+},
+{
+"r": "よる",
+"stage": "高",
+"special": false
+}
+]
+},
+"員": {
+"kanji": "員",
+"grade": 3,
+"readings": [
+{
+"r": "イン",
+"stage": "小",
+"special": false
+}
+]
+},
+"院": {
+"kanji": "院",
+"grade": 3,
+"readings": [
+{
+"r": "イン",
+"stage": "小",
+"special": false
+}
+]
+},
+"飲": {
+"kanji": "飲",
+"grade": 3,
+"readings": [
+{
+"r": "イン",
+"stage": "小",
+"special": false
+},
+{
+"r": "のむ",
+"stage": "小",
+"special": false
+}
+]
+},
+"右": {
+"kanji": "右",
+"grade": 1,
+"readings": [
+{
+"r": "ウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ユウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "みぎ",
+"stage": "小",
+"special": false
+}
+]
+},
+"宇": {
+"kanji": "宇",
+"grade": 6,
+"readings": [
+{
+"r": "ウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"羽": {
+"kanji": "羽",
+"grade": 2,
+"readings": [
+{
+"r": "ウ",
+"stage": "中",
+"special": false
+},
+{
+"r": "は",
+"stage": "小",
+"special": false
+},
+{
+"r": "はね",
+"stage": "小",
+"special": false
+}
+]
+},
+"雨": {
+"kanji": "雨",
+"grade": 1,
+"readings": [
+{
+"r": "ウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "あめ",
+"stage": "小",
+"special": false
+},
+{
+"r": "あま",
+"stage": "小",
+"special": true
+}
+]
+},
+"運": {
+"kanji": "運",
+"grade": 3,
+"readings": [
+{
+"r": "ウン",
+"stage": "小",
+"special": false
+},
+{
+"r": "はこぶ",
+"stage": "小",
+"special": false
+}
+]
+},
+"雲": {
+"kanji": "雲",
+"grade": 2,
+"readings": [
+{
+"r": "ウン",
+"stage": "小",
+"special": false
+},
+{
+"r": "くも",
+"stage": "小",
+"special": false
+}
+]
+},
+"永": {
+"kanji": "永",
+"grade": 5,
+"readings": [
+{
+"r": "エイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ながい",
+"stage": "小",
+"special": false
+}
+]
+},
+"泳": {
+"kanji": "泳",
+"grade": 3,
+"readings": [
+{
+"r": "エイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "およぐ",
+"stage": "小",
+"special": false
+}
+]
+},
+"英": {
+"kanji": "英",
+"grade": 4,
+"readings": [
+{
+"r": "エイ",
+"stage": "小",
+"special": false
+}
+]
+},
+"映": {
+"kanji": "映",
+"grade": 6,
+"readings": [
+{
+"r": "エイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "うつる",
+"stage": "小",
+"special": false
+},
+{
+"r": "うつす",
+"stage": "小",
+"special": false
+},
+{
+"r": "はえる",
+"stage": "中",
+"special": false
+}
+]
+},
+"栄": {
+"kanji": "栄",
+"grade": 4,
+"readings": [
+{
+"r": "エイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "さかえる",
+"stage": "小",
+"special": false
+},
+{
+"r": "はえ",
+"stage": "高",
+"special": false
+},
+{
+"r": "はえる",
+"stage": "高",
+"special": false
+}
+]
+},
+"営": {
+"kanji": "営",
+"grade": 5,
+"readings": [
+{
+"r": "エイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "いとなむ",
+"stage": "小",
+"special": false
+}
+]
+},
+"衛": {
+"kanji": "衛",
+"grade": 5,
+"readings": [
+{
+"r": "エイ",
+"stage": "小",
+"special": false
+}
+]
+},
+"易": {
+"kanji": "易",
+"grade": 5,
+"readings": [
+{
+"r": "エキ",
+"stage": "小",
+"special": false
+},
+{
+"r": "イ",
+"stage": "小",
+"special": false
+},
+{
+"r": "やさしい",
+"stage": "小",
+"special": false
+}
+]
+},
+"益": {
+"kanji": "益",
+"grade": 5,
+"readings": [
+{
+"r": "エキ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ヤク",
+"stage": "高",
+"special": true
+}
+]
+},
+"液": {
+"kanji": "液",
+"grade": 5,
+"readings": [
+{
+"r": "エキ",
+"stage": "小",
+"special": false
+}
+]
+},
+"駅": {
+"kanji": "駅",
+"grade": 3,
+"readings": [
+{
+"r": "エキ",
+"stage": "小",
+"special": false
+}
+]
+},
+"円": {
+"kanji": "円",
+"grade": 1,
+"readings": [
+{
+"r": "エン",
+"stage": "小",
+"special": false
+},
+{
+"r": "まるい",
+"stage": "小",
+"special": false
+}
+]
+},
+"延": {
+"kanji": "延",
+"grade": 6,
+"readings": [
+{
+"r": "エン",
+"stage": "小",
+"special": false
+},
+{
+"r": "のびる",
+"stage": "小",
+"special": false
+},
+{
+"r": "のべる",
+"stage": "小",
+"special": false
+},
+{
+"r": "のばす",
+"stage": "小",
+"special": false
+}
+]
+},
+"沿": {
+"kanji": "沿",
+"grade": 6,
+"readings": [
+{
+"r": "エン",
+"stage": "小",
+"special": false
+},
+{
+"r": "そう",
+"stage": "小",
+"special": false
+}
+]
+},
+"媛": {
+"kanji": "媛",
+"grade": 4,
+"readings": [
+{
+"r": "エン",
+"stage": "中",
+"special": false
+}
+]
+},
+"園": {
+"kanji": "園",
+"grade": 2,
+"readings": [
+{
+"r": "エン",
+"stage": "小",
+"special": false
+},
+{
+"r": "その",
+"stage": "中",
+"special": false
+}
+]
+},
+"遠": {
+"kanji": "遠",
+"grade": 2,
+"readings": [
+{
+"r": "エン",
+"stage": "小",
+"special": false
+},
+{
+"r": "オン",
+"stage": "高",
+"special": true
+},
+{
+"r": "とおい",
+"stage": "小",
+"special": false
+}
+]
+},
+"塩": {
+"kanji": "塩",
+"grade": 4,
+"readings": [
+{
+"r": "エン",
+"stage": "小",
+"special": false
+},
+{
+"r": "しお",
+"stage": "小",
+"special": false
+}
+]
+},
+"演": {
+"kanji": "演",
+"grade": 5,
+"readings": [
+{
+"r": "エン",
+"stage": "小",
+"special": false
+}
+]
+},
+"王": {
+"kanji": "王",
+"grade": 1,
+"readings": [
+{
+"r": "オウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"央": {
+"kanji": "央",
+"grade": 3,
+"readings": [
+{
+"r": "オウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"応": {
+"kanji": "応",
+"grade": 5,
+"readings": [
+{
+"r": "オウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "こたえる",
+"stage": "小",
+"special": false
+}
+]
+},
+"往": {
+"kanji": "往",
+"grade": 5,
+"readings": [
+{
+"r": "オウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"桜": {
+"kanji": "桜",
+"grade": 5,
+"readings": [
+{
+"r": "オウ",
+"stage": "高",
+"special": false
+},
+{
+"r": "さくら",
+"stage": "小",
+"special": false
+}
+]
+},
+"横": {
+"kanji": "横",
+"grade": 3,
+"readings": [
+{
+"r": "オウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "よこ",
+"stage": "小",
+"special": false
+}
+]
+},
+"岡": {
+"kanji": "岡",
+"grade": 4,
+"readings": [
+{
+"r": "おか",
+"stage": "小",
+"special": true
+}
+]
+},
+"屋": {
+"kanji": "屋",
+"grade": 3,
+"readings": [
+{
+"r": "オク",
+"stage": "小",
+"special": false
+},
+{
+"r": "や",
+"stage": "小",
+"special": false
+}
+]
+},
+"億": {
+"kanji": "億",
+"grade": 4,
+"readings": [
+{
+"r": "オク",
+"stage": "小",
+"special": false
+}
+]
+},
+"音": {
+"kanji": "音",
+"grade": 1,
+"readings": [
+{
+"r": "オン",
+"stage": "小",
+"special": false
+},
+{
+"r": "イン",
+"stage": "中",
+"special": false
+},
+{
+"r": "おと",
+"stage": "小",
+"special": false
+},
+{
+"r": "ね",
+"stage": "小",
+"special": false
+}
+]
+},
+"恩": {
+"kanji": "恩",
+"grade": 6,
+"readings": [
+{
+"r": "オン",
+"stage": "小",
+"special": false
+}
+]
+},
+"温": {
+"kanji": "温",
+"grade": 3,
+"readings": [
+{
+"r": "オン",
+"stage": "小",
+"special": false
+},
+{
+"r": "あたたか",
+"stage": "小",
+"special": false
+},
+{
+"r": "あたたかい",
+"stage": "小",
+"special": false
+},
+{
+"r": "あたたまる",
+"stage": "小",
+"special": false
+},
+{
+"r": "あたためる",
+"stage": "小",
+"special": false
+}
+]
+},
+"下": {
+"kanji": "下",
+"grade": 1,
+"readings": [
+{
+"r": "カ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ゲ",
+"stage": "小",
+"special": false
+},
+{
+"r": "した",
+"stage": "小",
+"special": false
+},
+{
+"r": "しも",
+"stage": "小",
+"special": false
+},
+{
+"r": "もと",
+"stage": "中",
+"special": false
+},
+{
+"r": "さげる",
+"stage": "小",
+"special": false
+},
+{
+"r": "さがる",
+"stage": "小",
+"special": false
+},
+{
+"r": "くだる",
+"stage": "小",
+"special": false
+},
+{
+"r": "くだす",
+"stage": "小",
+"special": false
+},
+{
+"r": "くださる",
+"stage": "小",
+"special": false
+},
+{
+"r": "おろす",
+"stage": "小",
+"special": false
+},
+{
+"r": "おりる",
+"stage": "小",
+"special": false
+}
+]
+},
+"化": {
+"kanji": "化",
+"grade": 3,
+"readings": [
+{
+"r": "カ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ケ",
+"stage": "中",
+"special": false
+},
+{
+"r": "ばける",
+"stage": "小",
+"special": false
+},
+{
+"r": "ばかす",
+"stage": "小",
+"special": false
+}
+]
+},
+"火": {
+"kanji": "火",
+"grade": 1,
+"readings": [
+{
+"r": "カ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ひ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ほ",
+"stage": "高",
+"special": true
+}
+]
+},
+"加": {
+"kanji": "加",
+"grade": 4,
+"readings": [
+{
+"r": "カ",
+"stage": "小",
+"special": false
+},
+{
+"r": "くわえる",
+"stage": "小",
+"special": false
+},
+{
+"r": "くわわる",
+"stage": "小",
+"special": false
+}
+]
+},
+"可": {
+"kanji": "可",
+"grade": 5,
+"readings": [
+{
+"r": "カ",
+"stage": "小",
+"special": false
+}
+]
+},
+"仮": {
+"kanji": "仮",
+"grade": 5,
+"readings": [
+{
+"r": "カ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ケ",
+"stage": "中",
+"special": true
+},
+{
+"r": "かり",
+"stage": "小",
+"special": false
+}
+]
+},
+"何": {
+"kanji": "何",
+"grade": 2,
+"readings": [
+{
+"r": "カ",
+"stage": "中",
+"special": false
+},
+{
+"r": "なに",
+"stage": "小",
+"special": false
+},
+{
+"r": "なん",
+"stage": "小",
+"special": true
+}
+]
+},
+"花": {
+"kanji": "花",
+"grade": 1,
+"readings": [
+{
+"r": "カ",
+"stage": "小",
+"special": false
+},
+{
+"r": "はな",
+"stage": "小",
+"special": false
+}
+]
+},
+"価": {
+"kanji": "価",
+"grade": 5,
+"readings": [
+{
+"r": "カ",
+"stage": "小",
+"special": false
+},
+{
+"r": "あたい",
+"stage": "高",
+"special": false
+}
+]
+},
+"果": {
+"kanji": "果",
+"grade": 4,
+"readings": [
+{
+"r": "カ",
+"stage": "小",
+"special": false
+},
+{
+"r": "はたす",
+"stage": "小",
+"special": false
+},
+{
+"r": "はてる",
+"stage": "小",
+"special": false
+},
+{
+"r": "はて",
+"stage": "小",
+"special": false
+}
+]
+},
+"河": {
+"kanji": "河",
+"grade": 5,
+"readings": [
+{
+"r": "カ",
+"stage": "小",
+"special": false
+},
+{
+"r": "かわ",
+"stage": "小",
+"special": false
+}
+]
+},
+"科": {
+"kanji": "科",
+"grade": 2,
+"readings": [
+{
+"r": "カ",
+"stage": "小",
+"special": false
+}
+]
+},
+"夏": {
+"kanji": "夏",
+"grade": 2,
+"readings": [
+{
+"r": "カ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ゲ",
+"stage": "中",
+"special": true
+},
+{
+"r": "なつ",
+"stage": "小",
+"special": false
+}
+]
+},
+"家": {
+"kanji": "家",
+"grade": 2,
+"readings": [
+{
+"r": "カ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ケ",
+"stage": "小",
+"special": false
+},
+{
+"r": "いえ",
+"stage": "小",
+"special": false
+},
+{
+"r": "や",
+"stage": "小",
+"special": false
+}
+]
+},
+"荷": {
+"kanji": "荷",
+"grade": 3,
+"readings": [
+{
+"r": "カ",
+"stage": "中",
+"special": false
+},
+{
+"r": "に",
+"stage": "小",
+"special": false
+}
+]
+},
+"貨": {
+"kanji": "貨",
+"grade": 4,
+"readings": [
+{
+"r": "カ",
+"stage": "小",
+"special": false
+}
+]
+},
+"過": {
+"kanji": "過",
+"grade": 5,
+"readings": [
+{
+"r": "カ",
+"stage": "小",
+"special": false
+},
+{
+"r": "すぎる",
+"stage": "小",
+"special": false
+},
+{
+"r": "すごす",
+"stage": "小",
+"special": false
+},
+{
+"r": "あやまつ",
+"stage": "高",
+"special": false
+},
+{
+"r": "あやまち",
+"stage": "高",
+"special": false
+}
+]
+},
+"歌": {
+"kanji": "歌",
+"grade": 2,
+"readings": [
+{
+"r": "カ",
+"stage": "小",
+"special": false
+},
+{
+"r": "うた",
+"stage": "小",
+"special": false
+},
+{
+"r": "うたう",
+"stage": "小",
+"special": false
+}
+]
+},
+"課": {
+"kanji": "課",
+"grade": 4,
+"readings": [
+{
+"r": "カ",
+"stage": "小",
+"special": false
+}
+]
+},
+"我": {
+"kanji": "我",
+"grade": 6,
+"readings": [
+{
+"r": "ガ",
+"stage": "中",
+"special": false
+},
+{
+"r": "われ",
+"stage": "小",
+"special": false
+},
+{
+"r": "わ",
+"stage": "中",
+"special": false
+}
+]
+},
+"画": {
+"kanji": "画",
+"grade": 2,
+"readings": [
+{
+"r": "ガ",
+"stage": "小",
+"special": false
+},
+{
+"r": "カク",
+"stage": "小",
+"special": false
+}
+]
+},
+"芽": {
+"kanji": "芽",
+"grade": 4,
+"readings": [
+{
+"r": "ガ",
+"stage": "小",
+"special": false
+},
+{
+"r": "め",
+"stage": "小",
+"special": false
+}
+]
+},
+"賀": {
+"kanji": "賀",
+"grade": 4,
+"readings": [
+{
+"r": "ガ",
+"stage": "小",
+"special": false
+}
+]
+},
+"回": {
+"kanji": "回",
+"grade": 2,
+"readings": [
+{
+"r": "カイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "エ",
+"stage": "高",
+"special": true
+},
+{
+"r": "まわる",
+"stage": "小",
+"special": false
+},
+{
+"r": "まわす",
+"stage": "小",
+"special": false
+}
+]
+},
+"灰": {
+"kanji": "灰",
+"grade": 6,
+"readings": [
+{
+"r": "カイ",
+"stage": "中",
+"special": false
+},
+{
+"r": "はい",
+"stage": "小",
+"special": false
+}
+]
+},
+"会": {
+"kanji": "会",
+"grade": 2,
+"readings": [
+{
+"r": "カイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "エ",
+"stage": "高",
+"special": false
+},
+{
+"r": "あう",
+"stage": "小",
+"special": false
+}
+]
+},
+"快": {
+"kanji": "快",
+"grade": 5,
+"readings": [
+{
+"r": "カイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "こころよい",
+"stage": "小",
+"special": false
+}
+]
+},
+"改": {
+"kanji": "改",
+"grade": 4,
+"readings": [
+{
+"r": "カイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "あらためる",
+"stage": "小",
+"special": false
+},
+{
+"r": "あらたまる",
+"stage": "小",
+"special": false
+}
+]
+},
+"海": {
+"kanji": "海",
+"grade": 2,
+"readings": [
+{
+"r": "カイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "うみ",
+"stage": "小",
+"special": false
+}
+]
+},
+"界": {
+"kanji": "界",
+"grade": 3,
+"readings": [
+{
+"r": "カイ",
+"stage": "小",
+"special": false
+}
+]
+},
+"械": {
+"kanji": "械",
+"grade": 4,
+"readings": [
+{
+"r": "カイ",
+"stage": "小",
+"special": false
+}
+]
+},
+"絵": {
+"kanji": "絵",
+"grade": 2,
+"readings": [
+{
+"r": "カイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "エ",
+"stage": "小",
+"special": false
+}
+]
+},
+"開": {
+"kanji": "開",
+"grade": 3,
+"readings": [
+{
+"r": "カイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ひらく",
+"stage": "小",
+"special": false
+},
+{
+"r": "ひらける",
+"stage": "小",
+"special": false
+},
+{
+"r": "あく",
+"stage": "小",
+"special": false
+},
+{
+"r": "あける",
+"stage": "小",
+"special": false
+}
+]
+},
+"階": {
+"kanji": "階",
+"grade": 3,
+"readings": [
+{
+"r": "カイ",
+"stage": "小",
+"special": false
+}
+]
+},
+"解": {
+"kanji": "解",
+"grade": 5,
+"readings": [
+{
+"r": "カイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ゲ",
+"stage": "高",
+"special": false
+},
+{
+"r": "とく",
+"stage": "小",
+"special": false
+},
+{
+"r": "とかす",
+"stage": "小",
+"special": false
+},
+{
+"r": "とける",
+"stage": "小",
+"special": false
+}
+]
+},
+"貝": {
+"kanji": "貝",
+"grade": 1,
+"readings": [
+{
+"r": "かい",
+"stage": "小",
+"special": false
+}
+]
+},
+"外": {
+"kanji": "外",
+"grade": 2,
+"readings": [
+{
+"r": "ガイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ゲ",
+"stage": "中",
+"special": false
+},
+{
+"r": "そと",
+"stage": "小",
+"special": false
+},
+{
+"r": "ほか",
+"stage": "小",
+"special": false
+},
+{
+"r": "はずす",
+"stage": "小",
+"special": false
+},
+{
+"r": "はずれる",
+"stage": "小",
+"special": false
+}
+]
+},
+"害": {
+"kanji": "害",
+"grade": 4,
+"readings": [
+{
+"r": "ガイ",
+"stage": "小",
+"special": false
+}
+]
+},
+"街": {
+"kanji": "街",
+"grade": 4,
+"readings": [
+{
+"r": "ガイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "カイ",
+"stage": "中",
+"special": true
+},
+{
+"r": "まち",
+"stage": "小",
+"special": false
+}
+]
+},
+"各": {
+"kanji": "各",
+"grade": 4,
+"readings": [
+{
+"r": "カク",
+"stage": "小",
+"special": false
+},
+{
+"r": "おのおの",
+"stage": "高",
+"special": false
+}
+]
+},
+"角": {
+"kanji": "角",
+"grade": 2,
+"readings": [
+{
+"r": "カク",
+"stage": "小",
+"special": false
+},
+{
+"r": "かど",
+"stage": "小",
+"special": false
+},
+{
+"r": "つの",
+"stage": "小",
+"special": false
+}
+]
+},
+"拡": {
+"kanji": "拡",
+"grade": 6,
+"readings": [
+{
+"r": "カク",
+"stage": "小",
+"special": false
+}
+]
+},
+"革": {
+"kanji": "革",
+"grade": 6,
+"readings": [
+{
+"r": "カク",
+"stage": "小",
+"special": false
+},
+{
+"r": "かわ",
+"stage": "中",
+"special": false
+}
+]
+},
+"格": {
+"kanji": "格",
+"grade": 5,
+"readings": [
+{
+"r": "カク",
+"stage": "小",
+"special": false
+},
+{
+"r": "コウ",
+"stage": "高",
+"special": true
+}
+]
+},
+"覚": {
+"kanji": "覚",
+"grade": 4,
+"readings": [
+{
+"r": "カク",
+"stage": "小",
+"special": false
+},
+{
+"r": "おぼえる",
+"stage": "小",
+"special": false
+},
+{
+"r": "さます",
+"stage": "小",
+"special": false
+},
+{
+"r": "さめる",
+"stage": "小",
+"special": false
+}
+]
+},
+"閣": {
+"kanji": "閣",
+"grade": 6,
+"readings": [
+{
+"r": "カク",
+"stage": "小",
+"special": false
+}
+]
+},
+"確": {
+"kanji": "確",
+"grade": 5,
+"readings": [
+{
+"r": "カク",
+"stage": "小",
+"special": false
+},
+{
+"r": "たしか",
+"stage": "小",
+"special": false
+},
+{
+"r": "たしかめる",
+"stage": "小",
+"special": false
+}
+]
+},
+"学": {
+"kanji": "学",
+"grade": 1,
+"readings": [
+{
+"r": "ガク",
+"stage": "小",
+"special": false
+},
+{
+"r": "まなぶ",
+"stage": "小",
+"special": false
+}
+]
+},
+"楽": {
+"kanji": "楽",
+"grade": 2,
+"readings": [
+{
+"r": "ガク",
+"stage": "小",
+"special": false
+},
+{
+"r": "ラク",
+"stage": "小",
+"special": false
+},
+{
+"r": "たのしい",
+"stage": "小",
+"special": false
+},
+{
+"r": "たのしむ",
+"stage": "小",
+"special": false
+}
+]
+},
+"額": {
+"kanji": "額",
+"grade": 5,
+"readings": [
+{
+"r": "ガク",
+"stage": "小",
+"special": false
+},
+{
+"r": "ひたい",
+"stage": "小",
+"special": false
+}
+]
+},
+"潟": {
+"kanji": "潟",
+"grade": 4,
+"readings": [
+{
+"r": "かた",
+"stage": "小",
+"special": false
+}
+]
+},
+"活": {
+"kanji": "活",
+"grade": 2,
+"readings": [
+{
+"r": "カツ",
+"stage": "小",
+"special": false
+}
+]
+},
+"割": {
+"kanji": "割",
+"grade": 6,
+"readings": [
+{
+"r": "カツ",
+"stage": "中",
+"special": false
+},
+{
+"r": "わる",
+"stage": "小",
+"special": false
+},
+{
+"r": "わり",
+"stage": "小",
+"special": false
+},
+{
+"r": "われる",
+"stage": "小",
+"special": false
+},
+{
+"r": "さく",
+"stage": "中",
+"special": false
+}
+]
+},
+"株": {
+"kanji": "株",
+"grade": 6,
+"readings": [
+{
+"r": "かぶ",
+"stage": "小",
+"special": false
+}
+]
+},
+"干": {
+"kanji": "干",
+"grade": 6,
+"readings": [
+{
+"r": "カン",
+"stage": "小",
+"special": false
+},
+{
+"r": "ほす",
+"stage": "小",
+"special": false
+},
+{
+"r": "ひる",
+"stage": "中",
+"special": false
+}
+]
+},
+"刊": {
+"kanji": "刊",
+"grade": 5,
+"readings": [
+{
+"r": "カン",
+"stage": "小",
+"special": false
+}
+]
+},
+"完": {
+"kanji": "完",
+"grade": 4,
+"readings": [
+{
+"r": "カン",
+"stage": "小",
+"special": false
+}
+]
+},
+"官": {
+"kanji": "官",
+"grade": 4,
+"readings": [
+{
+"r": "カン",
+"stage": "小",
+"special": false
+}
+]
+},
+"巻": {
+"kanji": "巻",
+"grade": 6,
+"readings": [
+{
+"r": "カン",
+"stage": "小",
+"special": false
+},
+{
+"r": "まく",
+"stage": "小",
+"special": false
+},
+{
+"r": "まき",
+"stage": "小",
+"special": false
+}
+]
+},
+"看": {
+"kanji": "看",
+"grade": 6,
+"readings": [
+{
+"r": "カン",
+"stage": "小",
+"special": false
+}
+]
+},
+"寒": {
+"kanji": "寒",
+"grade": 3,
+"readings": [
+{
+"r": "カン",
+"stage": "小",
+"special": false
+},
+{
+"r": "さむい",
+"stage": "小",
+"special": false
+}
+]
+},
+"間": {
+"kanji": "間",
+"grade": 2,
+"readings": [
+{
+"r": "カン",
+"stage": "小",
+"special": false
+},
+{
+"r": "ケン",
+"stage": "小",
+"special": false
+},
+{
+"r": "あいだ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ま",
+"stage": "小",
+"special": false
+}
+]
+},
+"幹": {
+"kanji": "幹",
+"grade": 5,
+"readings": [
+{
+"r": "カン",
+"stage": "小",
+"special": false
+},
+{
+"r": "みき",
+"stage": "小",
+"special": false
+}
+]
+},
+"感": {
+"kanji": "感",
+"grade": 3,
+"readings": [
+{
+"r": "カン",
+"stage": "小",
+"special": false
+}
+]
+},
+"漢": {
+"kanji": "漢",
+"grade": 3,
+"readings": [
+{
+"r": "カン",
+"stage": "小",
+"special": false
+}
+]
+},
+"慣": {
+"kanji": "慣",
+"grade": 5,
+"readings": [
+{
+"r": "カン",
+"stage": "小",
+"special": false
+},
+{
+"r": "なれる",
+"stage": "小",
+"special": false
+},
+{
+"r": "ならす",
+"stage": "小",
+"special": false
+}
+]
+},
+"管": {
+"kanji": "管",
+"grade": 4,
+"readings": [
+{
+"r": "カン",
+"stage": "小",
+"special": false
+},
+{
+"r": "くだ",
+"stage": "小",
+"special": false
+}
+]
+},
+"関": {
+"kanji": "関",
+"grade": 4,
+"readings": [
+{
+"r": "カン",
+"stage": "小",
+"special": false
+},
+{
+"r": "せき",
+"stage": "小",
+"special": false
+},
+{
+"r": "かかわる",
+"stage": "小",
+"special": false
+}
+]
+},
+"館": {
+"kanji": "館",
+"grade": 3,
+"readings": [
+{
+"r": "カン",
+"stage": "小",
+"special": false
+},
+{
+"r": "やかた",
+"stage": "小",
+"special": false
+}
+]
+},
+"簡": {
+"kanji": "簡",
+"grade": 6,
+"readings": [
+{
+"r": "カン",
+"stage": "小",
+"special": false
+}
+]
+},
+"観": {
+"kanji": "観",
+"grade": 4,
+"readings": [
+{
+"r": "カン",
+"stage": "小",
+"special": false
+}
+]
+},
+"丸": {
+"kanji": "丸",
+"grade": 2,
+"readings": [
+{
+"r": "ガン",
+"stage": "小",
+"special": false
+},
+{
+"r": "まる",
+"stage": "小",
+"special": false
+},
+{
+"r": "まるい",
+"stage": "小",
+"special": false
+},
+{
+"r": "まるめる",
+"stage": "小",
+"special": false
+}
+]
+},
+"岸": {
+"kanji": "岸",
+"grade": 3,
+"readings": [
+{
+"r": "ガン",
+"stage": "小",
+"special": false
+},
+{
+"r": "きし",
+"stage": "小",
+"special": false
+}
+]
+},
+"岩": {
+"kanji": "岩",
+"grade": 2,
+"readings": [
+{
+"r": "ガン",
+"stage": "小",
+"special": false
+},
+{
+"r": "いわ",
+"stage": "小",
+"special": false
+}
+]
+},
+"眼": {
+"kanji": "眼",
+"grade": 5,
+"readings": [
+{
+"r": "ガン",
+"stage": "小",
+"special": false
+},
+{
+"r": "ゲン",
+"stage": "高",
+"special": true
+},
+{
+"r": "まなこ",
+"stage": "中",
+"special": false
+}
+]
+},
+"顔": {
+"kanji": "顔",
+"grade": 2,
+"readings": [
+{
+"r": "ガン",
+"stage": "小",
+"special": false
+},
+{
+"r": "かお",
+"stage": "小",
+"special": false
+}
+]
+},
+"願": {
+"kanji": "願",
+"grade": 4,
+"readings": [
+{
+"r": "ガン",
+"stage": "小",
+"special": false
+},
+{
+"r": "ねがう",
+"stage": "小",
+"special": false
+}
+]
+},
+"危": {
+"kanji": "危",
+"grade": 6,
+"readings": [
+{
+"r": "キ",
+"stage": "小",
+"special": false
+},
+{
+"r": "あぶない",
+"stage": "小",
+"special": false
+},
+{
+"r": "あやうい",
+"stage": "中",
+"special": false
+},
+{
+"r": "あやぶむ",
+"stage": "中",
+"special": false
+}
+]
+},
+"机": {
+"kanji": "机",
+"grade": 6,
+"readings": [
+{
+"r": "キ",
+"stage": "中",
+"special": false
+},
+{
+"r": "つくえ",
+"stage": "小",
+"special": false
+}
+]
+},
+"気": {
+"kanji": "気",
+"grade": 1,
+"readings": [
+{
+"r": "キ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ケ",
+"stage": "小",
+"special": false
+}
+]
+},
+"岐": {
+"kanji": "岐",
+"grade": 4,
+"readings": [
+{
+"r": "キ",
+"stage": "中",
+"special": false
+}
+]
+},
+"希": {
+"kanji": "希",
+"grade": 4,
+"readings": [
+{
+"r": "キ",
+"stage": "小",
+"special": false
+}
+]
+},
+"汽": {
+"kanji": "汽",
+"grade": 2,
+"readings": [
+{
+"r": "キ",
+"stage": "小",
+"special": false
+}
+]
+},
+"季": {
+"kanji": "季",
+"grade": 4,
+"readings": [
+{
+"r": "キ",
+"stage": "小",
+"special": false
+}
+]
+},
+"紀": {
+"kanji": "紀",
+"grade": 5,
+"readings": [
+{
+"r": "キ",
+"stage": "小",
+"special": false
+}
+]
+},
+"記": {
+"kanji": "記",
+"grade": 2,
+"readings": [
+{
+"r": "キ",
+"stage": "小",
+"special": false
+},
+{
+"r": "しるす",
+"stage": "小",
+"special": false
+}
+]
+},
+"起": {
+"kanji": "起",
+"grade": 3,
+"readings": [
+{
+"r": "キ",
+"stage": "小",
+"special": false
+},
+{
+"r": "おきる",
+"stage": "小",
+"special": false
+},
+{
+"r": "おこる",
+"stage": "小",
+"special": false
+},
+{
+"r": "おこす",
+"stage": "小",
+"special": false
+}
+]
+},
+"帰": {
+"kanji": "帰",
+"grade": 2,
+"readings": [
+{
+"r": "キ",
+"stage": "小",
+"special": false
+},
+{
+"r": "かえる",
+"stage": "小",
+"special": false
+},
+{
+"r": "かえす",
+"stage": "小",
+"special": false
+}
+]
+},
+"基": {
+"kanji": "基",
+"grade": 5,
+"readings": [
+{
+"r": "キ",
+"stage": "小",
+"special": false
+},
+{
+"r": "もと",
+"stage": "中",
+"special": false
+},
+{
+"r": "もとい",
+"stage": "高",
+"special": false
+}
+]
+},
+"寄": {
+"kanji": "寄",
+"grade": 5,
+"readings": [
+{
+"r": "キ",
+"stage": "小",
+"special": false
+},
+{
+"r": "よる",
+"stage": "小",
+"special": false
+},
+{
+"r": "よせる",
+"stage": "小",
+"special": false
+}
+]
+},
+"規": {
+"kanji": "規",
+"grade": 5,
+"readings": [
+{
+"r": "キ",
+"stage": "小",
+"special": false
+}
+]
+},
+"喜": {
+"kanji": "喜",
+"grade": 5,
+"readings": [
+{
+"r": "キ",
+"stage": "小",
+"special": false
+},
+{
+"r": "よろこぶ",
+"stage": "小",
+"special": false
+}
+]
+},
+"揮": {
+"kanji": "揮",
+"grade": 6,
+"readings": [
+{
+"r": "キ",
+"stage": "小",
+"special": false
+}
+]
+},
+"期": {
+"kanji": "期",
+"grade": 3,
+"readings": [
+{
+"r": "キ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ゴ",
+"stage": "高",
+"special": true
+}
+]
+},
+"貴": {
+"kanji": "貴",
+"grade": 6,
+"readings": [
+{
+"r": "キ",
+"stage": "小",
+"special": false
+},
+{
+"r": "たっとい",
+"stage": "中",
+"special": false
+},
+{
+"r": "とうとい",
+"stage": "中",
+"special": false
+},
+{
+"r": "たっとぶ",
+"stage": "中",
+"special": false
+},
+{
+"r": "とうとぶ",
+"stage": "中",
+"special": false
+}
+]
+},
+"旗": {
+"kanji": "旗",
+"grade": 4,
+"readings": [
+{
+"r": "キ",
+"stage": "小",
+"special": false
+},
+{
+"r": "はた",
+"stage": "小",
+"special": false
+}
+]
+},
+"器": {
+"kanji": "器",
+"grade": 4,
+"readings": [
+{
+"r": "キ",
+"stage": "小",
+"special": false
+},
+{
+"r": "うつわ",
+"stage": "中",
+"special": false
+}
+]
+},
+"機": {
+"kanji": "機",
+"grade": 4,
+"readings": [
+{
+"r": "キ",
+"stage": "小",
+"special": false
+},
+{
+"r": "はた",
+"stage": "中",
+"special": false
+}
+]
+},
+"技": {
+"kanji": "技",
+"grade": 5,
+"readings": [
+{
+"r": "ギ",
+"stage": "小",
+"special": false
+},
+{
+"r": "わざ",
+"stage": "中",
+"special": false
+}
+]
+},
+"義": {
+"kanji": "義",
+"grade": 5,
+"readings": [
+{
+"r": "ギ",
+"stage": "小",
+"special": false
+}
+]
+},
+"疑": {
+"kanji": "疑",
+"grade": 6,
+"readings": [
+{
+"r": "ギ",
+"stage": "小",
+"special": false
+},
+{
+"r": "うたがう",
+"stage": "小",
+"special": false
+}
+]
+},
+"議": {
+"kanji": "議",
+"grade": 4,
+"readings": [
+{
+"r": "ギ",
+"stage": "小",
+"special": false
+}
+]
+},
+"客": {
+"kanji": "客",
+"grade": 3,
+"readings": [
+{
+"r": "キャク",
+"stage": "小",
+"special": false
+},
+{
+"r": "カク",
+"stage": "中",
+"special": false
+}
+]
+},
+"逆": {
+"kanji": "逆",
+"grade": 5,
+"readings": [
+{
+"r": "ギャク",
+"stage": "小",
+"special": false
+},
+{
+"r": "さか",
+"stage": "小",
+"special": false
+},
+{
+"r": "さからう",
+"stage": "小",
+"special": false
+}
+]
+},
+"九": {
+"kanji": "九",
+"grade": 1,
+"readings": [
+{
+"r": "キュウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ク",
+"stage": "小",
+"special": false
+},
+{
+"r": "ここの",
+"stage": "小",
+"special": false
+},
+{
+"r": "ここのつ",
+"stage": "小",
+"special": false
+}
+]
+},
+"久": {
+"kanji": "久",
+"grade": 5,
+"readings": [
+{
+"r": "キュウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ク",
+"stage": "高",
+"special": true
+},
+{
+"r": "ひさしい",
+"stage": "小",
+"special": false
+}
+]
+},
+"弓": {
+"kanji": "弓",
+"grade": 2,
+"readings": [
+{
+"r": "キュウ",
+"stage": "中",
+"special": false
+},
+{
+"r": "ゆみ",
+"stage": "小",
+"special": false
+}
+]
+},
+"旧": {
+"kanji": "旧",
+"grade": 5,
+"readings": [
+{
+"r": "キュウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"休": {
+"kanji": "休",
+"grade": 1,
+"readings": [
+{
+"r": "キュウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "やすむ",
+"stage": "小",
+"special": false
+},
+{
+"r": "やすまる",
+"stage": "小",
+"special": false
+},
+{
+"r": "やすめる",
+"stage": "小",
+"special": false
+}
+]
+},
+"吸": {
+"kanji": "吸",
+"grade": 6,
+"readings": [
+{
+"r": "キュウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "すう",
+"stage": "小",
+"special": false
+}
+]
+},
+"求": {
+"kanji": "求",
+"grade": 4,
+"readings": [
+{
+"r": "キュウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "もとめる",
+"stage": "小",
+"special": false
+}
+]
+},
+"究": {
+"kanji": "究",
+"grade": 3,
+"readings": [
+{
+"r": "キュウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "きわめる",
+"stage": "中",
+"special": false
+}
+]
+},
+"泣": {
+"kanji": "泣",
+"grade": 4,
+"readings": [
+{
+"r": "キュウ",
+"stage": "中",
+"special": false
+},
+{
+"r": "なく",
+"stage": "小",
+"special": false
+}
+]
+},
+"急": {
+"kanji": "急",
+"grade": 3,
+"readings": [
+{
+"r": "キュウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "いそぐ",
+"stage": "小",
+"special": false
+}
+]
+},
+"級": {
+"kanji": "級",
+"grade": 3,
+"readings": [
+{
+"r": "キュウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"宮": {
+"kanji": "宮",
+"grade": 3,
+"readings": [
+{
+"r": "キュウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "グウ",
+"stage": "中",
+"special": false
+},
+{
+"r": "ク",
+"stage": "高",
+"special": true
+},
+{
+"r": "みや",
+"stage": "小",
+"special": false
+}
+]
+},
+"救": {
+"kanji": "救",
+"grade": 5,
+"readings": [
+{
+"r": "キュウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "すくう",
+"stage": "小",
+"special": false
+}
+]
+},
+"球": {
+"kanji": "球",
+"grade": 3,
+"readings": [
+{
+"r": "キュウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "たま",
+"stage": "小",
+"special": false
+}
+]
+},
+"給": {
+"kanji": "給",
+"grade": 4,
+"readings": [
+{
+"r": "キュウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"牛": {
+"kanji": "牛",
+"grade": 2,
+"readings": [
+{
+"r": "ギュウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "うし",
+"stage": "小",
+"special": false
+}
+]
+},
+"去": {
+"kanji": "去",
+"grade": 3,
+"readings": [
+{
+"r": "キョ",
+"stage": "小",
+"special": false
+},
+{
+"r": "コ",
+"stage": "小",
+"special": false
+},
+{
+"r": "さる",
+"stage": "小",
+"special": false
+}
+]
+},
+"居": {
+"kanji": "居",
+"grade": 5,
+"readings": [
+{
+"r": "キョ",
+"stage": "小",
+"special": false
+},
+{
+"r": "いる",
+"stage": "小",
+"special": false
+}
+]
+},
+"挙": {
+"kanji": "挙",
+"grade": 4,
+"readings": [
+{
+"r": "キョ",
+"stage": "小",
+"special": false
+},
+{
+"r": "あげる",
+"stage": "小",
+"special": false
+},
+{
+"r": "あがる",
+"stage": "小",
+"special": false
+}
+]
+},
+"許": {
+"kanji": "許",
+"grade": 5,
+"readings": [
+{
+"r": "キョ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ゆるす",
+"stage": "小",
+"special": false
+}
+]
+},
+"魚": {
+"kanji": "魚",
+"grade": 2,
+"readings": [
+{
+"r": "ギョ",
+"stage": "小",
+"special": false
+},
+{
+"r": "うお",
+"stage": "小",
+"special": false
+},
+{
+"r": "さかな",
+"stage": "小",
+"special": false
+}
+]
+},
+"漁": {
+"kanji": "漁",
+"grade": 4,
+"readings": [
+{
+"r": "ギョ",
+"stage": "小",
+"special": false
+},
+{
+"r": "リョウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"共": {
+"kanji": "共",
+"grade": 4,
+"readings": [
+{
+"r": "キョウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "とも",
+"stage": "小",
+"special": false
+}
+]
+},
+"京": {
+"kanji": "京",
+"grade": 2,
+"readings": [
+{
+"r": "キョウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ケイ",
+"stage": "中",
+"special": false
+}
+]
+},
+"供": {
+"kanji": "供",
+"grade": 6,
+"readings": [
+{
+"r": "キョウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ク",
+"stage": "高",
+"special": true
+},
+{
+"r": "そなえる",
+"stage": "小",
+"special": false
+},
+{
+"r": "とも",
+"stage": "小",
+"special": false
+}
+]
+},
+"協": {
+"kanji": "協",
+"grade": 4,
+"readings": [
+{
+"r": "キョウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"胸": {
+"kanji": "胸",
+"grade": 6,
+"readings": [
+{
+"r": "キョウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "むね",
+"stage": "小",
+"special": false
+},
+{
+"r": "むな",
+"stage": "中",
+"special": true
+}
+]
+},
+"強": {
+"kanji": "強",
+"grade": 2,
+"readings": [
+{
+"r": "キョウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ゴウ",
+"stage": "中",
+"special": false
+},
+{
+"r": "つよい",
+"stage": "小",
+"special": false
+},
+{
+"r": "つよまる",
+"stage": "小",
+"special": false
+},
+{
+"r": "つよめる",
+"stage": "小",
+"special": false
+},
+{
+"r": "しいる",
+"stage": "中",
+"special": false
+}
+]
+},
+"教": {
+"kanji": "教",
+"grade": 2,
+"readings": [
+{
+"r": "キョウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "おしえる",
+"stage": "小",
+"special": false
+},
+{
+"r": "おそわる",
+"stage": "小",
+"special": false
+}
+]
+},
+"郷": {
+"kanji": "郷",
+"grade": 6,
+"readings": [
+{
+"r": "キョウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ゴウ",
+"stage": "中",
+"special": false
+}
+]
+},
+"境": {
+"kanji": "境",
+"grade": 5,
+"readings": [
+{
+"r": "キョウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ケイ",
+"stage": "中",
+"special": true
+},
+{
+"r": "さかい",
+"stage": "小",
+"special": false
+}
+]
+},
+"橋": {
+"kanji": "橋",
+"grade": 3,
+"readings": [
+{
+"r": "キョウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "はし",
+"stage": "小",
+"special": false
+}
+]
+},
+"鏡": {
+"kanji": "鏡",
+"grade": 4,
+"readings": [
+{
+"r": "キョウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "かがみ",
+"stage": "小",
+"special": false
+}
+]
+},
+"競": {
+"kanji": "競",
+"grade": 4,
+"readings": [
+{
+"r": "キョウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ケイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "きそう",
+"stage": "中",
+"special": false
+},
+{
+"r": "せる",
+"stage": "高",
+"special": false
+}
+]
+},
+"業": {
+"kanji": "業",
+"grade": 3,
+"readings": [
+{
+"r": "ギョウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ゴウ",
+"stage": "高",
+"special": false
+},
+{
+"r": "わざ",
+"stage": "中",
+"special": false
+}
+]
+},
+"曲": {
+"kanji": "曲",
+"grade": 3,
+"readings": [
+{
+"r": "キョク",
+"stage": "小",
+"special": false
+},
+{
+"r": "まがる",
+"stage": "小",
+"special": false
+},
+{
+"r": "まげる",
+"stage": "小",
+"special": false
+}
+]
+},
+"局": {
+"kanji": "局",
+"grade": 3,
+"readings": [
+{
+"r": "キョク",
+"stage": "小",
+"special": false
+}
+]
+},
+"極": {
+"kanji": "極",
+"grade": 4,
+"readings": [
+{
+"r": "キョク",
+"stage": "小",
+"special": false
+},
+{
+"r": "ゴク",
+"stage": "中",
+"special": false
+},
+{
+"r": "きわめる",
+"stage": "中",
+"special": false
+},
+{
+"r": "きわまる",
+"stage": "中",
+"special": false
+},
+{
+"r": "きわみ",
+"stage": "中",
+"special": false
+}
+]
+},
+"玉": {
+"kanji": "玉",
+"grade": 1,
+"readings": [
+{
+"r": "ギョク",
+"stage": "小",
+"special": false
+},
+{
+"r": "たま",
+"stage": "小",
+"special": false
+}
+]
+},
+"均": {
+"kanji": "均",
+"grade": 5,
+"readings": [
+{
+"r": "キン",
+"stage": "小",
+"special": false
+}
+]
+},
+"近": {
+"kanji": "近",
+"grade": 2,
+"readings": [
+{
+"r": "キン",
+"stage": "小",
+"special": false
+},
+{
+"r": "ちかい",
+"stage": "小",
+"special": false
+}
+]
+},
+"金": {
+"kanji": "金",
+"grade": 1,
+"readings": [
+{
+"r": "キン",
+"stage": "小",
+"special": false
+},
+{
+"r": "コン",
+"stage": "小",
+"special": false
+},
+{
+"r": "かね",
+"stage": "小",
+"special": false
+},
+{
+"r": "かな",
+"stage": "小",
+"special": true
+}
+]
+},
+"勤": {
+"kanji": "勤",
+"grade": 6,
+"readings": [
+{
+"r": "キン",
+"stage": "小",
+"special": false
+},
+{
+"r": "ゴン",
+"stage": "高",
+"special": true
+},
+{
+"r": "つとめる",
+"stage": "小",
+"special": false
+},
+{
+"r": "つとまる",
+"stage": "小",
+"special": false
+}
+]
+},
+"筋": {
+"kanji": "筋",
+"grade": 6,
+"readings": [
+{
+"r": "キン",
+"stage": "小",
+"special": false
+},
+{
+"r": "すじ",
+"stage": "小",
+"special": false
+}
+]
+},
+"禁": {
+"kanji": "禁",
+"grade": 5,
+"readings": [
+{
+"r": "キン",
+"stage": "小",
+"special": false
+}
+]
+},
+"銀": {
+"kanji": "銀",
+"grade": 3,
+"readings": [
+{
+"r": "ギン",
+"stage": "小",
+"special": false
+}
+]
+},
+"区": {
+"kanji": "区",
+"grade": 3,
+"readings": [
+{
+"r": "ク",
+"stage": "小",
+"special": false
+}
+]
+},
+"句": {
+"kanji": "句",
+"grade": 5,
+"readings": [
+{
+"r": "ク",
+"stage": "小",
+"special": false
+}
+]
+},
+"苦": {
+"kanji": "苦",
+"grade": 3,
+"readings": [
+{
+"r": "ク",
+"stage": "小",
+"special": false
+},
+{
+"r": "くるしい",
+"stage": "小",
+"special": false
+},
+{
+"r": "くるしむ",
+"stage": "小",
+"special": false
+},
+{
+"r": "くるしめる",
+"stage": "小",
+"special": false
+},
+{
+"r": "にがい",
+"stage": "小",
+"special": false
+},
+{
+"r": "にがる",
+"stage": "小",
+"special": false
+}
+]
+},
+"具": {
+"kanji": "具",
+"grade": 3,
+"readings": [
+{
+"r": "グ",
+"stage": "小",
+"special": false
+}
+]
+},
+"空": {
+"kanji": "空",
+"grade": 1,
+"readings": [
+{
+"r": "クウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "そら",
+"stage": "小",
+"special": false
+},
+{
+"r": "あく",
+"stage": "小",
+"special": false
+},
+{
+"r": "あける",
+"stage": "小",
+"special": false
+},
+{
+"r": "から",
+"stage": "小",
+"special": false
+}
+]
+},
+"熊": {
+"kanji": "熊",
+"grade": 4,
+"readings": [
+{
+"r": "くま",
+"stage": "小",
+"special": false
+}
+]
+},
+"君": {
+"kanji": "君",
+"grade": 3,
+"readings": [
+{
+"r": "クン",
+"stage": "小",
+"special": false
+},
+{
+"r": "きみ",
+"stage": "小",
+"special": false
+}
+]
+},
+"訓": {
+"kanji": "訓",
+"grade": 4,
+"readings": [
+{
+"r": "クン",
+"stage": "小",
+"special": false
+}
+]
+},
+"軍": {
+"kanji": "軍",
+"grade": 4,
+"readings": [
+{
+"r": "グン",
+"stage": "小",
+"special": false
+}
+]
+},
+"郡": {
+"kanji": "郡",
+"grade": 4,
+"readings": [
+{
+"r": "グン",
+"stage": "小",
+"special": false
+}
+]
+},
+"群": {
+"kanji": "群",
+"grade": 4,
+"readings": [
+{
+"r": "グン",
+"stage": "小",
+"special": false
+},
+{
+"r": "むれる",
+"stage": "小",
+"special": false
+},
+{
+"r": "むれ",
+"stage": "小",
+"special": false
+}
+]
+},
+"兄": {
+"kanji": "兄",
+"grade": 2,
+"readings": [
+{
+"r": "ケイ",
+"stage": "中",
+"special": false
+},
+{
+"r": "キョウ",
+"stage": "小",
+"special": true
+},
+{
+"r": "あに",
+"stage": "小",
+"special": false
+}
+]
+},
+"形": {
+"kanji": "形",
+"grade": 2,
+"readings": [
+{
+"r": "ケイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ギョウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "かた",
+"stage": "小",
+"special": false
+},
+{
+"r": "かたち",
+"stage": "小",
+"special": false
+}
+]
+},
+"系": {
+"kanji": "系",
+"grade": 6,
+"readings": [
+{
+"r": "ケイ",
+"stage": "小",
+"special": false
+}
+]
+},
+"径": {
+"kanji": "径",
+"grade": 4,
+"readings": [
+{
+"r": "ケイ",
+"stage": "小",
+"special": false
+}
+]
+},
+"係": {
+"kanji": "係",
+"grade": 3,
+"readings": [
+{
+"r": "ケイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "かかる",
+"stage": "小",
+"special": false
+},
+{
+"r": "かかり",
+"stage": "小",
+"special": false
+}
+]
+},
+"型": {
+"kanji": "型",
+"grade": 5,
+"readings": [
+{
+"r": "ケイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "かた",
+"stage": "小",
+"special": false
+}
+]
+},
+"計": {
+"kanji": "計",
+"grade": 2,
+"readings": [
+{
+"r": "ケイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "はかる",
+"stage": "小",
+"special": false
+},
+{
+"r": "はからう",
+"stage": "小",
+"special": false
+}
+]
+},
+"経": {
+"kanji": "経",
+"grade": 5,
+"readings": [
+{
+"r": "ケイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "キョウ",
+"stage": "中",
+"special": false
+},
+{
+"r": "へる",
+"stage": "小",
+"special": false
+}
+]
+},
+"敬": {
+"kanji": "敬",
+"grade": 6,
+"readings": [
+{
+"r": "ケイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "うやまう",
+"stage": "小",
+"special": false
+}
+]
+},
+"景": {
+"kanji": "景",
+"grade": 4,
+"readings": [
+{
+"r": "ケイ",
+"stage": "小",
+"special": false
+}
+]
+},
+"軽": {
+"kanji": "軽",
+"grade": 3,
+"readings": [
+{
+"r": "ケイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "かるい",
+"stage": "小",
+"special": false
+},
+{
+"r": "かろやか",
+"stage": "中",
+"special": false
+}
+]
+},
+"警": {
+"kanji": "警",
+"grade": 6,
+"readings": [
+{
+"r": "ケイ",
+"stage": "小",
+"special": false
+}
+]
+},
+"芸": {
+"kanji": "芸",
+"grade": 4,
+"readings": [
+{
+"r": "ゲイ",
+"stage": "小",
+"special": false
+}
+]
+},
+"劇": {
+"kanji": "劇",
+"grade": 6,
+"readings": [
+{
+"r": "ゲキ",
+"stage": "小",
+"special": false
+}
+]
+},
+"激": {
+"kanji": "激",
+"grade": 6,
+"readings": [
+{
+"r": "ゲキ",
+"stage": "小",
+"special": false
+},
+{
+"r": "はげしい",
+"stage": "小",
+"special": false
+}
+]
+},
+"欠": {
+"kanji": "欠",
+"grade": 4,
+"readings": [
+{
+"r": "ケツ",
+"stage": "小",
+"special": false
+},
+{
+"r": "かける",
+"stage": "小",
+"special": false
+},
+{
+"r": "かく",
+"stage": "小",
+"special": false
+}
+]
+},
+"穴": {
+"kanji": "穴",
+"grade": 6,
+"readings": [
+{
+"r": "ケツ",
+"stage": "中",
+"special": false
+},
+{
+"r": "あな",
+"stage": "小",
+"special": false
+}
+]
+},
+"血": {
+"kanji": "血",
+"grade": 3,
+"readings": [
+{
+"r": "ケツ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ち",
+"stage": "小",
+"special": false
+}
+]
+},
+"決": {
+"kanji": "決",
+"grade": 3,
+"readings": [
+{
+"r": "ケツ",
+"stage": "小",
+"special": false
+},
+{
+"r": "きめる",
+"stage": "小",
+"special": false
+},
+{
+"r": "きまる",
+"stage": "小",
+"special": false
+}
+]
+},
+"結": {
+"kanji": "結",
+"grade": 4,
+"readings": [
+{
+"r": "ケツ",
+"stage": "小",
+"special": false
+},
+{
+"r": "むすぶ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ゆう",
+"stage": "中",
+"special": false
+},
+{
+"r": "ゆわえる",
+"stage": "中",
+"special": false
+}
+]
+},
+"潔": {
+"kanji": "潔",
+"grade": 5,
+"readings": [
+{
+"r": "ケツ",
+"stage": "小",
+"special": false
+},
+{
+"r": "いさぎよい",
+"stage": "高",
+"special": false
+}
+]
+},
+"月": {
+"kanji": "月",
+"grade": 1,
+"readings": [
+{
+"r": "ゲツ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ガツ",
+"stage": "小",
+"special": false
+},
+{
+"r": "つき",
+"stage": "小",
+"special": false
+}
+]
+},
+"犬": {
+"kanji": "犬",
+"grade": 1,
+"readings": [
+{
+"r": "ケン",
+"stage": "小",
+"special": false
+},
+{
+"r": "いぬ",
+"stage": "小",
+"special": false
+}
+]
+},
+"件": {
+"kanji": "件",
+"grade": 5,
+"readings": [
+{
+"r": "ケン",
+"stage": "小",
+"special": false
+}
+]
+},
+"見": {
+"kanji": "見",
+"grade": 1,
+"readings": [
+{
+"r": "ケン",
+"stage": "小",
+"special": false
+},
+{
+"r": "みる",
+"stage": "小",
+"special": false
+},
+{
+"r": "みえる",
+"stage": "小",
+"special": false
+},
+{
+"r": "みせる",
+"stage": "小",
+"special": false
+}
+]
+},
+"券": {
+"kanji": "券",
+"grade": 6,
+"readings": [
+{
+"r": "ケン",
+"stage": "小",
+"special": false
+}
+]
+},
+"建": {
+"kanji": "建",
+"grade": 4,
+"readings": [
+{
+"r": "ケン",
+"stage": "小",
+"special": false
+},
+{
+"r": "コン",
+"stage": "高",
+"special": true
+},
+{
+"r": "たてる",
+"stage": "小",
+"special": false
+},
+{
+"r": "たつ",
+"stage": "小",
+"special": false
+}
+]
+},
+"研": {
+"kanji": "研",
+"grade": 3,
+"readings": [
+{
+"r": "ケン",
+"stage": "小",
+"special": false
+},
+{
+"r": "とぐ",
+"stage": "中",
+"special": false
+}
+]
+},
+"県": {
+"kanji": "県",
+"grade": 3,
+"readings": [
+{
+"r": "ケン",
+"stage": "小",
+"special": false
+}
+]
+},
+"健": {
+"kanji": "健",
+"grade": 4,
+"readings": [
+{
+"r": "ケン",
+"stage": "小",
+"special": false
+},
+{
+"r": "すこやか",
+"stage": "中",
+"special": false
+}
+]
+},
+"険": {
+"kanji": "険",
+"grade": 5,
+"readings": [
+{
+"r": "ケン",
+"stage": "小",
+"special": false
+},
+{
+"r": "けわしい",
+"stage": "小",
+"special": false
+}
+]
+},
+"検": {
+"kanji": "検",
+"grade": 5,
+"readings": [
+{
+"r": "ケン",
+"stage": "小",
+"special": false
+}
+]
+},
+"絹": {
+"kanji": "絹",
+"grade": 6,
+"readings": [
+{
+"r": "ケン",
+"stage": "高",
+"special": false
+},
+{
+"r": "きぬ",
+"stage": "小",
+"special": false
+}
+]
+},
+"権": {
+"kanji": "権",
+"grade": 6,
+"readings": [
+{
+"r": "ケン",
+"stage": "小",
+"special": false
+},
+{
+"r": "ゴン",
+"stage": "高",
+"special": true
+}
+]
+},
+"憲": {
+"kanji": "憲",
+"grade": 6,
+"readings": [
+{
+"r": "ケン",
+"stage": "小",
+"special": false
+}
+]
+},
+"験": {
+"kanji": "験",
+"grade": 4,
+"readings": [
+{
+"r": "ケン",
+"stage": "小",
+"special": false
+},
+{
+"r": "ゲン",
+"stage": "高",
+"special": true
+}
+]
+},
+"元": {
+"kanji": "元",
+"grade": 2,
+"readings": [
+{
+"r": "ゲン",
+"stage": "小",
+"special": false
+},
+{
+"r": "ガン",
+"stage": "小",
+"special": false
+},
+{
+"r": "もと",
+"stage": "小",
+"special": false
+}
+]
+},
+"言": {
+"kanji": "言",
+"grade": 2,
+"readings": [
+{
+"r": "ゲン",
+"stage": "小",
+"special": false
+},
+{
+"r": "ゴン",
+"stage": "小",
+"special": false
+},
+{
+"r": "いう",
+"stage": "小",
+"special": false
+},
+{
+"r": "こと",
+"stage": "小",
+"special": false
+}
+]
+},
+"限": {
+"kanji": "限",
+"grade": 5,
+"readings": [
+{
+"r": "ゲン",
+"stage": "小",
+"special": false
+},
+{
+"r": "かぎる",
+"stage": "小",
+"special": false
+}
+]
+},
+"原": {
+"kanji": "原",
+"grade": 2,
+"readings": [
+{
+"r": "ゲン",
+"stage": "小",
+"special": false
+},
+{
+"r": "はら",
+"stage": "小",
+"special": false
+}
+]
+},
+"現": {
+"kanji": "現",
+"grade": 5,
+"readings": [
+{
+"r": "ゲン",
+"stage": "小",
+"special": false
+},
+{
+"r": "あらわれる",
+"stage": "小",
+"special": false
+},
+{
+"r": "あらわす",
+"stage": "小",
+"special": false
+}
+]
+},
+"減": {
+"kanji": "減",
+"grade": 5,
+"readings": [
+{
+"r": "ゲン",
+"stage": "小",
+"special": false
+},
+{
+"r": "へる",
+"stage": "小",
+"special": false
+},
+{
+"r": "へらす",
+"stage": "小",
+"special": false
+}
+]
+},
+"源": {
+"kanji": "源",
+"grade": 6,
+"readings": [
+{
+"r": "ゲン",
+"stage": "小",
+"special": false
+},
+{
+"r": "みなもと",
+"stage": "小",
+"special": false
+}
+]
+},
+"厳": {
+"kanji": "厳",
+"grade": 6,
+"readings": [
+{
+"r": "ゲン",
+"stage": "小",
+"special": false
+},
+{
+"r": "ゴン",
+"stage": "高",
+"special": true
+},
+{
+"r": "おごそか",
+"stage": "中",
+"special": false
+},
+{
+"r": "きびしい",
+"stage": "小",
+"special": false
+}
+]
+},
+"己": {
+"kanji": "己",
+"grade": 6,
+"readings": [
+{
+"r": "コ",
+"stage": "小",
+"special": false
+},
+{
+"r": "キ",
+"stage": "中",
+"special": false
+},
+{
+"r": "おのれ",
+"stage": "中",
+"special": false
+}
+]
+},
+"戸": {
+"kanji": "戸",
+"grade": 2,
+"readings": [
+{
+"r": "コ",
+"stage": "小",
+"special": false
+},
+{
+"r": "と",
+"stage": "小",
+"special": false
+}
+]
+},
+"古": {
+"kanji": "古",
+"grade": 2,
+"readings": [
+{
+"r": "コ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ふるい",
+"stage": "小",
+"special": false
+},
+{
+"r": "ふるす",
+"stage": "小",
+"special": false
+}
+]
+},
+"呼": {
+"kanji": "呼",
+"grade": 6,
+"readings": [
+{
+"r": "コ",
+"stage": "小",
+"special": false
+},
+{
+"r": "よぶ",
+"stage": "小",
+"special": false
+}
+]
+},
+"固": {
+"kanji": "固",
+"grade": 4,
+"readings": [
+{
+"r": "コ",
+"stage": "小",
+"special": false
+},
+{
+"r": "かためる",
+"stage": "小",
+"special": false
+},
+{
+"r": "かたまる",
+"stage": "小",
+"special": false
+},
+{
+"r": "かたい",
+"stage": "小",
+"special": false
+}
+]
+},
+"故": {
+"kanji": "故",
+"grade": 5,
+"readings": [
+{
+"r": "コ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ゆえ",
+"stage": "中",
+"special": false
+}
+]
+},
+"個": {
+"kanji": "個",
+"grade": 5,
+"readings": [
+{
+"r": "コ",
+"stage": "小",
+"special": false
+}
+]
+},
+"庫": {
+"kanji": "庫",
+"grade": 3,
+"readings": [
+{
+"r": "コ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ク",
+"stage": "高",
+"special": true
+}
+]
+},
+"湖": {
+"kanji": "湖",
+"grade": 3,
+"readings": [
+{
+"r": "コ",
+"stage": "小",
+"special": false
+},
+{
+"r": "みずうみ",
+"stage": "小",
+"special": false
+}
+]
+},
+"五": {
+"kanji": "五",
+"grade": 1,
+"readings": [
+{
+"r": "ゴ",
+"stage": "小",
+"special": false
+},
+{
+"r": "いつ",
+"stage": "小",
+"special": false
+},
+{
+"r": "いつつ",
+"stage": "小",
+"special": false
+}
+]
+},
+"午": {
+"kanji": "午",
+"grade": 2,
+"readings": [
+{
+"r": "ゴ",
+"stage": "小",
+"special": false
+}
+]
+},
+"後": {
+"kanji": "後",
+"grade": 2,
+"readings": [
+{
+"r": "ゴ",
+"stage": "小",
+"special": false
+},
+{
+"r": "コウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "のち",
+"stage": "小",
+"special": false
+},
+{
+"r": "うしろ",
+"stage": "小",
+"special": false
+},
+{
+"r": "あと",
+"stage": "小",
+"special": false
+},
+{
+"r": "おくれる",
+"stage": "中",
+"special": false
+}
+]
+},
+"語": {
+"kanji": "語",
+"grade": 2,
+"readings": [
+{
+"r": "ゴ",
+"stage": "小",
+"special": false
+},
+{
+"r": "かたる",
+"stage": "小",
+"special": false
+},
+{
+"r": "かたらう",
+"stage": "小",
+"special": false
+}
+]
+},
+"誤": {
+"kanji": "誤",
+"grade": 6,
+"readings": [
+{
+"r": "ゴ",
+"stage": "小",
+"special": false
+},
+{
+"r": "あやまる",
+"stage": "小",
+"special": false
+}
+]
+},
+"護": {
+"kanji": "護",
+"grade": 5,
+"readings": [
+{
+"r": "ゴ",
+"stage": "小",
+"special": false
+}
+]
+},
+"口": {
+"kanji": "口",
+"grade": 1,
+"readings": [
+{
+"r": "コウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ク",
+"stage": "小",
+"special": false
+},
+{
+"r": "くち",
+"stage": "小",
+"special": false
+}
+]
+},
+"工": {
+"kanji": "工",
+"grade": 2,
+"readings": [
+{
+"r": "コウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ク",
+"stage": "小",
+"special": false
+}
+]
+},
+"公": {
+"kanji": "公",
+"grade": 2,
+"readings": [
+{
+"r": "コウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "おおやけ",
+"stage": "中",
+"special": false
+}
+]
+},
+"功": {
+"kanji": "功",
+"grade": 4,
+"readings": [
+{
+"r": "コウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ク",
+"stage": "高",
+"special": true
+}
+]
+},
+"広": {
+"kanji": "広",
+"grade": 2,
+"readings": [
+{
+"r": "コウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ひろい",
+"stage": "小",
+"special": false
+},
+{
+"r": "ひろまる",
+"stage": "小",
+"special": false
+},
+{
+"r": "ひろめる",
+"stage": "小",
+"special": false
+},
+{
+"r": "ひろがる",
+"stage": "小",
+"special": false
+},
+{
+"r": "ひろげる",
+"stage": "小",
+"special": false
+}
+]
+},
+"交": {
+"kanji": "交",
+"grade": 2,
+"readings": [
+{
+"r": "コウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "まじわる",
+"stage": "小",
+"special": false
+},
+{
+"r": "まじえる",
+"stage": "小",
+"special": false
+},
+{
+"r": "まじる",
+"stage": "小",
+"special": false
+},
+{
+"r": "まざる",
+"stage": "小",
+"special": false
+},
+{
+"r": "まぜる",
+"stage": "小",
+"special": false
+},
+{
+"r": "かう",
+"stage": "中",
+"special": false
+},
+{
+"r": "かわす",
+"stage": "中",
+"special": false
+}
+]
+},
+"光": {
+"kanji": "光",
+"grade": 2,
+"readings": [
+{
+"r": "コウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ひかる",
+"stage": "小",
+"special": false
+},
+{
+"r": "ひかり",
+"stage": "小",
+"special": false
+}
+]
+},
+"向": {
+"kanji": "向",
+"grade": 3,
+"readings": [
+{
+"r": "コウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "むく",
+"stage": "小",
+"special": false
+},
+{
+"r": "むける",
+"stage": "小",
+"special": false
+},
+{
+"r": "むかう",
+"stage": "小",
+"special": false
+},
+{
+"r": "むこう",
+"stage": "小",
+"special": false
+}
+]
+},
+"后": {
+"kanji": "后",
+"grade": 6,
+"readings": [
+{
+"r": "コウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"好": {
+"kanji": "好",
+"grade": 4,
+"readings": [
+{
+"r": "コウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "このむ",
+"stage": "小",
+"special": false
+},
+{
+"r": "すく",
+"stage": "小",
+"special": false
+}
+]
+},
+"考": {
+"kanji": "考",
+"grade": 2,
+"readings": [
+{
+"r": "コウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "かんがえる",
+"stage": "小",
+"special": false
+}
+]
+},
+"行": {
+"kanji": "行",
+"grade": 2,
+"readings": [
+{
+"r": "コウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ギョウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "アン",
+"stage": "高",
+"special": true
+},
+{
+"r": "いく",
+"stage": "小",
+"special": false
+},
+{
+"r": "ゆく",
+"stage": "小",
+"special": false
+},
+{
+"r": "おこなう",
+"stage": "小",
+"special": false
+}
+]
+},
+"孝": {
+"kanji": "孝",
+"grade": 6,
+"readings": [
+{
+"r": "コウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"効": {
+"kanji": "効",
+"grade": 5,
+"readings": [
+{
+"r": "コウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "きく",
+"stage": "小",
+"special": false
+}
+]
+},
+"幸": {
+"kanji": "幸",
+"grade": 3,
+"readings": [
+{
+"r": "コウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "さいわい",
+"stage": "小",
+"special": false
+},
+{
+"r": "さち",
+"stage": "中",
+"special": false
+},
+{
+"r": "しあわせ",
+"stage": "小",
+"special": false
+}
+]
+},
+"厚": {
+"kanji": "厚",
+"grade": 5,
+"readings": [
+{
+"r": "コウ",
+"stage": "中",
+"special": false
+},
+{
+"r": "あつい",
+"stage": "小",
+"special": false
+}
+]
+},
+"皇": {
+"kanji": "皇",
+"grade": 6,
+"readings": [
+{
+"r": "コウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "オウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"紅": {
+"kanji": "紅",
+"grade": 6,
+"readings": [
+{
+"r": "コウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ク",
+"stage": "中",
+"special": true
+},
+{
+"r": "べに",
+"stage": "小",
+"special": false
+},
+{
+"r": "くれない",
+"stage": "中",
+"special": false
+}
+]
+},
+"香": {
+"kanji": "香",
+"grade": 4,
+"readings": [
+{
+"r": "コウ",
+"stage": "中",
+"special": false
+},
+{
+"r": "キョウ",
+"stage": "高",
+"special": true
+},
+{
+"r": "か",
+"stage": "小",
+"special": false
+},
+{
+"r": "かおり",
+"stage": "小",
+"special": false
+},
+{
+"r": "かおる",
+"stage": "小",
+"special": false
+}
+]
+},
+"候": {
+"kanji": "候",
+"grade": 4,
+"readings": [
+{
+"r": "コウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "そうろう",
+"stage": "高",
+"special": false
+}
+]
+},
+"校": {
+"kanji": "校",
+"grade": 1,
+"readings": [
+{
+"r": "コウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"耕": {
+"kanji": "耕",
+"grade": 5,
+"readings": [
+{
+"r": "コウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "たがやす",
+"stage": "小",
+"special": false
+}
+]
+},
+"航": {
+"kanji": "航",
+"grade": 5,
+"readings": [
+{
+"r": "コウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"降": {
+"kanji": "降",
+"grade": 6,
+"readings": [
+{
+"r": "コウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "おりる",
+"stage": "小",
+"special": false
+},
+{
+"r": "おろす",
+"stage": "小",
+"special": false
+},
+{
+"r": "ふる",
+"stage": "小",
+"special": false
+}
+]
+},
+"高": {
+"kanji": "高",
+"grade": 2,
+"readings": [
+{
+"r": "コウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "たかい",
+"stage": "小",
+"special": false
+},
+{
+"r": "たか",
+"stage": "小",
+"special": false
+},
+{
+"r": "たかまる",
+"stage": "小",
+"special": false
+},
+{
+"r": "たかめる",
+"stage": "小",
+"special": false
+}
+]
+},
+"康": {
+"kanji": "康",
+"grade": 4,
+"readings": [
+{
+"r": "コウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"黄": {
+"kanji": "黄",
+"grade": 2,
+"readings": [
+{
+"r": "コウ",
+"stage": "中",
+"special": false
+},
+{
+"r": "オウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "き",
+"stage": "小",
+"special": false
+},
+{
+"r": "こ",
+"stage": "中",
+"special": true
+}
+]
+},
+"港": {
+"kanji": "港",
+"grade": 3,
+"readings": [
+{
+"r": "コウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "みなと",
+"stage": "小",
+"special": false
+}
+]
+},
+"鉱": {
+"kanji": "鉱",
+"grade": 5,
+"readings": [
+{
+"r": "コウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"構": {
+"kanji": "構",
+"grade": 5,
+"readings": [
+{
+"r": "コウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "かまえる",
+"stage": "小",
+"special": false
+},
+{
+"r": "かまう",
+"stage": "小",
+"special": false
+}
+]
+},
+"興": {
+"kanji": "興",
+"grade": 5,
+"readings": [
+{
+"r": "コウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "キョウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "おこる",
+"stage": "高",
+"special": false
+},
+{
+"r": "おこす",
+"stage": "高",
+"special": false
+}
+]
+},
+"鋼": {
+"kanji": "鋼",
+"grade": 6,
+"readings": [
+{
+"r": "コウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "はがね",
+"stage": "中",
+"special": false
+}
+]
+},
+"講": {
+"kanji": "講",
+"grade": 5,
+"readings": [
+{
+"r": "コウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"号": {
+"kanji": "号",
+"grade": 3,
+"readings": [
+{
+"r": "ゴウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"合": {
+"kanji": "合",
+"grade": 2,
+"readings": [
+{
+"r": "ゴウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ガッ",
+"stage": "小",
+"special": false
+},
+{
+"r": "カッ",
+"stage": "小",
+"special": true
+},
+{
+"r": "あう",
+"stage": "小",
+"special": false
+},
+{
+"r": "あわす",
+"stage": "小",
+"special": false
+},
+{
+"r": "あわせる",
+"stage": "小",
+"special": false
+}
+]
+},
+"告": {
+"kanji": "告",
+"grade": 5,
+"readings": [
+{
+"r": "コク",
+"stage": "小",
+"special": false
+},
+{
+"r": "つげる",
+"stage": "小",
+"special": false
+}
+]
+},
+"谷": {
+"kanji": "谷",
+"grade": 2,
+"readings": [
+{
+"r": "コク",
+"stage": "中",
+"special": false
+},
+{
+"r": "たに",
+"stage": "小",
+"special": false
+}
+]
+},
+"刻": {
+"kanji": "刻",
+"grade": 6,
+"readings": [
+{
+"r": "コク",
+"stage": "小",
+"special": false
+},
+{
+"r": "きざむ",
+"stage": "小",
+"special": false
+}
+]
+},
+"国": {
+"kanji": "国",
+"grade": 2,
+"readings": [
+{
+"r": "コク",
+"stage": "小",
+"special": false
+},
+{
+"r": "くに",
+"stage": "小",
+"special": false
+}
+]
+},
+"黒": {
+"kanji": "黒",
+"grade": 2,
+"readings": [
+{
+"r": "コク",
+"stage": "小",
+"special": false
+},
+{
+"r": "くろ",
+"stage": "小",
+"special": false
+},
+{
+"r": "くろい",
+"stage": "小",
+"special": false
+}
+]
+},
+"穀": {
+"kanji": "穀",
+"grade": 6,
+"readings": [
+{
+"r": "コク",
+"stage": "小",
+"special": false
+}
+]
+},
+"骨": {
+"kanji": "骨",
+"grade": 6,
+"readings": [
+{
+"r": "コツ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ほね",
+"stage": "小",
+"special": false
+}
+]
+},
+"今": {
+"kanji": "今",
+"grade": 2,
+"readings": [
+{
+"r": "コン",
+"stage": "小",
+"special": false
+},
+{
+"r": "キン",
+"stage": "中",
+"special": false
+},
+{
+"r": "いま",
+"stage": "小",
+"special": false
+}
+]
+},
+"困": {
+"kanji": "困",
+"grade": 6,
+"readings": [
+{
+"r": "コン",
+"stage": "小",
+"special": false
+},
+{
+"r": "こまる",
+"stage": "小",
+"special": false
+}
+]
+},
+"根": {
+"kanji": "根",
+"grade": 3,
+"readings": [
+{
+"r": "コン",
+"stage": "小",
+"special": false
+},
+{
+"r": "ね",
+"stage": "小",
+"special": false
+}
+]
+},
+"混": {
+"kanji": "混",
+"grade": 5,
+"readings": [
+{
+"r": "コン",
+"stage": "小",
+"special": false
+},
+{
+"r": "まじる",
+"stage": "小",
+"special": false
+},
+{
+"r": "まざる",
+"stage": "小",
+"special": false
+},
+{
+"r": "まぜる",
+"stage": "小",
+"special": false
+},
+{
+"r": "こむ",
+"stage": "小",
+"special": false
+}
+]
+},
+"左": {
+"kanji": "左",
+"grade": 1,
+"readings": [
+{
+"r": "サ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ひだり",
+"stage": "小",
+"special": false
+}
+]
+},
+"佐": {
+"kanji": "佐",
+"grade": 4,
+"readings": [
+{
+"r": "サ",
+"stage": "小",
+"special": false
+}
+]
+},
+"査": {
+"kanji": "査",
+"grade": 5,
+"readings": [
+{
+"r": "サ",
+"stage": "小",
+"special": false
+}
+]
+},
+"砂": {
+"kanji": "砂",
+"grade": 6,
+"readings": [
+{
+"r": "サ",
+"stage": "小",
+"special": false
+},
+{
+"r": "シャ",
+"stage": "中",
+"special": false
+},
+{
+"r": "すな",
+"stage": "小",
+"special": false
+}
+]
+},
+"差": {
+"kanji": "差",
+"grade": 4,
+"readings": [
+{
+"r": "サ",
+"stage": "小",
+"special": false
+},
+{
+"r": "さす",
+"stage": "小",
+"special": false
+}
+]
+},
+"座": {
+"kanji": "座",
+"grade": 6,
+"readings": [
+{
+"r": "ザ",
+"stage": "小",
+"special": false
+},
+{
+"r": "すわる",
+"stage": "中",
+"special": false
+}
+]
+},
+"才": {
+"kanji": "才",
+"grade": 2,
+"readings": [
+{
+"r": "サイ",
+"stage": "小",
+"special": false
+}
+]
+},
+"再": {
+"kanji": "再",
+"grade": 5,
+"readings": [
+{
+"r": "サイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "サ",
+"stage": "小",
+"special": true
+},
+{
+"r": "ふたたび",
+"stage": "小",
+"special": false
+}
+]
+},
+"災": {
+"kanji": "災",
+"grade": 5,
+"readings": [
+{
+"r": "サイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "わざわい",
+"stage": "中",
+"special": false
+}
+]
+},
+"妻": {
+"kanji": "妻",
+"grade": 5,
+"readings": [
+{
+"r": "サイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "つま",
+"stage": "小",
+"special": false
+}
+]
+},
+"採": {
+"kanji": "採",
+"grade": 5,
+"readings": [
+{
+"r": "サイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "とる",
+"stage": "小",
+"special": false
+}
+]
+},
+"済": {
+"kanji": "済",
+"grade": 6,
+"readings": [
+{
+"r": "サイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "すむ",
+"stage": "小",
+"special": false
+},
+{
+"r": "すます",
+"stage": "小",
+"special": false
+}
+]
+},
+"祭": {
+"kanji": "祭",
+"grade": 3,
+"readings": [
+{
+"r": "サイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "まつる",
+"stage": "小",
+"special": false
+},
+{
+"r": "まつり",
+"stage": "小",
+"special": false
+}
+]
+},
+"細": {
+"kanji": "細",
+"grade": 2,
+"readings": [
+{
+"r": "サイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ほそい",
+"stage": "小",
+"special": false
+},
+{
+"r": "ほそる",
+"stage": "小",
+"special": false
+},
+{
+"r": "こまか",
+"stage": "小",
+"special": false
+},
+{
+"r": "こまかい",
+"stage": "小",
+"special": false
+}
+]
+},
+"菜": {
+"kanji": "菜",
+"grade": 4,
+"readings": [
+{
+"r": "サイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "な",
+"stage": "小",
+"special": false
+}
+]
+},
+"最": {
+"kanji": "最",
+"grade": 4,
+"readings": [
+{
+"r": "サイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "もっとも",
+"stage": "小",
+"special": false
+}
+]
+},
+"裁": {
+"kanji": "裁",
+"grade": 6,
+"readings": [
+{
+"r": "サイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "たつ",
+"stage": "中",
+"special": false
+},
+{
+"r": "さばく",
+"stage": "小",
+"special": false
+}
+]
+},
+"際": {
+"kanji": "際",
+"grade": 5,
+"readings": [
+{
+"r": "サイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "きわ",
+"stage": "高",
+"special": false
+}
+]
+},
+"埼": {
+"kanji": "埼",
+"grade": 4,
+"readings": [
+{
+"r": "さい",
+"stage": "小",
+"special": true
+}
+]
+},
+"在": {
+"kanji": "在",
+"grade": 5,
+"readings": [
+{
+"r": "ザイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ある",
+"stage": "小",
+"special": false
+}
+]
+},
+"材": {
+"kanji": "材",
+"grade": 4,
+"readings": [
+{
+"r": "ザイ",
+"stage": "小",
+"special": false
+}
+]
+},
+"財": {
+"kanji": "財",
+"grade": 5,
+"readings": [
+{
+"r": "ザイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "サイ",
+"stage": "中",
+"special": true
+}
+]
+},
+"罪": {
+"kanji": "罪",
+"grade": 5,
+"readings": [
+{
+"r": "ザイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "つみ",
+"stage": "小",
+"special": false
+}
+]
+},
+"崎": {
+"kanji": "崎",
+"grade": 4,
+"readings": [
+{
+"r": "さき",
+"stage": "小",
+"special": false
+}
+]
+},
+"作": {
+"kanji": "作",
+"grade": 2,
+"readings": [
+{
+"r": "サク",
+"stage": "小",
+"special": false
+},
+{
+"r": "サ",
+"stage": "小",
+"special": false
+},
+{
+"r": "つくる",
+"stage": "小",
+"special": false
+}
+]
+},
+"昨": {
+"kanji": "昨",
+"grade": 4,
+"readings": [
+{
+"r": "サク",
+"stage": "小",
+"special": false
+}
+]
+},
+"策": {
+"kanji": "策",
+"grade": 6,
+"readings": [
+{
+"r": "サク",
+"stage": "小",
+"special": false
+}
+]
+},
+"冊": {
+"kanji": "冊",
+"grade": 6,
+"readings": [
+{
+"r": "サツ",
+"stage": "小",
+"special": false
+},
+{
+"r": "サク",
+"stage": "高",
+"special": false
+}
+]
+},
+"札": {
+"kanji": "札",
+"grade": 4,
+"readings": [
+{
+"r": "サツ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ふだ",
+"stage": "小",
+"special": false
+}
+]
+},
+"刷": {
+"kanji": "刷",
+"grade": 4,
+"readings": [
+{
+"r": "サツ",
+"stage": "小",
+"special": false
+},
+{
+"r": "する",
+"stage": "小",
+"special": false
+}
+]
+},
+"殺": {
+"kanji": "殺",
+"grade": 5,
+"readings": [
+{
+"r": "サツ",
+"stage": "小",
+"special": false
+},
+{
+"r": "サイ",
+"stage": "高",
+"special": true
+},
+{
+"r": "セツ",
+"stage": "高",
+"special": true
+},
+{
+"r": "ころす",
+"stage": "小",
+"special": false
+}
+]
+},
+"察": {
+"kanji": "察",
+"grade": 4,
+"readings": [
+{
+"r": "サツ",
+"stage": "小",
+"special": false
+}
+]
+},
+"雑": {
+"kanji": "雑",
+"grade": 5,
+"readings": [
+{
+"r": "ザツ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ゾウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"皿": {
+"kanji": "皿",
+"grade": 3,
+"readings": [
+{
+"r": "さら",
+"stage": "小",
+"special": false
+}
+]
+},
+"三": {
+"kanji": "三",
+"grade": 1,
+"readings": [
+{
+"r": "サン",
+"stage": "小",
+"special": false
+},
+{
+"r": "み",
+"stage": "小",
+"special": false
+},
+{
+"r": "みつ",
+"stage": "小",
+"special": false
+},
+{
+"r": "みっつ",
+"stage": "小",
+"special": false
+}
+]
+},
+"山": {
+"kanji": "山",
+"grade": 1,
+"readings": [
+{
+"r": "サン",
+"stage": "小",
+"special": false
+},
+{
+"r": "やま",
+"stage": "小",
+"special": false
+}
+]
+},
+"参": {
+"kanji": "参",
+"grade": 4,
+"readings": [
+{
+"r": "サン",
+"stage": "小",
+"special": false
+},
+{
+"r": "まいる",
+"stage": "小",
+"special": false
+}
+]
+},
+"蚕": {
+"kanji": "蚕",
+"grade": 6,
+"readings": [
+{
+"r": "サン",
+"stage": "小",
+"special": false
+},
+{
+"r": "かいこ",
+"stage": "小",
+"special": false
+}
+]
+},
+"産": {
+"kanji": "産",
+"grade": 4,
+"readings": [
+{
+"r": "サン",
+"stage": "小",
+"special": false
+},
+{
+"r": "うむ",
+"stage": "小",
+"special": false
+},
+{
+"r": "うまれる",
+"stage": "小",
+"special": false
+},
+{
+"r": "うぶ",
+"stage": "高",
+"special": false
+}
+]
+},
+"散": {
+"kanji": "散",
+"grade": 4,
+"readings": [
+{
+"r": "サン",
+"stage": "小",
+"special": false
+},
+{
+"r": "ちる",
+"stage": "小",
+"special": false
+},
+{
+"r": "ちらす",
+"stage": "小",
+"special": false
+},
+{
+"r": "ちらかす",
+"stage": "小",
+"special": false
+},
+{
+"r": "ちらかる",
+"stage": "小",
+"special": false
+}
+]
+},
+"算": {
+"kanji": "算",
+"grade": 2,
+"readings": [
+{
+"r": "サン",
+"stage": "小",
+"special": false
+}
+]
+},
+"酸": {
+"kanji": "酸",
+"grade": 5,
+"readings": [
+{
+"r": "サン",
+"stage": "小",
+"special": false
+},
+{
+"r": "すい",
+"stage": "高",
+"special": false
+}
+]
+},
+"賛": {
+"kanji": "賛",
+"grade": 5,
+"readings": [
+{
+"r": "サン",
+"stage": "小",
+"special": false
+}
+]
+},
+"残": {
+"kanji": "残",
+"grade": 4,
+"readings": [
+{
+"r": "ザン",
+"stage": "小",
+"special": false
+},
+{
+"r": "のこる",
+"stage": "小",
+"special": false
+},
+{
+"r": "のこす",
+"stage": "小",
+"special": false
+}
+]
+},
+"士": {
+"kanji": "士",
+"grade": 5,
+"readings": [
+{
+"r": "シ",
+"stage": "小",
+"special": false
+}
+]
+},
+"子": {
+"kanji": "子",
+"grade": 1,
+"readings": [
+{
+"r": "シ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ス",
+"stage": "小",
+"special": false
+},
+{
+"r": "こ",
+"stage": "小",
+"special": false
+}
+]
+},
+"支": {
+"kanji": "支",
+"grade": 5,
+"readings": [
+{
+"r": "シ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ささえる",
+"stage": "小",
+"special": false
+}
+]
+},
+"止": {
+"kanji": "止",
+"grade": 2,
+"readings": [
+{
+"r": "シ",
+"stage": "小",
+"special": false
+},
+{
+"r": "とまる",
+"stage": "小",
+"special": false
+},
+{
+"r": "とめる",
+"stage": "小",
+"special": false
+}
+]
+},
+"氏": {
+"kanji": "氏",
+"grade": 4,
+"readings": [
+{
+"r": "シ",
+"stage": "小",
+"special": false
+},
+{
+"r": "うじ",
+"stage": "中",
+"special": false
+}
+]
+},
+"仕": {
+"kanji": "仕",
+"grade": 3,
+"readings": [
+{
+"r": "シ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ジ",
+"stage": "高",
+"special": true
+},
+{
+"r": "つかえる",
+"stage": "小",
+"special": false
+}
+]
+},
+"史": {
+"kanji": "史",
+"grade": 5,
+"readings": [
+{
+"r": "シ",
+"stage": "小",
+"special": false
+}
+]
+},
+"司": {
+"kanji": "司",
+"grade": 4,
+"readings": [
+{
+"r": "シ",
+"stage": "小",
+"special": false
+}
+]
+},
+"四": {
+"kanji": "四",
+"grade": 1,
+"readings": [
+{
+"r": "シ",
+"stage": "小",
+"special": false
+},
+{
+"r": "よ",
+"stage": "小",
+"special": false
+},
+{
+"r": "よつ",
+"stage": "小",
+"special": false
+},
+{
+"r": "よっつ",
+"stage": "小",
+"special": false
+},
+{
+"r": "よん",
+"stage": "小",
+"special": false
+}
+]
+},
+"市": {
+"kanji": "市",
+"grade": 2,
+"readings": [
+{
+"r": "シ",
+"stage": "小",
+"special": false
+},
+{
+"r": "いち",
+"stage": "小",
+"special": false
+}
+]
+},
+"矢": {
+"kanji": "矢",
+"grade": 2,
+"readings": [
+{
+"r": "シ",
+"stage": "高",
+"special": false
+},
+{
+"r": "や",
+"stage": "小",
+"special": false
+}
+]
+},
+"死": {
+"kanji": "死",
+"grade": 3,
+"readings": [
+{
+"r": "シ",
+"stage": "小",
+"special": false
+},
+{
+"r": "しぬ",
+"stage": "小",
+"special": false
+}
+]
+},
+"糸": {
+"kanji": "糸",
+"grade": 1,
+"readings": [
+{
+"r": "シ",
+"stage": "小",
+"special": false
+},
+{
+"r": "いと",
+"stage": "小",
+"special": false
+}
+]
+},
+"至": {
+"kanji": "至",
+"grade": 6,
+"readings": [
+{
+"r": "シ",
+"stage": "小",
+"special": false
+},
+{
+"r": "いたる",
+"stage": "小",
+"special": false
+}
+]
+},
+"志": {
+"kanji": "志",
+"grade": 5,
+"readings": [
+{
+"r": "シ",
+"stage": "小",
+"special": false
+},
+{
+"r": "こころざす",
+"stage": "小",
+"special": false
+},
+{
+"r": "こころざし",
+"stage": "小",
+"special": false
+}
+]
+},
+"私": {
+"kanji": "私",
+"grade": 6,
+"readings": [
+{
+"r": "シ",
+"stage": "小",
+"special": false
+},
+{
+"r": "わたくし",
+"stage": "小",
+"special": false
+},
+{
+"r": "わたし",
+"stage": "小",
+"special": false
+}
+]
+},
+"使": {
+"kanji": "使",
+"grade": 3,
+"readings": [
+{
+"r": "シ",
+"stage": "小",
+"special": false
+},
+{
+"r": "つかう",
+"stage": "小",
+"special": false
+}
+]
+},
+"始": {
+"kanji": "始",
+"grade": 3,
+"readings": [
+{
+"r": "シ",
+"stage": "小",
+"special": false
+},
+{
+"r": "はじめる",
+"stage": "小",
+"special": false
+},
+{
+"r": "はじまる",
+"stage": "小",
+"special": false
+}
+]
+},
+"姉": {
+"kanji": "姉",
+"grade": 2,
+"readings": [
+{
+"r": "シ",
+"stage": "中",
+"special": false
+},
+{
+"r": "あね",
+"stage": "小",
+"special": false
+}
+]
+},
+"枝": {
+"kanji": "枝",
+"grade": 5,
+"readings": [
+{
+"r": "シ",
+"stage": "高",
+"special": false
+},
+{
+"r": "えだ",
+"stage": "小",
+"special": false
+}
+]
+},
+"姿": {
+"kanji": "姿",
+"grade": 6,
+"readings": [
+{
+"r": "シ",
+"stage": "小",
+"special": false
+},
+{
+"r": "すがた",
+"stage": "小",
+"special": false
+}
+]
+},
+"思": {
+"kanji": "思",
+"grade": 2,
+"readings": [
+{
+"r": "シ",
+"stage": "小",
+"special": false
+},
+{
+"r": "おもう",
+"stage": "小",
+"special": false
+}
+]
+},
+"指": {
+"kanji": "指",
+"grade": 3,
+"readings": [
+{
+"r": "シ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ゆび",
+"stage": "小",
+"special": false
+},
+{
+"r": "さす",
+"stage": "小",
+"special": false
+}
+]
+},
+"師": {
+"kanji": "師",
+"grade": 5,
+"readings": [
+{
+"r": "シ",
+"stage": "小",
+"special": false
+}
+]
+},
+"紙": {
+"kanji": "紙",
+"grade": 2,
+"readings": [
+{
+"r": "シ",
+"stage": "小",
+"special": false
+},
+{
+"r": "かみ",
+"stage": "小",
+"special": false
+}
+]
+},
+"視": {
+"kanji": "視",
+"grade": 6,
+"readings": [
+{
+"r": "シ",
+"stage": "小",
+"special": false
+}
+]
+},
+"詞": {
+"kanji": "詞",
+"grade": 6,
+"readings": [
+{
+"r": "シ",
+"stage": "小",
+"special": false
+}
+]
+},
+"歯": {
+"kanji": "歯",
+"grade": 3,
+"readings": [
+{
+"r": "シ",
+"stage": "小",
+"special": false
+},
+{
+"r": "は",
+"stage": "小",
+"special": false
+}
+]
+},
+"試": {
+"kanji": "試",
+"grade": 4,
+"readings": [
+{
+"r": "シ",
+"stage": "小",
+"special": false
+},
+{
+"r": "こころみる",
+"stage": "小",
+"special": false
+},
+{
+"r": "ためす",
+"stage": "中",
+"special": false
+}
+]
+},
+"詩": {
+"kanji": "詩",
+"grade": 3,
+"readings": [
+{
+"r": "シ",
+"stage": "小",
+"special": false
+}
+]
+},
+"資": {
+"kanji": "資",
+"grade": 5,
+"readings": [
+{
+"r": "シ",
+"stage": "小",
+"special": false
+}
+]
+},
+"飼": {
+"kanji": "飼",
+"grade": 5,
+"readings": [
+{
+"r": "シ",
+"stage": "小",
+"special": false
+},
+{
+"r": "かう",
+"stage": "小",
+"special": false
+}
+]
+},
+"誌": {
+"kanji": "誌",
+"grade": 6,
+"readings": [
+{
+"r": "シ",
+"stage": "小",
+"special": false
+}
+]
+},
+"示": {
+"kanji": "示",
+"grade": 5,
+"readings": [
+{
+"r": "ジ",
+"stage": "小",
+"special": false
+},
+{
+"r": "シ",
+"stage": "中",
+"special": false
+},
+{
+"r": "しめす",
+"stage": "小",
+"special": false
+}
+]
+},
+"字": {
+"kanji": "字",
+"grade": 1,
+"readings": [
+{
+"r": "ジ",
+"stage": "小",
+"special": false
+},
+{
+"r": "あざ",
+"stage": "中",
+"special": false
+}
+]
+},
+"寺": {
+"kanji": "寺",
+"grade": 2,
+"readings": [
+{
+"r": "ジ",
+"stage": "小",
+"special": false
+},
+{
+"r": "てら",
+"stage": "小",
+"special": false
+}
+]
+},
+"次": {
+"kanji": "次",
+"grade": 3,
+"readings": [
+{
+"r": "ジ",
+"stage": "小",
+"special": false
+},
+{
+"r": "シ",
+"stage": "中",
+"special": false
+},
+{
+"r": "つぐ",
+"stage": "小",
+"special": false
+},
+{
+"r": "つぎ",
+"stage": "小",
+"special": false
+}
+]
+},
+"耳": {
+"kanji": "耳",
+"grade": 1,
+"readings": [
+{
+"r": "ジ",
+"stage": "中",
+"special": false
+},
+{
+"r": "みみ",
+"stage": "小",
+"special": false
+}
+]
+},
+"自": {
+"kanji": "自",
+"grade": 2,
+"readings": [
+{
+"r": "ジ",
+"stage": "小",
+"special": false
+},
+{
+"r": "シ",
+"stage": "小",
+"special": false
+},
+{
+"r": "みずから",
+"stage": "小",
+"special": false
+}
+]
+},
+"似": {
+"kanji": "似",
+"grade": 5,
+"readings": [
+{
+"r": "ジ",
+"stage": "中",
+"special": false
+},
+{
+"r": "にる",
+"stage": "小",
+"special": false
+}
+]
+},
+"児": {
+"kanji": "児",
+"grade": 4,
+"readings": [
+{
+"r": "ジ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ニ",
+"stage": "中",
+"special": true
+}
+]
+},
+"事": {
+"kanji": "事",
+"grade": 3,
+"readings": [
+{
+"r": "ジ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ズ",
+"stage": "高",
+"special": true
+},
+{
+"r": "こと",
+"stage": "小",
+"special": false
+}
+]
+},
+"治": {
+"kanji": "治",
+"grade": 4,
+"readings": [
+{
+"r": "ジ",
+"stage": "小",
+"special": false
+},
+{
+"r": "チ",
+"stage": "小",
+"special": false
+},
+{
+"r": "おさめる",
+"stage": "小",
+"special": false
+},
+{
+"r": "おさまる",
+"stage": "小",
+"special": false
+},
+{
+"r": "なおる",
+"stage": "小",
+"special": false
+},
+{
+"r": "なおす",
+"stage": "小",
+"special": false
+}
+]
+},
+"持": {
+"kanji": "持",
+"grade": 3,
+"readings": [
+{
+"r": "ジ",
+"stage": "小",
+"special": false
+},
+{
+"r": "もつ",
+"stage": "小",
+"special": false
+}
+]
+},
+"時": {
+"kanji": "時",
+"grade": 2,
+"readings": [
+{
+"r": "ジ",
+"stage": "小",
+"special": false
+},
+{
+"r": "とき",
+"stage": "小",
+"special": false
+}
+]
+},
+"滋": {
+"kanji": "滋",
+"grade": 4,
+"readings": [
+{
+"r": "ジ",
+"stage": "中",
+"special": false
+}
+]
+},
+"辞": {
+"kanji": "辞",
+"grade": 4,
+"readings": [
+{
+"r": "ジ",
+"stage": "小",
+"special": false
+},
+{
+"r": "やめる",
+"stage": "中",
+"special": false
+}
+]
+},
+"磁": {
+"kanji": "磁",
+"grade": 6,
+"readings": [
+{
+"r": "ジ",
+"stage": "小",
+"special": false
+}
+]
+},
+"鹿": {
+"kanji": "鹿",
+"grade": 4,
+"readings": [
+{
+"r": "しか",
+"stage": "小",
+"special": false
+},
+{
+"r": "か",
+"stage": "小",
+"special": true
+}
+]
+},
+"式": {
+"kanji": "式",
+"grade": 3,
+"readings": [
+{
+"r": "シキ",
+"stage": "小",
+"special": false
+}
+]
+},
+"識": {
+"kanji": "識",
+"grade": 5,
+"readings": [
+{
+"r": "シキ",
+"stage": "小",
+"special": false
+}
+]
+},
+"七": {
+"kanji": "七",
+"grade": 1,
+"readings": [
+{
+"r": "シチ",
+"stage": "小",
+"special": false
+},
+{
+"r": "なな",
+"stage": "小",
+"special": false
+},
+{
+"r": "ななつ",
+"stage": "小",
+"special": false
+},
+{
+"r": "なの",
+"stage": "小",
+"special": true
+},
+{
+"r": "シツ",
+"stage": "中",
+"special": false
+},
+{
+"r": "しかる",
+"stage": "中",
+"special": false
+}
+]
+},
+"失": {
+"kanji": "失",
+"grade": 4,
+"readings": [
+{
+"r": "シツ",
+"stage": "小",
+"special": false
+},
+{
+"r": "うしなう",
+"stage": "小",
+"special": false
+}
+]
+},
+"室": {
+"kanji": "室",
+"grade": 2,
+"readings": [
+{
+"r": "シツ",
+"stage": "小",
+"special": false
+},
+{
+"r": "むろ",
+"stage": "中",
+"special": false
+}
+]
+},
+"質": {
+"kanji": "質",
+"grade": 5,
+"readings": [
+{
+"r": "シツ",
+"stage": "小",
+"special": false
+},
+{
+"r": "シチ",
+"stage": "中",
+"special": false
+},
+{
+"r": "チ",
+"stage": "高",
+"special": true
+}
+]
+},
+"実": {
+"kanji": "実",
+"grade": 3,
+"readings": [
+{
+"r": "ジツ",
+"stage": "小",
+"special": false
+},
+{
+"r": "み",
+"stage": "小",
+"special": false
+},
+{
+"r": "みのる",
+"stage": "小",
+"special": false
+}
+]
+},
+"写": {
+"kanji": "写",
+"grade": 3,
+"readings": [
+{
+"r": "シャ",
+"stage": "小",
+"special": false
+},
+{
+"r": "うつす",
+"stage": "小",
+"special": false
+},
+{
+"r": "うつる",
+"stage": "小",
+"special": false
+}
+]
+},
+"社": {
+"kanji": "社",
+"grade": 2,
+"readings": [
+{
+"r": "シャ",
+"stage": "小",
+"special": false
+},
+{
+"r": "やしろ",
+"stage": "小",
+"special": false
+}
+]
+},
+"車": {
+"kanji": "車",
+"grade": 1,
+"readings": [
+{
+"r": "シャ",
+"stage": "小",
+"special": false
+},
+{
+"r": "くるま",
+"stage": "小",
+"special": false
+}
+]
+},
+"舎": {
+"kanji": "舎",
+"grade": 5,
+"readings": [
+{
+"r": "シャ",
+"stage": "小",
+"special": false
+}
+]
+},
+"者": {
+"kanji": "者",
+"grade": 3,
+"readings": [
+{
+"r": "シャ",
+"stage": "小",
+"special": false
+},
+{
+"r": "もの",
+"stage": "小",
+"special": false
+}
+]
+},
+"射": {
+"kanji": "射",
+"grade": 6,
+"readings": [
+{
+"r": "シャ",
+"stage": "小",
+"special": false
+},
+{
+"r": "いる",
+"stage": "小",
+"special": false
+}
+]
+},
+"捨": {
+"kanji": "捨",
+"grade": 6,
+"readings": [
+{
+"r": "シャ",
+"stage": "小",
+"special": false
+},
+{
+"r": "すてる",
+"stage": "小",
+"special": false
+}
+]
+},
+"謝": {
+"kanji": "謝",
+"grade": 5,
+"readings": [
+{
+"r": "シャ",
+"stage": "小",
+"special": false
+},
+{
+"r": "あやまる",
+"stage": "中",
+"special": false
+}
+]
+},
+"尺": {
+"kanji": "尺",
+"grade": 6,
+"readings": [
+{
+"r": "シャク",
+"stage": "小",
+"special": false
+}
+]
+},
+"借": {
+"kanji": "借",
+"grade": 4,
+"readings": [
+{
+"r": "シャク",
+"stage": "小",
+"special": false
+},
+{
+"r": "かりる",
+"stage": "小",
+"special": false
+}
+]
+},
+"若": {
+"kanji": "若",
+"grade": 6,
+"readings": [
+{
+"r": "ジャク",
+"stage": "中",
+"special": false
+},
+{
+"r": "ニャク",
+"stage": "高",
+"special": true
+},
+{
+"r": "わかい",
+"stage": "小",
+"special": false
+},
+{
+"r": "もしくは",
+"stage": "高",
+"special": false
+}
+]
+},
+"弱": {
+"kanji": "弱",
+"grade": 2,
+"readings": [
+{
+"r": "ジャク",
+"stage": "小",
+"special": false
+},
+{
+"r": "よわい",
+"stage": "小",
+"special": false
+},
+{
+"r": "よわる",
+"stage": "小",
+"special": false
+},
+{
+"r": "よわまる",
+"stage": "小",
+"special": false
+},
+{
+"r": "よわめる",
+"stage": "小",
+"special": false
+}
+]
+},
+"手": {
+"kanji": "手",
+"grade": 1,
+"readings": [
+{
+"r": "シュ",
+"stage": "小",
+"special": false
+},
+{
+"r": "て",
+"stage": "小",
+"special": false
+},
+{
+"r": "た",
+"stage": "中",
+"special": true
+}
+]
+},
+"主": {
+"kanji": "主",
+"grade": 3,
+"readings": [
+{
+"r": "シュ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ス",
+"stage": "高",
+"special": true
+},
+{
+"r": "ぬし",
+"stage": "小",
+"special": false
+},
+{
+"r": "おも",
+"stage": "小",
+"special": false
+}
+]
+},
+"守": {
+"kanji": "守",
+"grade": 3,
+"readings": [
+{
+"r": "シュ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ス",
+"stage": "小",
+"special": true
+},
+{
+"r": "まもる",
+"stage": "小",
+"special": false
+},
+{
+"r": "もり",
+"stage": "中",
+"special": false
+}
+]
+},
+"取": {
+"kanji": "取",
+"grade": 3,
+"readings": [
+{
+"r": "シュ",
+"stage": "小",
+"special": false
+},
+{
+"r": "とる",
+"stage": "小",
+"special": false
+}
+]
+},
+"首": {
+"kanji": "首",
+"grade": 2,
+"readings": [
+{
+"r": "シュ",
+"stage": "小",
+"special": false
+},
+{
+"r": "くび",
+"stage": "小",
+"special": false
+}
+]
+},
+"酒": {
+"kanji": "酒",
+"grade": 3,
+"readings": [
+{
+"r": "シュ",
+"stage": "小",
+"special": false
+},
+{
+"r": "さけ",
+"stage": "小",
+"special": false
+},
+{
+"r": "さか",
+"stage": "小",
+"special": true
+}
+]
+},
+"種": {
+"kanji": "種",
+"grade": 4,
+"readings": [
+{
+"r": "シュ",
+"stage": "小",
+"special": false
+},
+{
+"r": "たね",
+"stage": "小",
+"special": false
+}
+]
+},
+"受": {
+"kanji": "受",
+"grade": 3,
+"readings": [
+{
+"r": "ジュ",
+"stage": "小",
+"special": false
+},
+{
+"r": "うける",
+"stage": "小",
+"special": false
+},
+{
+"r": "うかる",
+"stage": "小",
+"special": false
+}
+]
+},
+"授": {
+"kanji": "授",
+"grade": 5,
+"readings": [
+{
+"r": "ジュ",
+"stage": "小",
+"special": false
+},
+{
+"r": "さずける",
+"stage": "中",
+"special": false
+},
+{
+"r": "さずかる",
+"stage": "中",
+"special": false
+}
+]
+},
+"樹": {
+"kanji": "樹",
+"grade": 6,
+"readings": [
+{
+"r": "ジュ",
+"stage": "小",
+"special": false
+}
+]
+},
+"収": {
+"kanji": "収",
+"grade": 6,
+"readings": [
+{
+"r": "シュウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "おさめる",
+"stage": "小",
+"special": false
+},
+{
+"r": "おさまる",
+"stage": "小",
+"special": false
+}
+]
+},
+"州": {
+"kanji": "州",
+"grade": 3,
+"readings": [
+{
+"r": "シュウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "す",
+"stage": "中",
+"special": false
+}
+]
+},
+"周": {
+"kanji": "周",
+"grade": 4,
+"readings": [
+{
+"r": "シュウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "まわり",
+"stage": "小",
+"special": false
+}
+]
+},
+"宗": {
+"kanji": "宗",
+"grade": 6,
+"readings": [
+{
+"r": "シュウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ソウ",
+"stage": "中",
+"special": false
+}
+]
+},
+"拾": {
+"kanji": "拾",
+"grade": 3,
+"readings": [
+{
+"r": "シュウ",
+"stage": "中",
+"special": false
+},
+{
+"r": "ジュウ",
+"stage": "中",
+"special": false
+},
+{
+"r": "ひろう",
+"stage": "小",
+"special": false
+}
+]
+},
+"秋": {
+"kanji": "秋",
+"grade": 2,
+"readings": [
+{
+"r": "シュウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "あき",
+"stage": "小",
+"special": false
+}
+]
+},
+"修": {
+"kanji": "修",
+"grade": 5,
+"readings": [
+{
+"r": "シュウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "シュ",
+"stage": "中",
+"special": true
+},
+{
+"r": "おさめる",
+"stage": "小",
+"special": false
+},
+{
+"r": "おさまる",
+"stage": "小",
+"special": false
+}
+]
+},
+"終": {
+"kanji": "終",
+"grade": 3,
+"readings": [
+{
+"r": "シュウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "おわる",
+"stage": "小",
+"special": false
+},
+{
+"r": "おえる",
+"stage": "小",
+"special": false
+}
+]
+},
+"習": {
+"kanji": "習",
+"grade": 3,
+"readings": [
+{
+"r": "シュウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ならう",
+"stage": "小",
+"special": false
+}
+]
+},
+"週": {
+"kanji": "週",
+"grade": 2,
+"readings": [
+{
+"r": "シュウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"就": {
+"kanji": "就",
+"grade": 6,
+"readings": [
+{
+"r": "シュウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ジュ",
+"stage": "高",
+"special": true
+},
+{
+"r": "つく",
+"stage": "中",
+"special": false
+},
+{
+"r": "つける",
+"stage": "中",
+"special": false
+}
+]
+},
+"衆": {
+"kanji": "衆",
+"grade": 6,
+"readings": [
+{
+"r": "シュウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "シュ",
+"stage": "高",
+"special": true
+}
+]
+},
+"集": {
+"kanji": "集",
+"grade": 3,
+"readings": [
+{
+"r": "シュウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "あつまる",
+"stage": "小",
+"special": false
+},
+{
+"r": "あつめる",
+"stage": "小",
+"special": false
+},
+{
+"r": "つどう",
+"stage": "中",
+"special": false
+}
+]
+},
+"十": {
+"kanji": "十",
+"grade": 1,
+"readings": [
+{
+"r": "ジュウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ジッ",
+"stage": "小",
+"special": false
+},
+{
+"r": "とお",
+"stage": "小",
+"special": false
+},
+{
+"r": "と",
+"stage": "小",
+"special": false
+}
+]
+},
+"住": {
+"kanji": "住",
+"grade": 3,
+"readings": [
+{
+"r": "ジュウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "すむ",
+"stage": "小",
+"special": false
+},
+{
+"r": "すまう",
+"stage": "小",
+"special": false
+}
+]
+},
+"重": {
+"kanji": "重",
+"grade": 3,
+"readings": [
+{
+"r": "ジュウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "チョウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "え",
+"stage": "小",
+"special": false
+},
+{
+"r": "おもい",
+"stage": "小",
+"special": false
+},
+{
+"r": "かさねる",
+"stage": "小",
+"special": false
+},
+{
+"r": "かさなる",
+"stage": "小",
+"special": false
+}
+]
+},
+"従": {
+"kanji": "従",
+"grade": 6,
+"readings": [
+{
+"r": "ジュウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ショウ",
+"stage": "高",
+"special": true
+},
+{
+"r": "ジュ",
+"stage": "高",
+"special": true
+},
+{
+"r": "したがう",
+"stage": "小",
+"special": false
+},
+{
+"r": "したがえる",
+"stage": "小",
+"special": false
+}
+]
+},
+"縦": {
+"kanji": "縦",
+"grade": 6,
+"readings": [
+{
+"r": "ジュウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "たて",
+"stage": "小",
+"special": false
+}
+]
+},
+"祝": {
+"kanji": "祝",
+"grade": 4,
+"readings": [
+{
+"r": "シュク",
+"stage": "小",
+"special": false
+},
+{
+"r": "シュウ",
+"stage": "高",
+"special": true
+},
+{
+"r": "いわう",
+"stage": "小",
+"special": false
+}
+]
+},
+"宿": {
+"kanji": "宿",
+"grade": 3,
+"readings": [
+{
+"r": "シュク",
+"stage": "小",
+"special": false
+},
+{
+"r": "やど",
+"stage": "小",
+"special": false
+},
+{
+"r": "やどる",
+"stage": "小",
+"special": false
+},
+{
+"r": "やどす",
+"stage": "小",
+"special": false
+}
+]
+},
+"縮": {
+"kanji": "縮",
+"grade": 6,
+"readings": [
+{
+"r": "シュク",
+"stage": "小",
+"special": false
+},
+{
+"r": "ちぢむ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ちぢまる",
+"stage": "小",
+"special": false
+},
+{
+"r": "ちぢめる",
+"stage": "小",
+"special": false
+},
+{
+"r": "ちぢれる",
+"stage": "小",
+"special": false
+},
+{
+"r": "ちぢらす",
+"stage": "小",
+"special": false
+}
+]
+},
+"熟": {
+"kanji": "熟",
+"grade": 6,
+"readings": [
+{
+"r": "ジュク",
+"stage": "小",
+"special": false
+},
+{
+"r": "うれる",
+"stage": "中",
+"special": false
+}
+]
+},
+"出": {
+"kanji": "出",
+"grade": 1,
+"readings": [
+{
+"r": "シュツ",
+"stage": "小",
+"special": false
+},
+{
+"r": "スイ",
+"stage": "中",
+"special": true
+},
+{
+"r": "でる",
+"stage": "小",
+"special": false
+},
+{
+"r": "だす",
+"stage": "小",
+"special": false
+}
+]
+},
+"述": {
+"kanji": "述",
+"grade": 5,
+"readings": [
+{
+"r": "ジュツ",
+"stage": "小",
+"special": false
+},
+{
+"r": "のべる",
+"stage": "小",
+"special": false
+}
+]
+},
+"術": {
+"kanji": "術",
+"grade": 5,
+"readings": [
+{
+"r": "ジュツ",
+"stage": "小",
+"special": false
+}
+]
+},
+"春": {
+"kanji": "春",
+"grade": 2,
+"readings": [
+{
+"r": "シュン",
+"stage": "小",
+"special": false
+},
+{
+"r": "はる",
+"stage": "小",
+"special": false
+}
+]
+},
+"純": {
+"kanji": "純",
+"grade": 6,
+"readings": [
+{
+"r": "ジュン",
+"stage": "小",
+"special": false
+}
+]
+},
+"順": {
+"kanji": "順",
+"grade": 4,
+"readings": [
+{
+"r": "ジュン",
+"stage": "小",
+"special": false
+}
+]
+},
+"準": {
+"kanji": "準",
+"grade": 5,
+"readings": [
+{
+"r": "ジュン",
+"stage": "小",
+"special": false
+}
+]
+},
+"処": {
+"kanji": "処",
+"grade": 6,
+"readings": [
+{
+"r": "ショ",
+"stage": "小",
+"special": false
+}
+]
+},
+"初": {
+"kanji": "初",
+"grade": 4,
+"readings": [
+{
+"r": "ショ",
+"stage": "小",
+"special": false
+},
+{
+"r": "はじめ",
+"stage": "小",
+"special": false
+},
+{
+"r": "はじめて",
+"stage": "小",
+"special": false
+},
+{
+"r": "はつ",
+"stage": "小",
+"special": false
+},
+{
+"r": "うい",
+"stage": "高",
+"special": false
+},
+{
+"r": "そめる",
+"stage": "中",
+"special": false
+}
+]
+},
+"所": {
+"kanji": "所",
+"grade": 3,
+"readings": [
+{
+"r": "ショ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ところ",
+"stage": "小",
+"special": false
+}
+]
+},
+"書": {
+"kanji": "書",
+"grade": 2,
+"readings": [
+{
+"r": "ショ",
+"stage": "小",
+"special": false
+},
+{
+"r": "かく",
+"stage": "小",
+"special": false
+}
+]
+},
+"暑": {
+"kanji": "暑",
+"grade": 3,
+"readings": [
+{
+"r": "ショ",
+"stage": "小",
+"special": false
+},
+{
+"r": "あつい",
+"stage": "小",
+"special": false
+}
+]
+},
+"署": {
+"kanji": "署",
+"grade": 6,
+"readings": [
+{
+"r": "ショ",
+"stage": "小",
+"special": false
+}
+]
+},
+"諸": {
+"kanji": "諸",
+"grade": 6,
+"readings": [
+{
+"r": "ショ",
+"stage": "小",
+"special": false
+}
+]
+},
+"女": {
+"kanji": "女",
+"grade": 1,
+"readings": [
+{
+"r": "ジョ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ニョ",
+"stage": "中",
+"special": false
+},
+{
+"r": "ニョウ",
+"stage": "高",
+"special": true
+},
+{
+"r": "おんな",
+"stage": "小",
+"special": false
+},
+{
+"r": "め",
+"stage": "中",
+"special": false
+}
+]
+},
+"助": {
+"kanji": "助",
+"grade": 3,
+"readings": [
+{
+"r": "ジョ",
+"stage": "小",
+"special": false
+},
+{
+"r": "たすける",
+"stage": "小",
+"special": false
+},
+{
+"r": "たすかる",
+"stage": "小",
+"special": false
+},
+{
+"r": "すけ",
+"stage": "中",
+"special": false
+}
+]
+},
+"序": {
+"kanji": "序",
+"grade": 5,
+"readings": [
+{
+"r": "ジョ",
+"stage": "小",
+"special": false
+}
+]
+},
+"除": {
+"kanji": "除",
+"grade": 6,
+"readings": [
+{
+"r": "ジョ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ジ",
+"stage": "中",
+"special": true
+},
+{
+"r": "のぞく",
+"stage": "小",
+"special": false
+}
+]
+},
+"小": {
+"kanji": "小",
+"grade": 1,
+"readings": [
+{
+"r": "ショウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ちいさい",
+"stage": "小",
+"special": false
+},
+{
+"r": "こ",
+"stage": "小",
+"special": false
+},
+{
+"r": "お",
+"stage": "小",
+"special": false
+}
+]
+},
+"少": {
+"kanji": "少",
+"grade": 2,
+"readings": [
+{
+"r": "ショウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "すくない",
+"stage": "小",
+"special": false
+},
+{
+"r": "すこし",
+"stage": "小",
+"special": false
+}
+]
+},
+"招": {
+"kanji": "招",
+"grade": 5,
+"readings": [
+{
+"r": "ショウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "まねく",
+"stage": "小",
+"special": false
+}
+]
+},
+"承": {
+"kanji": "承",
+"grade": 6,
+"readings": [
+{
+"r": "ショウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "うけたまわる",
+"stage": "中",
+"special": false
+}
+]
+},
+"松": {
+"kanji": "松",
+"grade": 4,
+"readings": [
+{
+"r": "ショウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "まつ",
+"stage": "小",
+"special": false
+}
+]
+},
+"昭": {
+"kanji": "昭",
+"grade": 3,
+"readings": [
+{
+"r": "ショウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"将": {
+"kanji": "将",
+"grade": 6,
+"readings": [
+{
+"r": "ショウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"消": {
+"kanji": "消",
+"grade": 3,
+"readings": [
+{
+"r": "ショウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "きえる",
+"stage": "小",
+"special": false
+},
+{
+"r": "けす",
+"stage": "小",
+"special": false
+}
+]
+},
+"笑": {
+"kanji": "笑",
+"grade": 4,
+"readings": [
+{
+"r": "ショウ",
+"stage": "中",
+"special": false
+},
+{
+"r": "わらう",
+"stage": "小",
+"special": false
+},
+{
+"r": "えむ",
+"stage": "中",
+"special": false
+}
+]
+},
+"唱": {
+"kanji": "唱",
+"grade": 4,
+"readings": [
+{
+"r": "ショウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "となえる",
+"stage": "小",
+"special": false
+}
+]
+},
+"商": {
+"kanji": "商",
+"grade": 3,
+"readings": [
+{
+"r": "ショウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "あきなう",
+"stage": "中",
+"special": false
+}
+]
+},
+"章": {
+"kanji": "章",
+"grade": 3,
+"readings": [
+{
+"r": "ショウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"勝": {
+"kanji": "勝",
+"grade": 3,
+"readings": [
+{
+"r": "ショウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "かつ",
+"stage": "小",
+"special": false
+},
+{
+"r": "まさる",
+"stage": "中",
+"special": false
+}
+]
+},
+"焼": {
+"kanji": "焼",
+"grade": 4,
+"readings": [
+{
+"r": "ショウ",
+"stage": "中",
+"special": false
+},
+{
+"r": "やく",
+"stage": "小",
+"special": false
+},
+{
+"r": "やける",
+"stage": "小",
+"special": false
+}
+]
+},
+"証": {
+"kanji": "証",
+"grade": 5,
+"readings": [
+{
+"r": "ショウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"象": {
+"kanji": "象",
+"grade": 5,
+"readings": [
+{
+"r": "ショウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ゾウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"傷": {
+"kanji": "傷",
+"grade": 6,
+"readings": [
+{
+"r": "ショウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "きず",
+"stage": "小",
+"special": false
+},
+{
+"r": "いたむ",
+"stage": "中",
+"special": false
+},
+{
+"r": "いためる",
+"stage": "中",
+"special": false
+}
+]
+},
+"照": {
+"kanji": "照",
+"grade": 4,
+"readings": [
+{
+"r": "ショウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "てる",
+"stage": "小",
+"special": false
+},
+{
+"r": "てらす",
+"stage": "小",
+"special": false
+},
+{
+"r": "てれる",
+"stage": "小",
+"special": false
+}
+]
+},
+"障": {
+"kanji": "障",
+"grade": 6,
+"readings": [
+{
+"r": "ショウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "さわる",
+"stage": "高",
+"special": false
+}
+]
+},
+"賞": {
+"kanji": "賞",
+"grade": 5,
+"readings": [
+{
+"r": "ショウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"上": {
+"kanji": "上",
+"grade": 1,
+"readings": [
+{
+"r": "ジョウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ショウ",
+"stage": "高",
+"special": true
+},
+{
+"r": "うえ",
+"stage": "小",
+"special": false
+},
+{
+"r": "うわ",
+"stage": "小",
+"special": true
+},
+{
+"r": "かみ",
+"stage": "小",
+"special": false
+},
+{
+"r": "あげる",
+"stage": "小",
+"special": false
+},
+{
+"r": "あがる",
+"stage": "小",
+"special": false
+},
+{
+"r": "のぼる",
+"stage": "小",
+"special": false
+},
+{
+"r": "のぼせる",
+"stage": "中",
+"special": false
+},
+{
+"r": "のぼす",
+"stage": "中",
+"special": false
+}
+]
+},
+"条": {
+"kanji": "条",
+"grade": 5,
+"readings": [
+{
+"r": "ジョウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"状": {
+"kanji": "状",
+"grade": 5,
+"readings": [
+{
+"r": "ジョウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"乗": {
+"kanji": "乗",
+"grade": 3,
+"readings": [
+{
+"r": "ジョウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "のる",
+"stage": "小",
+"special": false
+},
+{
+"r": "のせる",
+"stage": "小",
+"special": false
+}
+]
+},
+"城": {
+"kanji": "城",
+"grade": 4,
+"readings": [
+{
+"r": "ジョウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "しろ",
+"stage": "小",
+"special": false
+}
+]
+},
+"常": {
+"kanji": "常",
+"grade": 5,
+"readings": [
+{
+"r": "ジョウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "つね",
+"stage": "小",
+"special": false
+},
+{
+"r": "とこ",
+"stage": "高",
+"special": false
+}
+]
+},
+"情": {
+"kanji": "情",
+"grade": 5,
+"readings": [
+{
+"r": "ジョウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "セイ",
+"stage": "高",
+"special": true
+},
+{
+"r": "なさけ",
+"stage": "小",
+"special": false
+}
+]
+},
+"場": {
+"kanji": "場",
+"grade": 2,
+"readings": [
+{
+"r": "ジョウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ば",
+"stage": "小",
+"special": false
+}
+]
+},
+"蒸": {
+"kanji": "蒸",
+"grade": 6,
+"readings": [
+{
+"r": "ジョウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "むす",
+"stage": "中",
+"special": false
+},
+{
+"r": "むれる",
+"stage": "中",
+"special": false
+},
+{
+"r": "むらす",
+"stage": "中",
+"special": false
+}
+]
+},
+"縄": {
+"kanji": "縄",
+"grade": 4,
+"readings": [
+{
+"r": "ジョウ",
+"stage": "中",
+"special": false
+},
+{
+"r": "なわ",
+"stage": "小",
+"special": false
+}
+]
+},
+"色": {
+"kanji": "色",
+"grade": 2,
+"readings": [
+{
+"r": "ショク",
+"stage": "小",
+"special": false
+},
+{
+"r": "シキ",
+"stage": "小",
+"special": false
+},
+{
+"r": "いろ",
+"stage": "小",
+"special": false
+}
+]
+},
+"食": {
+"kanji": "食",
+"grade": 2,
+"readings": [
+{
+"r": "ショク",
+"stage": "小",
+"special": false
+},
+{
+"r": "ジキ",
+"stage": "高",
+"special": true
+},
+{
+"r": "くう",
+"stage": "小",
+"special": false
+},
+{
+"r": "くらう",
+"stage": "高",
+"special": false
+},
+{
+"r": "たべる",
+"stage": "小",
+"special": false
+}
+]
+},
+"植": {
+"kanji": "植",
+"grade": 3,
+"readings": [
+{
+"r": "ショク",
+"stage": "小",
+"special": false
+},
+{
+"r": "うえる",
+"stage": "小",
+"special": false
+},
+{
+"r": "うわる",
+"stage": "小",
+"special": false
+}
+]
+},
+"織": {
+"kanji": "織",
+"grade": 5,
+"readings": [
+{
+"r": "ショク",
+"stage": "高",
+"special": false
+},
+{
+"r": "シキ",
+"stage": "小",
+"special": false
+},
+{
+"r": "おる",
+"stage": "小",
+"special": false
+}
+]
+},
+"職": {
+"kanji": "職",
+"grade": 5,
+"readings": [
+{
+"r": "ショク",
+"stage": "小",
+"special": false
+}
+]
+},
+"心": {
+"kanji": "心",
+"grade": 2,
+"readings": [
+{
+"r": "シン",
+"stage": "小",
+"special": false
+},
+{
+"r": "こころ",
+"stage": "小",
+"special": false
+}
+]
+},
+"申": {
+"kanji": "申",
+"grade": 3,
+"readings": [
+{
+"r": "シン",
+"stage": "中",
+"special": false
+},
+{
+"r": "もうす",
+"stage": "小",
+"special": false
+}
+]
+},
+"臣": {
+"kanji": "臣",
+"grade": 4,
+"readings": [
+{
+"r": "シン",
+"stage": "小",
+"special": false
+},
+{
+"r": "ジン",
+"stage": "小",
+"special": false
+}
+]
+},
+"身": {
+"kanji": "身",
+"grade": 3,
+"readings": [
+{
+"r": "シン",
+"stage": "小",
+"special": false
+},
+{
+"r": "み",
+"stage": "小",
+"special": false
+}
+]
+},
+"信": {
+"kanji": "信",
+"grade": 4,
+"readings": [
+{
+"r": "シン",
+"stage": "小",
+"special": false
+}
+]
+},
+"神": {
+"kanji": "神",
+"grade": 3,
+"readings": [
+{
+"r": "シン",
+"stage": "小",
+"special": false
+},
+{
+"r": "ジン",
+"stage": "小",
+"special": false
+},
+{
+"r": "かみ",
+"stage": "小",
+"special": false
+},
+{
+"r": "かん",
+"stage": "中",
+"special": true
+},
+{
+"r": "こう",
+"stage": "高",
+"special": true
+}
+]
+},
+"真": {
+"kanji": "真",
+"grade": 3,
+"readings": [
+{
+"r": "シン",
+"stage": "小",
+"special": false
+},
+{
+"r": "ま",
+"stage": "小",
+"special": false
+}
+]
+},
+"針": {
+"kanji": "針",
+"grade": 6,
+"readings": [
+{
+"r": "シン",
+"stage": "小",
+"special": false
+},
+{
+"r": "はり",
+"stage": "小",
+"special": false
+}
+]
+},
+"深": {
+"kanji": "深",
+"grade": 3,
+"readings": [
+{
+"r": "シン",
+"stage": "小",
+"special": false
+},
+{
+"r": "ふかい",
+"stage": "小",
+"special": false
+},
+{
+"r": "ふかまる",
+"stage": "小",
+"special": false
+},
+{
+"r": "ふかめる",
+"stage": "小",
+"special": false
+}
+]
+},
+"進": {
+"kanji": "進",
+"grade": 3,
+"readings": [
+{
+"r": "シン",
+"stage": "小",
+"special": false
+},
+{
+"r": "すすむ",
+"stage": "小",
+"special": false
+},
+{
+"r": "すすめる",
+"stage": "小",
+"special": false
+}
+]
+},
+"森": {
+"kanji": "森",
+"grade": 1,
+"readings": [
+{
+"r": "シン",
+"stage": "小",
+"special": false
+},
+{
+"r": "もり",
+"stage": "小",
+"special": false
+}
+]
+},
+"新": {
+"kanji": "新",
+"grade": 2,
+"readings": [
+{
+"r": "シン",
+"stage": "小",
+"special": false
+},
+{
+"r": "あたらしい",
+"stage": "小",
+"special": false
+},
+{
+"r": "あらた",
+"stage": "小",
+"special": false
+},
+{
+"r": "にい",
+"stage": "小",
+"special": false
+}
+]
+},
+"親": {
+"kanji": "親",
+"grade": 2,
+"readings": [
+{
+"r": "シン",
+"stage": "小",
+"special": false
+},
+{
+"r": "おや",
+"stage": "小",
+"special": false
+},
+{
+"r": "したしい",
+"stage": "小",
+"special": false
+},
+{
+"r": "したしむ",
+"stage": "小",
+"special": false
+}
+]
+},
+"人": {
+"kanji": "人",
+"grade": 1,
+"readings": [
+{
+"r": "ジン",
+"stage": "小",
+"special": false
+},
+{
+"r": "ニン",
+"stage": "小",
+"special": false
+},
+{
+"r": "ひと",
+"stage": "小",
+"special": false
+}
+]
+},
+"仁": {
+"kanji": "仁",
+"grade": 6,
+"readings": [
+{
+"r": "ジン",
+"stage": "小",
+"special": false
+},
+{
+"r": "ニ",
+"stage": "中",
+"special": true
+}
+]
+},
+"図": {
+"kanji": "図",
+"grade": 2,
+"readings": [
+{
+"r": "ズ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ト",
+"stage": "小",
+"special": false
+},
+{
+"r": "はかる",
+"stage": "中",
+"special": false
+}
+]
+},
+"水": {
+"kanji": "水",
+"grade": 1,
+"readings": [
+{
+"r": "スイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "みず",
+"stage": "小",
+"special": false
+}
+]
+},
+"垂": {
+"kanji": "垂",
+"grade": 6,
+"readings": [
+{
+"r": "スイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "たれる",
+"stage": "小",
+"special": false
+},
+{
+"r": "たらす",
+"stage": "小",
+"special": false
+}
+]
+},
+"推": {
+"kanji": "推",
+"grade": 6,
+"readings": [
+{
+"r": "スイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "おす",
+"stage": "中",
+"special": false
+}
+]
+},
+"数": {
+"kanji": "数",
+"grade": 2,
+"readings": [
+{
+"r": "スウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ス",
+"stage": "高",
+"special": true
+},
+{
+"r": "かず",
+"stage": "小",
+"special": false
+},
+{
+"r": "かぞえる",
+"stage": "小",
+"special": false
+}
+]
+},
+"寸": {
+"kanji": "寸",
+"grade": 6,
+"readings": [
+{
+"r": "スン",
+"stage": "小",
+"special": false
+}
+]
+},
+"井": {
+"kanji": "井",
+"grade": 4,
+"readings": [
+{
+"r": "セイ",
+"stage": "高",
+"special": false
+},
+{
+"r": "ショウ",
+"stage": "中",
+"special": true
+},
+{
+"r": "い",
+"stage": "小",
+"special": false
+}
+]
+},
+"世": {
+"kanji": "世",
+"grade": 3,
+"readings": [
+{
+"r": "セイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "セ",
+"stage": "小",
+"special": false
+},
+{
+"r": "よ",
+"stage": "小",
+"special": false
+}
+]
+},
+"正": {
+"kanji": "正",
+"grade": 1,
+"readings": [
+{
+"r": "セイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ショウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ただしい",
+"stage": "小",
+"special": false
+},
+{
+"r": "ただす",
+"stage": "小",
+"special": false
+},
+{
+"r": "まさ",
+"stage": "小",
+"special": false
+}
+]
+},
+"生": {
+"kanji": "生",
+"grade": 1,
+"readings": [
+{
+"r": "セイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ショウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "いきる",
+"stage": "小",
+"special": false
+},
+{
+"r": "いかす",
+"stage": "小",
+"special": false
+},
+{
+"r": "いける",
+"stage": "小",
+"special": false
+},
+{
+"r": "うまれる",
+"stage": "小",
+"special": false
+},
+{
+"r": "うむ",
+"stage": "小",
+"special": false
+},
+{
+"r": "おう",
+"stage": "中",
+"special": false
+},
+{
+"r": "はえる",
+"stage": "小",
+"special": false
+},
+{
+"r": "はやす",
+"stage": "小",
+"special": false
+},
+{
+"r": "き",
+"stage": "中",
+"special": false
+},
+{
+"r": "なま",
+"stage": "小",
+"special": false
+}
+]
+},
+"成": {
+"kanji": "成",
+"grade": 4,
+"readings": [
+{
+"r": "セイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ジョウ",
+"stage": "高",
+"special": true
+},
+{
+"r": "なる",
+"stage": "小",
+"special": false
+},
+{
+"r": "なす",
+"stage": "小",
+"special": false
+}
+]
+},
+"西": {
+"kanji": "西",
+"grade": 2,
+"readings": [
+{
+"r": "セイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "サイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "にし",
+"stage": "小",
+"special": false
+}
+]
+},
+"声": {
+"kanji": "声",
+"grade": 2,
+"readings": [
+{
+"r": "セイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ショウ",
+"stage": "高",
+"special": true
+},
+{
+"r": "こえ",
+"stage": "小",
+"special": false
+},
+{
+"r": "こわ",
+"stage": "中",
+"special": true
+}
+]
+},
+"制": {
+"kanji": "制",
+"grade": 5,
+"readings": [
+{
+"r": "セイ",
+"stage": "小",
+"special": false
+}
+]
+},
+"性": {
+"kanji": "性",
+"grade": 5,
+"readings": [
+{
+"r": "セイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ショウ",
+"stage": "中",
+"special": false
+}
+]
+},
+"青": {
+"kanji": "青",
+"grade": 1,
+"readings": [
+{
+"r": "セイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ショウ",
+"stage": "高",
+"special": true
+},
+{
+"r": "あお",
+"stage": "小",
+"special": false
+},
+{
+"r": "あおい",
+"stage": "小",
+"special": false
+}
+]
+},
+"政": {
+"kanji": "政",
+"grade": 5,
+"readings": [
+{
+"r": "セイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ショウ",
+"stage": "高",
+"special": true
+},
+{
+"r": "まつりごと",
+"stage": "高",
+"special": false
+}
+]
+},
+"星": {
+"kanji": "星",
+"grade": 2,
+"readings": [
+{
+"r": "セイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ショウ",
+"stage": "中",
+"special": true
+},
+{
+"r": "ほし",
+"stage": "小",
+"special": false
+}
+]
+},
+"省": {
+"kanji": "省",
+"grade": 4,
+"readings": [
+{
+"r": "セイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ショウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "かえりみる",
+"stage": "中",
+"special": false
+},
+{
+"r": "はぶく",
+"stage": "小",
+"special": false
+}
+]
+},
+"清": {
+"kanji": "清",
+"grade": 4,
+"readings": [
+{
+"r": "セイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ショウ",
+"stage": "高",
+"special": true
+},
+{
+"r": "きよい",
+"stage": "小",
+"special": false
+},
+{
+"r": "きよまる",
+"stage": "小",
+"special": false
+},
+{
+"r": "きよめる",
+"stage": "小",
+"special": false
+}
+]
+},
+"盛": {
+"kanji": "盛",
+"grade": 6,
+"readings": [
+{
+"r": "セイ",
+"stage": "中",
+"special": false
+},
+{
+"r": "ジョウ",
+"stage": "高",
+"special": true
+},
+{
+"r": "もる",
+"stage": "小",
+"special": false
+},
+{
+"r": "さかる",
+"stage": "中",
+"special": false
+},
+{
+"r": "さかん",
+"stage": "中",
+"special": false
+}
+]
+},
+"晴": {
+"kanji": "晴",
+"grade": 2,
+"readings": [
+{
+"r": "セイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "はれる",
+"stage": "小",
+"special": false
+},
+{
+"r": "はらす",
+"stage": "小",
+"special": false
+}
+]
+},
+"勢": {
+"kanji": "勢",
+"grade": 5,
+"readings": [
+{
+"r": "セイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "いきおい",
+"stage": "小",
+"special": false
+}
+]
+},
+"聖": {
+"kanji": "聖",
+"grade": 6,
+"readings": [
+{
+"r": "セイ",
+"stage": "小",
+"special": false
+}
+]
+},
+"誠": {
+"kanji": "誠",
+"grade": 6,
+"readings": [
+{
+"r": "セイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "まこと",
+"stage": "中",
+"special": false
+}
+]
+},
+"精": {
+"kanji": "精",
+"grade": 5,
+"readings": [
+{
+"r": "セイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ショウ",
+"stage": "中",
+"special": true
+}
+]
+},
+"製": {
+"kanji": "製",
+"grade": 5,
+"readings": [
+{
+"r": "セイ",
+"stage": "小",
+"special": false
+}
+]
+},
+"静": {
+"kanji": "静",
+"grade": 4,
+"readings": [
+{
+"r": "セイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ジョウ",
+"stage": "中",
+"special": true
+},
+{
+"r": "しず",
+"stage": "小",
+"special": false
+},
+{
+"r": "しずか",
+"stage": "小",
+"special": false
+},
+{
+"r": "しずまる",
+"stage": "小",
+"special": false
+},
+{
+"r": "しずめる",
+"stage": "小",
+"special": false
+}
+]
+},
+"整": {
+"kanji": "整",
+"grade": 3,
+"readings": [
+{
+"r": "セイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ととのえる",
+"stage": "小",
+"special": false
+},
+{
+"r": "ととのう",
+"stage": "小",
+"special": false
+}
+]
+},
+"税": {
+"kanji": "税",
+"grade": 5,
+"readings": [
+{
+"r": "ゼイ",
+"stage": "小",
+"special": false
+}
+]
+},
+"夕": {
+"kanji": "夕",
+"grade": 1,
+"readings": [
+{
+"r": "セキ",
+"stage": "中",
+"special": false
+},
+{
+"r": "ゆう",
+"stage": "小",
+"special": false
+}
+]
+},
+"石": {
+"kanji": "石",
+"grade": 1,
+"readings": [
+{
+"r": "セキ",
+"stage": "小",
+"special": false
+},
+{
+"r": "シャク",
+"stage": "小",
+"special": true
+},
+{
+"r": "コク",
+"stage": "中",
+"special": true
+},
+{
+"r": "いし",
+"stage": "小",
+"special": false
+}
+]
+},
+"赤": {
+"kanji": "赤",
+"grade": 1,
+"readings": [
+{
+"r": "セキ",
+"stage": "小",
+"special": false
+},
+{
+"r": "シャク",
+"stage": "高",
+"special": true
+},
+{
+"r": "あか",
+"stage": "小",
+"special": false
+},
+{
+"r": "あかい",
+"stage": "小",
+"special": false
+},
+{
+"r": "あからむ",
+"stage": "小",
+"special": false
+},
+{
+"r": "あからめる",
+"stage": "小",
+"special": false
+}
+]
+},
+"昔": {
+"kanji": "昔",
+"grade": 3,
+"readings": [
+{
+"r": "セキ",
+"stage": "高",
+"special": false
+},
+{
+"r": "シャク",
+"stage": "中",
+"special": true
+},
+{
+"r": "むかし",
+"stage": "小",
+"special": false
+}
+]
+},
+"席": {
+"kanji": "席",
+"grade": 4,
+"readings": [
+{
+"r": "セキ",
+"stage": "小",
+"special": false
+}
+]
+},
+"責": {
+"kanji": "責",
+"grade": 5,
+"readings": [
+{
+"r": "セキ",
+"stage": "小",
+"special": false
+},
+{
+"r": "せめる",
+"stage": "小",
+"special": false
+}
+]
+},
+"積": {
+"kanji": "積",
+"grade": 4,
+"readings": [
+{
+"r": "セキ",
+"stage": "小",
+"special": false
+},
+{
+"r": "つむ",
+"stage": "小",
+"special": false
+},
+{
+"r": "つもる",
+"stage": "小",
+"special": false
+}
+]
+},
+"績": {
+"kanji": "績",
+"grade": 5,
+"readings": [
+{
+"r": "セキ",
+"stage": "小",
+"special": false
+}
+]
+},
+"切": {
+"kanji": "切",
+"grade": 2,
+"readings": [
+{
+"r": "セツ",
+"stage": "小",
+"special": false
+},
+{
+"r": "サイ",
+"stage": "中",
+"special": true
+},
+{
+"r": "きる",
+"stage": "小",
+"special": false
+},
+{
+"r": "きれる",
+"stage": "小",
+"special": false
+}
+]
+},
+"折": {
+"kanji": "折",
+"grade": 4,
+"readings": [
+{
+"r": "セツ",
+"stage": "小",
+"special": false
+},
+{
+"r": "おる",
+"stage": "小",
+"special": false
+},
+{
+"r": "おり",
+"stage": "小",
+"special": false
+},
+{
+"r": "おれる",
+"stage": "小",
+"special": false
+}
+]
+},
+"接": {
+"kanji": "接",
+"grade": 5,
+"readings": [
+{
+"r": "セツ",
+"stage": "小",
+"special": false
+},
+{
+"r": "つぐ",
+"stage": "高",
+"special": false
+}
+]
+},
+"設": {
+"kanji": "設",
+"grade": 5,
+"readings": [
+{
+"r": "セツ",
+"stage": "小",
+"special": false
+},
+{
+"r": "もうける",
+"stage": "小",
+"special": false
+}
+]
+},
+"雪": {
+"kanji": "雪",
+"grade": 2,
+"readings": [
+{
+"r": "セツ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ゆき",
+"stage": "小",
+"special": false
+}
+]
+},
+"節": {
+"kanji": "節",
+"grade": 4,
+"readings": [
+{
+"r": "セツ",
+"stage": "小",
+"special": false
+},
+{
+"r": "セチ",
+"stage": "高",
+"special": true
+},
+{
+"r": "ふし",
+"stage": "小",
+"special": false
+}
+]
+},
+"説": {
+"kanji": "説",
+"grade": 4,
+"readings": [
+{
+"r": "セツ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ゼイ",
+"stage": "高",
+"special": true
+},
+{
+"r": "とく",
+"stage": "小",
+"special": false
+}
+]
+},
+"舌": {
+"kanji": "舌",
+"grade": 6,
+"readings": [
+{
+"r": "ゼツ",
+"stage": "中",
+"special": false
+},
+{
+"r": "した",
+"stage": "小",
+"special": false
+}
+]
+},
+"絶": {
+"kanji": "絶",
+"grade": 5,
+"readings": [
+{
+"r": "ゼツ",
+"stage": "小",
+"special": false
+},
+{
+"r": "たえる",
+"stage": "小",
+"special": false
+},
+{
+"r": "たやす",
+"stage": "小",
+"special": false
+},
+{
+"r": "たつ",
+"stage": "小",
+"special": false
+}
+]
+},
+"千": {
+"kanji": "千",
+"grade": 1,
+"readings": [
+{
+"r": "セン",
+"stage": "小",
+"special": false
+},
+{
+"r": "ち",
+"stage": "小",
+"special": false
+}
+]
+},
+"川": {
+"kanji": "川",
+"grade": 1,
+"readings": [
+{
+"r": "セン",
+"stage": "中",
+"special": false
+},
+{
+"r": "かわ",
+"stage": "小",
+"special": false
+}
+]
+},
+"先": {
+"kanji": "先",
+"grade": 1,
+"readings": [
+{
+"r": "セン",
+"stage": "小",
+"special": false
+},
+{
+"r": "さき",
+"stage": "小",
+"special": false
+}
+]
+},
+"宣": {
+"kanji": "宣",
+"grade": 6,
+"readings": [
+{
+"r": "セン",
+"stage": "小",
+"special": false
+}
+]
+},
+"専": {
+"kanji": "専",
+"grade": 6,
+"readings": [
+{
+"r": "セン",
+"stage": "小",
+"special": false
+},
+{
+"r": "もっぱら",
+"stage": "中",
+"special": false
+}
+]
+},
+"泉": {
+"kanji": "泉",
+"grade": 6,
+"readings": [
+{
+"r": "セン",
+"stage": "小",
+"special": false
+},
+{
+"r": "いずみ",
+"stage": "小",
+"special": false
+}
+]
+},
+"浅": {
+"kanji": "浅",
+"grade": 4,
+"readings": [
+{
+"r": "セン",
+"stage": "中",
+"special": false
+},
+{
+"r": "あさい",
+"stage": "小",
+"special": false
+}
+]
+},
+"洗": {
+"kanji": "洗",
+"grade": 6,
+"readings": [
+{
+"r": "セン",
+"stage": "小",
+"special": false
+},
+{
+"r": "あらう",
+"stage": "小",
+"special": false
+}
+]
+},
+"染": {
+"kanji": "染",
+"grade": 6,
+"readings": [
+{
+"r": "セン",
+"stage": "中",
+"special": false
+},
+{
+"r": "そめる",
+"stage": "小",
+"special": false
+},
+{
+"r": "そまる",
+"stage": "小",
+"special": false
+},
+{
+"r": "しみる",
+"stage": "高",
+"special": false
+},
+{
+"r": "しみ",
+"stage": "高",
+"special": false
+}
+]
+},
+"船": {
+"kanji": "船",
+"grade": 2,
+"readings": [
+{
+"r": "セン",
+"stage": "小",
+"special": false
+},
+{
+"r": "ふね",
+"stage": "小",
+"special": false
+},
+{
+"r": "ふな",
+"stage": "小",
+"special": true
+}
+]
+},
+"戦": {
+"kanji": "戦",
+"grade": 4,
+"readings": [
+{
+"r": "セン",
+"stage": "小",
+"special": false
+},
+{
+"r": "いくさ",
+"stage": "中",
+"special": false
+},
+{
+"r": "たたかう",
+"stage": "小",
+"special": false
+}
+]
+},
+"銭": {
+"kanji": "銭",
+"grade": 6,
+"readings": [
+{
+"r": "セン",
+"stage": "小",
+"special": false
+},
+{
+"r": "ぜに",
+"stage": "中",
+"special": false
+}
+]
+},
+"線": {
+"kanji": "線",
+"grade": 2,
+"readings": [
+{
+"r": "セン",
+"stage": "小",
+"special": false
+}
+]
+},
+"選": {
+"kanji": "選",
+"grade": 4,
+"readings": [
+{
+"r": "セン",
+"stage": "小",
+"special": false
+},
+{
+"r": "えらぶ",
+"stage": "小",
+"special": false
+}
+]
+},
+"全": {
+"kanji": "全",
+"grade": 3,
+"readings": [
+{
+"r": "ゼン",
+"stage": "小",
+"special": false
+},
+{
+"r": "まったく",
+"stage": "小",
+"special": false
+},
+{
+"r": "すべて",
+"stage": "小",
+"special": false
+}
+]
+},
+"前": {
+"kanji": "前",
+"grade": 2,
+"readings": [
+{
+"r": "ゼン",
+"stage": "小",
+"special": false
+},
+{
+"r": "まえ",
+"stage": "小",
+"special": false
+}
+]
+},
+"善": {
+"kanji": "善",
+"grade": 6,
+"readings": [
+{
+"r": "ゼン",
+"stage": "小",
+"special": false
+},
+{
+"r": "よい",
+"stage": "小",
+"special": false
+}
+]
+},
+"然": {
+"kanji": "然",
+"grade": 4,
+"readings": [
+{
+"r": "ゼン",
+"stage": "小",
+"special": false
+},
+{
+"r": "ネン",
+"stage": "小",
+"special": false
+}
+]
+},
+"祖": {
+"kanji": "祖",
+"grade": 5,
+"readings": [
+{
+"r": "ソ",
+"stage": "小",
+"special": false
+}
+]
+},
+"素": {
+"kanji": "素",
+"grade": 5,
+"readings": [
+{
+"r": "ソ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ス",
+"stage": "中",
+"special": false
+}
+]
+},
+"組": {
+"kanji": "組",
+"grade": 2,
+"readings": [
+{
+"r": "ソ",
+"stage": "小",
+"special": false
+},
+{
+"r": "くむ",
+"stage": "小",
+"special": false
+},
+{
+"r": "くみ",
+"stage": "小",
+"special": false
+}
+]
+},
+"早": {
+"kanji": "早",
+"grade": 1,
+"readings": [
+{
+"r": "ソウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "サッ",
+"stage": "中",
+"special": true
+},
+{
+"r": "はやい",
+"stage": "小",
+"special": false
+},
+{
+"r": "はやまる",
+"stage": "小",
+"special": false
+},
+{
+"r": "はやめる",
+"stage": "小",
+"special": false
+}
+]
+},
+"争": {
+"kanji": "争",
+"grade": 4,
+"readings": [
+{
+"r": "ソウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "あらそう",
+"stage": "小",
+"special": false
+}
+]
+},
+"走": {
+"kanji": "走",
+"grade": 2,
+"readings": [
+{
+"r": "ソウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "はしる",
+"stage": "小",
+"special": false
+}
+]
+},
+"奏": {
+"kanji": "奏",
+"grade": 6,
+"readings": [
+{
+"r": "ソウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "かなでる",
+"stage": "高",
+"special": false
+}
+]
+},
+"相": {
+"kanji": "相",
+"grade": 3,
+"readings": [
+{
+"r": "ソウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ショウ",
+"stage": "中",
+"special": false
+},
+{
+"r": "あい",
+"stage": "小",
+"special": false
+}
+]
+},
+"草": {
+"kanji": "草",
+"grade": 1,
+"readings": [
+{
+"r": "ソウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "くさ",
+"stage": "小",
+"special": false
+}
+]
+},
+"送": {
+"kanji": "送",
+"grade": 3,
+"readings": [
+{
+"r": "ソウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "おくる",
+"stage": "小",
+"special": false
+}
+]
+},
+"倉": {
+"kanji": "倉",
+"grade": 4,
+"readings": [
+{
+"r": "ソウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "くら",
+"stage": "小",
+"special": false
+}
+]
+},
+"巣": {
+"kanji": "巣",
+"grade": 4,
+"readings": [
+{
+"r": "ソウ",
+"stage": "高",
+"special": false
+},
+{
+"r": "す",
+"stage": "小",
+"special": false
+}
+]
+},
+"窓": {
+"kanji": "窓",
+"grade": 6,
+"readings": [
+{
+"r": "ソウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "まど",
+"stage": "小",
+"special": false
+}
+]
+},
+"創": {
+"kanji": "創",
+"grade": 6,
+"readings": [
+{
+"r": "ソウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "つくる",
+"stage": "小",
+"special": false
+}
+]
+},
+"装": {
+"kanji": "装",
+"grade": 6,
+"readings": [
+{
+"r": "ソウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ショウ",
+"stage": "中",
+"special": false
+},
+{
+"r": "よそおう",
+"stage": "高",
+"special": false
+}
+]
+},
+"想": {
+"kanji": "想",
+"grade": 3,
+"readings": [
+{
+"r": "ソウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ソ",
+"stage": "高",
+"special": true
+}
+]
+},
+"層": {
+"kanji": "層",
+"grade": 6,
+"readings": [
+{
+"r": "ソウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"総": {
+"kanji": "総",
+"grade": 5,
+"readings": [
+{
+"r": "ソウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"操": {
+"kanji": "操",
+"grade": 6,
+"readings": [
+{
+"r": "ソウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "みさお",
+"stage": "高",
+"special": false
+},
+{
+"r": "あやつる",
+"stage": "中",
+"special": false
+}
+]
+},
+"造": {
+"kanji": "造",
+"grade": 5,
+"readings": [
+{
+"r": "ゾウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "つくる",
+"stage": "小",
+"special": false
+}
+]
+},
+"像": {
+"kanji": "像",
+"grade": 5,
+"readings": [
+{
+"r": "ゾウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"増": {
+"kanji": "増",
+"grade": 5,
+"readings": [
+{
+"r": "ゾウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ます",
+"stage": "小",
+"special": false
+},
+{
+"r": "ふえる",
+"stage": "小",
+"special": false
+},
+{
+"r": "ふやす",
+"stage": "小",
+"special": false
+}
+]
+},
+"蔵": {
+"kanji": "蔵",
+"grade": 6,
+"readings": [
+{
+"r": "ゾウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "くら",
+"stage": "中",
+"special": false
+}
+]
+},
+"臓": {
+"kanji": "臓",
+"grade": 6,
+"readings": [
+{
+"r": "ゾウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"束": {
+"kanji": "束",
+"grade": 4,
+"readings": [
+{
+"r": "ソク",
+"stage": "小",
+"special": false
+},
+{
+"r": "たば",
+"stage": "小",
+"special": false
+}
+]
+},
+"足": {
+"kanji": "足",
+"grade": 1,
+"readings": [
+{
+"r": "ソク",
+"stage": "小",
+"special": false
+},
+{
+"r": "あし",
+"stage": "小",
+"special": false
+},
+{
+"r": "たりる",
+"stage": "小",
+"special": false
+},
+{
+"r": "たる",
+"stage": "小",
+"special": false
+},
+{
+"r": "たす",
+"stage": "小",
+"special": false
+}
+]
+},
+"則": {
+"kanji": "則",
+"grade": 5,
+"readings": [
+{
+"r": "ソク",
+"stage": "小",
+"special": false
+}
+]
+},
+"息": {
+"kanji": "息",
+"grade": 3,
+"readings": [
+{
+"r": "ソク",
+"stage": "小",
+"special": false
+},
+{
+"r": "いき",
+"stage": "小",
+"special": false
+}
+]
+},
+"速": {
+"kanji": "速",
+"grade": 3,
+"readings": [
+{
+"r": "ソク",
+"stage": "小",
+"special": false
+},
+{
+"r": "はやい",
+"stage": "小",
+"special": false
+},
+{
+"r": "はやめる",
+"stage": "小",
+"special": false
+},
+{
+"r": "はやまる",
+"stage": "小",
+"special": false
+},
+{
+"r": "すみやか",
+"stage": "中",
+"special": false
+}
+]
+},
+"側": {
+"kanji": "側",
+"grade": 4,
+"readings": [
+{
+"r": "ソク",
+"stage": "小",
+"special": false
+},
+{
+"r": "がわ",
+"stage": "小",
+"special": false
+}
+]
+},
+"測": {
+"kanji": "測",
+"grade": 5,
+"readings": [
+{
+"r": "ソク",
+"stage": "小",
+"special": false
+},
+{
+"r": "はかる",
+"stage": "小",
+"special": false
+}
+]
+},
+"族": {
+"kanji": "族",
+"grade": 3,
+"readings": [
+{
+"r": "ゾク",
+"stage": "小",
+"special": false
+}
+]
+},
+"属": {
+"kanji": "属",
+"grade": 5,
+"readings": [
+{
+"r": "ゾク",
+"stage": "小",
+"special": false
+}
+]
+},
+"続": {
+"kanji": "続",
+"grade": 4,
+"readings": [
+{
+"r": "ゾク",
+"stage": "小",
+"special": false
+},
+{
+"r": "つづく",
+"stage": "小",
+"special": false
+},
+{
+"r": "つづける",
+"stage": "小",
+"special": false
+}
+]
+},
+"卒": {
+"kanji": "卒",
+"grade": 4,
+"readings": [
+{
+"r": "ソツ",
+"stage": "小",
+"special": false
+}
+]
+},
+"率": {
+"kanji": "率",
+"grade": 5,
+"readings": [
+{
+"r": "ソツ",
+"stage": "中",
+"special": false
+},
+{
+"r": "リツ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ひきいる",
+"stage": "小",
+"special": false
+}
+]
+},
+"存": {
+"kanji": "存",
+"grade": 6,
+"readings": [
+{
+"r": "ソン",
+"stage": "小",
+"special": false
+},
+{
+"r": "ゾン",
+"stage": "小",
+"special": false
+}
+]
+},
+"村": {
+"kanji": "村",
+"grade": 1,
+"readings": [
+{
+"r": "ソン",
+"stage": "小",
+"special": false
+},
+{
+"r": "むら",
+"stage": "小",
+"special": false
+}
+]
+},
+"孫": {
+"kanji": "孫",
+"grade": 4,
+"readings": [
+{
+"r": "ソン",
+"stage": "小",
+"special": false
+},
+{
+"r": "まご",
+"stage": "小",
+"special": false
+}
+]
+},
+"尊": {
+"kanji": "尊",
+"grade": 6,
+"readings": [
+{
+"r": "ソン",
+"stage": "小",
+"special": false
+},
+{
+"r": "たっとい",
+"stage": "小",
+"special": false
+},
+{
+"r": "とうとい",
+"stage": "小",
+"special": false
+},
+{
+"r": "たっとぶ",
+"stage": "小",
+"special": false
+},
+{
+"r": "とうとぶ",
+"stage": "小",
+"special": false
+}
+]
+},
+"損": {
+"kanji": "損",
+"grade": 5,
+"readings": [
+{
+"r": "ソン",
+"stage": "小",
+"special": false
+},
+{
+"r": "そこなう",
+"stage": "中",
+"special": false
+},
+{
+"r": "そこねる",
+"stage": "中",
+"special": false
+}
+]
+},
+"他": {
+"kanji": "他",
+"grade": 3,
+"readings": [
+{
+"r": "タ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ほか",
+"stage": "小",
+"special": false
+}
+]
+},
+"多": {
+"kanji": "多",
+"grade": 2,
+"readings": [
+{
+"r": "タ",
+"stage": "小",
+"special": false
+},
+{
+"r": "おおい",
+"stage": "小",
+"special": false
+}
+]
+},
+"打": {
+"kanji": "打",
+"grade": 3,
+"readings": [
+{
+"r": "ダ",
+"stage": "小",
+"special": false
+},
+{
+"r": "うつ",
+"stage": "小",
+"special": false
+}
+]
+},
+"太": {
+"kanji": "太",
+"grade": 2,
+"readings": [
+{
+"r": "タイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "タ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ふとい",
+"stage": "小",
+"special": false
+},
+{
+"r": "ふとる",
+"stage": "小",
+"special": false
+}
+]
+},
+"対": {
+"kanji": "対",
+"grade": 3,
+"readings": [
+{
+"r": "タイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ツイ",
+"stage": "中",
+"special": false
+}
+]
+},
+"体": {
+"kanji": "体",
+"grade": 2,
+"readings": [
+{
+"r": "タイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "テイ",
+"stage": "中",
+"special": false
+},
+{
+"r": "からだ",
+"stage": "小",
+"special": false
+}
+]
+},
+"待": {
+"kanji": "待",
+"grade": 3,
+"readings": [
+{
+"r": "タイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "まつ",
+"stage": "小",
+"special": false
+}
+]
+},
+"退": {
+"kanji": "退",
+"grade": 6,
+"readings": [
+{
+"r": "タイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "しりぞく",
+"stage": "小",
+"special": false
+},
+{
+"r": "しりぞける",
+"stage": "小",
+"special": false
+}
+]
+},
+"帯": {
+"kanji": "帯",
+"grade": 4,
+"readings": [
+{
+"r": "タイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "おびる",
+"stage": "小",
+"special": false
+},
+{
+"r": "おび",
+"stage": "小",
+"special": false
+}
+]
+},
+"貸": {
+"kanji": "貸",
+"grade": 5,
+"readings": [
+{
+"r": "タイ",
+"stage": "中",
+"special": false
+},
+{
+"r": "かす",
+"stage": "小",
+"special": false
+}
+]
+},
+"隊": {
+"kanji": "隊",
+"grade": 4,
+"readings": [
+{
+"r": "タイ",
+"stage": "小",
+"special": false
+}
+]
+},
+"態": {
+"kanji": "態",
+"grade": 5,
+"readings": [
+{
+"r": "タイ",
+"stage": "小",
+"special": false
+}
+]
+},
+"大": {
+"kanji": "大",
+"grade": 1,
+"readings": [
+{
+"r": "ダイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "タイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "おお",
+"stage": "小",
+"special": false
+},
+{
+"r": "おおきい",
+"stage": "小",
+"special": false
+},
+{
+"r": "おおいに",
+"stage": "小",
+"special": false
+}
+]
+},
+"代": {
+"kanji": "代",
+"grade": 3,
+"readings": [
+{
+"r": "ダイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "タイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "かわる",
+"stage": "小",
+"special": false
+},
+{
+"r": "かえる",
+"stage": "小",
+"special": false
+},
+{
+"r": "よ",
+"stage": "小",
+"special": false
+},
+{
+"r": "しろ",
+"stage": "中",
+"special": false
+}
+]
+},
+"台": {
+"kanji": "台",
+"grade": 2,
+"readings": [
+{
+"r": "ダイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "タイ",
+"stage": "小",
+"special": false
+}
+]
+},
+"第": {
+"kanji": "第",
+"grade": 3,
+"readings": [
+{
+"r": "ダイ",
+"stage": "小",
+"special": false
+}
+]
+},
+"題": {
+"kanji": "題",
+"grade": 3,
+"readings": [
+{
+"r": "ダイ",
+"stage": "小",
+"special": false
+}
+]
+},
+"宅": {
+"kanji": "宅",
+"grade": 6,
+"readings": [
+{
+"r": "タク",
+"stage": "小",
+"special": false
+}
+]
+},
+"達": {
+"kanji": "達",
+"grade": 4,
+"readings": [
+{
+"r": "タツ",
+"stage": "小",
+"special": false
+}
+]
+},
+"担": {
+"kanji": "担",
+"grade": 6,
+"readings": [
+{
+"r": "タン",
+"stage": "小",
+"special": false
+},
+{
+"r": "かつぐ",
+"stage": "高",
+"special": false
+},
+{
+"r": "になう",
+"stage": "高",
+"special": false
+}
+]
+},
+"単": {
+"kanji": "単",
+"grade": 4,
+"readings": [
+{
+"r": "タン",
+"stage": "小",
+"special": false
+}
+]
+},
+"炭": {
+"kanji": "炭",
+"grade": 3,
+"readings": [
+{
+"r": "タン",
+"stage": "小",
+"special": false
+},
+{
+"r": "すみ",
+"stage": "小",
+"special": false
+}
+]
+},
+"探": {
+"kanji": "探",
+"grade": 6,
+"readings": [
+{
+"r": "タン",
+"stage": "小",
+"special": false
+},
+{
+"r": "さぐる",
+"stage": "中",
+"special": false
+},
+{
+"r": "さがす",
+"stage": "小",
+"special": false
+}
+]
+},
+"短": {
+"kanji": "短",
+"grade": 3,
+"readings": [
+{
+"r": "タン",
+"stage": "小",
+"special": false
+},
+{
+"r": "みじかい",
+"stage": "小",
+"special": false
+}
+]
+},
+"誕": {
+"kanji": "誕",
+"grade": 6,
+"readings": [
+{
+"r": "タン",
+"stage": "小",
+"special": false
+}
+]
+},
+"団": {
+"kanji": "団",
+"grade": 5,
+"readings": [
+{
+"r": "ダン",
+"stage": "小",
+"special": false
+},
+{
+"r": "トン",
+"stage": "高",
+"special": true
+}
+]
+},
+"男": {
+"kanji": "男",
+"grade": 1,
+"readings": [
+{
+"r": "ダン",
+"stage": "小",
+"special": false
+},
+{
+"r": "ナン",
+"stage": "小",
+"special": false
+},
+{
+"r": "おとこ",
+"stage": "小",
+"special": false
+}
+]
+},
+"段": {
+"kanji": "段",
+"grade": 6,
+"readings": [
+{
+"r": "ダン",
+"stage": "小",
+"special": false
+}
+]
+},
+"断": {
+"kanji": "断",
+"grade": 5,
+"readings": [
+{
+"r": "ダン",
+"stage": "小",
+"special": false
+},
+{
+"r": "たつ",
+"stage": "中",
+"special": false
+},
+{
+"r": "ことわる",
+"stage": "小",
+"special": false
+}
+]
+},
+"暖": {
+"kanji": "暖",
+"grade": 6,
+"readings": [
+{
+"r": "ダン",
+"stage": "小",
+"special": false
+},
+{
+"r": "あたたか",
+"stage": "小",
+"special": false
+},
+{
+"r": "あたたかい",
+"stage": "小",
+"special": false
+},
+{
+"r": "あたたまる",
+"stage": "小",
+"special": false
+},
+{
+"r": "あたためる",
+"stage": "小",
+"special": false
+}
+]
+},
+"談": {
+"kanji": "談",
+"grade": 3,
+"readings": [
+{
+"r": "ダン",
+"stage": "小",
+"special": false
+}
+]
+},
+"地": {
+"kanji": "地",
+"grade": 2,
+"readings": [
+{
+"r": "チ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ジ",
+"stage": "小",
+"special": false
+}
+]
+},
+"池": {
+"kanji": "池",
+"grade": 2,
+"readings": [
+{
+"r": "チ",
+"stage": "小",
+"special": false
+},
+{
+"r": "いけ",
+"stage": "小",
+"special": false
+}
+]
+},
+"知": {
+"kanji": "知",
+"grade": 2,
+"readings": [
+{
+"r": "チ",
+"stage": "小",
+"special": false
+},
+{
+"r": "しる",
+"stage": "小",
+"special": false
+}
+]
+},
+"値": {
+"kanji": "値",
+"grade": 6,
+"readings": [
+{
+"r": "チ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ね",
+"stage": "小",
+"special": false
+},
+{
+"r": "あたい",
+"stage": "中",
+"special": false
+}
+]
+},
+"置": {
+"kanji": "置",
+"grade": 4,
+"readings": [
+{
+"r": "チ",
+"stage": "小",
+"special": false
+},
+{
+"r": "おく",
+"stage": "小",
+"special": false
+}
+]
+},
+"竹": {
+"kanji": "竹",
+"grade": 1,
+"readings": [
+{
+"r": "チク",
+"stage": "小",
+"special": false
+},
+{
+"r": "たけ",
+"stage": "小",
+"special": false
+}
+]
+},
+"築": {
+"kanji": "築",
+"grade": 5,
+"readings": [
+{
+"r": "チク",
+"stage": "小",
+"special": false
+},
+{
+"r": "きずく",
+"stage": "小",
+"special": false
+}
+]
+},
+"茶": {
+"kanji": "茶",
+"grade": 2,
+"readings": [
+{
+"r": "チャ",
+"stage": "小",
+"special": false
+},
+{
+"r": "サ",
+"stage": "中",
+"special": false
+}
+]
+},
+"着": {
+"kanji": "着",
+"grade": 3,
+"readings": [
+{
+"r": "チャク",
+"stage": "小",
+"special": false
+},
+{
+"r": "ジャク",
+"stage": "高",
+"special": true
+},
+{
+"r": "きる",
+"stage": "小",
+"special": false
+},
+{
+"r": "きせる",
+"stage": "小",
+"special": false
+},
+{
+"r": "つく",
+"stage": "小",
+"special": false
+},
+{
+"r": "つける",
+"stage": "小",
+"special": false
+}
+]
+},
+"中": {
+"kanji": "中",
+"grade": 1,
+"readings": [
+{
+"r": "チュウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ジュウ",
+"stage": "小",
+"special": true
+},
+{
+"r": "なか",
+"stage": "小",
+"special": false
+}
+]
+},
+"仲": {
+"kanji": "仲",
+"grade": 4,
+"readings": [
+{
+"r": "チュウ",
+"stage": "中",
+"special": false
+},
+{
+"r": "なか",
+"stage": "小",
+"special": false
+}
+]
+},
+"虫": {
+"kanji": "虫",
+"grade": 1,
+"readings": [
+{
+"r": "チュウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "むし",
+"stage": "小",
+"special": false
+}
+]
+},
+"沖": {
+"kanji": "沖",
+"grade": 4,
+"readings": [
+{
+"r": "チュウ",
+"stage": "高",
+"special": false
+},
+{
+"r": "おき",
+"stage": "小",
+"special": false
+}
+]
+},
+"宙": {
+"kanji": "宙",
+"grade": 6,
+"readings": [
+{
+"r": "チュウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"忠": {
+"kanji": "忠",
+"grade": 6,
+"readings": [
+{
+"r": "チュウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"注": {
+"kanji": "注",
+"grade": 3,
+"readings": [
+{
+"r": "チュウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "そそぐ",
+"stage": "小",
+"special": false
+}
+]
+},
+"昼": {
+"kanji": "昼",
+"grade": 2,
+"readings": [
+{
+"r": "チュウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ひる",
+"stage": "小",
+"special": false
+}
+]
+},
+"柱": {
+"kanji": "柱",
+"grade": 3,
+"readings": [
+{
+"r": "チュウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "はしら",
+"stage": "小",
+"special": false
+}
+]
+},
+"著": {
+"kanji": "著",
+"grade": 6,
+"readings": [
+{
+"r": "チョ",
+"stage": "小",
+"special": false
+},
+{
+"r": "あらわす",
+"stage": "中",
+"special": false
+},
+{
+"r": "いちじるしい",
+"stage": "中",
+"special": false
+}
+]
+},
+"貯": {
+"kanji": "貯",
+"grade": 5,
+"readings": [
+{
+"r": "チョ",
+"stage": "小",
+"special": false
+}
+]
+},
+"丁": {
+"kanji": "丁",
+"grade": 3,
+"readings": [
+{
+"r": "チョウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "テイ",
+"stage": "中",
+"special": false
+}
+]
+},
+"庁": {
+"kanji": "庁",
+"grade": 6,
+"readings": [
+{
+"r": "チョウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"兆": {
+"kanji": "兆",
+"grade": 4,
+"readings": [
+{
+"r": "チョウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "きざす",
+"stage": "高",
+"special": false
+},
+{
+"r": "きざし",
+"stage": "高",
+"special": false
+}
+]
+},
+"町": {
+"kanji": "町",
+"grade": 1,
+"readings": [
+{
+"r": "チョウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "まち",
+"stage": "小",
+"special": false
+}
+]
+},
+"長": {
+"kanji": "長",
+"grade": 2,
+"readings": [
+{
+"r": "チョウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ながい",
+"stage": "小",
+"special": false
+}
+]
+},
+"帳": {
+"kanji": "帳",
+"grade": 3,
+"readings": [
+{
+"r": "チョウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"張": {
+"kanji": "張",
+"grade": 5,
+"readings": [
+{
+"r": "チョウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "はる",
+"stage": "小",
+"special": false
+}
+]
+},
+"頂": {
+"kanji": "頂",
+"grade": 6,
+"readings": [
+{
+"r": "チョウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "いただく",
+"stage": "小",
+"special": false
+},
+{
+"r": "いただき",
+"stage": "小",
+"special": false
+}
+]
+},
+"鳥": {
+"kanji": "鳥",
+"grade": 2,
+"readings": [
+{
+"r": "チョウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "とり",
+"stage": "小",
+"special": false
+}
+]
+},
+"朝": {
+"kanji": "朝",
+"grade": 2,
+"readings": [
+{
+"r": "チョウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "あさ",
+"stage": "小",
+"special": false
+}
+]
+},
+"腸": {
+"kanji": "腸",
+"grade": 6,
+"readings": [
+{
+"r": "チョウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"潮": {
+"kanji": "潮",
+"grade": 6,
+"readings": [
+{
+"r": "チョウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "しお",
+"stage": "小",
+"special": false
+}
+]
+},
+"調": {
+"kanji": "調",
+"grade": 3,
+"readings": [
+{
+"r": "チョウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "しらべる",
+"stage": "小",
+"special": false
+},
+{
+"r": "ととのう",
+"stage": "中",
+"special": false
+},
+{
+"r": "ととのえる",
+"stage": "中",
+"special": false
+}
+]
+},
+"直": {
+"kanji": "直",
+"grade": 2,
+"readings": [
+{
+"r": "チョク",
+"stage": "小",
+"special": false
+},
+{
+"r": "ジキ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ただちに",
+"stage": "小",
+"special": false
+},
+{
+"r": "なおす",
+"stage": "小",
+"special": false
+},
+{
+"r": "なおる",
+"stage": "小",
+"special": false
+}
+]
+},
+"賃": {
+"kanji": "賃",
+"grade": 6,
+"readings": [
+{
+"r": "チン",
+"stage": "小",
+"special": false
+}
+]
+},
+"追": {
+"kanji": "追",
+"grade": 3,
+"readings": [
+{
+"r": "ツイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "おう",
+"stage": "小",
+"special": false
+}
+]
+},
+"通": {
+"kanji": "通",
+"grade": 2,
+"readings": [
+{
+"r": "ツウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ツ",
+"stage": "高",
+"special": true
+},
+{
+"r": "とおる",
+"stage": "小",
+"special": false
+},
+{
+"r": "とおす",
+"stage": "小",
+"special": false
+},
+{
+"r": "かよう",
+"stage": "小",
+"special": false
+}
+]
+},
+"痛": {
+"kanji": "痛",
+"grade": 6,
+"readings": [
+{
+"r": "ツウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "いたい",
+"stage": "小",
+"special": false
+},
+{
+"r": "いたむ",
+"stage": "小",
+"special": false
+},
+{
+"r": "いためる",
+"stage": "小",
+"special": false
+}
+]
+},
+"低": {
+"kanji": "低",
+"grade": 4,
+"readings": [
+{
+"r": "テイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ひくい",
+"stage": "小",
+"special": false
+},
+{
+"r": "ひくめる",
+"stage": "小",
+"special": false
+},
+{
+"r": "ひくまる",
+"stage": "小",
+"special": false
+}
+]
+},
+"弟": {
+"kanji": "弟",
+"grade": 2,
+"readings": [
+{
+"r": "テイ",
+"stage": "中",
+"special": false
+},
+{
+"r": "ダイ",
+"stage": "小",
+"special": true
+},
+{
+"r": "デ",
+"stage": "中",
+"special": true
+},
+{
+"r": "おとうと",
+"stage": "小",
+"special": false
+}
+]
+},
+"定": {
+"kanji": "定",
+"grade": 3,
+"readings": [
+{
+"r": "テイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ジョウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "さだめる",
+"stage": "小",
+"special": false
+},
+{
+"r": "さだまる",
+"stage": "小",
+"special": false
+},
+{
+"r": "さだか",
+"stage": "高",
+"special": false
+}
+]
+},
+"底": {
+"kanji": "底",
+"grade": 4,
+"readings": [
+{
+"r": "テイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "そこ",
+"stage": "小",
+"special": false
+}
+]
+},
+"庭": {
+"kanji": "庭",
+"grade": 3,
+"readings": [
+{
+"r": "テイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "にわ",
+"stage": "小",
+"special": false
+}
+]
+},
+"停": {
+"kanji": "停",
+"grade": 5,
+"readings": [
+{
+"r": "テイ",
+"stage": "小",
+"special": false
+}
+]
+},
+"提": {
+"kanji": "提",
+"grade": 5,
+"readings": [
+{
+"r": "テイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "さげる",
+"stage": "中",
+"special": false
+}
+]
+},
+"程": {
+"kanji": "程",
+"grade": 5,
+"readings": [
+{
+"r": "テイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ほど",
+"stage": "中",
+"special": false
+}
+]
+},
+"的": {
+"kanji": "的",
+"grade": 4,
+"readings": [
+{
+"r": "テキ",
+"stage": "小",
+"special": false
+},
+{
+"r": "まと",
+"stage": "小",
+"special": false
+}
+]
+},
+"笛": {
+"kanji": "笛",
+"grade": 3,
+"readings": [
+{
+"r": "テキ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ふえ",
+"stage": "小",
+"special": false
+}
+]
+},
+"適": {
+"kanji": "適",
+"grade": 5,
+"readings": [
+{
+"r": "テキ",
+"stage": "小",
+"special": false
+}
+]
+},
+"敵": {
+"kanji": "敵",
+"grade": 6,
+"readings": [
+{
+"r": "テキ",
+"stage": "小",
+"special": false
+},
+{
+"r": "かたき",
+"stage": "中",
+"special": false
+}
+]
+},
+"鉄": {
+"kanji": "鉄",
+"grade": 3,
+"readings": [
+{
+"r": "テツ",
+"stage": "小",
+"special": false
+}
+]
+},
+"天": {
+"kanji": "天",
+"grade": 1,
+"readings": [
+{
+"r": "テン",
+"stage": "小",
+"special": false
+},
+{
+"r": "あめ",
+"stage": "高",
+"special": false
+},
+{
+"r": "あま",
+"stage": "小",
+"special": true
+}
+]
+},
+"典": {
+"kanji": "典",
+"grade": 4,
+"readings": [
+{
+"r": "テン",
+"stage": "小",
+"special": false
+}
+]
+},
+"店": {
+"kanji": "店",
+"grade": 2,
+"readings": [
+{
+"r": "テン",
+"stage": "小",
+"special": false
+},
+{
+"r": "みせ",
+"stage": "小",
+"special": false
+}
+]
+},
+"点": {
+"kanji": "点",
+"grade": 2,
+"readings": [
+{
+"r": "テン",
+"stage": "小",
+"special": false
+}
+]
+},
+"展": {
+"kanji": "展",
+"grade": 6,
+"readings": [
+{
+"r": "テン",
+"stage": "小",
+"special": false
+}
+]
+},
+"転": {
+"kanji": "転",
+"grade": 3,
+"readings": [
+{
+"r": "テン",
+"stage": "小",
+"special": false
+},
+{
+"r": "ころがる",
+"stage": "小",
+"special": false
+},
+{
+"r": "ころげる",
+"stage": "小",
+"special": false
+},
+{
+"r": "ころがす",
+"stage": "小",
+"special": false
+},
+{
+"r": "ころぶ",
+"stage": "小",
+"special": false
+}
+]
+},
+"田": {
+"kanji": "田",
+"grade": 1,
+"readings": [
+{
+"r": "デン",
+"stage": "小",
+"special": false
+},
+{
+"r": "た",
+"stage": "小",
+"special": false
+}
+]
+},
+"伝": {
+"kanji": "伝",
+"grade": 4,
+"readings": [
+{
+"r": "デン",
+"stage": "小",
+"special": false
+},
+{
+"r": "つたわる",
+"stage": "小",
+"special": false
+},
+{
+"r": "つたえる",
+"stage": "小",
+"special": false
+},
+{
+"r": "つたう",
+"stage": "小",
+"special": false
+}
+]
+},
+"電": {
+"kanji": "電",
+"grade": 2,
+"readings": [
+{
+"r": "デン",
+"stage": "小",
+"special": false
+}
+]
+},
+"徒": {
+"kanji": "徒",
+"grade": 4,
+"readings": [
+{
+"r": "ト",
+"stage": "小",
+"special": false
+}
+]
+},
+"都": {
+"kanji": "都",
+"grade": 3,
+"readings": [
+{
+"r": "ト",
+"stage": "小",
+"special": false
+},
+{
+"r": "ツ",
+"stage": "小",
+"special": false
+},
+{
+"r": "みやこ",
+"stage": "小",
+"special": false
+}
+]
+},
+"土": {
+"kanji": "土",
+"grade": 1,
+"readings": [
+{
+"r": "ド",
+"stage": "小",
+"special": false
+},
+{
+"r": "ト",
+"stage": "小",
+"special": false
+},
+{
+"r": "つち",
+"stage": "小",
+"special": false
+}
+]
+},
+"努": {
+"kanji": "努",
+"grade": 4,
+"readings": [
+{
+"r": "ド",
+"stage": "小",
+"special": false
+},
+{
+"r": "つとめる",
+"stage": "小",
+"special": false
+}
+]
+},
+"度": {
+"kanji": "度",
+"grade": 3,
+"readings": [
+{
+"r": "ド",
+"stage": "小",
+"special": false
+},
+{
+"r": "ト",
+"stage": "高",
+"special": true
+},
+{
+"r": "タク",
+"stage": "中",
+"special": true
+},
+{
+"r": "たび",
+"stage": "中",
+"special": false
+}
+]
+},
+"刀": {
+"kanji": "刀",
+"grade": 2,
+"readings": [
+{
+"r": "トウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "かたな",
+"stage": "小",
+"special": false
+}
+]
+},
+"冬": {
+"kanji": "冬",
+"grade": 2,
+"readings": [
+{
+"r": "トウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ふゆ",
+"stage": "小",
+"special": false
+}
+]
+},
+"灯": {
+"kanji": "灯",
+"grade": 4,
+"readings": [
+{
+"r": "トウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ひ",
+"stage": "高",
+"special": false
+}
+]
+},
+"当": {
+"kanji": "当",
+"grade": 2,
+"readings": [
+{
+"r": "トウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "あたる",
+"stage": "小",
+"special": false
+},
+{
+"r": "あてる",
+"stage": "小",
+"special": false
+}
+]
+},
+"投": {
+"kanji": "投",
+"grade": 3,
+"readings": [
+{
+"r": "トウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "なげる",
+"stage": "小",
+"special": false
+}
+]
+},
+"豆": {
+"kanji": "豆",
+"grade": 3,
+"readings": [
+{
+"r": "トウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ズ",
+"stage": "小",
+"special": true
+},
+{
+"r": "まめ",
+"stage": "小",
+"special": false
+}
+]
+},
+"東": {
+"kanji": "東",
+"grade": 2,
+"readings": [
+{
+"r": "トウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ひがし",
+"stage": "小",
+"special": false
+}
+]
+},
+"島": {
+"kanji": "島",
+"grade": 3,
+"readings": [
+{
+"r": "トウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "しま",
+"stage": "小",
+"special": false
+}
+]
+},
+"討": {
+"kanji": "討",
+"grade": 6,
+"readings": [
+{
+"r": "トウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "うつ",
+"stage": "中",
+"special": false
+}
+]
+},
+"党": {
+"kanji": "党",
+"grade": 6,
+"readings": [
+{
+"r": "トウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"湯": {
+"kanji": "湯",
+"grade": 3,
+"readings": [
+{
+"r": "トウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ゆ",
+"stage": "小",
+"special": false
+}
+]
+},
+"登": {
+"kanji": "登",
+"grade": 3,
+"readings": [
+{
+"r": "トウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ト",
+"stage": "小",
+"special": false
+},
+{
+"r": "のぼる",
+"stage": "小",
+"special": false
+}
+]
+},
+"答": {
+"kanji": "答",
+"grade": 2,
+"readings": [
+{
+"r": "トウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "こたえる",
+"stage": "小",
+"special": false
+},
+{
+"r": "こたえ",
+"stage": "小",
+"special": false
+}
+]
+},
+"等": {
+"kanji": "等",
+"grade": 3,
+"readings": [
+{
+"r": "トウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ひとしい",
+"stage": "小",
+"special": false
+}
+]
+},
+"統": {
+"kanji": "統",
+"grade": 5,
+"readings": [
+{
+"r": "トウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "すべる",
+"stage": "高",
+"special": false
+}
+]
+},
+"糖": {
+"kanji": "糖",
+"grade": 6,
+"readings": [
+{
+"r": "トウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"頭": {
+"kanji": "頭",
+"grade": 2,
+"readings": [
+{
+"r": "トウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ズ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ト",
+"stage": "高",
+"special": true
+},
+{
+"r": "あたま",
+"stage": "小",
+"special": false
+},
+{
+"r": "かしら",
+"stage": "中",
+"special": false
+}
+]
+},
+"同": {
+"kanji": "同",
+"grade": 2,
+"readings": [
+{
+"r": "ドウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "おなじ",
+"stage": "小",
+"special": false
+}
+]
+},
+"動": {
+"kanji": "動",
+"grade": 3,
+"readings": [
+{
+"r": "ドウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "うごく",
+"stage": "小",
+"special": false
+},
+{
+"r": "うごかす",
+"stage": "小",
+"special": false
+}
+]
+},
+"堂": {
+"kanji": "堂",
+"grade": 5,
+"readings": [
+{
+"r": "ドウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"童": {
+"kanji": "童",
+"grade": 3,
+"readings": [
+{
+"r": "ドウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "わらべ",
+"stage": "中",
+"special": false
+}
+]
+},
+"道": {
+"kanji": "道",
+"grade": 2,
+"readings": [
+{
+"r": "ドウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "トウ",
+"stage": "高",
+"special": true
+},
+{
+"r": "みち",
+"stage": "小",
+"special": false
+}
+]
+},
+"働": {
+"kanji": "働",
+"grade": 4,
+"readings": [
+{
+"r": "ドウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "はたらく",
+"stage": "小",
+"special": false
+}
+]
+},
+"銅": {
+"kanji": "銅",
+"grade": 5,
+"readings": [
+{
+"r": "ドウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"導": {
+"kanji": "導",
+"grade": 5,
+"readings": [
+{
+"r": "ドウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "みちびく",
+"stage": "小",
+"special": false
+}
+]
+},
+"特": {
+"kanji": "特",
+"grade": 4,
+"readings": [
+{
+"r": "トク",
+"stage": "小",
+"special": false
+}
+]
+},
+"得": {
+"kanji": "得",
+"grade": 5,
+"readings": [
+{
+"r": "トク",
+"stage": "小",
+"special": false
+},
+{
+"r": "える",
+"stage": "小",
+"special": false
+},
+{
+"r": "うる",
+"stage": "中",
+"special": false
+}
+]
+},
+"徳": {
+"kanji": "徳",
+"grade": 4,
+"readings": [
+{
+"r": "トク",
+"stage": "小",
+"special": false
+}
+]
+},
+"毒": {
+"kanji": "毒",
+"grade": 5,
+"readings": [
+{
+"r": "ドク",
+"stage": "小",
+"special": false
+}
+]
+},
+"独": {
+"kanji": "独",
+"grade": 5,
+"readings": [
+{
+"r": "ドク",
+"stage": "小",
+"special": false
+},
+{
+"r": "ひとり",
+"stage": "小",
+"special": false
+}
+]
+},
+"読": {
+"kanji": "読",
+"grade": 2,
+"readings": [
+{
+"r": "ドク",
+"stage": "小",
+"special": false
+},
+{
+"r": "トク",
+"stage": "小",
+"special": false
+},
+{
+"r": "トウ",
+"stage": "小",
+"special": true
+},
+{
+"r": "よむ",
+"stage": "小",
+"special": false
+}
+]
+},
+"栃": {
+"kanji": "栃",
+"grade": 4,
+"readings": [
+{
+"r": "とち",
+"stage": "小",
+"special": true
+}
+]
+},
+"届": {
+"kanji": "届",
+"grade": 6,
+"readings": [
+{
+"r": "とどける",
+"stage": "小",
+"special": false
+},
+{
+"r": "とどく",
+"stage": "小",
+"special": false
+}
+]
+},
+"奈": {
+"kanji": "奈",
+"grade": 4,
+"readings": [
+{
+"r": "ナ",
+"stage": "小",
+"special": false
+}
+]
+},
+"内": {
+"kanji": "内",
+"grade": 2,
+"readings": [
+{
+"r": "ナイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ダイ",
+"stage": "中",
+"special": true
+},
+{
+"r": "うち",
+"stage": "小",
+"special": false
+}
+]
+},
+"梨": {
+"kanji": "梨",
+"grade": 4,
+"readings": [
+{
+"r": "なし",
+"stage": "小",
+"special": false
+}
+]
+},
+"南": {
+"kanji": "南",
+"grade": 2,
+"readings": [
+{
+"r": "ナン",
+"stage": "小",
+"special": false
+},
+{
+"r": "ナ",
+"stage": "高",
+"special": true
+},
+{
+"r": "みなみ",
+"stage": "小",
+"special": false
+}
+]
+},
+"難": {
+"kanji": "難",
+"grade": 6,
+"readings": [
+{
+"r": "ナン",
+"stage": "小",
+"special": false
+},
+{
+"r": "かたい",
+"stage": "高",
+"special": false
+},
+{
+"r": "むずかしい",
+"stage": "小",
+"special": false
+}
+]
+},
+"二": {
+"kanji": "二",
+"grade": 1,
+"readings": [
+{
+"r": "ニ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ふた",
+"stage": "小",
+"special": false
+},
+{
+"r": "ふたつ",
+"stage": "小",
+"special": false
+}
+]
+},
+"肉": {
+"kanji": "肉",
+"grade": 2,
+"readings": [
+{
+"r": "ニク",
+"stage": "小",
+"special": false
+}
+]
+},
+"日": {
+"kanji": "日",
+"grade": 1,
+"readings": [
+{
+"r": "ニチ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ジツ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ひ",
+"stage": "小",
+"special": false
+},
+{
+"r": "か",
+"stage": "小",
+"special": false
+}
+]
+},
+"入": {
+"kanji": "入",
+"grade": 1,
+"readings": [
+{
+"r": "ニュウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "いる",
+"stage": "小",
+"special": false
+},
+{
+"r": "いれる",
+"stage": "小",
+"special": false
+},
+{
+"r": "はいる",
+"stage": "小",
+"special": false
+}
+]
+},
+"乳": {
+"kanji": "乳",
+"grade": 6,
+"readings": [
+{
+"r": "ニュウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ちち",
+"stage": "小",
+"special": false
+},
+{
+"r": "ち",
+"stage": "中",
+"special": false
+}
+]
+},
+"任": {
+"kanji": "任",
+"grade": 5,
+"readings": [
+{
+"r": "ニン",
+"stage": "小",
+"special": false
+},
+{
+"r": "まかせる",
+"stage": "小",
+"special": false
+},
+{
+"r": "まかす",
+"stage": "小",
+"special": false
+}
+]
+},
+"認": {
+"kanji": "認",
+"grade": 6,
+"readings": [
+{
+"r": "ニン",
+"stage": "中",
+"special": false
+},
+{
+"r": "みとめる",
+"stage": "小",
+"special": false
+}
+]
+},
+"熱": {
+"kanji": "熱",
+"grade": 4,
+"readings": [
+{
+"r": "ネツ",
+"stage": "小",
+"special": false
+},
+{
+"r": "あつい",
+"stage": "小",
+"special": false
+}
+]
+},
+"年": {
+"kanji": "年",
+"grade": 1,
+"readings": [
+{
+"r": "ネン",
+"stage": "小",
+"special": false
+},
+{
+"r": "とし",
+"stage": "小",
+"special": false
+}
+]
+},
+"念": {
+"kanji": "念",
+"grade": 4,
+"readings": [
+{
+"r": "ネン",
+"stage": "小",
+"special": false
+}
+]
+},
+"燃": {
+"kanji": "燃",
+"grade": 5,
+"readings": [
+{
+"r": "ネン",
+"stage": "小",
+"special": false
+},
+{
+"r": "もえる",
+"stage": "小",
+"special": false
+},
+{
+"r": "もやす",
+"stage": "小",
+"special": false
+},
+{
+"r": "もす",
+"stage": "小",
+"special": false
+}
+]
+},
+"納": {
+"kanji": "納",
+"grade": 6,
+"readings": [
+{
+"r": "ノウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ナッ",
+"stage": "中",
+"special": true
+},
+{
+"r": "ナ",
+"stage": "高",
+"special": true
+},
+{
+"r": "ナン",
+"stage": "高",
+"special": true
+},
+{
+"r": "トウ",
+"stage": "中",
+"special": true
+},
+{
+"r": "おさめる",
+"stage": "小",
+"special": false
+},
+{
+"r": "おさまる",
+"stage": "小",
+"special": false
+}
+]
+},
+"能": {
+"kanji": "能",
+"grade": 5,
+"readings": [
+{
+"r": "ノウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"脳": {
+"kanji": "脳",
+"grade": 6,
+"readings": [
+{
+"r": "ノウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"農": {
+"kanji": "農",
+"grade": 3,
+"readings": [
+{
+"r": "ノウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"波": {
+"kanji": "波",
+"grade": 3,
+"readings": [
+{
+"r": "ハ",
+"stage": "小",
+"special": false
+},
+{
+"r": "なみ",
+"stage": "小",
+"special": false
+}
+]
+},
+"派": {
+"kanji": "派",
+"grade": 6,
+"readings": [
+{
+"r": "ハ",
+"stage": "小",
+"special": false
+}
+]
+},
+"破": {
+"kanji": "破",
+"grade": 5,
+"readings": [
+{
+"r": "ハ",
+"stage": "小",
+"special": false
+},
+{
+"r": "やぶる",
+"stage": "小",
+"special": false
+},
+{
+"r": "やぶれる",
+"stage": "小",
+"special": false
+}
+]
+},
+"馬": {
+"kanji": "馬",
+"grade": 2,
+"readings": [
+{
+"r": "バ",
+"stage": "小",
+"special": false
+},
+{
+"r": "うま",
+"stage": "小",
+"special": false
+},
+{
+"r": "ま",
+"stage": "小",
+"special": true
+}
+]
+},
+"拝": {
+"kanji": "拝",
+"grade": 6,
+"readings": [
+{
+"r": "ハイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "おがむ",
+"stage": "小",
+"special": false
+}
+]
+},
+"背": {
+"kanji": "背",
+"grade": 6,
+"readings": [
+{
+"r": "ハイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "せ",
+"stage": "小",
+"special": false
+},
+{
+"r": "せい",
+"stage": "小",
+"special": false
+},
+{
+"r": "そむく",
+"stage": "中",
+"special": false
+},
+{
+"r": "そむける",
+"stage": "中",
+"special": false
+}
+]
+},
+"肺": {
+"kanji": "肺",
+"grade": 6,
+"readings": [
+{
+"r": "ハイ",
+"stage": "小",
+"special": false
+}
+]
+},
+"俳": {
+"kanji": "俳",
+"grade": 6,
+"readings": [
+{
+"r": "ハイ",
+"stage": "小",
+"special": false
+}
+]
+},
+"配": {
+"kanji": "配",
+"grade": 3,
+"readings": [
+{
+"r": "ハイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "くばる",
+"stage": "小",
+"special": false
+}
+]
+},
+"敗": {
+"kanji": "敗",
+"grade": 4,
+"readings": [
+{
+"r": "ハイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "やぶれる",
+"stage": "小",
+"special": false
+}
+]
+},
+"売": {
+"kanji": "売",
+"grade": 2,
+"readings": [
+{
+"r": "バイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "うる",
+"stage": "小",
+"special": false
+},
+{
+"r": "うれる",
+"stage": "小",
+"special": false
+}
+]
+},
+"倍": {
+"kanji": "倍",
+"grade": 3,
+"readings": [
+{
+"r": "バイ",
+"stage": "小",
+"special": false
+}
+]
+},
+"梅": {
+"kanji": "梅",
+"grade": 4,
+"readings": [
+{
+"r": "バイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "うめ",
+"stage": "小",
+"special": false
+}
+]
+},
+"買": {
+"kanji": "買",
+"grade": 2,
+"readings": [
+{
+"r": "バイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "かう",
+"stage": "小",
+"special": false
+}
+]
+},
+"白": {
+"kanji": "白",
+"grade": 1,
+"readings": [
+{
+"r": "ハク",
+"stage": "小",
+"special": false
+},
+{
+"r": "ビャク",
+"stage": "高",
+"special": false
+},
+{
+"r": "しろ",
+"stage": "小",
+"special": false
+},
+{
+"r": "しら",
+"stage": "小",
+"special": true
+},
+{
+"r": "しろい",
+"stage": "小",
+"special": false
+}
+]
+},
+"博": {
+"kanji": "博",
+"grade": 4,
+"readings": [
+{
+"r": "ハク",
+"stage": "小",
+"special": false
+},
+{
+"r": "バク",
+"stage": "高",
+"special": true
+}
+]
+},
+"麦": {
+"kanji": "麦",
+"grade": 2,
+"readings": [
+{
+"r": "バク",
+"stage": "中",
+"special": false
+},
+{
+"r": "むぎ",
+"stage": "小",
+"special": false
+}
+]
+},
+"箱": {
+"kanji": "箱",
+"grade": 3,
+"readings": [
+{
+"r": "はこ",
+"stage": "小",
+"special": false
+}
+]
+},
+"畑": {
+"kanji": "畑",
+"grade": 3,
+"readings": [
+{
+"r": "はた",
+"stage": "小",
+"special": false
+},
+{
+"r": "はたけ",
+"stage": "小",
+"special": false
+}
+]
+},
+"八": {
+"kanji": "八",
+"grade": 1,
+"readings": [
+{
+"r": "ハチ",
+"stage": "小",
+"special": false
+},
+{
+"r": "や",
+"stage": "小",
+"special": false
+},
+{
+"r": "やつ",
+"stage": "小",
+"special": false
+},
+{
+"r": "やっつ",
+"stage": "小",
+"special": false
+},
+{
+"r": "よう",
+"stage": "小",
+"special": true
+}
+]
+},
+"発": {
+"kanji": "発",
+"grade": 3,
+"readings": [
+{
+"r": "ハツ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ホツ",
+"stage": "中",
+"special": false
+}
+]
+},
+"反": {
+"kanji": "反",
+"grade": 3,
+"readings": [
+{
+"r": "ハン",
+"stage": "小",
+"special": false
+},
+{
+"r": "ホン",
+"stage": "高",
+"special": true
+},
+{
+"r": "タン",
+"stage": "中",
+"special": true
+},
+{
+"r": "そる",
+"stage": "小",
+"special": false
+},
+{
+"r": "そらす",
+"stage": "小",
+"special": false
+}
+]
+},
+"半": {
+"kanji": "半",
+"grade": 2,
+"readings": [
+{
+"r": "ハン",
+"stage": "小",
+"special": false
+},
+{
+"r": "なかば",
+"stage": "小",
+"special": false
+}
+]
+},
+"犯": {
+"kanji": "犯",
+"grade": 5,
+"readings": [
+{
+"r": "ハン",
+"stage": "小",
+"special": false
+},
+{
+"r": "おかす",
+"stage": "中",
+"special": false
+}
+]
+},
+"判": {
+"kanji": "判",
+"grade": 5,
+"readings": [
+{
+"r": "ハン",
+"stage": "小",
+"special": false
+},
+{
+"r": "バン",
+"stage": "小",
+"special": false
+}
+]
+},
+"坂": {
+"kanji": "坂",
+"grade": 3,
+"readings": [
+{
+"r": "ハン",
+"stage": "高",
+"special": false
+},
+{
+"r": "さか",
+"stage": "小",
+"special": false
+}
+]
+},
+"阪": {
+"kanji": "阪",
+"grade": 4,
+"readings": [
+{
+"r": "ハン",
+"stage": "中",
+"special": false
+}
+]
+},
+"板": {
+"kanji": "板",
+"grade": 3,
+"readings": [
+{
+"r": "ハン",
+"stage": "小",
+"special": false
+},
+{
+"r": "バン",
+"stage": "小",
+"special": false
+},
+{
+"r": "いた",
+"stage": "小",
+"special": false
+}
+]
+},
+"版": {
+"kanji": "版",
+"grade": 5,
+"readings": [
+{
+"r": "ハン",
+"stage": "小",
+"special": false
+}
+]
+},
+"班": {
+"kanji": "班",
+"grade": 6,
+"readings": [
+{
+"r": "ハン",
+"stage": "小",
+"special": false
+}
+]
+},
+"飯": {
+"kanji": "飯",
+"grade": 4,
+"readings": [
+{
+"r": "ハン",
+"stage": "小",
+"special": false
+},
+{
+"r": "めし",
+"stage": "小",
+"special": false
+}
+]
+},
+"晩": {
+"kanji": "晩",
+"grade": 6,
+"readings": [
+{
+"r": "バン",
+"stage": "小",
+"special": false
+}
+]
+},
+"番": {
+"kanji": "番",
+"grade": 2,
+"readings": [
+{
+"r": "バン",
+"stage": "小",
+"special": false
+}
+]
+},
+"比": {
+"kanji": "比",
+"grade": 5,
+"readings": [
+{
+"r": "ヒ",
+"stage": "小",
+"special": false
+},
+{
+"r": "くらべる",
+"stage": "小",
+"special": false
+}
+]
+},
+"皮": {
+"kanji": "皮",
+"grade": 3,
+"readings": [
+{
+"r": "ヒ",
+"stage": "小",
+"special": false
+},
+{
+"r": "かわ",
+"stage": "小",
+"special": false
+}
+]
+},
+"否": {
+"kanji": "否",
+"grade": 6,
+"readings": [
+{
+"r": "ヒ",
+"stage": "小",
+"special": false
+},
+{
+"r": "いな",
+"stage": "高",
+"special": false
+}
+]
+},
+"批": {
+"kanji": "批",
+"grade": 6,
+"readings": [
+{
+"r": "ヒ",
+"stage": "小",
+"special": false
+}
+]
+},
+"肥": {
+"kanji": "肥",
+"grade": 5,
+"readings": [
+{
+"r": "ヒ",
+"stage": "小",
+"special": false
+},
+{
+"r": "こえる",
+"stage": "小",
+"special": false
+},
+{
+"r": "こえ",
+"stage": "小",
+"special": false
+},
+{
+"r": "こやす",
+"stage": "小",
+"special": false
+},
+{
+"r": "こやし",
+"stage": "小",
+"special": false
+}
+]
+},
+"非": {
+"kanji": "非",
+"grade": 5,
+"readings": [
+{
+"r": "ヒ",
+"stage": "小",
+"special": false
+}
+]
+},
+"飛": {
+"kanji": "飛",
+"grade": 4,
+"readings": [
+{
+"r": "ヒ",
+"stage": "小",
+"special": false
+},
+{
+"r": "とぶ",
+"stage": "小",
+"special": false
+},
+{
+"r": "とばす",
+"stage": "小",
+"special": false
+}
+]
+},
+"秘": {
+"kanji": "秘",
+"grade": 6,
+"readings": [
+{
+"r": "ヒ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ひめる",
+"stage": "中",
+"special": false
+}
+]
+},
+"悲": {
+"kanji": "悲",
+"grade": 3,
+"readings": [
+{
+"r": "ヒ",
+"stage": "小",
+"special": false
+},
+{
+"r": "かなしい",
+"stage": "小",
+"special": false
+},
+{
+"r": "かなしむ",
+"stage": "小",
+"special": false
+}
+]
+},
+"費": {
+"kanji": "費",
+"grade": 5,
+"readings": [
+{
+"r": "ヒ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ついやす",
+"stage": "中",
+"special": false
+},
+{
+"r": "ついえる",
+"stage": "中",
+"special": false
+}
+]
+},
+"美": {
+"kanji": "美",
+"grade": 3,
+"readings": [
+{
+"r": "ビ",
+"stage": "小",
+"special": false
+},
+{
+"r": "うつくしい",
+"stage": "小",
+"special": false
+}
+]
+},
+"備": {
+"kanji": "備",
+"grade": 5,
+"readings": [
+{
+"r": "ビ",
+"stage": "小",
+"special": false
+},
+{
+"r": "そなえる",
+"stage": "小",
+"special": false
+},
+{
+"r": "そなわる",
+"stage": "小",
+"special": false
+}
+]
+},
+"鼻": {
+"kanji": "鼻",
+"grade": 3,
+"readings": [
+{
+"r": "ビ",
+"stage": "中",
+"special": false
+},
+{
+"r": "はな",
+"stage": "小",
+"special": false
+}
+]
+},
+"必": {
+"kanji": "必",
+"grade": 4,
+"readings": [
+{
+"r": "ヒツ",
+"stage": "小",
+"special": false
+},
+{
+"r": "かならず",
+"stage": "小",
+"special": false
+}
+]
+},
+"筆": {
+"kanji": "筆",
+"grade": 3,
+"readings": [
+{
+"r": "ヒツ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ふで",
+"stage": "小",
+"special": false
+}
+]
+},
+"百": {
+"kanji": "百",
+"grade": 1,
+"readings": [
+{
+"r": "ヒャク",
+"stage": "小",
+"special": false
+}
+]
+},
+"氷": {
+"kanji": "氷",
+"grade": 3,
+"readings": [
+{
+"r": "ヒョウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "こおり",
+"stage": "小",
+"special": false
+},
+{
+"r": "ひ",
+"stage": "高",
+"special": false
+}
+]
+},
+"表": {
+"kanji": "表",
+"grade": 3,
+"readings": [
+{
+"r": "ヒョウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "おもて",
+"stage": "小",
+"special": false
+},
+{
+"r": "あらわす",
+"stage": "小",
+"special": false
+},
+{
+"r": "あらわれる",
+"stage": "小",
+"special": false
+}
+]
+},
+"俵": {
+"kanji": "俵",
+"grade": 6,
+"readings": [
+{
+"r": "ヒョウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "たわら",
+"stage": "小",
+"special": false
+}
+]
+},
+"票": {
+"kanji": "票",
+"grade": 4,
+"readings": [
+{
+"r": "ヒョウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"評": {
+"kanji": "評",
+"grade": 5,
+"readings": [
+{
+"r": "ヒョウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"標": {
+"kanji": "標",
+"grade": 4,
+"readings": [
+{
+"r": "ヒョウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"秒": {
+"kanji": "秒",
+"grade": 3,
+"readings": [
+{
+"r": "ビョウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"病": {
+"kanji": "病",
+"grade": 3,
+"readings": [
+{
+"r": "ビョウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ヘイ",
+"stage": "高",
+"special": true
+},
+{
+"r": "やむ",
+"stage": "中",
+"special": false
+},
+{
+"r": "やまい",
+"stage": "小",
+"special": false
+}
+]
+},
+"品": {
+"kanji": "品",
+"grade": 3,
+"readings": [
+{
+"r": "ヒン",
+"stage": "小",
+"special": false
+},
+{
+"r": "しな",
+"stage": "小",
+"special": false
+}
+]
+},
+"貧": {
+"kanji": "貧",
+"grade": 5,
+"readings": [
+{
+"r": "ヒン",
+"stage": "中",
+"special": false
+},
+{
+"r": "ビン",
+"stage": "小",
+"special": false
+},
+{
+"r": "まずしい",
+"stage": "小",
+"special": false
+}
+]
+},
+"不": {
+"kanji": "不",
+"grade": 4,
+"readings": [
+{
+"r": "フ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ブ",
+"stage": "小",
+"special": false
+}
+]
+},
+"夫": {
+"kanji": "夫",
+"grade": 4,
+"readings": [
+{
+"r": "フ",
+"stage": "小",
+"special": false
+},
+{
+"r": "フウ",
+"stage": "中",
+"special": true
+},
+{
+"r": "おっと",
+"stage": "小",
+"special": false
+}
+]
+},
+"父": {
+"kanji": "父",
+"grade": 2,
+"readings": [
+{
+"r": "フ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ちち",
+"stage": "小",
+"special": false
+}
+]
+},
+"付": {
+"kanji": "付",
+"grade": 4,
+"readings": [
+{
+"r": "フ",
+"stage": "小",
+"special": false
+},
+{
+"r": "つける",
+"stage": "小",
+"special": false
+},
+{
+"r": "つく",
+"stage": "小",
+"special": false
+}
+]
+},
+"布": {
+"kanji": "布",
+"grade": 5,
+"readings": [
+{
+"r": "フ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ぬの",
+"stage": "小",
+"special": false
+}
+]
+},
+"府": {
+"kanji": "府",
+"grade": 4,
+"readings": [
+{
+"r": "フ",
+"stage": "小",
+"special": false
+}
+]
+},
+"阜": {
+"kanji": "阜",
+"grade": 4,
+"readings": [
+{
+"r": "フ",
+"stage": "小",
+"special": true
+}
+]
+},
+"負": {
+"kanji": "負",
+"grade": 3,
+"readings": [
+{
+"r": "フ",
+"stage": "小",
+"special": false
+},
+{
+"r": "まける",
+"stage": "小",
+"special": false
+},
+{
+"r": "まかす",
+"stage": "小",
+"special": false
+},
+{
+"r": "おう",
+"stage": "小",
+"special": false
+}
+]
+},
+"婦": {
+"kanji": "婦",
+"grade": 5,
+"readings": [
+{
+"r": "フ",
+"stage": "小",
+"special": false
+}
+]
+},
+"富": {
+"kanji": "富",
+"grade": 4,
+"readings": [
+{
+"r": "フ",
+"stage": "小",
+"special": false
+},
+{
+"r": "フウ",
+"stage": "高",
+"special": true
+},
+{
+"r": "とむ",
+"stage": "小",
+"special": false
+},
+{
+"r": "とみ",
+"stage": "小",
+"special": false
+}
+]
+},
+"武": {
+"kanji": "武",
+"grade": 5,
+"readings": [
+{
+"r": "ブ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ム",
+"stage": "小",
+"special": false
+}
+]
+},
+"部": {
+"kanji": "部",
+"grade": 3,
+"readings": [
+{
+"r": "ブ",
+"stage": "小",
+"special": false
+}
+]
+},
+"風": {
+"kanji": "風",
+"grade": 2,
+"readings": [
+{
+"r": "フウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "フ",
+"stage": "高",
+"special": true
+},
+{
+"r": "かぜ",
+"stage": "小",
+"special": false
+},
+{
+"r": "かざ",
+"stage": "小",
+"special": true
+}
+]
+},
+"服": {
+"kanji": "服",
+"grade": 3,
+"readings": [
+{
+"r": "フク",
+"stage": "小",
+"special": false
+}
+]
+},
+"副": {
+"kanji": "副",
+"grade": 4,
+"readings": [
+{
+"r": "フク",
+"stage": "小",
+"special": false
+}
+]
+},
+"復": {
+"kanji": "復",
+"grade": 5,
+"readings": [
+{
+"r": "フク",
+"stage": "小",
+"special": false
+}
+]
+},
+"福": {
+"kanji": "福",
+"grade": 3,
+"readings": [
+{
+"r": "フク",
+"stage": "小",
+"special": false
+}
+]
+},
+"腹": {
+"kanji": "腹",
+"grade": 6,
+"readings": [
+{
+"r": "フク",
+"stage": "小",
+"special": false
+},
+{
+"r": "はら",
+"stage": "小",
+"special": false
+}
+]
+},
+"複": {
+"kanji": "複",
+"grade": 5,
+"readings": [
+{
+"r": "フク",
+"stage": "小",
+"special": false
+}
+]
+},
+"仏": {
+"kanji": "仏",
+"grade": 5,
+"readings": [
+{
+"r": "ブツ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ほとけ",
+"stage": "小",
+"special": false
+}
+]
+},
+"物": {
+"kanji": "物",
+"grade": 3,
+"readings": [
+{
+"r": "ブツ",
+"stage": "小",
+"special": false
+},
+{
+"r": "モツ",
+"stage": "小",
+"special": false
+},
+{
+"r": "もの",
+"stage": "小",
+"special": false
+}
+]
+},
+"粉": {
+"kanji": "粉",
+"grade": 5,
+"readings": [
+{
+"r": "フン",
+"stage": "小",
+"special": false
+},
+{
+"r": "こ",
+"stage": "小",
+"special": false
+},
+{
+"r": "こな",
+"stage": "小",
+"special": false
+}
+]
+},
+"奮": {
+"kanji": "奮",
+"grade": 6,
+"readings": [
+{
+"r": "フン",
+"stage": "小",
+"special": false
+},
+{
+"r": "ふるう",
+"stage": "小",
+"special": false
+}
+]
+},
+"分": {
+"kanji": "分",
+"grade": 2,
+"readings": [
+{
+"r": "ブン",
+"stage": "小",
+"special": false
+},
+{
+"r": "フン",
+"stage": "小",
+"special": false
+},
+{
+"r": "ブ",
+"stage": "小",
+"special": false
+},
+{
+"r": "わける",
+"stage": "小",
+"special": false
+},
+{
+"r": "わかれる",
+"stage": "小",
+"special": false
+},
+{
+"r": "わかる",
+"stage": "小",
+"special": false
+},
+{
+"r": "わかつ",
+"stage": "小",
+"special": false
+}
+]
+},
+"文": {
+"kanji": "文",
+"grade": 1,
+"readings": [
+{
+"r": "ブン",
+"stage": "小",
+"special": false
+},
+{
+"r": "モン",
+"stage": "小",
+"special": false
+},
+{
+"r": "ふみ",
+"stage": "中",
+"special": false
+}
+]
+},
+"聞": {
+"kanji": "聞",
+"grade": 2,
+"readings": [
+{
+"r": "ブン",
+"stage": "小",
+"special": false
+},
+{
+"r": "モン",
+"stage": "高",
+"special": false
+},
+{
+"r": "きく",
+"stage": "小",
+"special": false
+},
+{
+"r": "きこえる",
+"stage": "小",
+"special": false
+}
+]
+},
+"平": {
+"kanji": "平",
+"grade": 3,
+"readings": [
+{
+"r": "ヘイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ビョウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "たいら",
+"stage": "小",
+"special": false
+},
+{
+"r": "ひら",
+"stage": "小",
+"special": false
+}
+]
+},
+"兵": {
+"kanji": "兵",
+"grade": 4,
+"readings": [
+{
+"r": "ヘイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ヒョウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"並": {
+"kanji": "並",
+"grade": 6,
+"readings": [
+{
+"r": "ヘイ",
+"stage": "中",
+"special": false
+},
+{
+"r": "なみ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ならべる",
+"stage": "小",
+"special": false
+},
+{
+"r": "ならぶ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ならびに",
+"stage": "小",
+"special": false
+}
+]
+},
+"陛": {
+"kanji": "陛",
+"grade": 6,
+"readings": [
+{
+"r": "ヘイ",
+"stage": "小",
+"special": false
+}
+]
+},
+"閉": {
+"kanji": "閉",
+"grade": 6,
+"readings": [
+{
+"r": "ヘイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "とじる",
+"stage": "小",
+"special": false
+},
+{
+"r": "とざす",
+"stage": "中",
+"special": false
+},
+{
+"r": "しめる",
+"stage": "小",
+"special": false
+},
+{
+"r": "しまる",
+"stage": "小",
+"special": false
+}
+]
+},
+"米": {
+"kanji": "米",
+"grade": 2,
+"readings": [
+{
+"r": "ベイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "マイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "こめ",
+"stage": "小",
+"special": false
+}
+]
+},
+"別": {
+"kanji": "別",
+"grade": 4,
+"readings": [
+{
+"r": "ベツ",
+"stage": "小",
+"special": false
+},
+{
+"r": "わかれる",
+"stage": "小",
+"special": false
+}
+]
+},
+"片": {
+"kanji": "片",
+"grade": 6,
+"readings": [
+{
+"r": "ヘン",
+"stage": "中",
+"special": false
+},
+{
+"r": "かた",
+"stage": "小",
+"special": false
+}
+]
+},
+"辺": {
+"kanji": "辺",
+"grade": 4,
+"readings": [
+{
+"r": "ヘン",
+"stage": "小",
+"special": false
+},
+{
+"r": "あたり",
+"stage": "小",
+"special": false
+},
+{
+"r": "べ",
+"stage": "小",
+"special": false
+}
+]
+},
+"返": {
+"kanji": "返",
+"grade": 3,
+"readings": [
+{
+"r": "ヘン",
+"stage": "小",
+"special": false
+},
+{
+"r": "かえす",
+"stage": "小",
+"special": false
+},
+{
+"r": "かえる",
+"stage": "小",
+"special": false
+}
+]
+},
+"変": {
+"kanji": "変",
+"grade": 4,
+"readings": [
+{
+"r": "ヘン",
+"stage": "小",
+"special": false
+},
+{
+"r": "かわる",
+"stage": "小",
+"special": false
+},
+{
+"r": "かえる",
+"stage": "小",
+"special": false
+}
+]
+},
+"編": {
+"kanji": "編",
+"grade": 5,
+"readings": [
+{
+"r": "ヘン",
+"stage": "小",
+"special": false
+},
+{
+"r": "あむ",
+"stage": "小",
+"special": false
+}
+]
+},
+"弁": {
+"kanji": "弁",
+"grade": 5,
+"readings": [
+{
+"r": "ベン",
+"stage": "小",
+"special": false
+}
+]
+},
+"便": {
+"kanji": "便",
+"grade": 4,
+"readings": [
+{
+"r": "ベン",
+"stage": "小",
+"special": false
+},
+{
+"r": "ビン",
+"stage": "小",
+"special": false
+},
+{
+"r": "たより",
+"stage": "小",
+"special": false
+}
+]
+},
+"勉": {
+"kanji": "勉",
+"grade": 3,
+"readings": [
+{
+"r": "ベン",
+"stage": "小",
+"special": false
+}
+]
+},
+"歩": {
+"kanji": "歩",
+"grade": 2,
+"readings": [
+{
+"r": "ホ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ブ",
+"stage": "中",
+"special": false
+},
+{
+"r": "フ",
+"stage": "高",
+"special": true
+},
+{
+"r": "あるく",
+"stage": "小",
+"special": false
+},
+{
+"r": "あゆむ",
+"stage": "小",
+"special": false
+}
+]
+},
+"保": {
+"kanji": "保",
+"grade": 5,
+"readings": [
+{
+"r": "ホ",
+"stage": "小",
+"special": false
+},
+{
+"r": "たもつ",
+"stage": "小",
+"special": false
+}
+]
+},
+"補": {
+"kanji": "補",
+"grade": 6,
+"readings": [
+{
+"r": "ホ",
+"stage": "小",
+"special": false
+},
+{
+"r": "おぎなう",
+"stage": "小",
+"special": false
+}
+]
+},
+"母": {
+"kanji": "母",
+"grade": 2,
+"readings": [
+{
+"r": "ボ",
+"stage": "小",
+"special": false
+},
+{
+"r": "はは",
+"stage": "小",
+"special": false
+}
+]
+},
+"墓": {
+"kanji": "墓",
+"grade": 5,
+"readings": [
+{
+"r": "ボ",
+"stage": "小",
+"special": false
+},
+{
+"r": "はか",
+"stage": "小",
+"special": false
+}
+]
+},
+"暮": {
+"kanji": "暮",
+"grade": 6,
+"readings": [
+{
+"r": "ボ",
+"stage": "中",
+"special": false
+},
+{
+"r": "くれる",
+"stage": "小",
+"special": false
+},
+{
+"r": "くらす",
+"stage": "小",
+"special": false
+}
+]
+},
+"方": {
+"kanji": "方",
+"grade": 2,
+"readings": [
+{
+"r": "ホウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "かた",
+"stage": "小",
+"special": false
+}
+]
+},
+"包": {
+"kanji": "包",
+"grade": 4,
+"readings": [
+{
+"r": "ホウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "つつむ",
+"stage": "小",
+"special": false
+}
+]
+},
+"宝": {
+"kanji": "宝",
+"grade": 6,
+"readings": [
+{
+"r": "ホウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "たから",
+"stage": "小",
+"special": false
+}
+]
+},
+"放": {
+"kanji": "放",
+"grade": 3,
+"readings": [
+{
+"r": "ホウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "はなす",
+"stage": "小",
+"special": false
+},
+{
+"r": "はなつ",
+"stage": "小",
+"special": false
+},
+{
+"r": "はなれる",
+"stage": "小",
+"special": false
+},
+{
+"r": "ほうる",
+"stage": "小",
+"special": false
+}
+]
+},
+"法": {
+"kanji": "法",
+"grade": 4,
+"readings": [
+{
+"r": "ホウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ハッ",
+"stage": "高",
+"special": true
+},
+{
+"r": "ホッ",
+"stage": "高",
+"special": true
+}
+]
+},
+"訪": {
+"kanji": "訪",
+"grade": 6,
+"readings": [
+{
+"r": "ホウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "おとずれる",
+"stage": "中",
+"special": false
+},
+{
+"r": "たずねる",
+"stage": "小",
+"special": false
+}
+]
+},
+"報": {
+"kanji": "報",
+"grade": 5,
+"readings": [
+{
+"r": "ホウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "むくいる",
+"stage": "中",
+"special": false
+}
+]
+},
+"豊": {
+"kanji": "豊",
+"grade": 5,
+"readings": [
+{
+"r": "ホウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ゆたか",
+"stage": "小",
+"special": false
+}
+]
+},
+"亡": {
+"kanji": "亡",
+"grade": 6,
+"readings": [
+{
+"r": "ボウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "モウ",
+"stage": "高",
+"special": true
+},
+{
+"r": "ない",
+"stage": "高",
+"special": false
+}
+]
+},
+"忘": {
+"kanji": "忘",
+"grade": 6,
+"readings": [
+{
+"r": "ボウ",
+"stage": "中",
+"special": false
+},
+{
+"r": "わすれる",
+"stage": "小",
+"special": false
+}
+]
+},
+"防": {
+"kanji": "防",
+"grade": 5,
+"readings": [
+{
+"r": "ボウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ふせぐ",
+"stage": "小",
+"special": false
+}
+]
+},
+"望": {
+"kanji": "望",
+"grade": 4,
+"readings": [
+{
+"r": "ボウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "モウ",
+"stage": "中",
+"special": false
+},
+{
+"r": "のぞむ",
+"stage": "小",
+"special": false
+}
+]
+},
+"棒": {
+"kanji": "棒",
+"grade": 6,
+"readings": [
+{
+"r": "ボウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"貿": {
+"kanji": "貿",
+"grade": 5,
+"readings": [
+{
+"r": "ボウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"暴": {
+"kanji": "暴",
+"grade": 5,
+"readings": [
+{
+"r": "ボウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "バク",
+"stage": "中",
+"special": true
+},
+{
+"r": "あばく",
+"stage": "高",
+"special": false
+},
+{
+"r": "あばれる",
+"stage": "小",
+"special": false
+}
+]
+},
+"北": {
+"kanji": "北",
+"grade": 2,
+"readings": [
+{
+"r": "ホク",
+"stage": "小",
+"special": false
+},
+{
+"r": "きた",
+"stage": "小",
+"special": false
+}
+]
+},
+"木": {
+"kanji": "木",
+"grade": 1,
+"readings": [
+{
+"r": "ボク",
+"stage": "小",
+"special": false
+},
+{
+"r": "モク",
+"stage": "小",
+"special": false
+},
+{
+"r": "き",
+"stage": "小",
+"special": false
+},
+{
+"r": "こ",
+"stage": "小",
+"special": true
+}
+]
+},
+"牧": {
+"kanji": "牧",
+"grade": 4,
+"readings": [
+{
+"r": "ボク",
+"stage": "小",
+"special": false
+},
+{
+"r": "まき",
+"stage": "中",
+"special": false
+}
+]
+},
+"本": {
+"kanji": "本",
+"grade": 1,
+"readings": [
+{
+"r": "ホン",
+"stage": "小",
+"special": false
+},
+{
+"r": "もと",
+"stage": "小",
+"special": false
+}
+]
+},
+"毎": {
+"kanji": "毎",
+"grade": 2,
+"readings": [
+{
+"r": "マイ",
+"stage": "小",
+"special": false
+}
+]
+},
+"妹": {
+"kanji": "妹",
+"grade": 2,
+"readings": [
+{
+"r": "マイ",
+"stage": "中",
+"special": false
+},
+{
+"r": "いもうと",
+"stage": "小",
+"special": false
+}
+]
+},
+"枚": {
+"kanji": "枚",
+"grade": 6,
+"readings": [
+{
+"r": "マイ",
+"stage": "小",
+"special": false
+}
+]
+},
+"幕": {
+"kanji": "幕",
+"grade": 6,
+"readings": [
+{
+"r": "マク",
+"stage": "小",
+"special": false
+},
+{
+"r": "バク",
+"stage": "小",
+"special": false
+}
+]
+},
+"末": {
+"kanji": "末",
+"grade": 4,
+"readings": [
+{
+"r": "マツ",
+"stage": "小",
+"special": false
+},
+{
+"r": "バツ",
+"stage": "高",
+"special": false
+},
+{
+"r": "すえ",
+"stage": "小",
+"special": false
+}
+]
+},
+"万": {
+"kanji": "万",
+"grade": 2,
+"readings": [
+{
+"r": "マン",
+"stage": "小",
+"special": false
+},
+{
+"r": "バン",
+"stage": "中",
+"special": false
+}
+]
+},
+"満": {
+"kanji": "満",
+"grade": 4,
+"readings": [
+{
+"r": "マン",
+"stage": "小",
+"special": false
+},
+{
+"r": "みちる",
+"stage": "小",
+"special": false
+},
+{
+"r": "みたす",
+"stage": "小",
+"special": false
+}
+]
+},
+"未": {
+"kanji": "未",
+"grade": 4,
+"readings": [
+{
+"r": "ミ",
+"stage": "小",
+"special": false
+}
+]
+},
+"味": {
+"kanji": "味",
+"grade": 3,
+"readings": [
+{
+"r": "ミ",
+"stage": "小",
+"special": false
+},
+{
+"r": "あじ",
+"stage": "小",
+"special": false
+},
+{
+"r": "あじわう",
+"stage": "小",
+"special": false
+}
+]
+},
+"密": {
+"kanji": "密",
+"grade": 6,
+"readings": [
+{
+"r": "ミツ",
+"stage": "小",
+"special": false
+}
+]
+},
+"脈": {
+"kanji": "脈",
+"grade": 5,
+"readings": [
+{
+"r": "ミャク",
+"stage": "小",
+"special": false
+}
+]
+},
+"民": {
+"kanji": "民",
+"grade": 4,
+"readings": [
+{
+"r": "ミン",
+"stage": "小",
+"special": false
+},
+{
+"r": "たみ",
+"stage": "中",
+"special": false
+}
+]
+},
+"務": {
+"kanji": "務",
+"grade": 5,
+"readings": [
+{
+"r": "ム",
+"stage": "小",
+"special": false
+},
+{
+"r": "つとめる",
+"stage": "小",
+"special": false
+},
+{
+"r": "つとまる",
+"stage": "小",
+"special": false
+}
+]
+},
+"無": {
+"kanji": "無",
+"grade": 4,
+"readings": [
+{
+"r": "ム",
+"stage": "小",
+"special": false
+},
+{
+"r": "ブ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ない",
+"stage": "小",
+"special": false
+}
+]
+},
+"夢": {
+"kanji": "夢",
+"grade": 5,
+"readings": [
+{
+"r": "ム",
+"stage": "小",
+"special": false
+},
+{
+"r": "ゆめ",
+"stage": "小",
+"special": false
+}
+]
+},
+"名": {
+"kanji": "名",
+"grade": 1,
+"readings": [
+{
+"r": "メイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ミョウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "な",
+"stage": "小",
+"special": false
+}
+]
+},
+"命": {
+"kanji": "命",
+"grade": 3,
+"readings": [
+{
+"r": "メイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ミョウ",
+"stage": "中",
+"special": false
+},
+{
+"r": "いのち",
+"stage": "小",
+"special": false
+}
+]
+},
+"明": {
+"kanji": "明",
+"grade": 2,
+"readings": [
+{
+"r": "メイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ミョウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "あかり",
+"stage": "小",
+"special": false
+},
+{
+"r": "あかるい",
+"stage": "小",
+"special": false
+},
+{
+"r": "あかるむ",
+"stage": "小",
+"special": false
+},
+{
+"r": "あからむ",
+"stage": "小",
+"special": false
+},
+{
+"r": "あきらか",
+"stage": "小",
+"special": false
+},
+{
+"r": "あける",
+"stage": "小",
+"special": false
+},
+{
+"r": "あく",
+"stage": "小",
+"special": false
+},
+{
+"r": "あくる",
+"stage": "小",
+"special": false
+},
+{
+"r": "あかす",
+"stage": "小",
+"special": false
+}
+]
+},
+"迷": {
+"kanji": "迷",
+"grade": 5,
+"readings": [
+{
+"r": "メイ",
+"stage": "中",
+"special": false
+},
+{
+"r": "まよう",
+"stage": "小",
+"special": false
+}
+]
+},
+"盟": {
+"kanji": "盟",
+"grade": 6,
+"readings": [
+{
+"r": "メイ",
+"stage": "小",
+"special": false
+}
+]
+},
+"鳴": {
+"kanji": "鳴",
+"grade": 2,
+"readings": [
+{
+"r": "メイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "なく",
+"stage": "小",
+"special": false
+},
+{
+"r": "なる",
+"stage": "小",
+"special": false
+},
+{
+"r": "ならす",
+"stage": "小",
+"special": false
+}
+]
+},
+"面": {
+"kanji": "面",
+"grade": 3,
+"readings": [
+{
+"r": "メン",
+"stage": "小",
+"special": false
+},
+{
+"r": "おも",
+"stage": "中",
+"special": false
+},
+{
+"r": "おもて",
+"stage": "中",
+"special": false
+},
+{
+"r": "つら",
+"stage": "高",
+"special": false
+}
+]
+},
+"綿": {
+"kanji": "綿",
+"grade": 5,
+"readings": [
+{
+"r": "メン",
+"stage": "小",
+"special": false
+},
+{
+"r": "わた",
+"stage": "小",
+"special": false
+}
+]
+},
+"模": {
+"kanji": "模",
+"grade": 6,
+"readings": [
+{
+"r": "モ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ボ",
+"stage": "小",
+"special": false
+}
+]
+},
+"毛": {
+"kanji": "毛",
+"grade": 2,
+"readings": [
+{
+"r": "モウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "け",
+"stage": "小",
+"special": false
+}
+]
+},
+"目": {
+"kanji": "目",
+"grade": 1,
+"readings": [
+{
+"r": "モク",
+"stage": "小",
+"special": false
+},
+{
+"r": "ボク",
+"stage": "中",
+"special": true
+},
+{
+"r": "め",
+"stage": "小",
+"special": false
+},
+{
+"r": "ま",
+"stage": "高",
+"special": true
+}
+]
+},
+"門": {
+"kanji": "門",
+"grade": 2,
+"readings": [
+{
+"r": "モン",
+"stage": "小",
+"special": false
+},
+{
+"r": "かど",
+"stage": "中",
+"special": false
+}
+]
+},
+"問": {
+"kanji": "問",
+"grade": 3,
+"readings": [
+{
+"r": "モン",
+"stage": "小",
+"special": false
+},
+{
+"r": "とう",
+"stage": "小",
+"special": false
+},
+{
+"r": "とい",
+"stage": "小",
+"special": false
+},
+{
+"r": "とん",
+"stage": "小",
+"special": true
+}
+]
+},
+"夜": {
+"kanji": "夜",
+"grade": 2,
+"readings": [
+{
+"r": "ヤ",
+"stage": "小",
+"special": false
+},
+{
+"r": "よ",
+"stage": "小",
+"special": false
+},
+{
+"r": "よる",
+"stage": "小",
+"special": false
+}
+]
+},
+"野": {
+"kanji": "野",
+"grade": 2,
+"readings": [
+{
+"r": "ヤ",
+"stage": "小",
+"special": false
+},
+{
+"r": "の",
+"stage": "小",
+"special": false
+}
+]
+},
+"役": {
+"kanji": "役",
+"grade": 3,
+"readings": [
+{
+"r": "ヤク",
+"stage": "小",
+"special": false
+},
+{
+"r": "エキ",
+"stage": "中",
+"special": false
+}
+]
+},
+"約": {
+"kanji": "約",
+"grade": 4,
+"readings": [
+{
+"r": "ヤク",
+"stage": "小",
+"special": false
+}
+]
+},
+"訳": {
+"kanji": "訳",
+"grade": 6,
+"readings": [
+{
+"r": "ヤク",
+"stage": "小",
+"special": false
+},
+{
+"r": "わけ",
+"stage": "小",
+"special": false
+}
+]
+},
+"薬": {
+"kanji": "薬",
+"grade": 3,
+"readings": [
+{
+"r": "ヤク",
+"stage": "小",
+"special": false
+},
+{
+"r": "くすり",
+"stage": "小",
+"special": false
+}
+]
+},
+"由": {
+"kanji": "由",
+"grade": 3,
+"readings": [
+{
+"r": "ユ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ユウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ユイ",
+"stage": "高",
+"special": true
+},
+{
+"r": "よし",
+"stage": "高",
+"special": false
+}
+]
+},
+"油": {
+"kanji": "油",
+"grade": 3,
+"readings": [
+{
+"r": "ユ",
+"stage": "小",
+"special": false
+},
+{
+"r": "あぶら",
+"stage": "小",
+"special": false
+}
+]
+},
+"輸": {
+"kanji": "輸",
+"grade": 5,
+"readings": [
+{
+"r": "ユ",
+"stage": "小",
+"special": false
+}
+]
+},
+"友": {
+"kanji": "友",
+"grade": 2,
+"readings": [
+{
+"r": "ユウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "とも",
+"stage": "小",
+"special": false
+}
+]
+},
+"有": {
+"kanji": "有",
+"grade": 3,
+"readings": [
+{
+"r": "ユウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ウ",
+"stage": "中",
+"special": false
+},
+{
+"r": "ある",
+"stage": "小",
+"special": false
+}
+]
+},
+"勇": {
+"kanji": "勇",
+"grade": 4,
+"readings": [
+{
+"r": "ユウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "いさむ",
+"stage": "小",
+"special": false
+}
+]
+},
+"郵": {
+"kanji": "郵",
+"grade": 6,
+"readings": [
+{
+"r": "ユウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"遊": {
+"kanji": "遊",
+"grade": 3,
+"readings": [
+{
+"r": "ユウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ユ",
+"stage": "高",
+"special": true
+},
+{
+"r": "あそぶ",
+"stage": "小",
+"special": false
+}
+]
+},
+"優": {
+"kanji": "優",
+"grade": 6,
+"readings": [
+{
+"r": "ユウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "やさしい",
+"stage": "中",
+"special": false
+},
+{
+"r": "すぐれる",
+"stage": "中",
+"special": false
+}
+]
+},
+"予": {
+"kanji": "予",
+"grade": 3,
+"readings": [
+{
+"r": "ヨ",
+"stage": "小",
+"special": false
+}
+]
+},
+"余": {
+"kanji": "余",
+"grade": 5,
+"readings": [
+{
+"r": "ヨ",
+"stage": "小",
+"special": false
+},
+{
+"r": "あまる",
+"stage": "小",
+"special": false
+},
+{
+"r": "あます",
+"stage": "小",
+"special": false
+}
+]
+},
+"預": {
+"kanji": "預",
+"grade": 6,
+"readings": [
+{
+"r": "ヨ",
+"stage": "小",
+"special": false
+},
+{
+"r": "あずける",
+"stage": "小",
+"special": false
+},
+{
+"r": "あずかる",
+"stage": "小",
+"special": false
+}
+]
+},
+"幼": {
+"kanji": "幼",
+"grade": 6,
+"readings": [
+{
+"r": "ヨウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "おさない",
+"stage": "小",
+"special": false
+}
+]
+},
+"用": {
+"kanji": "用",
+"grade": 2,
+"readings": [
+{
+"r": "ヨウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "もちいる",
+"stage": "小",
+"special": false
+}
+]
+},
+"羊": {
+"kanji": "羊",
+"grade": 3,
+"readings": [
+{
+"r": "ヨウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ひつじ",
+"stage": "小",
+"special": false
+}
+]
+},
+"洋": {
+"kanji": "洋",
+"grade": 3,
+"readings": [
+{
+"r": "ヨウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"要": {
+"kanji": "要",
+"grade": 4,
+"readings": [
+{
+"r": "ヨウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "かなめ",
+"stage": "小",
+"special": false
+},
+{
+"r": "いる",
+"stage": "中",
+"special": false
+}
+]
+},
+"容": {
+"kanji": "容",
+"grade": 5,
+"readings": [
+{
+"r": "ヨウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"葉": {
+"kanji": "葉",
+"grade": 3,
+"readings": [
+{
+"r": "ヨウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "は",
+"stage": "小",
+"special": false
+}
+]
+},
+"陽": {
+"kanji": "陽",
+"grade": 3,
+"readings": [
+{
+"r": "ヨウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"様": {
+"kanji": "様",
+"grade": 3,
+"readings": [
+{
+"r": "ヨウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "さま",
+"stage": "小",
+"special": false
+}
+]
+},
+"養": {
+"kanji": "養",
+"grade": 4,
+"readings": [
+{
+"r": "ヨウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "やしなう",
+"stage": "小",
+"special": false
+}
+]
+},
+"曜": {
+"kanji": "曜",
+"grade": 2,
+"readings": [
+{
+"r": "ヨウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"浴": {
+"kanji": "浴",
+"grade": 4,
+"readings": [
+{
+"r": "ヨク",
+"stage": "小",
+"special": false
+},
+{
+"r": "あびる",
+"stage": "小",
+"special": false
+},
+{
+"r": "あびせる",
+"stage": "小",
+"special": false
+}
+]
+},
+"欲": {
+"kanji": "欲",
+"grade": 6,
+"readings": [
+{
+"r": "ヨク",
+"stage": "小",
+"special": false
+},
+{
+"r": "ほっする",
+"stage": "高",
+"special": false
+},
+{
+"r": "ほしい",
+"stage": "中",
+"special": false
+}
+]
+},
+"翌": {
+"kanji": "翌",
+"grade": 6,
+"readings": [
+{
+"r": "ヨク",
+"stage": "小",
+"special": false
+}
+]
+},
+"来": {
+"kanji": "来",
+"grade": 2,
+"readings": [
+{
+"r": "ライ",
+"stage": "小",
+"special": false
+},
+{
+"r": "くる",
+"stage": "小",
+"special": false
+},
+{
+"r": "きたる",
+"stage": "中",
+"special": false
+},
+{
+"r": "きたす",
+"stage": "中",
+"special": false
+}
+]
+},
+"落": {
+"kanji": "落",
+"grade": 3,
+"readings": [
+{
+"r": "ラク",
+"stage": "小",
+"special": false
+},
+{
+"r": "おちる",
+"stage": "小",
+"special": false
+},
+{
+"r": "おとす",
+"stage": "小",
+"special": false
+}
+]
+},
+"乱": {
+"kanji": "乱",
+"grade": 6,
+"readings": [
+{
+"r": "ラン",
+"stage": "小",
+"special": false
+},
+{
+"r": "みだれる",
+"stage": "小",
+"special": false
+},
+{
+"r": "みだす",
+"stage": "小",
+"special": false
+}
+]
+},
+"卵": {
+"kanji": "卵",
+"grade": 6,
+"readings": [
+{
+"r": "ラン",
+"stage": "中",
+"special": false
+},
+{
+"r": "たまご",
+"stage": "小",
+"special": false
+}
+]
+},
+"覧": {
+"kanji": "覧",
+"grade": 6,
+"readings": [
+{
+"r": "ラン",
+"stage": "小",
+"special": false
+}
+]
+},
+"利": {
+"kanji": "利",
+"grade": 4,
+"readings": [
+{
+"r": "リ",
+"stage": "小",
+"special": false
+},
+{
+"r": "きく",
+"stage": "高",
+"special": false
+}
+]
+},
+"里": {
+"kanji": "里",
+"grade": 2,
+"readings": [
+{
+"r": "リ",
+"stage": "小",
+"special": false
+},
+{
+"r": "さと",
+"stage": "小",
+"special": false
+}
+]
+},
+"理": {
+"kanji": "理",
+"grade": 2,
+"readings": [
+{
+"r": "リ",
+"stage": "小",
+"special": false
+}
+]
+},
+"裏": {
+"kanji": "裏",
+"grade": 6,
+"readings": [
+{
+"r": "リ",
+"stage": "中",
+"special": false
+},
+{
+"r": "うら",
+"stage": "小",
+"special": false
+}
+]
+},
+"陸": {
+"kanji": "陸",
+"grade": 4,
+"readings": [
+{
+"r": "リク",
+"stage": "小",
+"special": false
+}
+]
+},
+"立": {
+"kanji": "立",
+"grade": 1,
+"readings": [
+{
+"r": "リツ",
+"stage": "小",
+"special": false
+},
+{
+"r": "リュウ",
+"stage": "高",
+"special": true
+},
+{
+"r": "たつ",
+"stage": "小",
+"special": false
+},
+{
+"r": "たてる",
+"stage": "小",
+"special": false
+}
+]
+},
+"律": {
+"kanji": "律",
+"grade": 6,
+"readings": [
+{
+"r": "リツ",
+"stage": "小",
+"special": false
+},
+{
+"r": "リチ",
+"stage": "高",
+"special": true
+}
+]
+},
+"略": {
+"kanji": "略",
+"grade": 5,
+"readings": [
+{
+"r": "リャク",
+"stage": "小",
+"special": false
+}
+]
+},
+"流": {
+"kanji": "流",
+"grade": 3,
+"readings": [
+{
+"r": "リュウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ル",
+"stage": "高",
+"special": true
+},
+{
+"r": "ながれる",
+"stage": "小",
+"special": false
+},
+{
+"r": "ながす",
+"stage": "小",
+"special": false
+}
+]
+},
+"留": {
+"kanji": "留",
+"grade": 5,
+"readings": [
+{
+"r": "リュウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ル",
+"stage": "小",
+"special": true
+},
+{
+"r": "とめる",
+"stage": "小",
+"special": false
+},
+{
+"r": "とまる",
+"stage": "小",
+"special": false
+}
+]
+},
+"旅": {
+"kanji": "旅",
+"grade": 3,
+"readings": [
+{
+"r": "リョ",
+"stage": "小",
+"special": false
+},
+{
+"r": "たび",
+"stage": "小",
+"special": false
+}
+]
+},
+"両": {
+"kanji": "両",
+"grade": 3,
+"readings": [
+{
+"r": "リョウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"良": {
+"kanji": "良",
+"grade": 4,
+"readings": [
+{
+"r": "リョウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "よい",
+"stage": "小",
+"special": false
+}
+]
+},
+"料": {
+"kanji": "料",
+"grade": 4,
+"readings": [
+{
+"r": "リョウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"量": {
+"kanji": "量",
+"grade": 4,
+"readings": [
+{
+"r": "リョウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "はかる",
+"stage": "小",
+"special": false
+}
+]
+},
+"領": {
+"kanji": "領",
+"grade": 5,
+"readings": [
+{
+"r": "リョウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"力": {
+"kanji": "力",
+"grade": 1,
+"readings": [
+{
+"r": "リョク",
+"stage": "小",
+"special": false
+},
+{
+"r": "リキ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ちから",
+"stage": "小",
+"special": false
+}
+]
+},
+"緑": {
+"kanji": "緑",
+"grade": 3,
+"readings": [
+{
+"r": "リョク",
+"stage": "小",
+"special": false
+},
+{
+"r": "ロク",
+"stage": "高",
+"special": true
+},
+{
+"r": "みどり",
+"stage": "小",
+"special": false
+}
+]
+},
+"林": {
+"kanji": "林",
+"grade": 1,
+"readings": [
+{
+"r": "リン",
+"stage": "小",
+"special": false
+},
+{
+"r": "はやし",
+"stage": "小",
+"special": false
+}
+]
+},
+"輪": {
+"kanji": "輪",
+"grade": 4,
+"readings": [
+{
+"r": "リン",
+"stage": "小",
+"special": false
+},
+{
+"r": "わ",
+"stage": "小",
+"special": false
+}
+]
+},
+"臨": {
+"kanji": "臨",
+"grade": 6,
+"readings": [
+{
+"r": "リン",
+"stage": "小",
+"special": false
+},
+{
+"r": "のぞむ",
+"stage": "中",
+"special": false
+}
+]
+},
+"類": {
+"kanji": "類",
+"grade": 4,
+"readings": [
+{
+"r": "ルイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "たぐい",
+"stage": "小",
+"special": false
+}
+]
+},
+"令": {
+"kanji": "令",
+"grade": 4,
+"readings": [
+{
+"r": "レイ",
+"stage": "小",
+"special": false
+}
+]
+},
+"礼": {
+"kanji": "礼",
+"grade": 3,
+"readings": [
+{
+"r": "レイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ライ",
+"stage": "高",
+"special": false
+}
+]
+},
+"冷": {
+"kanji": "冷",
+"grade": 4,
+"readings": [
+{
+"r": "レイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "つめたい",
+"stage": "小",
+"special": false
+},
+{
+"r": "ひえる",
+"stage": "小",
+"special": false
+},
+{
+"r": "ひや",
+"stage": "小",
+"special": false
+},
+{
+"r": "ひやす",
+"stage": "小",
+"special": false
+},
+{
+"r": "ひやかす",
+"stage": "小",
+"special": false
+},
+{
+"r": "さめる",
+"stage": "小",
+"special": false
+},
+{
+"r": "さます",
+"stage": "小",
+"special": false
+}
+]
+},
+"例": {
+"kanji": "例",
+"grade": 4,
+"readings": [
+{
+"r": "レイ",
+"stage": "小",
+"special": false
+},
+{
+"r": "たとえる",
+"stage": "小",
+"special": false
+}
+]
+},
+"歴": {
+"kanji": "歴",
+"grade": 5,
+"readings": [
+{
+"r": "レキ",
+"stage": "小",
+"special": false
+}
+]
+},
+"列": {
+"kanji": "列",
+"grade": 3,
+"readings": [
+{
+"r": "レツ",
+"stage": "小",
+"special": false
+}
+]
+},
+"連": {
+"kanji": "連",
+"grade": 4,
+"readings": [
+{
+"r": "レン",
+"stage": "小",
+"special": false
+},
+{
+"r": "つらなる",
+"stage": "小",
+"special": false
+},
+{
+"r": "つらねる",
+"stage": "小",
+"special": false
+},
+{
+"r": "つれる",
+"stage": "小",
+"special": false
+}
+]
+},
+"練": {
+"kanji": "練",
+"grade": 3,
+"readings": [
+{
+"r": "レン",
+"stage": "小",
+"special": false
+},
+{
+"r": "ねる",
+"stage": "小",
+"special": false
+}
+]
+},
+"路": {
+"kanji": "路",
+"grade": 3,
+"readings": [
+{
+"r": "ロ",
+"stage": "小",
+"special": false
+},
+{
+"r": "じ",
+"stage": "小",
+"special": false
+}
+]
+},
+"老": {
+"kanji": "老",
+"grade": 4,
+"readings": [
+{
+"r": "ロウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "おいる",
+"stage": "小",
+"special": false
+},
+{
+"r": "ふける",
+"stage": "高",
+"special": false
+}
+]
+},
+"労": {
+"kanji": "労",
+"grade": 4,
+"readings": [
+{
+"r": "ロウ",
+"stage": "小",
+"special": false
+}
+]
+},
+"朗": {
+"kanji": "朗",
+"grade": 6,
+"readings": [
+{
+"r": "ロウ",
+"stage": "小",
+"special": false
+},
+{
+"r": "ほがらか",
+"stage": "中",
+"special": false
+}
+]
+},
+"六": {
+"kanji": "六",
+"grade": 1,
+"readings": [
+{
+"r": "ロク",
+"stage": "小",
+"special": false
+},
+{
+"r": "む",
+"stage": "小",
+"special": false
+},
+{
+"r": "むつ",
+"stage": "小",
+"special": false
+},
+{
+"r": "むっつ",
+"stage": "小",
+"special": false
+},
+{
+"r": "むい",
+"stage": "小",
+"special": true
+}
+]
+},
+"録": {
+"kanji": "録",
+"grade": 4,
+"readings": [
+{
+"r": "ロク",
+"stage": "小",
+"special": false
+}
+]
+},
+"論": {
+"kanji": "論",
+"grade": 6,
+"readings": [
+{
+"r": "ロン",
+"stage": "小",
+"special": false
+}
+]
+},
+"和": {
+"kanji": "和",
+"grade": 3,
+"readings": [
+{
+"r": "ワ",
+"stage": "小",
+"special": false
+},
+{
+"r": "オ",
+"stage": "高",
+"special": true
+},
+{
+"r": "やわらぐ",
+"stage": "中",
+"special": false
+},
+{
+"r": "やわらげる",
+"stage": "中",
+"special": false
+},
+{
+"r": "なごむ",
+"stage": "中",
+"special": false
+},
+{
+"r": "なごやか",
+"stage": "中",
+"special": false
+}
+]
+},
+"話": {
+"kanji": "話",
+"grade": 2,
+"readings": [
+{
+"r": "ワ",
+"stage": "小",
+"special": false
+},
+{
+"r": "はなす",
+"stage": "小",
+"special": false
+},
+{
+"r": "はなし",
+"stage": "小",
+"special": false
+}
+]
+}
+}
