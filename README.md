@@ -14,6 +14,8 @@
 
 学校で使うAIはGeminiという前提で、AIへの導線はGeminiだけ（コピー → 開く → 貼り付け）。子どもの名前は渡さない。
 
+**English**（上の帯の切り替え）：外国につながる子と保護者のために、全部の意味にやさしい英語（A2くらい・12語以内）の説明を付けてある。候補の一覧も英語で見られ、Geminiへの質問にも「やさしい日本語と英語の両方で」の一文が入る。英語は `work/en/en_*.jsonl`（書き方は `docs/英語の説明の書き方.md`）。
+
 ## 中身
 
 | | 語数・字数 | 何が引けるか |
@@ -59,7 +61,7 @@
 │   ├── app.js            # 一覧
 │   └── kanji_app.js      # 漢字表
 ├── data/
-│   ├── words.js          # 辞典データ（scripts/build_data.py が作る）
+│   ├── words.js          # 辞典データ（scripts/build_data.py が作る。英語の説明も入る）
 │   └── kanji.js          # 漢字データ（scripts/build_kanji.py が作る）
 ├── docs/                 # AIっぽい表現の定義・書き方の型・執筆依頼テンプレ
 ├── scripts/
@@ -74,7 +76,9 @@
     ├── sources/          # 一次資料（出典と利用条件は work/sources/README.md）
     ├── headwords.json    # 見出し語リスト
     ├── batches/          # 執筆バッチ（120語ずつ）
-    └── entries/          # 執筆結果（JSON Lines）
+    ├── entries/          # 執筆結果（JSON Lines。同じidはあとのファイルが勝つ。手直しは zzz_hand*.jsonl）
+    ├── kenpin/           # 2周目検品の判定と直し案
+    └── en/               # 英語の説明（意味ごと）
 ```
 
 ## 組み直し方
