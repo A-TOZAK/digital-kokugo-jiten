@@ -322,7 +322,11 @@ function init() {
   attachEvents();
   setupMobilePanels();
   renderCards();
-  openFromHash();
+  const params = new URLSearchParams(location.search);
+if (params.get("theme")) setFilter("theme", params.get("theme"));
+if (params.get("subject")) setFilter("subject", params.get("subject"));
+if (params.get("grade")) setFilter("grade", params.get("grade"));
+openFromHash();
 }
 
 init();
