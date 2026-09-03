@@ -521,10 +521,28 @@ for c in cands:
         hint = (hint + ' ' if hint else '') + '同じ読みの別の語：' + '／'.join(others)
     c['hint'] = hint
 
-POS_FIX = {'k26650': '名詞', 'k37100': '名詞', 'k112240': '名詞', 'k196700': '名詞'}
+POS_FIX = {'k26650': '名詞', 'k37100': '名詞', 'k112240': '名詞', 'k196700': '名詞',
+           'k115850': '名詞'}          # 将来（「将来する」とは言わない）
+ALT_FIX = {'k125760': '素敵'}          # すてき（国語研の表記「素的」は今はふつうでない）
+DROP_IDS = {'k21240',                  # 運動場「うんどうば」（子どもの辞典は うんどうじょう だけ）
+            'k78560'}                  # 工夫「こうふ」（工事の働き手。子どもの語ではない。くふう は別に載る）
+# 漢字で出すと別の語に見える見出しは、かなで出す（骨＝こつ、大分＝だいぶ など。子どもの辞典の見出しに合わせる）
+RENAME_ID = {'k83300': 'こつ', 'k80430': 'ごく', 'k97270': 'じき', 'k97520': 'じきに', 'k149810': 'たび',
+             'k144660': 'だいぶ', 'k211460': '日にち', 'k236920': 'まなこ'}
 for c in cands:
     if c['id'] in POS_FIX:
         c['pos'] = POS_FIX[c['id']]
+    if c['id'] in ALT_FIX:
+        c['alt'] = ALT_FIX[c['id']]
+        c['note'] = f"漢字では「{c['alt']}」"
+    if c['id'] in RENAME_ID:
+        old_hy = c['hyoki']
+        c['hyoki'] = RENAME_ID[c['id']]
+        if re.search(r'[一-鿿々]', old_hy) and not re.search(r'[一-鿿々]', c['hyoki']):
+            c['alt'] = old_hy
+            c['note'] = f"漢字では「{old_hy}」"
+        c['kgrade'] = kanji_grade(c['hyoki'])
+cands = [c for c in cands if c['id'] not in DROP_IDS]
 seen = set(); uniq = []
 for c in sorted(cands, key=lambda c: (c['sortKey'], c['id'])):
     k = (c['hyoki'], c['yomi'], c.get('alt', ''))

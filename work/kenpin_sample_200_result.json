@@ -1,0 +1,1645 @@
+{
+ "summary": {
+  "total": 200,
+  "ok": 178,
+  "flag_A": 11,
+  "flag_B": 2,
+  "flag_C": 5,
+  "flag_D": 6,
+  "comment": "200語のうち178語はそのまま出せる。意味も例文も子どもの場面で書けていて、禁止語の機械検査（scripts/check_ai.py）も0件だった。直すべき22語のいちばん多い型は、意味が事実としてずれているもの（11語）で、「十字に交わる踏切」「音楽に合わせる表現運動」のように、書き手が知っている一つの場面だけを定義にしてしまっている。次に多いのが例文のずれ（6語）で、意味は正しいのに例文がその意味を見せていないか（飛び乗る・記録）、子どもが言わない硬い文になっている（失望・おそれ）。直し方は三つ。①意味は、その語がいちばんよく使われる場面ではなく、どんな場面でも当てはまる中心の一点（鉄橋なら「鉄で作った」）を先に書く。②意味を直したら、必ず例文を読み直して、その意味の例になっているかを見る。③混ぜ書き（校てい・せい電気）と読みの誤り（運動場＝うんどうば）は機械で拾えるので、全6500語に同じ検査をかけるとよい。"
+ },
+ "items": [
+  {
+   "id": "k155800",
+   "hyoki": "中学生",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_熱中症",
+   "hyoki": "熱中症",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k265570",
+   "hyoki": "留学",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k160920",
+   "hyoki": "月見",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k155740",
+   "hyoki": "中央",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「はしからはしまでの、ちょうど半分のところ」が遠回りで、量の半分にも読める。関連語にある「まん中」で言い切ればよい。",
+   "suggest": {
+    "imi": [
+     "そのものの、ちょうどまん中のところ。"
+    ],
+    "reibun": [
+     "校庭の中央に旗を立てた。"
+    ]
+   }
+  },
+  {
+   "id": "k176280",
+   "hyoki": "とじる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k201130",
+   "hyoki": "話す",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k52500",
+   "hyoki": "技師",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k60160",
+   "hyoki": "きらい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k44310",
+   "hyoki": "かま",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k177570",
+   "hyoki": "飛び降りる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k163160",
+   "hyoki": "つめ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k206420",
+   "hyoki": "ぴいちく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k210160",
+   "hyoki": "日照り",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k270720",
+   "hyoki": "わきでる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k60720",
+   "hyoki": "規律",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k29120",
+   "hyoki": "おとろえる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k153530",
+   "hyoki": "近道",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k102040",
+   "hyoki": "失望",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "例文「失望した顔になる」が読んでつかえる。子どもが言う文になっていない。",
+   "suggest": {
+    "imi": [
+     "思っていたようにならなくて、がっかりすること。"
+    ],
+    "reibun": [
+     "まけた知らせを聞いて、みんな失望した。"
+    ]
+   }
+  },
+  {
+   "id": "k44480",
+   "hyoki": "かみ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k28130",
+   "hyoki": "おたまじゃくし",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k183740",
+   "hyoki": "生意気",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k161050",
+   "hyoki": "つく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k236070",
+   "hyoki": "松",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k216970",
+   "hyoki": "付近",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k12850",
+   "hyoki": "いっせい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k204220",
+   "hyoki": "判",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k137540",
+   "hyoki": "そうして",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k156220",
+   "hyoki": "昼食",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_文章題",
+   "hyoki": "文章題",
+   "verdict": "fix",
+   "flags": [
+    "B"
+   ],
+   "reason": "2年の見出しなのに、意味に「場面」という抽象語を使っている。2年生は「場面」を習っていない。",
+   "suggest": {
+    "imi": [
+     "式を考えて答えを出す、文で書かれた算数の問題。"
+    ],
+    "reibun": [
+     "算数の文章題を三つといた。"
+    ]
+   }
+  },
+  {
+   "id": "k250650",
+   "hyoki": "もっとも",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k210730",
+   "hyoki": "一つ一つ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k218970",
+   "hyoki": "ぶた",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k32440",
+   "hyoki": "ガーゼ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k213150",
+   "hyoki": "表情",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k4280",
+   "hyoki": "集める",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k180650",
+   "hyoki": "どんな",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k19650",
+   "hyoki": "うめる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k18460",
+   "hyoki": "うつ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k11120",
+   "hyoki": "泉",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k53230",
+   "hyoki": "ぎせい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k79940",
+   "hyoki": "こおろぎ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k196120",
+   "hyoki": "ばか",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k8740",
+   "hyoki": "言い訳",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_理科室",
+   "hyoki": "理科室",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k160250",
+   "hyoki": "つかまえる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k115850",
+   "hyoki": "将来",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_だし",
+   "hyoki": "だし",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k202200",
+   "hyoki": "ハム",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k63500",
+   "hyoki": "くぐる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k179950",
+   "hyoki": "採る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k76080",
+   "hyoki": "高原",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k219100",
+   "hyoki": "二つ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k97080",
+   "hyoki": "しかも",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k173150",
+   "hyoki": "とうふ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k1520",
+   "hyoki": "明かり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k226040",
+   "hyoki": "勉強",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k26860",
+   "hyoki": "おくびょう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k158010",
+   "hyoki": "調和",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k223860",
+   "hyoki": "ぶんぼうぐ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k91020",
+   "hyoki": "ささやく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k141700",
+   "hyoki": "そろばん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k188030",
+   "hyoki": "入道雲",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k26350",
+   "hyoki": "おかず",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k240640",
+   "hyoki": "店先",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k84760",
+   "hyoki": "コピー",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_縮尺",
+   "hyoki": "縮尺",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k257060",
+   "hyoki": "ゆがむ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k72990",
+   "hyoki": "原紙",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k177740",
+   "hyoki": "飛び乗る",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "意味が「動き出したバスや馬に」と狭すぎる。例文の自転車は動き出していないので、意味と例文が合っていない。",
+   "suggest": {
+    "imi": [
+     "いきおいよくとび上がって、上に乗る。"
+    ],
+    "reibun": [
+     "発車まぎわのバスに飛び乗った。"
+    ]
+   }
+  },
+  {
+   "id": "k95310",
+   "hyoki": "散歩",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k8480",
+   "hyoki": "言い付ける",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k22430",
+   "hyoki": "エスカレーター",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k191920",
+   "hyoki": "ねんれい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k259600",
+   "hyoki": "ようち",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k32450",
+   "hyoki": "カーテン",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k139970",
+   "hyoki": "育てる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k32430",
+   "hyoki": "母さん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k95540",
+   "hyoki": "四",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "見出しの読みは「し」なのに、例文の「四人」は「よにん」と読む。読みの手本にならない。「し」と読む場面に替える。",
+   "suggest": {
+    "imi": [
+     "三より一つ多い数。"
+    ],
+    "reibun": [
+     "四月に新しいクラスになった。"
+    ]
+   }
+  },
+  {
+   "id": "g_接続語",
+   "hyoki": "接続語",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k21240",
+   "hyoki": "運動場",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "読みが「うんどうば」になっている。正しくは「うんどうじょう」。意味も「広くとってある土地」がぼんやりしていて、学校の場所だと分からない。",
+   "suggest": {
+    "imi": [
+     "学校などにある、走ったり運動したりするための広い場所。"
+    ],
+    "reibun": [
+     "運動場のまん中に朝会の台を出す。"
+    ]
+   }
+  },
+  {
+   "id": "k4810",
+   "hyoki": "兄",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k234690",
+   "hyoki": "間際",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k180",
+   "hyoki": "あいかわらず",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k67900",
+   "hyoki": "郡",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k67510",
+   "hyoki": "黒い",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k16540",
+   "hyoki": "うかびあがる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k161810",
+   "hyoki": "続き",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k123770",
+   "hyoki": "図解",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_見出し語",
+   "hyoki": "見出し語",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k138200",
+   "hyoki": "そうっと",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k146530",
+   "hyoki": "竹馬",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k23290",
+   "hyoki": "沿岸",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k192780",
+   "hyoki": "除く",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "一つの意味欄に別の意味が二つ入っている（取ってなくす／数に入れない）。例文は前半にしか対応していない。①②に分ける。",
+   "suggest": {
+    "imi": [
+     "いらないものを取ってなくす。",
+     "数に入れないでおく。"
+    ],
+    "reibun": [
+     "なえのまわりの草を除いた。",
+     "日曜日を除いて、毎日走った。"
+    ]
+   }
+  },
+  {
+   "id": "k214510",
+   "hyoki": "びん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k64550",
+   "hyoki": "くたびれる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k264620",
+   "hyoki": "陸",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k232840",
+   "hyoki": "本気",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "p_埼玉県",
+   "hyoki": "埼玉県",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_真分数",
+   "hyoki": "真分数",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k27330",
+   "hyoki": "収める",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k105850",
+   "hyoki": "写生",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k118830",
+   "hyoki": "白い",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k4340",
+   "hyoki": "当て",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_体育館",
+   "hyoki": "体育館",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k36240",
+   "hyoki": "かがやく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_カッター",
+   "hyoki": "カッター",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k82570",
+   "hyoki": "こしらえる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k240180",
+   "hyoki": "水際",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k30730",
+   "hyoki": "重んじる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k3470",
+   "hyoki": "あせ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k18520",
+   "hyoki": "映す",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k160500",
+   "hyoki": "つきあたる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k271780",
+   "hyoki": "割り",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "意味①の例文が「日割り」で、見出し語「割り」単独の使い方が伝わらない。意味の側に、どう使う言葉かを書き足す。",
+   "suggest": {
+    "imi": [
+     "同じ数ずつに分けること。「日割り」のように使う。",
+     "ほかとくらべたときの、とくかどうかのぐあい。"
+    ],
+    "reibun": [
+     "宿題を日割りにして少しずつ進めた。",
+     "この係は人数が多くて割りがいい。"
+    ]
+   }
+  },
+  {
+   "id": "k168330",
+   "hyoki": "照り返る",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文の「校てい」が混ぜ書き。ふりがなが付く辞典なので「校庭」でよい。ほかの項目は「校庭」と書いていて、そろっていない。",
+   "suggest": {
+    "imi": [
+     "当たった光が、はね返ってまぶしく光る。"
+    ],
+    "reibun": [
+     "夏の校庭が白く照り返っていた。"
+    ]
+   }
+  },
+  {
+   "id": "k55910",
+   "hyoki": "キャベツ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k233860",
+   "hyoki": "毎週",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k190730",
+   "hyoki": "熱心",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k61580",
+   "hyoki": "きんぎょばち",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_地球温暖化",
+   "hyoki": "地球温暖化",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「空気の中の気体がふえて」がぼんやりしている。空気はもともと気体なので、何がふえたのか分からない。5年なら二酸化炭素と書ける。",
+   "suggest": {
+    "imi": [
+     "二酸化炭素などの気体がふえて、地球全体の気温が少しずつ上がっていくこと。"
+    ],
+    "reibun": [
+     "地球温暖化について新聞にまとめた。"
+    ]
+   }
+  },
+  {
+   "id": "k176650",
+   "hyoki": "とっく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k54060",
+   "hyoki": "ぎっしり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k247940",
+   "hyoki": "芽生え",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k260920",
+   "hyoki": "よごれる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k40780",
+   "hyoki": "片足",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k146400",
+   "hyoki": "たくみ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k220870",
+   "hyoki": "ふみきり",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「十字に交わっている」は事実として不正確。ななめに交わる踏切もある。待つ場所だという中身も抜けている。",
+   "suggest": {
+    "imi": [
+     "道と線路が交わっていて、電車が通るのを待つところ。"
+    ],
+    "reibun": [
+     "ふみきりで電車を待った。"
+    ]
+   }
+  },
+  {
+   "id": "g_整理整頓",
+   "hyoki": "整理整頓",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k36130",
+   "hyoki": "かかし",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k135000",
+   "hyoki": "全然",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k147020",
+   "hyoki": "確かめる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k66710",
+   "hyoki": "グラフ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k130",
+   "hyoki": "愛",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_角",
+   "hyoki": "角",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "算数の用語としてずれている。「開きぐあい」は角の大きさの説明で、角そのものではない。教科書は「二つの直線がつくる形」。",
+   "suggest": {
+    "imi": [
+     "一つの点から出た二本の直線がつくる形。"
+    ],
+    "reibun": [
+     "三角じょうぎの角の大きさをくらべた。"
+    ]
+   }
+  },
+  {
+   "id": "k202860",
+   "hyoki": "はらいおとす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k102550",
+   "hyoki": "品",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k5610",
+   "hyoki": "天の川",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k67820",
+   "hyoki": "くわしい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k61200",
+   "hyoki": "記録",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "例文②「五十メートル走で記録がのびた」が不自然。走のタイムは「ちぢまる」。のびるのは、とんだ長さや高さ。",
+   "suggest": {
+    "imi": [
+     "あとでわかるように、書いてのこすこと。",
+     "はかった中で、いちばんすぐれた数。"
+    ],
+    "reibun": [
+     "毎日の気温を記録した。",
+     "走りはばとびで新しい記録が出た。"
+    ]
+   }
+  },
+  {
+   "id": "g_全音符",
+   "hyoki": "全音符",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_バトン",
+   "hyoki": "バトン",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k219870",
+   "hyoki": "筆",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k197820",
+   "hyoki": "羽衣",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k30480",
+   "hyoki": "表",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k12880",
+   "hyoki": "一層",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k46060",
+   "hyoki": "かりに",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_グループ",
+   "hyoki": "グループ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k150960",
+   "hyoki": "ダリア",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k86430",
+   "hyoki": "殺す",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k3180",
+   "hyoki": "明日",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k262080",
+   "hyoki": "よほど",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k208800",
+   "hyoki": "非常",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k116850",
+   "hyoki": "しょげる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k97980",
+   "hyoki": "仕組み",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「どうやってうまく動くようになっているかというつくり」が長くて、声に出すとつかえる。説明くさい。",
+   "suggest": {
+    "imi": [
+     "物がうまく動くように、組み立てられているつくり。"
+    ],
+    "reibun": [
+     "時計の仕組みを本で調べた。"
+    ]
+   }
+  },
+  {
+   "id": "k132200",
+   "hyoki": "せっせと",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_円グラフ",
+   "hyoki": "円グラフ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k23690",
+   "hyoki": "演説",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k28020",
+   "hyoki": "おそれ",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "例文①「暗い夜道へのおそれで」が翻訳調で、子どもの言い方でない。",
+   "suggest": {
+    "imi": [
+     "こわいと思う気持ち。",
+     "よくないことが起こりそうな心配。"
+    ],
+    "reibun": [
+     "暗い夜道で、おそれを感じて足が止まった。",
+     "大雨で川があふれるおそれがある。"
+    ]
+   }
+  },
+  {
+   "id": "k67340",
+   "hyoki": "くるり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k199770",
+   "hyoki": "発見",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「まだだれも知らなかったもの」は狭すぎる。例文の虫のたまごは、世界でだれも知らなかったものではない。意味と例文が合っていない。",
+   "suggest": {
+    "imi": [
+     "まだ気づかれていなかったものを、はじめて見つけること。"
+    ],
+    "reibun": [
+     "石の下で虫のたまごを発見した。"
+    ]
+   }
+  },
+  {
+   "id": "k217770",
+   "hyoki": "ふくろ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k80560",
+   "hyoki": "国語",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k4480",
+   "hyoki": "当てる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_バタ足",
+   "hyoki": "バタ足",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k125760",
+   "hyoki": "すてき",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "note の「漢字では『素的』」が誤り。ふつうは「素敵」と書く。意味と例文はそのままでよい。",
+   "suggest": {
+    "imi": [
+     "見ていて、いいなと思うようす。"
+    ],
+    "reibun": [
+     "お姉ちゃんのぼうしがすてきだ。"
+    ]
+   }
+  },
+  {
+   "id": "k126890",
+   "hyoki": "済ます",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_表現運動",
+   "hyoki": "表現運動",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「音楽に合わせて」と限定しているのが誤り。表現運動は音楽がなくても、思いうかべたものを体で表す学習。",
+   "suggest": {
+    "imi": [
+     "思ったことやようすを、体の動きであらわす体育の学習。"
+    ],
+    "reibun": [
+     "体育の表現運動でなみの動きをした。"
+    ]
+   }
+  },
+  {
+   "id": "k156090",
+   "hyoki": "忠実",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k39590",
+   "hyoki": "かしげる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k201120",
+   "hyoki": "はなす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k166880",
+   "hyoki": "鉄橋",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "いちばん大事な「鉄で作った」が抜けている。「じょうぶなはし」だけでは、なぜ鉄橋というのか分からない。",
+   "suggest": {
+    "imi": [
+     "鉄で作った、じょうぶな橋。"
+    ],
+    "reibun": [
+     "電車が鉄橋をわたる音がひびいた。"
+    ]
+   }
+  },
+  {
+   "id": "k196570",
+   "hyoki": "はきだす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k42990",
+   "hyoki": "角",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k132150",
+   "hyoki": "接する",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_郷土",
+   "hyoki": "郷土",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k208740",
+   "hyoki": "美術館",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k48320",
+   "hyoki": "かんじゃ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k105760",
+   "hyoki": "しゃしょう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k71620",
+   "hyoki": "月曜日",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「休みがあけて」は人によって変わる説明で、曜日の定義になっていない。日曜日との関係で言い切る。",
+   "suggest": {
+    "imi": [
+     "日曜日のつぎの日。学校や仕事がはじまる日。"
+    ],
+    "reibun": [
+     "月曜日の朝は少しねむい。"
+    ]
+   }
+  },
+  {
+   "id": "t_非常食",
+   "hyoki": "非常食",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k83470",
+   "hyoki": "こっくり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k245890",
+   "hyoki": "無理",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k51970",
+   "hyoki": "議決",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k34530",
+   "hyoki": "害虫",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k250760",
+   "hyoki": "もてはやす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k213890",
+   "hyoki": "びりびり",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文②の「せい電気」が混ぜ書き。ふりがなが付くので「静電気」でよい。",
+   "suggest": {
+    "imi": [
+     "紙などを、いきおいよくやぶるようす。",
+     "体がしびれるように感じるようす。"
+    ],
+    "reibun": [
+     "ふるい新聞をびりびりとやぶいた。",
+     "静電気で指がびりびりした。"
+    ]
+   }
+  },
+  {
+   "id": "k188800",
+   "hyoki": "任務",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k64000",
+   "hyoki": "くしゃみ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k235100",
+   "hyoki": "まさか",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k133120",
+   "hyoki": "せめる",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "B"
+   ],
+   "reason": "意味が戦いの場面だけに寄っていて、例文の試合と合わない。「じんち（陣地）」は4年には難しい語。",
+   "suggest": {
+    "imi": [
+     "相手のほうへ進んでいって、たたかいをしかける。"
+    ],
+    "reibun": [
+     "後半は、こちらがどんどんせめた。"
+    ]
+   }
+  },
+  {
+   "id": "k166160",
+   "hyoki": "手際",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k204840",
+   "hyoki": "晩ご飯",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_大雨",
+   "hyoki": "大雨",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k147260",
+   "hyoki": "助かる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k14600",
+   "hyoki": "いらいら",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k31320",
+   "hyoki": "織物",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k32990",
+   "hyoki": "海岸",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k11800",
+   "hyoki": "いちご",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k177660",
+   "hyoki": "飛び出す",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k85310",
+   "hyoki": "困る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  }
+ ]
+}
