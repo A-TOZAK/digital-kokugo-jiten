@@ -5891,7 +5891,7 @@
 "yomi": "いってん",
 "alt": "",
 "pos": "名詞",
-"grade": 5,
+"grade": 6,
 "kgrade": 2,
 "theme": "kotogara",
 "tags": [
@@ -6833,21 +6833,6 @@
 "hint": ""
 },
 {
-"id": "k15180",
-"hyoki": "いろはがるた",
-"yomi": "いろはがるた",
-"alt": "",
-"pos": "名詞",
-"grade": 3,
-"kgrade": 0,
-"theme": "mono",
-"tags": [],
-"sortKey": "いろはがるた",
-"row": "あ",
-"note": "",
-"hint": ""
-},
-{
 "id": "k15210",
 "hyoki": "いろり",
 "yomi": "いろり",
@@ -7094,7 +7079,7 @@
 "yomi": "いんりょく",
 "alt": "",
 "pos": "名詞",
-"grade": 5,
+"grade": 6,
 "kgrade": 2,
 "theme": "kotogara",
 "tags": [
@@ -8471,7 +8456,7 @@
 "yomi": "うねる",
 "alt": "",
 "pos": "動詞",
-"grade": 5,
+"grade": 6,
 "kgrade": 0,
 "theme": "kotogara",
 "tags": [],
@@ -24115,21 +24100,6 @@
 "hint": ""
 },
 {
-"id": "k55850",
-"hyoki": "キャッチャーボート",
-"yomi": "きゃっちゃーぼーと",
-"alt": "",
-"pos": "名詞",
-"grade": 6,
-"kgrade": 0,
-"theme": "mono",
-"tags": [],
-"sortKey": "きゃっちゃあぼおと",
-"row": "か",
-"note": "",
-"hint": ""
-},
-{
 "id": "k55910",
 "hyoki": "キャベツ",
 "yomi": "きゃべつ",
@@ -34642,21 +34612,6 @@
 "theme": "kotogara",
 "tags": [],
 "sortKey": "これこれ",
-"row": "か",
-"note": "",
-"hint": ""
-},
-{
-"id": "k86300",
-"hyoki": "コレラ",
-"yomi": "これら",
-"alt": "",
-"pos": "名詞",
-"grade": 6,
-"kgrade": 0,
-"theme": "karada",
-"tags": [],
-"sortKey": "これら",
 "row": "か",
 "note": "",
 "hint": ""
@@ -46436,21 +46391,6 @@
 "hint": ""
 },
 {
-"id": "k105620",
-"hyoki": "ジャケツ",
-"yomi": "じゃけつ",
-"alt": "",
-"pos": "名詞",
-"grade": 4,
-"kgrade": 0,
-"theme": "ie",
-"tags": [],
-"sortKey": "じゃけつ",
-"row": "さ",
-"note": "",
-"hint": ""
-},
-{
 "id": "k106170",
 "hyoki": "じゃぶじゃぶ",
 "yomi": "じゃぶじゃぶ",
@@ -50328,21 +50268,6 @@
 "theme": "basho",
 "tags": [],
 "sortKey": "ずじょう",
-"row": "さ",
-"note": "",
-"hint": ""
-},
-{
-"id": "k125550",
-"hyoki": "ズック",
-"yomi": "ずっく",
-"alt": "",
-"pos": "名詞",
-"grade": 6,
-"kgrade": 0,
-"theme": "ie",
-"tags": [],
-"sortKey": "ずっく",
 "row": "さ",
 "note": "",
 "hint": ""
@@ -60292,21 +60217,6 @@
 "hint": "都道府県。県庁所在地は千葉市。関東地方。名産：落花生。観光地：成田空港・房総半島。"
 },
 {
-"id": "k154870",
-"hyoki": "チフス",
-"yomi": "ちふす",
-"alt": "",
-"pos": "名詞",
-"grade": 4,
-"kgrade": 0,
-"theme": "karada",
-"tags": [],
-"sortKey": "ちふす",
-"row": "た",
-"note": "",
-"hint": ""
-},
-{
 "id": "k154860",
 "hyoki": "ちぶさ",
 "yomi": "ちぶさ",
@@ -65207,21 +65117,6 @@
 "theme": "mono",
 "tags": [],
 "sortKey": "てれび",
-"row": "た",
-"note": "",
-"hint": ""
-},
-{
-"id": "k168450",
-"hyoki": "テレビジョン",
-"yomi": "てれびじょん",
-"alt": "",
-"pos": "名詞",
-"grade": 5,
-"kgrade": 0,
-"theme": "mono",
-"tags": [],
-"sortKey": "てれびじょん",
 "row": "た",
 "note": "",
 "hint": ""
@@ -72837,7 +72732,7 @@
 "yomi": "におう",
 "alt": "",
 "pos": "動詞",
-"grade": 2,
+"grade": 3,
 "kgrade": 0,
 "theme": "kokoro",
 "tags": [],
@@ -74480,7 +74375,7 @@
 "yomi": "ねじ",
 "alt": "",
 "pos": "名詞",
-"grade": 2,
+"grade": 3,
 "kgrade": 0,
 "theme": "mono",
 "tags": [],
@@ -83840,7 +83735,7 @@
 },
 {
 "id": "k206430",
-"hyoki": "ピーティーエー",
+"hyoki": "PTA",
 "yomi": "ぴーてぃーえー",
 "alt": "",
 "pos": "名詞",
@@ -87824,7 +87719,7 @@
 "yomi": "へや",
 "alt": "",
 "pos": "名詞",
-"grade": 1,
+"grade": 2,
 "kgrade": 3,
 "theme": "shakai",
 "tags": [
@@ -92884,21 +92779,6 @@
 "theme": "kotogara",
 "tags": [],
 "sortKey": "まよう",
-"row": "ま",
-"note": "",
-"hint": ""
-},
-{
-"id": "k237770",
-"hyoki": "マラリア",
-"yomi": "まらりあ",
-"alt": "",
-"pos": "名詞",
-"grade": 6,
-"kgrade": 0,
-"theme": "karada",
-"tags": [],
-"sortKey": "まらりあ",
 "row": "ま",
 "note": "",
 "hint": ""
@@ -103120,21 +103000,6 @@
 "sortKey": "らくらく",
 "row": "ら",
 "note": "漢字では「楽々」",
-"hint": ""
-},
-{
-"id": "k263780",
-"hyoki": "ラシャ",
-"yomi": "らしゃ",
-"alt": "",
-"pos": "名詞",
-"grade": 6,
-"kgrade": 0,
-"theme": "ie",
-"tags": [],
-"sortKey": "らしゃ",
-"row": "ら",
-"note": "",
 "hint": ""
 },
 {

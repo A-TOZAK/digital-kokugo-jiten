@@ -323,7 +323,7 @@ for r in rowsA:
     if RENAME.get(yomi, yomi) == to_hira(RENAME.get(yomi, yomi)):
         yomi = RENAME.get(yomi, yomi)   # 読みはひらがなのまま（かたかな→カタカナ は見出しだけ）
     # 落とす語
-    if hy in DROP or yomi in DROP or to_hira(yomi_raw) in DROP:
+    if hy in DROP or yomi in DROP or yomi_raw in DROP or to_hira(yomi_raw) in DROP:
         continue
     # 現代の書き言葉でほぼ使われない語（学校向けの表にもない）
     forms = {hy} | {re.sub(r'[×△〈〉《》]', '', v) for v in r['表記'].split('・')} | {yomi_raw}
@@ -335,7 +335,7 @@ for r in rowsA:
     display = hy
     kanji_ok = kanji_grade(hy) <= 6
     if gosyu == 'G' or ASCII.search(hy):
-        display = yomi_disp
+        display = RENAME.get(yomi_disp, yomi_disp)   # 外来語はカタカナ。ピーティーエー→PTA のような英字の言い換えは RENAME で
     elif hyogai or onkun:
         display = yomi_disp
     elif juku and hy not in FUHYO_SHO:
