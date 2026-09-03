@@ -62,7 +62,7 @@
 .hit .sense .num { color: var(--ai); font-weight: 600; margin-right: 6px; }
 .hit .sense .rei { font-size: 0.98rem; color: #3a4049; line-height: 1.9; padding-left: 1.2em; text-indent: -1.2em; }
 .hit .sense .rei::before { content: "例 "; color: var(--ai); font-size: 0.85rem; letter-spacing: 0.1em; }
-.hit.brief .sense:nth-child(n+2) { display: none; }
+.hit.brief .sense ~ .sense { display: none; }   /* たたんだ語は意味①と例文①だけ見せる */
 .hit .open-more { margin-top: 6px; font-size: 0.85rem; color: var(--ai); text-decoration: underline; text-underline-offset: 3px; }
 .hit.open .open-more { display: none; }
 .hit .detail { display: none; margin-top: 12px; }
