@@ -67,6 +67,8 @@ for e in rows:
     if not (2 <= len(kan) <= 4):
         problems['関連語の数'].append((tag, len(kan)))
     hid = e['id'] if e['id'] in HW else ALT.get(e['id'])
+    if hid is not None and hid not in HW:
+        hid = None
     if hid is None:
         problems['headwordsにないid（余分）'].append(tag)
     elif HW[hid]['hyoki'] != e.get('hyoki'):
@@ -75,6 +77,7 @@ for e in rows:
 written = set()
 for e in rows:
     written.add(e['id'] if e['id'] in HW else ALT.get(e['id']))
+written = {w for w in written if w in HW}
 missing = [h for h in head if h['id'] not in written]
 
 print(f'ファイル {len(files)}／語 {len(rows)}／同じidが複数のファイルに {len(dups)}（あとのファイルが勝つ）／壊れた行 {len(broken)}／未執筆 {len(missing)}')

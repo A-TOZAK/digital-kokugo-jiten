@@ -318,7 +318,8 @@ for r in rowsA:
     hy = fix_go(hy)
     hy = RENAME.get(hy, hy)
     gosyu = r['語種']
-    yomi = to_hira(yomi_raw) if gosyu != 'G' else yomi_raw
+    yomi = to_hira(yomi_raw)   # 外来語も読みはひらがなにそろえる（五十音順と検索のため。2026-09-04）
+    yomi_disp = yomi_raw if gosyu == 'G' else yomi   # かなで見せるときの形（外来語はカタカナのまま）
     if RENAME.get(yomi, yomi) == to_hira(RENAME.get(yomi, yomi)):
         yomi = RENAME.get(yomi, yomi)   # 読みはひらがなのまま（かたかな→カタカナ は見出しだけ）
     # 落とす語
@@ -334,13 +335,13 @@ for r in rowsA:
     display = hy
     kanji_ok = kanji_grade(hy) <= 6
     if gosyu == 'G' or ASCII.search(hy):
-        display = yomi
+        display = yomi_disp
     elif hyogai or onkun:
-        display = yomi
+        display = yomi_disp
     elif juku and hy not in FUHYO_SHO:
-        display = yomi; alt = hy if kanji_ok else ''
+        display = yomi_disp; alt = hy if kanji_ok else ''
     elif not kanji_ok:
-        display = yomi; alt = hy
+        display = yomi_disp; alt = hy
     elif to_hira(yomi) in KANA_ANY or (pos.startswith('名詞') and to_hira(yomi) in KANA_NOUN) or (pos in ('動詞', '形容詞', '連体詞') and to_hira(yomi) in KANA_VERB):
         display = to_hira(yomi); alt = hy if KAN.search(hy) else ''
     elif pos in KANA_POS and gosyu == 'W':
@@ -349,7 +350,7 @@ for r in rowsA:
         display = norm_repeat(display)
     if alt:
         alt = norm_repeat(alt)
-    if display == yomi:
+    if display in (yomi, yomi_disp):
         alt = alt if alt != display else ''
     kg = kanji_grade(display)
     sig, lo, hi = grade_signals(r)
@@ -428,14 +429,16 @@ TSV_POS = {'名': '名詞', '動': '動詞', '形': '形容詞', '形動': '形�
 by_key = {}
 by_yomi = collections.defaultdict(list)
 for c in cands:
-    by_key[(c['hyoki'], c['yomi'])] = c
-    by_yomi[c['yomi']].append(c)
+    by_key[(c['hyoki'], to_hira(c['yomi']))] = c
+    by_yomi[to_hira(c['yomi'])].append(c)
 
 
 def merge_tsv(path, prefix):
     counter = 0
     for row in csv.DictReader(open(path, encoding='utf-8'), delimiter='\t'):
         hy, yo, g, subj, p = row['表記'], row['よみ'], int(row['学年']), row['教科'], row['品詞']
+        yo = to_hira(yo)
+        row_hint = (row.get('hint') or '').strip()
         hit = by_key.get((hy, yo))
         if hit and (hy, yo) in NO_MERGE:
             hit = None   # 読みも表記も同じだが別の語（算数の「かさ」と傘）
@@ -463,16 +466,20 @@ def merge_tsv(path, prefix):
                 hit['tags'].append(subj)
             if not hit['theme']:
                 hit['theme'] = SUBJECT_THEME[subj]
+            if row_hint:
+                hit['hint'] = (hit.get('hint', '') + ' ' + row_hint).strip()
         else:
             counter += 1
             c = {'id': f'{prefix}_{hy}', 'hyoki': hy, 'yomi': yo, 'alt': '', 'pos': TSV_POS.get(p, '名詞'),
                  'grade': g, 'kgrade': kanji_grade(hy), 'gosyu': '', 'theme': SUBJECT_THEME[subj],
-                 'tags': [subj] if subj != 'くらし' else [], 'score': 0, 'thinking': False, 'src': prefix, 'pmw': None}
+                 'tags': [subj] if subj != 'くらし' else [], 'score': 0, 'thinking': False, 'src': prefix, 'pmw': None,
+                 'hint': row_hint}
             cands.append(c); by_key[(hy, yo)] = c; by_yomi[yo].append(c)
 
 
 merge_tsv(WORK / 'gakushu_yogo.tsv', 'g')
 merge_tsv(WORK / 'tsuika.tsv', 't')
+merge_tsv(WORK / 'tsuika2.tsv', 'a')   # 追加（福岡県の市町村・地名／ICT・生成AI・学習活動）2026-09-03
 
 # ---------- 都道府県 ----------
 pid = 0
@@ -485,7 +492,12 @@ for row in csv.DictReader(open(WORK / 'todofuken.tsv', encoding='utf-8'), delimi
              'gosyu': 'K', 'theme': 'basho', 'tags': [], 'score': 0, 'thinking': False, 'src': 'todofuken', 'pmw': None}
         cands.append(c); by_key[(hy, yo)] = c; by_yomi[yo].append(c)
     c['tags'].append('社会')
-    c['hint'] = f"都道府県。県庁所在地は{row['県庁所在地']}。{row['地方']}。"
+    office = '都庁' if hy.endswith('都') else '府庁' if hy.endswith('府') else '道庁' if hy == '北海道' else '県庁'
+    c['hint'] = f"都道府県。{office}所在地は{row['県庁所在地']}。{row['地方']}。"
+    if row.get('名産'):
+        c['hint'] += f"名産：{row['名産']}。"
+    if row.get('観光'):
+        c['hint'] += f"観光地：{row['観光']}。"
 
 # ---------- 熟字訓（小学校） ----------
 jid = 0
@@ -522,13 +534,14 @@ for c in cands:
     c['hint'] = hint
 
 POS_FIX = {'k26650': '名詞', 'k37100': '名詞', 'k112240': '名詞', 'k196700': '名詞',
-           'k115850': '名詞'}          # 将来（「将来する」とは言わない）
-ALT_FIX = {'k125760': '素敵'}          # すてき（国語研の表記「素的」は今はふつうでない）
+           'k115850': '名詞',          # 将来（「将来する」とは言わない）
+           'k42270': '名詞', 'k53850': '形容動詞', 'g_吸収': '名詞・する', 't_挙手': '名詞・する', 'k57980': '名詞', 'k26650': '動詞', 'k37100': '動詞', 'k112240': '動詞', 'k196690': '動詞', 'k11390': '形容動詞', 'k6800': '接続詞', 'k12620': '名詞・副詞', 'k158130': '名詞・副詞', 'k160760': '副詞', 'k162870': '形容詞', 'k166340': '形容動詞', 'k162880': '接続詞', 'k71080': '副詞・形容動詞', 'k65850': '副詞', 'g_寛容': '名詞・形容動詞', 'g_鑑賞': '名詞・する', 'k38040': '形容動詞・副詞', 'k110': '感動詞', 'k86180': '代名詞', 'k141380': '代名詞', 'k147450': '感動詞・副詞', 'k148800': '接続詞', 'g_誠実': '名詞・形容動詞', 'k132300': '名詞・副詞', 'g_検索': '名詞・する', 'g_検算': '名詞・する', 'g_考察': '名詞・する', 'g_構成': '名詞・する', 'k72260': '名詞', 'k77730': '名詞', 'g_公正': '名詞・形容動詞', 'k95120': '名詞・形容動詞', 'g_作詞': '名詞・する', 'g_作曲': '名詞・する', 'g_指揮': '名詞・する', 'k99740': '名詞', 'k111120': '形容動詞', 'k98990': '副詞', 'k108220': '形容動詞', 'k120660': '名詞・形容動詞', 'k147180': '名詞・副詞', 'k147010': '形容動詞・副詞'}   # 検品で見つかった品詞のずれ
+ALT_FIX = {'k125760': '素敵', 'k1230': '赤々と', 'k29080': '踊り出す', 'k145430': '耐える', 'k163710': '釣り針', 'k60410': '切り替える', 'k84450': '子猫', 'k84900': '子豚', 'k85730': '子山羊', 'k129990': '整頓', 'k124110': '隙間', 'k980': '扇ぐ', 'k161060': '就く', 'k161080': '次ぐ'}          # すてき（国語研の表記「素的」は今はふつうでない）
 DROP_IDS = {'k21240',                  # 運動場「うんどうば」（子どもの辞典は うんどうじょう だけ）
-            'k78560'}                  # 工夫「こうふ」（工事の働き手。子どもの語ではない。くふう は別に載る）
+            'k78560', 'k123460', 'k169270'}                  # 工夫「こうふ」（工事の働き手。子どもの語ではない。くふう は別に載る）
 # 漢字で出すと別の語に見える見出しは、かなで出す（骨＝こつ、大分＝だいぶ など。子どもの辞典の見出しに合わせる）
 RENAME_ID = {'k83300': 'こつ', 'k80430': 'ごく', 'k97270': 'じき', 'k97520': 'じきに', 'k149810': 'たび',
-             'k144660': 'だいぶ', 'k211460': '日にち', 'k236920': 'まなこ'}
+             'k144660': 'だいぶ', 'k211460': '日にち', 'k236920': 'まなこ', 'k119110': 'しん', 'k87370': 'こんにちは', 'k163270': 'つもり'}
 for c in cands:
     if c['id'] in POS_FIX:
         c['pos'] = POS_FIX[c['id']]

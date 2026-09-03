@@ -1,0 +1,1820 @@
+{
+ "summary": {
+  "total": 200,
+  "ok": 160,
+  "flag_A": 12,
+  "flag_B": 3,
+  "flag_C": 15,
+  "flag_D": 13,
+  "comment": "いちばん多かったのは混ぜ書き（時こく・家ぞく・えん筆・楽ふ・野さい・けしゴム・赤えんぴつ・二だん・四だん・しせい）で、ふりがなの付く辞典なのにここだけ仮名で開いている。次に多いのが、意味と例文が別のことを言っている型。「重い」の②に「頭が重い」、「かかと」の足のうらの意味に「くつのかかと」、「折り紙」の遊びの意味に紙としての例文、といった食いちがいが並ぶ。事実の誤りも数件あり、とくに「お守り（おもり）」は読みが「おもり」なのに神社の「おまもり」の意味が入っていて、同音異義の立て方ごと崩れている。「音（おん）」も例文が「かねの音」で、その読みの手本になっていない。ほかに theme の割りふりの乱れが目立ち（親馬・おやすずめ・おやつばめが kotogara、顔・化学・科学が kokoro、かかとが ie など）、ここは機械で見直したほうが早い。学年の面では、1・2年の見出し語に「ふしのあるひびき」「じゅくす」「中心になる」と上の学年の言葉が入る例があった。"
+ },
+ "items": [
+  {
+   "id": "k30060",
+   "hyoki": "重い",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "意味②「気持ちが晴れない」に対して例文が「かぜをひいて、頭が重い」＝体のだるさで食いちがう。意味も2年には固い。",
+   "suggest": {
+    "imi": [
+     "持ち上げるのに力がいるようす。",
+     "心が晴れなくて、元気が出ないようす。"
+    ],
+    "reibun": [
+     "水そうの水はとても重い。",
+     "明日の発表を思うと気が重い。"
+    ]
+   }
+  },
+  {
+   "id": "k30070",
+   "hyoki": "思い",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k30130",
+   "hyoki": "おもいおもい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k30150",
+   "hyoki": "思いがけない",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k30160",
+   "hyoki": "おもいきって",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k30170",
+   "hyoki": "思い切り",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k30180",
+   "hyoki": "思い切る",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "意味は「あきらめる」なのに、例文の「思い切って…すてた」は「決心して」の用法。意味と例文が食いちがう。",
+   "suggest": {
+    "imi": [
+     "あきらめて、そのことを考えないようにする。"
+    ],
+    "reibun": [
+     "ほしかった本を思い切ることにした。"
+    ]
+   }
+  },
+  {
+   "id": "k30220",
+   "hyoki": "思い出す",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k30240",
+   "hyoki": "おもいちがい",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文の「時こく」が混ぜ書き。ふりがなが付く辞典なので「時刻」に。",
+   "suggest": {
+    "imi": [
+     "本当とはちがうふうに、うっかり覚えていること。"
+    ],
+    "reibun": [
+     "集合の時刻をおもいちがいしていた。"
+    ]
+   }
+  },
+  {
+   "id": "k30270",
+   "hyoki": "思い付く",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k30290",
+   "hyoki": "思い出",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k30350",
+   "hyoki": "思いやり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k30370",
+   "hyoki": "思う",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k30400",
+   "hyoki": "おもかげ",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "意味は「心にうかんでくる姿」なのに例文は「校舎に残っている」。子どもが読むと、心にうかぶものが校舎に残ることになる。theme が shizen なのも誤り（kokoro）。",
+   "suggest": {
+    "imi": [
+     "心の中に思いうかぶ、昔のすがた。"
+    ],
+    "reibun": [
+     "おばあちゃんのおもかげが目にうかんだ。"
+    ]
+   }
+  },
+  {
+   "id": "k30420",
+   "hyoki": "重さ",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「どっしりしている」は重さの説明として不正確。軽い物にも重さはあるし、「どっしり」は落ち着いたようすの意味にも取れる。",
+   "suggest": {
+    "imi": [
+     "物を持ち上げるときに、どれくらい力がいるかを数で表したもの。"
+    ],
+    "reibun": [
+     "一円玉の重さをてんびんではかった。"
+    ]
+   }
+  },
+  {
+   "id": "k30440",
+   "hyoki": "面白い",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k30470",
+   "hyoki": "おもちゃ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k30560",
+   "hyoki": "おもな",
+   "verdict": "fix",
+   "flags": [
+    "B"
+   ],
+   "reason": "2年の見出し語の説明に「中心になる」は抽象で上の学年の言い方。",
+   "suggest": {
+    "imi": [
+     "たくさんある中で、とくに大事なようす。"
+    ],
+    "reibun": [
+     "今日のおもな出来事を三つ書いた。"
+    ]
+   }
+  },
+  {
+   "id": "k30580",
+   "hyoki": "おもに",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_おもり",
+   "hyoki": "おもり",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "上皿てんびんは分銅を皿にのせる道具で「つるして使う」は事実として誤り。意味が理科の道具だけに狭い。",
+   "suggest": {
+    "imi": [
+     "ひもやさおの先につけて使う、重い物。"
+    ],
+    "reibun": [
+     "ふりこのおもりを二つにふやして調べた。"
+    ]
+   }
+  },
+  {
+   "id": "k30680",
+   "hyoki": "お守り",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "読みが「おもり」なのに、神社の「おまもり」の意味になっている。「お守り（おもり）」は小さい子やお年よりの世話をすること。神社のほうを載せるなら yomi を「おまもり」に直し、hint と並び順も直す必要がある。",
+   "suggest": {
+    "imi": [
+     "小さい子どもやお年よりの世話をすること。"
+    ],
+    "reibun": [
+     "妹のお守りをたのまれた。"
+    ]
+   }
+  },
+  {
+   "id": "k30720",
+   "hyoki": "おもわず",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k30750",
+   "hyoki": "親",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k30760",
+   "hyoki": "おや",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k30770",
+   "hyoki": "親牛",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k30780",
+   "hyoki": "親馬",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "theme が kotogara。生き物なので ikimono。"
+  },
+  {
+   "id": "k30790",
+   "hyoki": "おやおや",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k30820",
+   "hyoki": "親子",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "意味は人の親子に限っているのに、例文はかもの親子。どちらかにそろえる。",
+   "suggest": {
+    "imi": [
+     "お父さんやお母さんと、その子ども。"
+    ],
+    "reibun": [
+     "休みの日に親子でパンを作った。"
+    ]
+   }
+  },
+  {
+   "id": "k30860",
+   "hyoki": "おやすずめ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "theme が kotogara。生き物なので ikimono。"
+  },
+  {
+   "id": "k30870",
+   "hyoki": "お休み",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「家ですごす日」は狭い。休みの日に出かけることもある。",
+   "suggest": {
+    "imi": [
+     "学校や仕事に行かなくてよい日。",
+     "夜、ねるときに言うあいさつの言葉。"
+    ],
+    "reibun": [
+     "明日はお休みだから、朝ねぼうできる。",
+     "「お休み」と言って、ふとんに入った。"
+    ]
+   }
+  },
+  {
+   "id": "k30900",
+   "hyoki": "おやつ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k30910",
+   "hyoki": "おやつばめ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "theme が kotogara。生き物なので ikimono。"
+  },
+  {
+   "id": "k30920",
+   "hyoki": "親鳥",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k30980",
+   "hyoki": "親指",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「五本のうち」の五本が何なのか書いていない。ゆびだと分からないと定義にならない。",
+   "suggest": {
+    "imi": [
+     "手や足にある五本のゆびのうち、いちばん太くて短いもの。"
+    ],
+    "reibun": [
+     "親指にばんそうこうをはった。"
+    ]
+   }
+  },
+  {
+   "id": "k30990",
+   "hyoki": "泳ぎ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k31000",
+   "hyoki": "泳ぐ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k31010",
+   "hyoki": "およそ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k31020",
+   "hyoki": "および",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k31030",
+   "hyoki": "およぶ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k31040",
+   "hyoki": "およぼす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k31050",
+   "hyoki": "およめさん",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「家ぞく」が混ぜ書き。「家族」に。",
+   "suggest": {
+    "imi": [
+     "けっこんして、新しい家族になった女の人。"
+    ],
+    "reibun": [
+     "おじさんのおよめさんに会った。"
+    ]
+   }
+  },
+  {
+   "id": "k31080",
+   "hyoki": "おり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k31160",
+   "hyoki": "折り返し",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_折り紙",
+   "hyoki": "折り紙",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "意味は「遊び」なのに、例文の「折り紙でつるをおった」の折り紙は紙そのもの。theme が kotoba なのも誤り。",
+   "suggest": {
+    "imi": [
+     "形を作るためにおる、四角くて色のついた紙。"
+    ],
+    "reibun": [
+     "折り紙でつるを十羽おった。"
+    ]
+   }
+  },
+  {
+   "id": "k31340",
+   "hyoki": "下りる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k31350",
+   "hyoki": "オリンピック",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k31360",
+   "hyoki": "おる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k31370",
+   "hyoki": "おる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k31380",
+   "hyoki": "おる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k31390",
+   "hyoki": "オルガン",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k31400",
+   "hyoki": "おれ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_お礼",
+   "hyoki": "お礼",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文の「手つだって」が混ぜ書き。「手伝って」に。",
+   "suggest": {
+    "imi": [
+     "ありがとうという気持ちを、言葉や品物であらわすこと。"
+    ],
+    "reibun": [
+     "手伝ってくれた友だちにお礼を言った。"
+    ]
+   }
+  },
+  {
+   "id": "g_折れ線グラフ",
+   "hyoki": "折れ線グラフ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k31420",
+   "hyoki": "折れる",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文の「えん筆」が混ぜ書き。「鉛筆」に。",
+   "suggest": {
+    "imi": [
+     "力がかかって、二つに分かれる。"
+    ],
+    "reibun": [
+     "鉛筆のしんが折れてしまった。"
+    ]
+   }
+  },
+  {
+   "id": "k31470",
+   "hyoki": "降ろす",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "見出しの表記は「降ろす」なのに、意味も例文も「下ろす」（たなから箱をおろす）の使い方。表記と中身が合っていない。",
+   "suggest": {
+    "imi": [
+     "乗り物や高い所から、下へうつす。"
+    ],
+    "reibun": [
+     "車から荷物を降ろすのを手伝った。"
+    ]
+   }
+  },
+  {
+   "id": "k31500",
+   "hyoki": "終わり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k31510",
+   "hyoki": "終わる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k31520",
+   "hyoki": "おわん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k31530",
+   "hyoki": "音",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "見出しの読みは「おん」なのに、意味①の例文「かねの音」は「おと」「ね」としか読めず、読みの手本になっていない。単独の「音」を「おん」と読む用例は作れないので、漢字の読み方の意味だけに絞るべき。theme も kazu でなく kotoba。",
+   "suggest": {
+    "imi": [
+     "漢字の、昔中国から伝わった読み方。"
+    ],
+    "reibun": [
+     "山という漢字の音を先生に習った。"
+    ]
+   }
+  },
+  {
+   "id": "k31540",
+   "hyoki": "恩",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_音階",
+   "hyoki": "音階",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "theme が kotoba。音楽の言葉。"
+  },
+  {
+   "id": "k31580",
+   "hyoki": "音楽",
+   "verdict": "fix",
+   "flags": [
+    "B"
+   ],
+   "reason": "1年の見出し語の説明に「ふしのあるひびき」は難しい。「ふし」も「ひびき」も1年生の言葉ではない。",
+   "suggest": {
+    "imi": [
+     "歌や楽器で作り出す、美しい音のながれ。"
+    ],
+    "reibun": [
+     "音楽に合わせて手をたたいた。"
+    ]
+   }
+  },
+  {
+   "id": "k31590",
+   "hyoki": "音楽会",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k31600",
+   "hyoki": "音楽室",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k31750",
+   "hyoki": "温室",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_音数",
+   "hyoki": "音数",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k31860",
+   "hyoki": "温泉",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k31940",
+   "hyoki": "温度",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_音読",
+   "hyoki": "音読",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_音読カード",
+   "hyoki": "音読カード",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_温度計",
+   "hyoki": "温度計",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k31990",
+   "hyoki": "女",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k32020",
+   "hyoki": "女の子",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k32100",
+   "hyoki": "おんぶ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_音符",
+   "hyoki": "音符",
+   "verdict": "fix",
+   "flags": [
+    "C",
+    "D"
+   ],
+   "reason": "「楽ふ」が混ぜ書き。「楽譜」に。2年の見出し語の例文にリコーダー（3年から）は早い。",
+   "suggest": {
+    "imi": [
+     "楽譜に書く、音の高さや長さをあらわすしるし。"
+    ],
+    "reibun": [
+     "音符を見ながら歌をうたった。"
+    ]
+   }
+  },
+  {
+   "id": "g_音読み",
+   "hyoki": "音読み",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_オンライン",
+   "hyoki": "オンライン",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k32250",
+   "hyoki": "か",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "例文の「かにさされて」は「蟹」と読めてしまう。ひらがな見出しの語は例文の前後に気をつけたい。"
+  },
+  {
+   "id": "k32400",
+   "hyoki": "かあかあ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k32460",
+   "hyoki": "カード",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k32490",
+   "hyoki": "カーブ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k32510",
+   "hyoki": "かい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k32540",
+   "hyoki": "貝",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k32570",
+   "hyoki": "会",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k32580",
+   "hyoki": "回",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k32610",
+   "hyoki": "階",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k32730",
+   "hyoki": "会員",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "図書館は会員制ではない。「図書館の会員」とは言わない。",
+   "suggest": {
+    "imi": [
+     "あるあつまりに入っている人。"
+    ],
+    "reibun": [
+     "町の子ども会の会員になった。"
+    ]
+   }
+  },
+  {
+   "id": "k32840",
+   "hyoki": "開会",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k32920",
+   "hyoki": "快活",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "theme が kurashi。気持ちを表す語なので kokoro。"
+  },
+  {
+   "id": "k32850",
+   "hyoki": "海外",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k32950",
+   "hyoki": "かいがら",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文が「貝」の項の例文（海べで白い貝を三つひろった）とほぼ同じ。辞典の中で並ぶ語なので替える。theme も karada でなく ikimono。",
+   "suggest": {
+    "imi": [
+     "貝の体をつつんでいる、かたいから。"
+    ],
+    "reibun": [
+     "かいがらを耳に当てると音が聞こえた。"
+    ]
+   }
+  },
+  {
+   "id": "g_開脚跳び",
+   "hyoki": "開脚跳び",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "C"
+   ],
+   "reason": "「とび箱の上で足を開いて」だと箱の上に立つように読める。手をついてとびこす動きが抜けている。例文の「四だん」は混ぜ書き。",
+   "suggest": {
+    "imi": [
+     "とび箱に手をついて、足を左右に開いてとびこすやり方。"
+    ],
+    "reibun": [
+     "開脚跳びで四段をとべた。"
+    ]
+   }
+  },
+  {
+   "id": "g_階級",
+   "hyoki": "階級",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k33050",
+   "hyoki": "会議",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k33260",
+   "hyoki": "会計",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "theme が kokoro。お金の話なので shakai。"
+  },
+  {
+   "id": "k33280",
+   "hyoki": "解決",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k33310",
+   "hyoki": "蚕",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k33580",
+   "hyoki": "改札口",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "theme が katachi。場所なので basho。"
+  },
+  {
+   "id": "k33590",
+   "hyoki": "解散",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k33620",
+   "hyoki": "開始",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "「試合が開始した」は据わりが悪い。子どもが言う形なら「試合を開始した」。",
+   "suggest": {
+    "imi": [
+     "ものごとを始めること。"
+    ],
+    "reibun": [
+     "合図とともに試合を開始した。"
+    ]
+   }
+  },
+  {
+   "id": "k33680",
+   "hyoki": "会社",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k33690",
+   "hyoki": "かいしゃく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k33820",
+   "hyoki": "会場",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k33830",
+   "hyoki": "海上",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k34060",
+   "hyoki": "改正",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k34090",
+   "hyoki": "開設",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k34100",
+   "hyoki": "解説",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k34160",
+   "hyoki": "改善",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k34260",
+   "hyoki": "海草",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "「海草」（アマモなど）と「海藻」（わかめ・こんぶ）は別。関連語のわかめは海藻で、例文の「岩に生える」も海藻のようす。"
+  },
+  {
+   "id": "k34290",
+   "hyoki": "改造",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k34330",
+   "hyoki": "かいぞく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k34370",
+   "hyoki": "かいたく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k34440",
+   "hyoki": "階段",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文の「二だん」が混ぜ書き。「足を一つずつかけて」も分かりにくい。",
+   "suggest": {
+    "imi": [
+     "段になっていて、上ったり下りたりできる通り道。"
+    ],
+    "reibun": [
+     "階段を二段とばしでかけ上がった。"
+    ]
+   }
+  },
+  {
+   "id": "k34540",
+   "hyoki": "かいちゅうでんとう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k34570",
+   "hyoki": "会長",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "委員会をまとめる人は「委員長」。「委員会の会長」とは言わない。",
+   "suggest": {
+    "imi": [
+     "そのあつまりをまとめる、いちばん上の人。"
+    ],
+    "reibun": [
+     "児童会の会長にえらばれた。"
+    ]
+   }
+  },
+  {
+   "id": "k34710",
+   "hyoki": "回転",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "「回転しながら止まった」は矛盾して読める。回っているようすを見せる例文にする。",
+   "suggest": {
+    "imi": [
+     "ぐるぐる回ること。"
+    ],
+    "reibun": [
+     "こまが勢いよく回転している。"
+    ]
+   }
+  },
+  {
+   "id": "k34750",
+   "hyoki": "回答",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k34760",
+   "hyoki": "解答",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文の「赤えんぴつ」が混ぜ書き。「赤鉛筆」に。",
+   "suggest": {
+    "imi": [
+     "問題をといて、答えを出すこと。その答え。"
+    ],
+    "reibun": [
+     "テストの解答を赤鉛筆で直した。"
+    ]
+   }
+  },
+  {
+   "id": "k34960",
+   "hyoki": "開発",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k35050",
+   "hyoki": "回復",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_回文",
+   "hyoki": "回文",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k35090",
+   "hyoki": "かいほう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k35140",
+   "hyoki": "解放",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k35250",
+   "hyoki": "海面",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k35320",
+   "hyoki": "買い物",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k35480",
+   "hyoki": "海流",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k35490",
+   "hyoki": "改良",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_回路",
+   "hyoki": "回路",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k35590",
+   "hyoki": "会話",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_会話文",
+   "hyoki": "会話文",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k35620",
+   "hyoki": "買う",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "theme が kokoro。買い物の語なので shakai。"
+  },
+  {
+   "id": "k35630",
+   "hyoki": "飼う",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_返し縫い",
+   "hyoki": "返し縫い",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「一はり分」が混ぜ書き。例文の「はし」も何のはしか分からない。",
+   "suggest": {
+    "imi": [
+     "ひと針もどってから先へ進む、じょうぶなぬい方。"
+    ],
+    "reibun": [
+     "布のはしを返し縫いしてほつれを止めた。"
+    ]
+   }
+  },
+  {
+   "id": "k35710",
+   "hyoki": "返す",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k35720",
+   "hyoki": "かえす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "theme が karada。生き物なので ikimono。"
+  },
+  {
+   "id": "k35750",
+   "hyoki": "かえって",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k35770",
+   "hyoki": "帰り",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_帰りの会",
+   "hyoki": "帰りの会",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "帰りの会はもう教室にいる子が始めるもので、「あつまる時間」ではない。何をする時間かが抜けている。",
+   "suggest": {
+    "imi": [
+     "帰る前に、その日のことや明日のよていを話す時間。"
+    ],
+    "reibun": [
+     "帰りの会で先生の話を聞いた。"
+    ]
+   }
+  },
+  {
+   "id": "k35810",
+   "hyoki": "帰り道",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k35820",
+   "hyoki": "かえりみる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k35830",
+   "hyoki": "返る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k35830_代える",
+   "hyoki": "代える",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k35830_帰る",
+   "hyoki": "帰る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k35840",
+   "hyoki": "かえる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "theme が karada。生き物なので ikimono。"
+  },
+  {
+   "id": "k35850",
+   "hyoki": "変える",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k35880",
+   "hyoki": "顔",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "theme が kokoro。体なので karada。"
+  },
+  {
+   "id": "k35910",
+   "hyoki": "家屋",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k35930",
+   "hyoki": "顔つき",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k35980",
+   "hyoki": "香り",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k35990",
+   "hyoki": "香る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k36060",
+   "hyoki": "かかえる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k36070",
+   "hyoki": "価格",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文の「野さい」が混ぜ書き。「野菜」に。",
+   "suggest": {
+    "imi": [
+     "品物を買うときにはらうお金。ねだん。"
+    ],
+    "reibun": [
+     "野菜の価格が上がったと聞いた。"
+    ]
+   }
+  },
+  {
+   "id": "k36120",
+   "hyoki": "かかげる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k36150",
+   "hyoki": "かかと",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "意味は「足のうら」の話なのに、例文の「くつのかかと」はくつの部分。意味と例文が食いちがう。theme も ie でなく karada。",
+   "suggest": {
+    "imi": [
+     "足のうらのうしろの、まるい所。"
+    ],
+    "reibun": [
+     "走ったらかかとがいたくなった。"
+    ]
+   }
+  },
+  {
+   "id": "k36250",
+   "hyoki": "係",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k36300",
+   "hyoki": "かかる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k36350",
+   "hyoki": "かかわる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k36080",
+   "hyoki": "化学",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "theme が kokoro。理科なので shizen。"
+  },
+  {
+   "id": "k36090",
+   "hyoki": "科学",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "同じ文の中で「実験」は漢字、「かんさつ」はひらがなで不統一。ふりがなが付く辞典なので「観察」に。theme も kokoro でなく shizen。",
+   "suggest": {
+    "imi": [
+     "自然のしくみを、実験や観察でたしかめてきまりを見つける研究。"
+    ],
+    "reibun": [
+     "科学の本を借りて、宇宙のことを調べた。"
+    ]
+   }
+  },
+  {
+   "id": "k36100",
+   "hyoki": "科学者",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k36110",
+   "hyoki": "科学的",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "theme が kokoro。"
+  },
+  {
+   "id": "k36170",
+   "hyoki": "鏡",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k36190",
+   "hyoki": "かがむ",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「しせい」だけひらがなで混ぜ書き。「姿勢」に。",
+   "suggest": {
+    "imi": [
+     "ひざや体を曲げて、姿勢を低くする。"
+    ],
+    "reibun": [
+     "かがんでくつのひもを結んだ。"
+    ]
+   }
+  },
+  {
+   "id": "k36210",
+   "hyoki": "かがやかしい",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "「記録を出して卒業した」はつながりが変。記録は「残す」。",
+   "suggest": {
+    "imi": [
+     "見ていてまぶしいほど、りっぱですばらしいようす。"
+    ],
+    "reibun": [
+     "兄はかがやかしい記録を残して卒業した。"
+    ]
+   }
+  },
+  {
+   "id": "g_かがり縫い",
+   "hyoki": "かがり縫い",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "p_香川県",
+   "hyoki": "香川県",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k36410",
+   "hyoki": "かき",
+   "verdict": "fix",
+   "flags": [
+    "B"
+   ],
+   "reason": "1年の見出し語の説明に「じゅくす」は上の学年の言葉。",
+   "suggest": {
+    "imi": [
+     "秋にだいだい色にうれる、あまい木の実。"
+    ],
+    "reibun": [
+     "庭のかきが色づいてきた。"
+    ]
+   }
+  },
+  {
+   "id": "k36520",
+   "hyoki": "書き表す",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k36590",
+   "hyoki": "書き方",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「じゅんばんや形のきまり」だと書き順・字形の話になり、例文の「手紙の書き方」（組み立て方）に届かない。theme も kokoro でなく kotoba。",
+   "suggest": {
+    "imi": [
+     "文字や文をかくときの、やり方。"
+    ],
+    "reibun": [
+     "手紙の書き方を先生に教わった。"
+    ]
+   }
+  },
+  {
+   "id": "k36620",
+   "hyoki": "かきこむ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_書き順",
+   "hyoki": "書き順",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_書き出し",
+   "hyoki": "書き出し",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k36710",
+   "hyoki": "書き出す",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k36740",
+   "hyoki": "書き付ける",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k36800",
+   "hyoki": "書き留める",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k36860",
+   "hyoki": "かきね",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k36880",
+   "hyoki": "書き始める",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「そこから」の「そこ」が何も指していない。消しても意味は変わらない。",
+   "suggest": {
+    "imi": [
+     "文や字をかくことを、はじめる。"
+    ],
+    "reibun": [
+     "作文を書き始めたら止まらなくなった。"
+    ]
+   }
+  },
+  {
+   "id": "k36900",
+   "hyoki": "かきまわす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k36470",
+   "hyoki": "かぎ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k37040",
+   "hyoki": "限り",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k37050",
+   "hyoki": "限り無い",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "送り仮名が「限り無い」。ふつうは「限りない」と書く。"
+  },
+  {
+   "id": "k37060",
+   "hyoki": "限る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k37080",
+   "hyoki": "欠く",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「なしですませる」だと、わざとしないように読める。例文の「水やりを欠く」も、ふつうは「欠かす」を使う。",
+   "suggest": {
+    "imi": [
+     "なくてはならないものを、持っていない。"
+    ],
+    "reibun": [
+     "相手への思いやりを欠いた言い方だった。"
+    ]
+   }
+  },
+  {
+   "id": "k37090",
+   "hyoki": "書く",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k37100",
+   "hyoki": "かく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "pos が「名詞」になっているが、意味も例文も動詞。"
+  },
+  {
+   "id": "k37390",
+   "hyoki": "かくご",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k37530",
+   "hyoki": "各種",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k37440",
+   "hyoki": "各自",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k37500",
+   "hyoki": "確実",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k37630",
+   "hyoki": "かくす",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文の「けしゴム」が混ぜ書き。「消しゴム」に。",
+   "suggest": {
+    "imi": [
+     "人に見つからないところに入れて、見えないようにする。"
+    ],
+    "reibun": [
+     "弟がぼくの消しゴムをかくした。"
+    ]
+   }
+  },
+  {
+   "id": "g_画数",
+   "hyoki": "画数",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k37690",
+   "hyoki": "拡声器",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "大きくするのは「言葉」ではなく「声」。言葉を大きくすると読むと、字を大きくする道具に取れる。",
+   "suggest": {
+    "imi": [
+     "声を大きくして、遠くまでとどかせる道具。"
+    ],
+    "reibun": [
+     "先生が拡声器で全校に呼びかけた。"
+    ]
+   }
+  },
+  {
+   "id": "k37740",
+   "hyoki": "拡大",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_拡大図",
+   "hyoki": "拡大図",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k37790",
+   "hyoki": "各地",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_角柱",
+   "hyoki": "角柱",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k37860",
+   "hyoki": "角度",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k38040",
+   "hyoki": "格別",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "pos が「副詞」。「格別だ」の形もあるので形容動詞も立つ。"
+  },
+  {
+   "id": "k38280",
+   "hyoki": "かくれる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k38290",
+   "hyoki": "かくれんぼ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  }
+ ]
+}

@@ -1,0 +1,1694 @@
+{
+ "summary": {
+  "total": 200,
+  "ok": 174,
+  "flag_A": 11,
+  "flag_B": 3,
+  "flag_C": 6,
+  "flag_D": 13,
+  "comment": "機械検査（check_ai.py）は0件で、残ったのは人の目でしか出ない問題だった。いちばん多いのは例文で、意味の言い換えになっているもの（言う）、意味と別の使い方を見せているもの（勇ましい＝たいこの音、一番の②）、学校の実際とちがうもの（委員＝かざりの委員、アレルギー＝給食を分けてもらう）が目立つ。次が意味の作り方で、一年・一週間のように暦にしばって例文とずれたもの、射る＝「まとに当てる」、あわれむ＝「やさしくする」のような余計な限定・付け足しがある。混ぜ書き（消どく・野さい2か所・三十だん）が4語あるので、全体を一度grepしたほうがよい。ほかに、いだい＝名詞（りっぱ・静かは形容動詞）、あるいは＝その他（または・それとも・もしくはは接続詞）という品詞のゆれと、犬・家・いなかが「人・家族・なかま」、いそ・あわただしいが「数・量」など、なかまの分類（theme）の取りちがえが10語ほどあった。"
+ },
+ "items": [
+  {
+   "id": "k6670",
+   "hyoki": "有様",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k6720",
+   "hyoki": "ありのまま",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k6780",
+   "hyoki": "ある",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k6790",
+   "hyoki": "ある",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k6800",
+   "hyoki": "あるいは",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "品詞が「その他」。または・それとも・もしくはは接続詞なのに、あるいはだけ「その他」になっている。例文も主語がなく、宙にういた文。",
+   "suggest": {
+    "imi": [
+     "二つのうち、どちらかをえらぶときに使う言葉。"
+    ],
+    "reibun": [
+     "名前は、えんぴつあるいはペンで書く。"
+    ]
+   }
+  },
+  {
+   "id": "g_アルカリ性",
+   "hyoki": "アルカリ性",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k6830",
+   "hyoki": "歩き出す",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「人や物が、足を運んで進みはじめる」——物に足はない。歩くのは人か動物。",
+   "suggest": {
+    "imi": [
+     "止まっていた人や動物が、足を前に出して進みはじめる。"
+    ],
+    "reibun": [
+     "赤ちゃんがはじめて歩き出した。"
+    ]
+   }
+  },
+  {
+   "id": "k6840",
+   "hyoki": "歩き回る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k6850",
+   "hyoki": "歩く",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k6860",
+   "hyoki": "アルコール",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「消どく」は混ぜ書き。ふりがなが付く辞典なので「消毒」と書く。",
+   "suggest": {
+    "imi": [
+     "もえやすく、においの強い水のようなもの。手の消毒にも使う。"
+    ],
+    "reibun": [
+     "手をアルコールで消毒した。"
+    ]
+   }
+  },
+  {
+   "id": "g_アルコールランプ",
+   "hyoki": "アルコールランプ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k6900",
+   "hyoki": "アルバム",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k6970",
+   "hyoki": "あれ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k7010",
+   "hyoki": "あれち",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k7060",
+   "hyoki": "あれる",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "意味は天気の話だけなのに、例文の主語は海。海があれるほうも意味に入れないと、例文がうかない。",
+   "suggest": {
+    "imi": [
+     "風や雨が強くなって、天気や海のようすが悪くなる。",
+     "手やはだが、かさかさになる。"
+    ],
+    "reibun": [
+     "海があれて船が出せない。",
+     "冬になると手があれる。"
+    ]
+   }
+  },
+  {
+   "id": "t_アレルギー",
+   "hyoki": "アレルギー",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "「給食を分けてもらう」は「おすそ分けしてもらう」と読める。学校で実際にしている対応（食べられない物をのぞく・べつのおかずにする）で書く。",
+   "suggest": {
+    "imi": [
+     "ある食べ物やほこりで、体がかゆくなったり、はれたりすること。"
+    ],
+    "reibun": [
+     "アレルギーのある子は、べつのおかずを食べる。"
+    ]
+   }
+  },
+  {
+   "id": "k7070",
+   "hyoki": "あわ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k7100",
+   "hyoki": "合わす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k7120",
+   "hyoki": "合わせる",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "一つの意味欄に「一つにする」と「ずれないようにそろえる」の二つが同居している。①②に分ける。",
+   "suggest": {
+    "imi": [
+     "二つ以上のものを、一つにする。",
+     "ずれないように、ぴったりそろえる。"
+    ],
+    "reibun": [
+     "二人で力を合わせて、荷物を運んだ。",
+     "みんなで声を合わせて歌った。"
+    ]
+   }
+  },
+  {
+   "id": "k7140",
+   "hyoki": "あわただしい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k7200",
+   "hyoki": "あわてもの",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k7210",
+   "hyoki": "あわてる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k7280",
+   "hyoki": "あわれむ",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "あわれむは「かわいそうだと思う」まで。「やさしくする」は余計な付け足し（あわれむような目で見る、はやさしくしていない）。",
+   "suggest": {
+    "imi": [
+     "弱い人や生き物を、かわいそうだと思う。"
+    ],
+    "reibun": [
+     "けがをした犬をあわれんで水をやった。"
+    ]
+   }
+  },
+  {
+   "id": "k7290",
+   "hyoki": "案",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k7360",
+   "hyoki": "案外",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_アンケート",
+   "hyoki": "アンケート",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_暗算",
+   "hyoki": "暗算",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_暗唱",
+   "hyoki": "暗唱",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k7600",
+   "hyoki": "安心",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k7630",
+   "hyoki": "安全",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_安全めがね",
+   "hyoki": "安全めがね",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k7650",
+   "hyoki": "あんた",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k7740",
+   "hyoki": "アンテナ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k7770",
+   "hyoki": "あんな",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k7780",
+   "hyoki": "案内",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k7910",
+   "hyoki": "あんまり",
+   "verdict": "fix",
+   "flags": [
+    "B"
+   ],
+   "reason": "2年の見出しに「度をこして」は重い。また「あんまりうれしくて」は「思っていたよりずっと」ではなく「とても」の使い方。",
+   "suggest": {
+    "imi": [
+     "ふつうよりずっと。とても。",
+     "たいして。「ない」といっしょに使う言い方。"
+    ],
+    "reibun": [
+     "あんまりうれしくてとび上がった。",
+     "今日はあんまり寒くない。"
+    ]
+   }
+  },
+  {
+   "id": "g_アンモニア水",
+   "hyoki": "アンモニア水",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k8040",
+   "hyoki": "胃",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k8110",
+   "hyoki": "いい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k8130",
+   "hyoki": "言い合う",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k8160",
+   "hyoki": "言い表す",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k8170",
+   "hyoki": "いいえ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k8250",
+   "hyoki": "いい加減",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_言い方",
+   "hyoki": "言い方",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k8410",
+   "hyoki": "言い出す",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k8470",
+   "hyoki": "言い付け",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k8680",
+   "hyoki": "言い分",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k8700",
+   "hyoki": "言い回し",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k8780",
+   "hyoki": "委員",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "「かざりの委員」は学校にない（かざりは係）。意味も「みんなにたのまれて係の仕事をする人」で、係と委員が混ざっている。委員は選ばれてなるもの。",
+   "suggest": {
+    "imi": [
+     "みんなから選ばれて、決まった仕事をする人。"
+    ],
+    "reibun": [
+     "今年は給食委員になった。"
+    ]
+   }
+  },
+  {
+   "id": "k8790",
+   "hyoki": "委員会",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_委員長",
+   "hyoki": "委員長",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k8800",
+   "hyoki": "言う",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "例文が意味の言い換え（「思ったこと」をそのまま使っている）。しかも「はっきり言う」というしつけの文で、場面が見えない。",
+   "suggest": {
+    "imi": [
+     "思ったことを、声に出す。"
+    ],
+    "reibun": [
+     "妹に、早く行こうと言った。"
+    ]
+   }
+  },
+  {
+   "id": "k8820",
+   "hyoki": "家",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k8970",
+   "hyoki": "以下",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "算数の言葉として「五以下の数字」は誤り。丸をつけるのは数字ではなく数。以上の項目は「十以上の点」と正しく書けている。",
+   "suggest": {
+    "imi": [
+     "ある数と同じか、それより小さいこと。"
+    ],
+    "reibun": [
+     "五以下の数に丸をつけた。"
+    ]
+   }
+  },
+  {
+   "id": "k9020",
+   "hyoki": "いかが",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k9070",
+   "hyoki": "生かす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k9100",
+   "hyoki": "いかだ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k9210",
+   "hyoki": "いかり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k8990",
+   "hyoki": "いが",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k9000",
+   "hyoki": "意外",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k9010",
+   "hyoki": "以外",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k9050",
+   "hyoki": "医学",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k9290",
+   "hyoki": "息",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "「息が上がった」は2年生の言い回しではないし、意味（口や鼻から出し入れする空気）の手本にもなっていない。",
+   "suggest": {
+    "imi": [
+     "口や鼻から出したり入れたりする空気。"
+    ],
+    "reibun": [
+     "寒い日は、白い息が出る。"
+    ]
+   }
+  },
+  {
+   "id": "k9310",
+   "hyoki": "行き",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k9400",
+   "hyoki": "いきいき",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k9430",
+   "hyoki": "勢い",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k9460",
+   "hyoki": "生き返る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_息継ぎ",
+   "hyoki": "息継ぎ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k9700",
+   "hyoki": "いきなり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k9770",
+   "hyoki": "生き物",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k9840",
+   "hyoki": "生きる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k9900",
+   "hyoki": "いく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k10010",
+   "hyoki": "いくつ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k10070",
+   "hyoki": "いくら",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k10080",
+   "hyoki": "いくらか",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k10110",
+   "hyoki": "池",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k10120",
+   "hyoki": "いけがき",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k10160",
+   "hyoki": "いけない",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k10210",
+   "hyoki": "意見",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k10230",
+   "hyoki": "以後",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k10480",
+   "hyoki": "勇ましい",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "意味は人のようすなのに、例文はたいこの音。意味に合う場面にする。",
+   "suggest": {
+    "imi": [
+     "こわがらずに、元気よく立ち向かうようす。"
+    ],
+    "reibun": [
+     "弟は勇ましく、暗い道を先に歩いた。"
+    ]
+   }
+  },
+  {
+   "id": "k10590",
+   "hyoki": "石",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k10610",
+   "hyoki": "意志",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "p_石川県",
+   "hyoki": "石川県",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k10770",
+   "hyoki": "石段",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文の「三十だん」が混ぜ書き。意味の「のぼりおりのだん」も声に出すとつかえる。",
+   "suggest": {
+    "imi": [
+     "かたい岩をならべて作った、かいだん。"
+    ],
+    "reibun": [
+     "神社の石段を三十段のぼった。"
+    ]
+   }
+  },
+  {
+   "id": "k10880",
+   "hyoki": "医者",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k10640",
+   "hyoki": "意地",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k10860",
+   "hyoki": "いじめる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k10970",
+   "hyoki": "以上",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k10980",
+   "hyoki": "異常",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k11040",
+   "hyoki": "いじる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k11050",
+   "hyoki": "意地悪",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k11100",
+   "hyoki": "いす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k11210",
+   "hyoki": "以前",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k11230",
+   "hyoki": "いそ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k11260",
+   "hyoki": "いそがしい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k11300",
+   "hyoki": "急ぐ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k11360",
+   "hyoki": "板",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k11370",
+   "hyoki": "痛い",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k11440",
+   "hyoki": "いたす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k11460",
+   "hyoki": "いたずら",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k11470",
+   "hyoki": "頂",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k11490",
+   "hyoki": "いただく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k11540",
+   "hyoki": "板の間",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k11580",
+   "hyoki": "痛み",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k11600",
+   "hyoki": "痛む",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_いためる",
+   "hyoki": "いためる",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "C"
+   ],
+   "reason": "いためるのはフライパン（家庭科の調理実習もフライパン）。なべは「にる」の道具。「野さい」は混ぜ書き。",
+   "suggest": {
+    "imi": [
+     "フライパンに油をひいて、まぜながら火を通す。"
+    ],
+    "reibun": [
+     "野菜をいためて、朝ごはんを作った。"
+    ]
+   }
+  },
+  {
+   "id": "k11630",
+   "hyoki": "痛める",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k11660",
+   "hyoki": "至る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k11690",
+   "hyoki": "いたわる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k11390",
+   "hyoki": "いだい",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "品詞が名詞になっているが、例文は「いだいな」＝形容動詞（りっぱ・静かは形容動詞で入っている）。意味も「〜ようす。」の型にそろえる。",
+   "suggest": {
+    "imi": [
+     "人よりずばぬけて、りっぱなようす。"
+    ],
+    "reibun": [
+     "昔の人のいだいな仕事を調べた。"
+    ]
+   }
+  },
+  {
+   "id": "k11700",
+   "hyoki": "一",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k11710",
+   "hyoki": "市",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k11720",
+   "hyoki": "位置",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k11730",
+   "hyoki": "いちいち",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k11750",
+   "hyoki": "一応",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k11770",
+   "hyoki": "一月",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k11840",
+   "hyoki": "一時",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k11850",
+   "hyoki": "いちじく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k11870",
+   "hyoki": "著しい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k11950",
+   "hyoki": "一度",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k11960",
+   "hyoki": "一同",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k11990",
+   "hyoki": "一度に",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k12000",
+   "hyoki": "一日",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_一年",
+   "hyoki": "一年",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "意味を「一月から十二月」に限っているのに、例文「一年たって」は暦とは関係のない十二か月。意味のほうを広げる。",
+   "suggest": {
+    "imi": [
+     "十二か月の間。一月から十二月まで。",
+     "小学校に入って、はじめの学年。"
+    ],
+    "reibun": [
+     "一年たって、木が大きくなった。",
+     "妹は一年で、ぼくは四年だ。"
+    ]
+   }
+  },
+  {
+   "id": "k12050",
+   "hyoki": "一年生",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_一の位",
+   "hyoki": "一の位",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k12060",
+   "hyoki": "市場",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「野さい」は混ぜ書き。",
+   "suggest": {
+    "imi": [
+     "魚や野菜などを、たくさん売り買いするところ。"
+    ],
+    "reibun": [
+     "朝早く、市場に魚を見に行った。"
+    ]
+   }
+  },
+  {
+   "id": "k12080",
+   "hyoki": "一番",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "②「じゅんばんのはじめ」の例文が「一番前の席」で、①の「もっとも」の使い方になっている。②の手本になる文に。",
+   "suggest": {
+    "imi": [
+     "くらべたときに、もっとも上であること。",
+     "じゅんばんの、はじめ。"
+    ],
+    "reibun": [
+     "かけっこで一番になった。",
+     "歌の一番だけをみんなで歌った。"
+    ]
+   }
+  },
+  {
+   "id": "k12100",
+   "hyoki": "一部",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k12120",
+   "hyoki": "一部分",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k12170",
+   "hyoki": "一面",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k12280",
+   "hyoki": "胃腸",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k12290",
+   "hyoki": "いちょう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k12360",
+   "hyoki": "一流",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k12470",
+   "hyoki": "一気",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k12560",
+   "hyoki": "一個",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k12590",
+   "hyoki": "一向",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k12620",
+   "hyoki": "一切",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "「へやのごみを一切かたづけた」とは言わない。今の一切は「一切〜ない」の形が主。名詞の使い方と打ち消しの使い方を分けて出す（品詞も名詞・副詞）。",
+   "suggest": {
+    "imi": [
+     "すべて。のこらず全部。",
+     "まったく。あとに「ない」がつく言い方。"
+    ],
+    "reibun": [
+     "かざりつけの一切を、六年生がひきうけた。",
+     "弟は一切、手つだわなかった。"
+    ]
+   }
+  },
+  {
+   "id": "k12690",
+   "hyoki": "一種",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「野さい」は混ぜ書き。",
+   "suggest": {
+    "imi": [
+     "なかまのうちの、ひとつ。"
+    ],
+    "reibun": [
+     "トマトは野菜の一種だ。"
+    ]
+   }
+  },
+  {
+   "id": "t_一週間",
+   "hyoki": "一週間",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "意味を「日曜日から土曜日」に限っているのに、例文「一週間ずっと」は曜日と関係のない七日。意味のほうを広げる。",
+   "suggest": {
+    "imi": [
+     "七日の間。日曜日から土曜日まで。"
+    ],
+    "reibun": [
+     "一週間ずっと雨がふりつづいた。"
+    ]
+   }
+  },
+  {
+   "id": "k12720",
+   "hyoki": "いっしょ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k12730",
+   "hyoki": "一生",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k12760",
+   "hyoki": "いっしょうけんめい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k12770",
+   "hyoki": "一心",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k12900",
+   "hyoki": "一体",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k12940",
+   "hyoki": "いっち",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k12990",
+   "hyoki": "一定",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k13020",
+   "hyoki": "一点",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k13090",
+   "hyoki": "いっぱい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k13100",
+   "hyoki": "いっぱん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k13170",
+   "hyoki": "一方",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k12390",
+   "hyoki": "いつ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k12400",
+   "hyoki": "いつか",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k12410",
+   "hyoki": "いつか",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k12610",
+   "hyoki": "いつごろ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k12970",
+   "hyoki": "五つ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k13180",
+   "hyoki": "いつまでも",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k13190",
+   "hyoki": "いつも",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_意図",
+   "hyoki": "意図",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k13270",
+   "hyoki": "糸",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k13380",
+   "hyoki": "いとこ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k13290",
+   "hyoki": "井戸",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k13340",
+   "hyoki": "移動",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k13510",
+   "hyoki": "以内",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k13530",
+   "hyoki": "いなか",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k13560",
+   "hyoki": "いなご",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k13600",
+   "hyoki": "いななく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k13670",
+   "hyoki": "犬",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k13700",
+   "hyoki": "いね",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k13710",
+   "hyoki": "いねかり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k13730",
+   "hyoki": "いねむり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k13780",
+   "hyoki": "命",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k13810",
+   "hyoki": "いのる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "p_茨城県",
+   "hyoki": "茨城県",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k13850",
+   "hyoki": "いばる",
+   "verdict": "fix",
+   "flags": [
+    "B"
+   ],
+   "reason": "2年の見出しの説明に「ふるまう」は重い。",
+   "suggest": {
+    "imi": [
+     "じぶんがすごいと思って、人にえらそうにする。"
+    ],
+    "reibun": [
+     "兄がとくいそうにいばる。"
+    ]
+   }
+  },
+  {
+   "id": "k14080",
+   "hyoki": "今",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k14110",
+   "hyoki": "いまごろ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k14130",
+   "hyoki": "今し方",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k14150",
+   "hyoki": "いましめる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k14190",
+   "hyoki": "いまに",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k14200",
+   "hyoki": "いまにも",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k14250",
+   "hyoki": "意味",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k14310",
+   "hyoki": "いも",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k14320",
+   "hyoki": "妹",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k14390",
+   "hyoki": "いや",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k14400",
+   "hyoki": "いや",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k14440",
+   "hyoki": "いやがる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k14550",
+   "hyoki": "いよいよ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k14580",
+   "hyoki": "以来",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k14650",
+   "hyoki": "いらっしゃい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k14670",
+   "hyoki": "いらっしゃる",
+   "verdict": "fix",
+   "flags": [
+    "B"
+   ],
+   "reason": "2年の見出しの説明に「目上の人」は重い。先生・お客さんと具体で書く。",
+   "suggest": {
+    "imi": [
+     "先生やお客さんが、そこにいる、来る、行くことをていねいに言う言葉。"
+    ],
+    "reibun": [
+     "先生が教室にいらっしゃる。"
+    ]
+   }
+  },
+  {
+   "id": "k14720",
+   "hyoki": "入り口",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k14820",
+   "hyoki": "いる",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "①「外から中へ進んで、見えなくなる」は広すぎる。今この形で使うのは日や月がしずむときで、例文もそうなっている。",
+   "suggest": {
+    "imi": [
+     "日や月が、しずんでかくれる。",
+     "気持ちがそちらに向いて、すきになる。"
+    ],
+    "reibun": [
+     "夕方、日が西の山にいる。",
+     "妹はこの絵本が気にいっている。"
+    ]
+   }
+  },
+  {
+   "id": "k14840",
+   "hyoki": "いる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k14850",
+   "hyoki": "いる",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "射るは矢をはなつこと。「まとに当てる」だと、外れたときは射たことにならなくなる。例文の「矢をいた」も「居た」と読みまちがえる。",
+   "suggest": {
+    "imi": [
+     "弓を使って、矢をとばす。"
+    ],
+    "reibun": [
+     "まとをねらって、矢をいる。"
+    ]
+   }
+  },
+  {
+   "id": "k14870",
+   "hyoki": "衣類",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k14940",
+   "hyoki": "いれかえ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k14950",
+   "hyoki": "いれかえる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k14970",
+   "hyoki": "いれかわる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  }
+ ]
+}

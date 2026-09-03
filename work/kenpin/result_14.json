@@ -1,0 +1,1747 @@
+{
+ "summary": {
+  "total": 200,
+  "ok": 168,
+  "flag_A": 4,
+  "flag_B": 1,
+  "flag_C": 23,
+  "flag_D": 8,
+  "comment": "いちばん多いのは混ぜ書きで、直した三十二語のうち十六語がこれ。「消ぼう車」「校しゃ」「時こく」「牛にゅう」「自てん車」「たん生日」「はく物館」「かち負け」「印刷きかい」「れんらく帳」「五しゅう」「自己しょうかい」「じゅん番」「えん筆」は、どれもこの辞典自身が見出し語では「消防車」「校舎」「時刻」「牛乳」「自転車」「誕生日」「博物館」「機械」「連絡帳」「紹介」「順番」「えんぴつ」とちゃんと書いている言葉で、本文だけがゆれている。ふりがなが付くので全部漢字（えんぴつだけひらがな）にそろえた。次に多いのが例文の作りで、「タイムが進歩した」（進歩の誤用）、「しょうがい畑」（一語に読める）、「駅の前は…町だ」（主語と述語が合わない）、「山の空気がしんせん」（意味2ではなく意味1の使い方）など、意味と例文が食いちがう型が目立つ。意味そのものの間違いは少ないが、「心（しん）」は中身が「芯」のもので、「えん筆の心」「心から冷えて」は子どもが「こころ」と読んでしまうため、表記から見直しが要る。学年に対して難しい言葉はほとんどなく、引っかかったのは三年の「商業」の「仕入れて」くらいだった。なお、直しの対象外だが、関連する言葉の欄にも「消ぼう」「校しゃ」「音ぷ」「記ろく」「事こ」「消火き」「じゅん番」など同じ混ぜ書きが残っている。品詞は「しょう（背負う）」が名詞、「しんせん」が名詞のままで、それぞれ動詞・形容動詞に直す。"
+ },
+ "items": [
+  {
+   "id": "g_商",
+   "hyoki": "商",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k112240",
+   "hyoki": "しょう",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "品詞が「名詞」になっているが、意味も例文も動詞のはたらき。動詞に直す。意味と例文はこのままでよい。",
+   "suggest": {
+    "imi": [
+     "背中に物をのせて、はこぶ。"
+    ],
+    "reibun": [
+     "重いにもつをしょうと、かたがいたくなる。"
+    ]
+   }
+  },
+  {
+   "id": "k112290",
+   "hyoki": "省",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k112360",
+   "hyoki": "賞",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k112670",
+   "hyoki": "消化",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文の「い」が一字のひらがなで、読んだ子がつまずく。ふりがなが付く辞典なので「胃」と書く。",
+   "suggest": {
+    "imi": [
+     "食べた物を、体に取り入れられる形に変えること。"
+    ],
+    "reibun": [
+     "食べた物が胃に送られて消化される。"
+    ]
+   }
+  },
+  {
+   "id": "k112680",
+   "hyoki": "消火",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "C"
+   ],
+   "reason": "「もえているのを止める」では火を消すことがぼやける。例文の「消ぼう車」は混ぜ書き（消防車）。",
+   "suggest": {
+    "imi": [
+     "火事などの火を、水をかけて消すこと。"
+    ],
+    "reibun": [
+     "消防車が来て、消火がはじまった。"
+    ]
+   }
+  },
+  {
+   "id": "k112690",
+   "hyoki": "唱歌",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k112750",
+   "hyoki": "紹介",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_消化液",
+   "hyoki": "消化液",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k112780",
+   "hyoki": "しょうがい",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "例文の「しょうがい畑」が一つの言葉に読めてしまう。名詞の使い方が伝わる文にする。",
+   "suggest": {
+    "imi": [
+     "生まれてから死ぬまでの間。"
+    ],
+    "reibun": [
+     "おじいちゃんのしょうがいの話を聞いた。"
+    ]
+   }
+  },
+  {
+   "id": "k112920",
+   "hyoki": "小学校",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k112910",
+   "hyoki": "正月",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k113200",
+   "hyoki": "商業",
+   "verdict": "fix",
+   "flags": [
+    "B",
+    "D"
+   ],
+   "reason": "意味の「仕入れて」は三年生には遠い言葉。同じ辞典の「商人」に合わせる。例文は「駅の前は…町だ」で主語と述語が合っていない。",
+   "suggest": {
+    "imi": [
+     "品物を買ってきて、お客さんに売る仕事。"
+    ],
+    "reibun": [
+     "この町は商業がさかんだ。"
+    ]
+   }
+  },
+  {
+   "id": "k113380",
+   "hyoki": "しょうこ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_昇降口",
+   "hyoki": "昇降口",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「校しゃ」は混ぜ書き。「校舎」と書く（見出し語も「校舎」）。",
+   "suggest": {
+    "imi": [
+     "くつをはきかえて、校舎に出入りするところ。"
+    ],
+    "reibun": [
+     "昇降口で、上ばきにはきかえた。"
+    ]
+   }
+  },
+  {
+   "id": "k113390",
+   "hyoki": "正午",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「時こく」は混ぜ書き。「時刻」と書く（見出し語も「時刻」）。",
+   "suggest": {
+    "imi": [
+     "昼の十二時。一日のまん中の時刻。"
+    ],
+    "reibun": [
+     "正午のチャイムでお昼になった。"
+    ]
+   }
+  },
+  {
+   "id": "k113730",
+   "hyoki": "障子",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k113770",
+   "hyoki": "正直",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "例文の「わったこと」だけでは、何をわったのか場面が見えない。",
+   "suggest": {
+    "imi": [
+     "うそをつかず、ほんとうのことを言うようす。"
+    ],
+    "reibun": [
+     "花びんをわったと正直に話した。"
+    ]
+   }
+  },
+  {
+   "id": "k114020",
+   "hyoki": "少女",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "例文「少女が犬をかう。」が言い切りの形で不自然。物語の中のことだと分かる文にする。",
+   "suggest": {
+    "imi": [
+     "小さい子どもと大人の間のころの、女の子。"
+    ],
+    "reibun": [
+     "絵本に出てくる少女は、犬をかっている。"
+    ]
+   }
+  },
+  {
+   "id": "k114160",
+   "hyoki": "生じる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_小数",
+   "hyoki": "小数",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k114290",
+   "hyoki": "少数",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_少数意見",
+   "hyoki": "少数意見",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_小数点",
+   "hyoki": "小数点",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_小節",
+   "hyoki": "小節",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k114450",
+   "hyoki": "小説",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_肖像権",
+   "hyoki": "肖像権",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「とられたり出されたりしないですむ権利」が声に出すとつかえる。「出される」も何をされるのかあいまい。",
+   "suggest": {
+    "imi": [
+     "自分の顔やすがたを、かってに写真にとられたり広められたりしない権利。"
+    ],
+    "reibun": [
+     "学級新聞にのせる写真で肖像権を習った。"
+    ]
+   }
+  },
+  {
+   "id": "k114620",
+   "hyoki": "正体",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k114630",
+   "hyoki": "招待",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「たん生日」は混ぜ書き。「誕生日」と書く（見出し語も「誕生日」）。",
+   "suggest": {
+    "imi": [
+     "客としてよんで、もてなすこと。"
+    ],
+    "reibun": [
+     "誕生日会に友だちを招待した。"
+    ]
+   }
+  },
+  {
+   "id": "k114740",
+   "hyoki": "承知",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k114910",
+   "hyoki": "商店",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「牛にゅう」は混ぜ書き。「牛乳」と書く（見出し語も「牛乳」）。",
+   "suggest": {
+    "imi": [
+     "客に品物を売る店。"
+    ],
+    "reibun": [
+     "駅前の商店で牛乳を買った。"
+    ]
+   }
+  },
+  {
+   "id": "k115030",
+   "hyoki": "しょうとつ",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文1の「自てん車」は混ぜ書き。「自転車」と書く（見出し語も「自転車」）。",
+   "suggest": {
+    "imi": [
+     "走っているものどうしが、強くぶつかること。",
+     "考えが合わなくて、はげしく言い合いになること。"
+    ],
+    "reibun": [
+     "自転車がへいにしょうとつした。",
+     "二人の考えがしょうとつしてしまった。"
+    ]
+   }
+  },
+  {
+   "id": "k115020",
+   "hyoki": "消毒",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k115110",
+   "hyoki": "商人",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k115170",
+   "hyoki": "少年",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k115220",
+   "hyoki": "勝敗",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k115240",
+   "hyoki": "商売",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k115280",
+   "hyoki": "消費",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_消費期限",
+   "hyoki": "消費期限",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「牛にゅう」は混ぜ書き。「牛乳」と書く。",
+   "suggest": {
+    "imi": [
+     "べんとうやパンなどについている、その日までなら安心して食べられる日づけ。"
+    ],
+    "reibun": [
+     "牛乳の消費期限をたしかめた。"
+    ]
+   }
+  },
+  {
+   "id": "g_消費者",
+   "hyoki": "消費者",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k115350",
+   "hyoki": "商品",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k115360",
+   "hyoki": "賞品",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k115390",
+   "hyoki": "勝負",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k115490",
+   "hyoki": "小便",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k115530",
+   "hyoki": "消防",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k115560",
+   "hyoki": "消防犬",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_消防車",
+   "hyoki": "消防車",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k115580",
+   "hyoki": "消防署",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k115570",
+   "hyoki": "消防自動車",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k115590",
+   "hyoki": "消防隊",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_賞味期限",
+   "hyoki": "賞味期限",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k115680",
+   "hyoki": "証明",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k115710",
+   "hyoki": "正面",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k115760",
+   "hyoki": "しょうゆ",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「しおからいしる」は声に出すとつかえるうえ、この辞典の「しる」（しぼった水・おつゆ）の意味とも合わない。",
+   "suggest": {
+    "imi": [
+     "大豆から作った、茶色くてしおからい、味つけに使うもの。"
+    ],
+    "reibun": [
+     "たまごやきにしょうゆをかけた。"
+    ]
+   }
+  },
+  {
+   "id": "k115880",
+   "hyoki": "勝利",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_昭和",
+   "hyoki": "昭和",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k116200",
+   "hyoki": "初夏",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_書記",
+   "hyoki": "書記",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k116400",
+   "hyoki": "職",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k116430",
+   "hyoki": "職員",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_職員室",
+   "hyoki": "職員室",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_食塩水",
+   "hyoki": "食塩水",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k116450",
+   "hyoki": "職業",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k116490",
+   "hyoki": "食事",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k116560",
+   "hyoki": "しょくたく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k116580",
+   "hyoki": "食堂",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k116600",
+   "hyoki": "職人",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k116670",
+   "hyoki": "食品",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k116680",
+   "hyoki": "植物",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k116740",
+   "hyoki": "食物",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_食物連鎖",
+   "hyoki": "食物連鎖",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k116760",
+   "hyoki": "食欲",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k116770",
+   "hyoki": "食料",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k116790",
+   "hyoki": "植林",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k116810",
+   "hyoki": "諸君",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k116910",
+   "hyoki": "諸国",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "二つの文が同じことを言っていて、あとの文が水増しになっている。一文にまとめる。",
+   "suggest": {
+    "imi": [
+     "あちこちの、いろいろな国。"
+    ],
+    "reibun": [
+     "むかしの人は諸国を歩いて旅した。"
+    ]
+   }
+  },
+  {
+   "id": "g_書写",
+   "hyoki": "書写",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「えん筆」は混ぜ書き。この辞典の見出し語は「えんぴつ」。",
+   "suggest": {
+    "imi": [
+     "筆やえんぴつで、字を正しく美しく書く勉強。"
+    ],
+    "reibun": [
+     "書写の時間に筆で名前を書いた。"
+    ]
+   }
+  },
+  {
+   "id": "k117450",
+   "hyoki": "食器",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k117860",
+   "hyoki": "書物",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k117890",
+   "hyoki": "所有",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k117970",
+   "hyoki": "書類",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k118010",
+   "hyoki": "しょんぼり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_子葉",
+   "hyoki": "子葉",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k112180",
+   "hyoki": "使用",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k118030",
+   "hyoki": "しらが",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k118130",
+   "hyoki": "知らす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k118160",
+   "hyoki": "知らせ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k118170",
+   "hyoki": "知らせる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k118210",
+   "hyoki": "調べる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k118270",
+   "hyoki": "しり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k118290",
+   "hyoki": "知り合い",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k118360",
+   "hyoki": "しりごみ",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "一つの意味欄に「後ろへ下がる」と「すすんでやろうとしない」の二つが同居している。一文にまとめる。",
+   "suggest": {
+    "imi": [
+     "こわくなって、すすめずに後ろへ下がること。"
+    ],
+    "reibun": [
+     "高いすべり台の前でしりごみした。"
+    ]
+   }
+  },
+  {
+   "id": "k118400",
+   "hyoki": "退く",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k118460",
+   "hyoki": "しりとり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k118500",
+   "hyoki": "しりもち",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_資料",
+   "hyoki": "資料",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k118610",
+   "hyoki": "知る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k118620",
+   "hyoki": "しる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k118660",
+   "hyoki": "印",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k118670",
+   "hyoki": "記す",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_汁物",
+   "hyoki": "汁物",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k118750",
+   "hyoki": "知れる",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "意味は「みんなに分かる」なのに、例文は「母に知れて」で一人。意味と例文が食いちがう。",
+   "suggest": {
+    "imi": [
+     "かくしていたことが、ほかの人に分かってしまう。"
+    ],
+    "reibun": [
+     "いたずらが母に知れてしまった。"
+    ]
+   }
+  },
+  {
+   "id": "k118790",
+   "hyoki": "白",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k118800",
+   "hyoki": "城",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k118850",
+   "hyoki": "しろうと",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k118880",
+   "hyoki": "白組",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k119010",
+   "hyoki": "しわ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k119060",
+   "hyoki": "しわざ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k119110",
+   "hyoki": "心",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "C"
+   ],
+   "reason": "意味も例文も「芯」のもの。「えん筆の心」「心から冷えて」は子どもが「こころ」と読み、意味が通らない。表記の見直しが要る（芯にするか、この意味を落とすか）。意味2と例文2は落とし、「えん筆」も「えんぴつ」に直した。",
+   "suggest": {
+    "imi": [
+     "物のまん中にあって、まわりをささえているところ。"
+    ],
+    "reibun": [
+     "えんぴつの心がおれてしまった。"
+    ]
+   }
+  },
+  {
+   "id": "k119150",
+   "hyoki": "新",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_新幹線",
+   "hyoki": "新幹線",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k119720",
+   "hyoki": "神経",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k119790",
+   "hyoki": "しんけん",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文2の「はく物館」は混ぜ書き。「博物館」と書く（見出し語も「博物館」）。",
+   "suggest": {
+    "imi": [
+     "あそびではなく、本気でするようす。",
+     "本物の、よく切れる刀。"
+    ],
+    "reibun": [
+     "しんけんな顔で話を聞いていた。",
+     "博物館でしんけんを見た。"
+    ]
+   }
+  },
+  {
+   "id": "k119860",
+   "hyoki": "しんこう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k119890",
+   "hyoki": "進行",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "意味2の「じゅん番」は混ぜ書き。「順番」と書く（見出し語も「順番」）。",
+   "suggest": {
+    "imi": [
+     "前のほうへ進んでいくこと。",
+     "会などを、順番どおりに進めていくこと。"
+    ],
+    "reibun": [
+     "電車がゆっくり進行している。",
+     "学級会の進行をまかされた。"
+    ]
+   }
+  },
+  {
+   "id": "k119950",
+   "hyoki": "進行係",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「じゅん番」は混ぜ書き。「順番」と書く。",
+   "suggest": {
+    "imi": [
+     "会や集会が、順番どおりに進むようにする係。"
+    ],
+    "reibun": [
+     "お楽しみ会の進行係になった。"
+    ]
+   }
+  },
+  {
+   "id": "k119970",
+   "hyoki": "深呼吸",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k119920",
+   "hyoki": "信号",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k120070",
+   "hyoki": "しんさつ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k120280",
+   "hyoki": "進出",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_浸食",
+   "hyoki": "浸食",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "「川の外がわ」だけでは、何の外がわなのか分からない。曲がったところの外がわだと書く。",
+   "suggest": {
+    "imi": [
+     "流れる水が、土や岩をけずり取っていくこと。"
+    ],
+    "reibun": [
+     "川の曲がった外がわは浸食されやすいと習った。"
+    ]
+   }
+  },
+  {
+   "id": "k120160",
+   "hyoki": "真実",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_心情",
+   "hyoki": "心情",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k120400",
+   "hyoki": "信じる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k120600",
+   "hyoki": "しんせき",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k120640",
+   "hyoki": "親切",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k120660",
+   "hyoki": "しんせん",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "品詞が「名詞」だけだが、意味は二つとも「〜ようす」で形容動詞。例文2の「山の空気」は意味2（目新しい）ではなく意味1の使い方で、意味と例文が食いちがう。",
+   "suggest": {
+    "imi": [
+     "とれたばかりで、みずみずしいようす。",
+     "これまでになくて、新しく感じるようす。"
+    ],
+    "reibun": [
+     "畑でとれたしんせんな野菜を食べた。",
+     "はじめて見るおどりがしんせんだった。"
+    ]
+   }
+  },
+  {
+   "id": "k120740",
+   "hyoki": "心臓",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k120790",
+   "hyoki": "身体",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_身体測定",
+   "hyoki": "身体測定",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k121010",
+   "hyoki": "身長",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k121160",
+   "hyoki": "振動",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k121280",
+   "hyoki": "信念",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k121290",
+   "hyoki": "新年",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k121330",
+   "hyoki": "心配",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k121360",
+   "hyoki": "審判",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「かち負け」は混ぜ書き。「勝ち負け」と書く（「勝敗」の意味欄と同じ形）。",
+   "suggest": {
+    "imi": [
+     "試合で、はんそくや勝ち負けを決める役の人。"
+    ],
+    "reibun": [
+     "先生が審判をして、試合が始まった。"
+    ]
+   }
+  },
+  {
+   "id": "k121470",
+   "hyoki": "新聞",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k121510",
+   "hyoki": "新聞社",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文の「印刷きかい」は混ぜ書き。",
+   "suggest": {
+    "imi": [
+     "記者が取材して新聞を作り、みんなに送り出す会社。"
+    ],
+    "reibun": [
+     "新聞社を見学して、印刷する機械を見た。"
+    ]
+   }
+  },
+  {
+   "id": "k121520",
+   "hyoki": "新聞屋",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k121560",
+   "hyoki": "しんぼう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k121540",
+   "hyoki": "進歩",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "「タイムが進歩した」は言葉の誤用。タイムはちぢむもので、進歩するのはうでや力のほう。",
+   "suggest": {
+    "imi": [
+     "練習や勉強をして、前よりできるようになること。"
+    ],
+    "reibun": [
+     "毎日練習したら、泳ぎが進歩した。"
+    ]
+   }
+  },
+  {
+   "id": "k121690",
+   "hyoki": "新芽",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k121770",
+   "hyoki": "親友",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k121780",
+   "hyoki": "信用",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k121800",
+   "hyoki": "信頼",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k121830",
+   "hyoki": "真理",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k121930",
+   "hyoki": "森林",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k121950",
+   "hyoki": "親類",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k121990",
+   "hyoki": "進路",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k122020",
+   "hyoki": "神話",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k95670",
+   "hyoki": "字",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k96070",
+   "hyoki": "ジープ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k96620",
+   "hyoki": "じか",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k96830",
+   "hyoki": "自覚",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k97200",
+   "hyoki": "時間",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_時間割",
+   "hyoki": "時間割",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「れんらく帳」は混ぜ書き。「連絡帳」と書く（見出し語も「連絡帳」）。",
+   "suggest": {
+    "imi": [
+     "何時間目にどの勉強をするかを、じゅんに書いた表。"
+    ],
+    "reibun": [
+     "明日の時間割を連絡帳に書いた。"
+    ]
+   }
+  },
+  {
+   "id": "k97270",
+   "hyoki": "直",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k97290",
+   "hyoki": "時期",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k97520",
+   "hyoki": "直に",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_持久走",
+   "hyoki": "持久走",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「五しゅう」は混ぜ書き。「五周」と書く。",
+   "suggest": {
+    "imi": [
+     "長い時間、同じくらいの速さで走りつづける運動。"
+    ],
+    "reibun": [
+     "持久走の練習で、校庭を五周した。"
+    ]
+   }
+  },
+  {
+   "id": "k97710",
+   "hyoki": "事業",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k97860",
+   "hyoki": "じく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_字形",
+   "hyoki": "字形",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k98190",
+   "hyoki": "事件",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k98240",
+   "hyoki": "自己",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「自己しょうかい」は混ぜ書き。「自己紹介」と書く（見出し語も「紹介」）。",
+   "suggest": {
+    "imi": [
+     "ほかのだれでもない、じぶん。"
+    ],
+    "reibun": [
+     "自己紹介で、すきな食べ物を話した。"
+    ]
+   }
+  },
+  {
+   "id": "k98250",
+   "hyoki": "事故",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k98400",
+   "hyoki": "時刻",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k98580",
+   "hyoki": "自在",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k98890",
+   "hyoki": "磁石",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k99000",
+   "hyoki": "自習",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_自主学習",
+   "hyoki": "自主学習",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k99140",
+   "hyoki": "辞書",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k99380",
+   "hyoki": "地震",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k99390",
+   "hyoki": "自身",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k99400",
+   "hyoki": "自信",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k98800",
+   "hyoki": "事実",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k99280",
+   "hyoki": "事情",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_字数",
+   "hyoki": "字数",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_時速",
+   "hyoki": "時速",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k100160",
+   "hyoki": "時代",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "意味1の「それぞれの長さの年月」が声に出すとつかえる。",
+   "suggest": {
+    "imi": [
+     "歴史を区切った、その一つ一つの年月。",
+     "その人が生きていた、そのころ。"
+    ],
+    "reibun": [
+     "大むかしの時代のことを社会で調べた。",
+     "おじいちゃんの子ども時代の話を聞いた。"
+    ]
+   }
+  },
+  {
+   "id": "k100730",
+   "hyoki": "自治",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k100740",
+   "hyoki": "自治会",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k101350",
+   "hyoki": "実験",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k101400",
+   "hyoki": "実行",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k101410",
+   "hyoki": "実際",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k101790",
+   "hyoki": "実地",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k101830",
+   "hyoki": "じっと",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k101870",
+   "hyoki": "じっとり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k101360",
+   "hyoki": "実現",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k101890",
+   "hyoki": "実に",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k101910",
+   "hyoki": "実は",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k101990",
+   "hyoki": "実物",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k102120",
+   "hyoki": "実用",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k102130",
+   "hyoki": "実用的",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k102160",
+   "hyoki": "実力",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k102180",
+   "hyoki": "実例",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k102360",
+   "hyoki": "事典",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k102370",
+   "hyoki": "辞典",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k102390",
+   "hyoki": "自転車",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k102440",
+   "hyoki": "自動",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  }
+ ]
+}

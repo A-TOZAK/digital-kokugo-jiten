@@ -1,0 +1,1690 @@
+{
+ "summary": {
+  "total": 200,
+  "ok": 174,
+  "flag_A": 11,
+  "flag_B": 4,
+  "flag_C": 11,
+  "flag_D": 5,
+  "comment": "いちばん重いのは意味そのものが事実とずれている11語。直方体を「長方形だけ」と限定し、中旬を「十日から」、中流を「みなもとと海の間」、月を「星」と書くなど、算数・理科の授業で習うこととぶつかる。次に多いのが混ぜ書き（野さい・内よう・時こく・八わり・牛にゅう）と、「間がせまくなって」「遠くへたおす」のような、声に出すとつかえる言い回し。同じ読みの語で中身がまるごと重なっているものが二組あり（つく＝付くの重複、つぐ＝継ぐの重複）、ここは項目の立て直しが要る。学年に重い言葉（1年の「わずか」「かすか」、3年の「さかずき」）と、品詞の誤り（直接＝名詞・する、次々＝名詞）も出た。カタカナ語のyomiが「チーズ」と「だんぼーる」でカタカナ・ひらがなに割れているのは、この200語全体にかかる整理の問題として別に見たほうがよい。"
+ },
+ "items": [
+  {
+   "id": "k152400",
+   "hyoki": "だんだん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k152410",
+   "hyoki": "段々畑",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "意味が37字で「上から下へ何だんにも平らにして」が声に出すとつかえる。「野さい」は混ぜ書きで、ふりがなの付く辞典なら「野菜」。",
+   "suggest": {
+    "imi": [
+     "山のかたむいた土地を、かいだんのように区切って野菜を作るところ。"
+    ],
+    "reibun": [
+     "バスから段々畑が見えた。"
+    ]
+   }
+  },
+  {
+   "id": "k152840",
+   "hyoki": "だんぼう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_段ボール",
+   "hyoki": "段ボール",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_段落",
+   "hyoki": "段落",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「内よう」が混ぜ書き。ふりがなを付ける辞典なので「内容」と書く。",
+   "suggest": {
+    "imi": [
+     "文章の中で、まとまった内容ごとに分けたひとかたまり。"
+    ],
+    "reibun": [
+     "三つ目の段落に大事な言葉があった。"
+    ]
+   }
+  },
+  {
+   "id": "g_団らん",
+   "hyoki": "団らん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k153030",
+   "hyoki": "談話",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k153040",
+   "hyoki": "血",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k153050",
+   "hyoki": "地",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k153100",
+   "hyoki": "地位",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_地域",
+   "hyoki": "地域",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k153130",
+   "hyoki": "小さい",
+   "verdict": "fix",
+   "flags": [
+    "B"
+   ],
+   "reason": "1年の見出しなのに「わずか」「かすか」が重い。どちらも1年生の語彙ではない。theme が jikan（時間）になっているのも中身と合わない。",
+   "suggest": {
+    "imi": [
+     "ほかのものとくらべて、あまり大きくないようす。",
+     "音や声が弱くて、よく聞こえないようす。"
+    ],
+    "reibun": [
+     "妹のくつは、ぼくのより小さい。",
+     "小さい声で名前をよばれた。"
+    ]
+   }
+  },
+  {
+   "id": "k153140",
+   "hyoki": "ちいさな",
+   "verdict": "fix",
+   "flags": [
+    "B"
+   ],
+   "reason": "2年の見出しに「わずか」は重い。theme が jikan（時間）なのも中身と合わない。",
+   "suggest": {
+    "imi": [
+     "あまり大きくないようす。"
+    ],
+    "reibun": [
+     "ちいさなありが列を作っていた。"
+    ]
+   }
+  },
+  {
+   "id": "k153150",
+   "hyoki": "チーズ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k153160",
+   "hyoki": "ちいちい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k153180",
+   "hyoki": "チーム",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k153200",
+   "hyoki": "ちえ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k153280",
+   "hyoki": "地下",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k153300",
+   "hyoki": "近い",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k153310",
+   "hyoki": "ちかい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k153340",
+   "hyoki": "ちかう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k153390",
+   "hyoki": "近く",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k153430",
+   "hyoki": "ちかごろ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k153460",
+   "hyoki": "ちかちか",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k153490",
+   "hyoki": "近付く",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「間がせまくなって」は日本語として不自然（間はせまくならず、ちぢまる）。",
+   "suggest": {
+    "imi": [
+     "間がちぢまって、そばへ行く。",
+     "その日や時がもうすぐになる。"
+    ],
+    "reibun": [
+     "ねこにそっと近付いてみた。",
+     "運動会が近付いてきた。"
+    ]
+   }
+  },
+  {
+   "id": "k153510",
+   "hyoki": "地下鉄",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「トンネルの中を走る」で「中」が一文に二回出て、読むとつかえる。",
+   "suggest": {
+    "imi": [
+     "土の中にほったトンネルを走る電車。"
+    ],
+    "reibun": [
+     "都会で地下鉄に乗った。"
+    ]
+   }
+  },
+  {
+   "id": "k153560",
+   "hyoki": "近寄る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k153570",
+   "hyoki": "力",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k153330",
+   "hyoki": "違い",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k153350",
+   "hyoki": "ちがいない",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k153360",
+   "hyoki": "ちがう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k153740",
+   "hyoki": "地球",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k153750",
+   "hyoki": "ちきゅうぎ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k153790",
+   "hyoki": "千切る",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "例文の「入れた」の行き先がなく、場面が見えない。",
+   "suggest": {
+    "imi": [
+     "手で小さくひきさく。"
+    ],
+    "reibun": [
+     "キャベツを手で千切ってサラダに入れた。"
+    ]
+   }
+  },
+  {
+   "id": "k153820",
+   "hyoki": "千切れる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_蓄電",
+   "hyoki": "蓄電",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k153990",
+   "hyoki": "ちくり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_地形",
+   "hyoki": "地形",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k154040",
+   "hyoki": "ちこく",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「時こく」が混ぜ書き。ふりがなを付ける辞典なので「時刻」と書く。",
+   "suggest": {
+    "imi": [
+     "決められた時刻におくれること。"
+    ],
+    "reibun": [
+     "ねぼうしてちこくしそうになった。"
+    ]
+   }
+  },
+  {
+   "id": "k154100",
+   "hyoki": "知識",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k154140",
+   "hyoki": "地上",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k154180",
+   "hyoki": "地図",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_地図記号",
+   "hyoki": "地図記号",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_地層",
+   "hyoki": "地層",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k154290",
+   "hyoki": "父",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k154300",
+   "hyoki": "乳",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k154350",
+   "hyoki": "父親",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k154430",
+   "hyoki": "縮まる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k154460",
+   "hyoki": "縮む",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k154470",
+   "hyoki": "縮める",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k154500",
+   "hyoki": "縮れる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_窒素",
+   "hyoki": "窒素",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文の「八わり」が混ぜ書き。「八割」と書く。",
+   "suggest": {
+    "imi": [
+     "空気の中でいちばん多くふくまれている気体。色もにおいもない。"
+    ],
+    "reibun": [
+     "空気の約八割は窒素だと習った。"
+    ]
+   }
+  },
+  {
+   "id": "k154590",
+   "hyoki": "ちっとも",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "p_千葉県",
+   "hyoki": "千葉県",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k154860",
+   "hyoki": "ちぶさ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k154900",
+   "hyoki": "地方",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k155040",
+   "hyoki": "茶",
+   "verdict": "fix",
+   "flags": [
+    "B",
+    "D"
+   ],
+   "reason": "1年の見出しなのに例文が大人の言い方（「食後に温かい茶を飲んだ」）。1年生は「食後」と言わないし、ふつう「お茶」と言う。意味の「そそいで」も1年には重い。",
+   "suggest": {
+    "imi": [
+     "木の葉をかわかしたものに、湯を入れて作る飲み物。"
+    ],
+    "reibun": [
+     "ごはんのあとにお茶を飲んだ。"
+    ]
+   }
+  },
+  {
+   "id": "k155080",
+   "hyoki": "茶色",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k155160",
+   "hyoki": "着",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_チャット",
+   "hyoki": "チャット",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k155430",
+   "hyoki": "茶の間",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k155570",
+   "hyoki": "ちゃわん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k155620",
+   "hyoki": "ちゃんと",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k155660",
+   "hyoki": "中",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k155710",
+   "hyoki": "注意",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_注意報",
+   "hyoki": "注意報",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k155730",
+   "hyoki": "チューインガム",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_中央値",
+   "hyoki": "中央値",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k155840",
+   "hyoki": "中間",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k155790",
+   "hyoki": "中学",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k155820",
+   "hyoki": "中学校",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k155970",
+   "hyoki": "忠告",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "例文の「友の」が文語的。子どもは「友だちの」と言う。",
+   "suggest": {
+    "imi": [
+     "その人のためを思って、直したほうがよいことを言うこと。"
+    ],
+    "reibun": [
+     "友だちの忠告を聞いて練習を変えた。"
+    ]
+   }
+  },
+  {
+   "id": "t_中国地方",
+   "hyoki": "中国地方",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k156040",
+   "hyoki": "中止",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k156100",
+   "hyoki": "注射",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k156230",
+   "hyoki": "中心",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "意味がせまい。円の中心と「大事なところ」だけで、いちばんよく使う「まん中」（校庭の中心・町の中心）が抜けている。",
+   "suggest": {
+    "imi": [
+     "物や場所の、まん中のところ。",
+     "円で、まわりからのきょりがどこも同じになる点。",
+     "いちばん大事なところ。"
+    ],
+    "reibun": [
+     "校庭の中心に集まって整列した。",
+     "コンパスのはりを中心に当てる。",
+     "話の中心をノートに書いた。"
+    ]
+   }
+  },
+  {
+   "id": "k156160",
+   "hyoki": "ちゅうじゅん",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "中旬は十一日から二十日。「十日から」だと上旬にかかってしまう。",
+   "suggest": {
+    "imi": [
+     "月の十一日から二十日までの間。"
+    ],
+    "reibun": [
+     "大会は九月のちゅうじゅんにある。"
+    ]
+   }
+  },
+  {
+   "id": "g_柱状グラフ",
+   "hyoki": "柱状グラフ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_中性",
+   "hyoki": "中性",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k156380",
+   "hyoki": "ちゅうちゅう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k156440",
+   "hyoki": "中毒",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_中部地方",
+   "hyoki": "中部地方",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k156580",
+   "hyoki": "注目",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k156590",
+   "hyoki": "注文",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k156640",
+   "hyoki": "チューリップ",
+   "verdict": "fix",
+   "flags": [
+    "B"
+   ],
+   "reason": "「さかずき」は3年生に通じない語。子どもが見たことのある物でたとえる。",
+   "suggest": {
+    "imi": [
+     "春にさく、コップのような形をした赤や黄色の花。"
+    ],
+    "reibun": [
+     "花だんのチューリップがさいた。"
+    ]
+   }
+  },
+  {
+   "id": "k156630",
+   "hyoki": "中立",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k156660",
+   "hyoki": "中流",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「みなもとと海の間」では川全体になってしまい、意味が広すぎる。中流は川のまん中あたり。",
+   "suggest": {
+    "imi": [
+     "川の、みなもとと海のちょうどまん中あたり。"
+    ],
+    "reibun": [
+     "川の中流には大きな石が多い。"
+    ]
+   }
+  },
+  {
+   "id": "k156710",
+   "hyoki": "ちゅんちゅん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_兆",
+   "hyoki": "兆",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k156790",
+   "hyoki": "町",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k156800",
+   "hyoki": "長",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k156820",
+   "hyoki": "腸",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_長音",
+   "hyoki": "長音",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k157000",
+   "hyoki": "朝刊",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_彫刻刀",
+   "hyoki": "彫刻刀",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k157100",
+   "hyoki": "調査",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k157140",
+   "hyoki": "調子",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k157240",
+   "hyoki": "長所",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k157290",
+   "hyoki": "朝食",
+   "verdict": "fix",
+   "flags": [
+    "C",
+    "D"
+   ],
+   "reason": "「牛にゅう」が混ぜ書き。さらに牛乳を「食べた」になっていて、言い方が合わない。",
+   "suggest": {
+    "imi": [
+     "朝おきてから食べる、その日さいしょのごはん。"
+    ],
+    "reibun": [
+     "朝食にトーストを食べて牛乳を飲んだ。"
+    ]
+   }
+  },
+  {
+   "id": "k157280",
+   "hyoki": "頂上",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k157530",
+   "hyoki": "ちょうだい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k157570",
+   "hyoki": "ちょうちょ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k157590",
+   "hyoki": "ちょうちょう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k157600",
+   "hyoki": "ちょうちん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_頂点",
+   "hyoki": "頂点",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k157690",
+   "hyoki": "ちょうど",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_長方形",
+   "hyoki": "長方形",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k157870",
+   "hyoki": "丁目",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k157890",
+   "hyoki": "帳面",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_調理",
+   "hyoki": "調理",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_朝礼",
+   "hyoki": "朝礼",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k158060",
+   "hyoki": "貯金",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k158130",
+   "hyoki": "直接",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "品詞の誤り。「直接する」とは言わないので「名詞・する」ではなく、名詞・副詞。意味・例文はこのままでよい。",
+   "suggest": {
+    "imi": [
+     "間に人や物をはさまないで、じかにするようす。"
+    ],
+    "reibun": [
+     "先生に直接たのんでみた。"
+    ]
+   }
+  },
+  {
+   "id": "k158140",
+   "hyoki": "直線",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_直方体",
+   "hyoki": "直方体",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「長方形だけ」は誤り。正方形の面をもつ直方体もあり、教科書も「長方形や正方形でかこまれた形」と教える。",
+   "suggest": {
+    "imi": [
+     "長方形や正方形でかこまれた、箱の形。"
+    ],
+    "reibun": [
+     "直方体の箱の体積をはかった。"
+    ]
+   }
+  },
+  {
+   "id": "g_直列つなぎ",
+   "hyoki": "直列つなぎ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k158250",
+   "hyoki": "ちょこちょこ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k158280",
+   "hyoki": "チョコレート",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k158290",
+   "hyoki": "ちょこんと",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_著作権",
+   "hyoki": "著作権",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k158310",
+   "hyoki": "著者",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k158400",
+   "hyoki": "直角",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_直角三角形",
+   "hyoki": "直角三角形",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k158500",
+   "hyoki": "直径",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k158530",
+   "hyoki": "ちょっと",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k158560",
+   "hyoki": "ちょろちょろ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k158610",
+   "hyoki": "散らかす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k158620",
+   "hyoki": "散らかる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k158640",
+   "hyoki": "散らす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k158650",
+   "hyoki": "ちらちら",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k158680",
+   "hyoki": "散らばる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k158720",
+   "hyoki": "地理",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k158770",
+   "hyoki": "ちりとり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k158830",
+   "hyoki": "ちりん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k158840",
+   "hyoki": "散る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k159180",
+   "hyoki": "ちんぼつ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k159250",
+   "hyoki": "対",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k159260",
+   "hyoki": "つい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k159420",
+   "hyoki": "一日",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k159460",
+   "hyoki": "ついで",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k159510",
+   "hyoki": "ついに",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k159560",
+   "hyoki": "費やす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k159570",
+   "hyoki": "ついらく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k159610",
+   "hyoki": "通過",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k159630",
+   "hyoki": "通学",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_通学路",
+   "hyoki": "通学路",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k159670",
+   "hyoki": "通勤",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k159680",
+   "hyoki": "通行",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k159770",
+   "hyoki": "通信",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k159760",
+   "hyoki": "通じる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k159840",
+   "hyoki": "通知",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_通知表",
+   "hyoki": "通知表",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_通販",
+   "hyoki": "通販",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_通分",
+   "hyoki": "通分",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k159950",
+   "hyoki": "通訳",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "意味は「伝えること」だけなのに、例文の「通訳がついた」は人を指していて食いちがう。人を指す意味を立てる。",
+   "suggest": {
+    "imi": [
+     "言葉のちがう人の間に立って、たがいの話を言いかえて伝えること。",
+     "その仕事をする人。"
+    ],
+    "reibun": [
+     "先生が外国の人の話を通訳した。",
+     "外国のお客さんに通訳がついた。"
+    ]
+   }
+  },
+  {
+   "id": "k159960",
+   "hyoki": "通用",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「そこでも」が何を指すのか分からない。指すものがない指示語は子どもが読めない。",
+   "suggest": {
+    "imi": [
+     "世の中でみとめられて、そのまま使えること。"
+    ],
+    "reibun": [
+     "その言いわけは通用しないよ。"
+    ]
+   }
+  },
+  {
+   "id": "k160000",
+   "hyoki": "通路",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k160020",
+   "hyoki": "つえ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k160050",
+   "hyoki": "使い",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k160070",
+   "hyoki": "使い方",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "道具だけに限っていて意味がせまい。「言葉の使い方」「お金の使い方」も日常で使う。",
+   "suggest": {
+    "imi": [
+     "道具や言葉などを、どうあつかうかというやり方。"
+    ],
+    "reibun": [
+     "はさみの使い方を先生に教わった。"
+    ]
+   }
+  },
+  {
+   "id": "k160150",
+   "hyoki": "使う",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k160180",
+   "hyoki": "つかえる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k160190",
+   "hyoki": "仕える",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k160220",
+   "hyoki": "つかつか",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k160260",
+   "hyoki": "つかまる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k160320",
+   "hyoki": "つかむ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k160340",
+   "hyoki": "つかる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k160360",
+   "hyoki": "つかれる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k160380",
+   "hyoki": "月",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "月を「星」と言い切っているのが問題。4年理科は「月と星」を分けて学ぶので、ここで星と教えると授業とぶつかる。",
+   "suggest": {
+    "imi": [
+     "地球のまわりを回っていて、夜の空に光って見えるもの。",
+     "一年を十二に分けた、その一つ分の長さ。"
+    ],
+    "reibun": [
+     "まん丸な月が屋根の上に出ている。",
+     "今の月は三十一日まである。"
+    ]
+   }
+  },
+  {
+   "id": "k160390",
+   "hyoki": "付き",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k160450",
+   "hyoki": "付き合う",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k160520",
+   "hyoki": "つきあわせる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k160730",
+   "hyoki": "つきだす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k160810",
+   "hyoki": "つきとばす",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「遠くへたおす」が日本語として不自然。たおすのに「遠くへ」は付かない。",
+   "suggest": {
+    "imi": [
+     "体や手で強くおして、相手を遠くへとばす。"
+    ],
+    "reibun": [
+     "うっかり弟をつきとばしてしまった。"
+    ]
+   }
+  },
+  {
+   "id": "g_月の満ち欠け",
+   "hyoki": "月の満ち欠け",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k160900",
+   "hyoki": "月日",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k160980",
+   "hyoki": "月夜",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k160990",
+   "hyoki": "つきる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k160420",
+   "hyoki": "次",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k160760",
+   "hyoki": "次々",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "品詞の誤り。「次々」は副詞（意味も「〜ようす。」で副詞の型になっている）。名詞では「次々の…」と言えない。意味・例文はこのままでよい。",
+   "suggest": {
+    "imi": [
+     "あとからあとから続くようす。"
+    ],
+    "reibun": [
+     "次々に手が上がって発表が続いた。"
+    ]
+   }
+  },
+  {
+   "id": "k161000",
+   "hyoki": "つく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k161020",
+   "hyoki": "つく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k161040",
+   "hyoki": "つく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k161060",
+   "hyoki": "つく",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "C"
+   ],
+   "reason": "k161000「付く」と意味も例文も重複していて、例文（ズボンにどろが…）は同じ文。同音の別語として立てるなら「就く」の意味に差しかえる。差しかえないなら項目ごと落とすべき。noteに漢字がないのもそのため。下の直し案は「就く」として書いたもの。",
+   "suggest": {
+    "imi": [
+     "役目や仕事にとりかかる。"
+    ],
+    "reibun": [
+     "新しい係につくことになった。"
+    ]
+   }
+  },
+  {
+   "id": "k161110",
+   "hyoki": "机",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k161120",
+   "hyoki": "つくし",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k161140",
+   "hyoki": "つくす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_つくり",
+   "hyoki": "つくり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k161240",
+   "hyoki": "作り上げる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k161260",
+   "hyoki": "作り方",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k161280",
+   "hyoki": "作り出す",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k161320",
+   "hyoki": "作る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k161320_造る",
+   "hyoki": "造る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k161340",
+   "hyoki": "つくろう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k161080",
+   "hyoki": "つぐ",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "C"
+   ],
+   "reason": "①がk161100「継ぐ」とそのまま重複。この見出しは「次ぐ」なので①は落とし、②だけを残す。noteに「漢字では「次ぐ」」がないのも直す。",
+   "suggest": {
+    "imi": [
+     "すぐあとに続く。"
+    ],
+    "reibun": [
+     "一位につぐ速さでゴールした。"
+    ]
+   }
+  },
+  {
+   "id": "k161100",
+   "hyoki": "つぐ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k161380",
+   "hyoki": "つけかえる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k161400",
+   "hyoki": "付け加える",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k161500",
+   "hyoki": "つけもの",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k161520",
+   "hyoki": "付ける",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  }
+ ]
+}

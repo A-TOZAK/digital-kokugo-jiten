@@ -1,0 +1,1720 @@
+{
+ "summary": {
+  "total": 200,
+  "ok": 170,
+  "flag_A": 13,
+  "flag_B": 0,
+  "flag_C": 11,
+  "flag_D": 9,
+  "comment": "そ〜たの200語。全体としては意味も例文も落ち着いていて、学年に合わない難しい言葉で説明している語は見当たらなかった（B判定は0）。いちばん多かったのは混ぜ書きの取りこぼしで、「時こく」「牛にゅう」「一さつ」「ろう下」「注しゃ」「たんけん隊」「しる物」の7か所。ふりがなが付く辞典なので漢字にそろえる。次に多いのが、意味と例文が少しずつずれている語。「相談」は意味が『人に聞く』だけなのに例文は『みんなで相談した』、「送筆」は意味が場所なのに例文は動かす話、「相当」は意味が『多い』なのに例文は程度の話になっている。意味そのものの正しさでは、「体重＝はかりに乗ってはかる重さ」「平ら＝まっすぐにのびている」「台風＝うずまき」「態度＝気持ち」「高める＝上に引き上げる」「退院＝病室を出る」が、言い方はきれいでも中身がずれていた。ほかに、「全員」と「全体」、「その他」と「他」で例文が同じ文になっている取りこぼしと、「それ」の品詞が『その他』（『あれ』『どれ』は代名詞）というデータのゆれがある。"
+ },
+ "items": [
+  {
+   "id": "k132840",
+   "hyoki": "ぜひ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k133320",
+   "hyoki": "ゼロ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k133500",
+   "hyoki": "全",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k133510",
+   "hyoki": "前",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "意味「今よりひとつまえの」と例文「運動会の前日」が合わない。基準は「今」ではなく「あること」。",
+   "suggest": {
+    "imi": [
+     "あることより一つまえの、という言い方。ほかの言葉の頭につけて使う。"
+    ],
+    "reibun": [
+     "運動会の前日に、いすをならべた。"
+    ]
+   }
+  },
+  {
+   "id": "k133610",
+   "hyoki": "全員",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k134210",
+   "hyoki": "全校",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文の「ろう下」が混ぜ書き。ふりがなが付く辞典なので「廊下」に。",
+   "suggest": {
+    "imi": [
+     "その学校にいる子どもや先生みんな。"
+    ],
+    "reibun": [
+     "全校で廊下のそうじをした。"
+    ]
+   }
+  },
+  {
+   "id": "k134270",
+   "hyoki": "全国",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k134130",
+   "hyoki": "前後",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "意味②の「時こく」が混ぜ書き。「時刻」に。",
+   "suggest": {
+    "imi": [
+     "まえのほうと、うしろのほう。",
+     "数や時刻が、だいたいそのくらいであること。"
+    ],
+    "reibun": [
+     "前後をよく見て、道をわたった。",
+     "集まったのは五十人前後だった。"
+    ]
+   }
+  },
+  {
+   "id": "k134730",
+   "hyoki": "全身",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k135080",
+   "hyoki": "全速力",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k135130",
+   "hyoki": "全体",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "例文が「全員」の例文とほぼ同文で、しかも「全員」と同じ使い方になっている。ひとまとまりに見る「全体」の使い方が見えない。",
+   "suggest": {
+    "imi": [
+     "あるもの全部を、ひとまとまりに見たもの。"
+    ],
+    "reibun": [
+     "絵の全体を見てから、細かい所をかいた。"
+    ]
+   }
+  },
+  {
+   "id": "g_前転",
+   "hyoki": "前転",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k135810",
+   "hyoki": "全部",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k136060",
+   "hyoki": "ぜんめつ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k136340",
+   "hyoki": "全力",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k136480",
+   "hyoki": "そう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k136550",
+   "hyoki": "そう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_相違点",
+   "hyoki": "相違点",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k137210",
+   "hyoki": "倉庫",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k137500",
+   "hyoki": "そうしき",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k137720",
+   "hyoki": "そうしょく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_送信",
+   "hyoki": "送信",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「とどける」だと相手に届くところまでを言うことになる。送信は送り出すほうの動き。",
+   "suggest": {
+    "imi": [
+     "メールや写真を、あいてのところへおくること。"
+    ],
+    "reibun": [
+     "作った文を、先生に送信した。"
+    ]
+   }
+  },
+  {
+   "id": "k137480",
+   "hyoki": "掃除",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_掃除機",
+   "hyoki": "掃除機",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "例文の助詞がおかしい。「家中へ掃除機をかけた」とは言わない。",
+   "suggest": {
+    "imi": [
+     "電気の力でごみをすいこむ道具。"
+    ],
+    "reibun": [
+     "日曜日に、家中に掃除機をかけた。"
+    ]
+   }
+  },
+  {
+   "id": "k137990",
+   "hyoki": "そうそう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k138010",
+   "hyoki": "想像",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k138020",
+   "hyoki": "そうぞうしい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k138110",
+   "hyoki": "総立ち",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k138130",
+   "hyoki": "相談",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "意味が「人に聞くこと」だけになっていて、例文の「班のみんなで相談した」（話し合う）と食いちがう。",
+   "suggest": {
+    "imi": [
+     "こまったことを話して、どうするかいっしょに考えること。"
+    ],
+    "reibun": [
+     "係の仕事を、班のみんなで相談した。"
+    ]
+   }
+  },
+  {
+   "id": "k138260",
+   "hyoki": "送電線",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k138300",
+   "hyoki": "相当",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "意味②「かなり多い」は数や量の話。例文の「相当な風」は程度が大きいという意味で、意味と合わない。",
+   "suggest": {
+    "imi": [
+     "ちょうど同じくらいの数や量になること。",
+     "ふつうよりずっと大きいようす。"
+    ],
+    "reibun": [
+     "一メートルは、百センチに相当する。",
+     "相当な風がふいて、木が大きくゆれた。"
+    ]
+   }
+  },
+  {
+   "id": "g_送筆",
+   "hyoki": "送筆",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "送筆は筆を動かすことなのに、意味が「ところ」＝場所になっている。それだと例文の「送筆をゆっくりにする」がつながらない。",
+   "suggest": {
+    "imi": [
+     "習字で、書き始めたあとに、筆を動かして線を引くこと。"
+    ],
+    "reibun": [
+     "送筆をゆっくりにすると、線が太くなる。"
+    ]
+   }
+  },
+  {
+   "id": "k138780",
+   "hyoki": "そえる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_促音",
+   "hyoki": "促音",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k139230",
+   "hyoki": "速達",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k139270",
+   "hyoki": "測定",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_側転",
+   "hyoki": "側転",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k139280",
+   "hyoki": "速度",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_側面",
+   "hyoki": "側面",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k139380",
+   "hyoki": "測量",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k139390",
+   "hyoki": "速力",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k139430",
+   "hyoki": "そこ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k139440",
+   "hyoki": "そこ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k139540",
+   "hyoki": "そこで",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k139550",
+   "hyoki": "損なう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k139590",
+   "hyoki": "そこら",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_素材",
+   "hyoki": "素材",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k139650",
+   "hyoki": "組織",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k139670",
+   "hyoki": "素質",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k139680",
+   "hyoki": "そして",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k139830",
+   "hyoki": "祖先",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k139860",
+   "hyoki": "注ぐ",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文の「牛にゅう」が混ぜ書き。「牛乳」に。",
+   "suggest": {
+    "imi": [
+     "水などを、入れ物に流し入れる。"
+    ],
+    "reibun": [
+     "コップに牛乳を注いだ。"
+    ]
+   }
+  },
+  {
+   "id": "k139880",
+   "hyoki": "そそっかしい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k139950",
+   "hyoki": "育つ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k140020",
+   "hyoki": "そちら",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k140140",
+   "hyoki": "そっくり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k140240",
+   "hyoki": "そっち",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k140260",
+   "hyoki": "そっと",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k140080",
+   "hyoki": "卒業",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_卒業式",
+   "hyoki": "卒業式",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k140090",
+   "hyoki": "卒業生",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_卒業文集",
+   "hyoki": "卒業文集",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「一さつ」が混ぜ書き。「書いたもの」も何を書いたのか分からないので「作文」に。",
+   "suggest": {
+    "imi": [
+     "六年生みんなが書いた作文を、一冊にまとめた本。"
+    ],
+    "reibun": [
+     "卒業文集に、六年間の思い出を書いた。"
+    ]
+   }
+  },
+  {
+   "id": "k140310",
+   "hyoki": "そで",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k140350",
+   "hyoki": "外",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k140360",
+   "hyoki": "外側",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k140430",
+   "hyoki": "備え付ける",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k140440",
+   "hyoki": "供える",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k140450",
+   "hyoki": "備える",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k140490",
+   "hyoki": "備わる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k140530",
+   "hyoki": "その",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k140540",
+   "hyoki": "そのうえ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k140550",
+   "hyoki": "そのうち",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k140580",
+   "hyoki": "その後",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k140590",
+   "hyoki": "その他",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k140630",
+   "hyoki": "そのまま",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k140640",
+   "hyoki": "そば",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k140760",
+   "hyoki": "祖父",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_ソフトバレーボール",
+   "hyoki": "ソフトバレーボール",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k140850",
+   "hyoki": "祖母",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k140890",
+   "hyoki": "そまつ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k140900",
+   "hyoki": "染まる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k140910",
+   "hyoki": "背く",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k141010",
+   "hyoki": "染める",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k141070",
+   "hyoki": "そよかぜ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k141100",
+   "hyoki": "そよそよ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k141120",
+   "hyoki": "空",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k141130",
+   "hyoki": "そら",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k141190",
+   "hyoki": "そらす",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "例文に「目を」がなく、何をそらしたのかが文の中にない。使い方の手本にならない。",
+   "suggest": {
+    "imi": [
+     "向きを変えて、よそへ向ける。"
+    ],
+    "reibun": [
+     "先生と目が合って、あわてて目をそらした。"
+    ]
+   }
+  },
+  {
+   "id": "k141310",
+   "hyoki": "そり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k141360",
+   "hyoki": "反る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k141370",
+   "hyoki": "そる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k141380",
+   "hyoki": "それ",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "品詞が「その他」。同じ仲間の「あれ」「どれ」は代名詞になっているので、ここも代名詞が正しい（「これ」も同じ）。意味は「前に話に出たもの」と言い切る形にそろえた。",
+   "suggest": {
+    "imi": [
+     "あいての近くにあるものや、前に話に出たものをさす言葉。"
+    ],
+    "reibun": [
+     "それは、ぼくのふでばこだ。"
+    ]
+   }
+  },
+  {
+   "id": "k141420",
+   "hyoki": "それから",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k141460",
+   "hyoki": "それじゃ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k141470",
+   "hyoki": "それぞれ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k141500",
+   "hyoki": "それで",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k141510",
+   "hyoki": "それでは",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k141520",
+   "hyoki": "それでも",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k141560",
+   "hyoki": "それとも",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k141570",
+   "hyoki": "それなら",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k141590",
+   "hyoki": "それに",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k141630",
+   "hyoki": "それる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k141660",
+   "hyoki": "そろう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k141670",
+   "hyoki": "そろえる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k141680",
+   "hyoki": "そろそろ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k141750",
+   "hyoki": "損",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k141780",
+   "hyoki": "損害",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k141810",
+   "hyoki": "尊敬",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_尊敬語",
+   "hyoki": "尊敬語",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k141870",
+   "hyoki": "損失",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k141920",
+   "hyoki": "損する",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k141990",
+   "hyoki": "村長",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k142000",
+   "hyoki": "尊重",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k142030",
+   "hyoki": "そんな",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k136570",
+   "hyoki": "象",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k136750",
+   "hyoki": "増加",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_臓器",
+   "hyoki": "臓器",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k136970",
+   "hyoki": "雑木林",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k137050",
+   "hyoki": "ぞうきん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_造形",
+   "hyoki": "造形",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k137750",
+   "hyoki": "増進",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k138370",
+   "hyoki": "ぞうに",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「しる物」が混ぜ書き。「汁物」に。",
+   "suggest": {
+    "imi": [
+     "もちを入れて作る、お正月の汁物。"
+    ],
+    "reibun": [
+     "お正月に、家族でぞうにを食べた。"
+    ]
+   }
+  },
+  {
+   "id": "k138590",
+   "hyoki": "ぞうり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k139140",
+   "hyoki": "属する",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k139220",
+   "hyoki": "ぞくぞく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k141690",
+   "hyoki": "ぞろぞろ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k142100",
+   "hyoki": "存分",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k142190",
+   "hyoki": "他",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "例文が「その他」の項目の例文とまるごと同じ。別の場面にする。",
+   "suggest": {
+    "imi": [
+     "そのものではない、べつのもの。"
+    ],
+    "reibun": [
+     "筆やすみ、その他の道具をならべた。"
+    ]
+   }
+  },
+  {
+   "id": "k142200",
+   "hyoki": "田",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k142330",
+   "hyoki": "たい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k142470",
+   "hyoki": "体育",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k142520",
+   "hyoki": "退院",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "退院は病院を出ること。「病室を出て」だと、検査で部屋を出るだけでも当てはまってしまう。",
+   "suggest": {
+    "imi": [
+     "けがや病気が治って、病院を出て家に帰ること。"
+    ],
+    "reibun": [
+     "おじいちゃんが元気に退院した。"
+    ]
+   }
+  },
+  {
+   "id": "k142560",
+   "hyoki": "体温",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "二文目の「人はふつう三十六度ぐらい」は豆知識。意味の欄には要らない。",
+   "suggest": {
+    "imi": [
+     "人や動物の、体のあたたかさ。"
+    ],
+    "reibun": [
+     "毎朝、体温をはかってから学校へ行く。"
+    ]
+   }
+  },
+  {
+   "id": "t_体温計",
+   "hyoki": "体温計",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k142670",
+   "hyoki": "大会",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「勝ち負けをきそう」に限ると、音楽大会や発表の大会が説明できない。意味が狭い。",
+   "suggest": {
+    "imi": [
+     "多くの人が集まって、試合や発表をするもよおし。"
+    ],
+    "reibun": [
+     "市の水泳大会に出ることになった。"
+    ]
+   }
+  },
+  {
+   "id": "k142700",
+   "hyoki": "体格",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_対角線",
+   "hyoki": "対角線",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k142680",
+   "hyoki": "たいがい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k142820",
+   "hyoki": "大気",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「目に見えないもの」では何のことか分からず、二文目の「生き物はこれをすって生きる」は豆知識。空気だと言い切る。",
+   "suggest": {
+    "imi": [
+     "地球のまわりをとりまいている空気。"
+    ],
+    "reibun": [
+     "工場のけむりで大気がよごれる。"
+    ]
+   }
+  },
+  {
+   "id": "g_対義語",
+   "hyoki": "対義語",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k142990",
+   "hyoki": "たいくつ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k143010",
+   "hyoki": "大群",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_体言止め",
+   "hyoki": "体言止め",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k143120",
+   "hyoki": "太鼓",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k143360",
+   "hyoki": "大志",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k143370",
+   "hyoki": "大使",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k143460",
+   "hyoki": "大した",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k143480",
+   "hyoki": "大して",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_対称の軸",
+   "hyoki": "対称の軸",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_対称の中心",
+   "hyoki": "対称の中心",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_胎児",
+   "hyoki": "胎児",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k143400",
+   "hyoki": "退治",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k143550",
+   "hyoki": "体重",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "体重は体の重さのこと。「はかりに乗ってはかる重さ」だと、はかり方が意味になってしまう。",
+   "suggest": {
+    "imi": [
+     "人や動物の、体の重さ。"
+    ],
+    "reibun": [
+     "保健室で体重をはかってもらった。"
+    ]
+   }
+  },
+  {
+   "id": "k143870",
+   "hyoki": "対する",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "例文の「相手に対するさくせん」は場面が見えない。どこで何をしているのかが分からない。",
+   "suggest": {
+    "imi": [
+     "ある人やものごとに向き合う。"
+    ],
+    "reibun": [
+     "試合の前に、相手チームに対する作戦を立てた。"
+    ]
+   }
+  },
+  {
+   "id": "g_堆積",
+   "hyoki": "堆積",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k143960",
+   "hyoki": "体積",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k143980",
+   "hyoki": "大切",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k144030",
+   "hyoki": "体操",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k144040",
+   "hyoki": "大層",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_体操服",
+   "hyoki": "体操服",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k144180",
+   "hyoki": "隊長",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文の「たんけん隊」が混ぜ書き。「探検隊」に。",
+   "suggest": {
+    "imi": [
+     "何人かがまとまって動くとき、みんなをまとめる人。"
+    ],
+    "reibun": [
+     "探検隊の隊長になった。"
+    ]
+   }
+  },
+  {
+   "id": "k144210",
+   "hyoki": "たいてい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k144240",
+   "hyoki": "態度",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "態度は外から見えるようすのこと。「話し方や体の動かし方に出る気持ち」だと、気持ちそのものの説明になってしまう。",
+   "suggest": {
+    "imi": [
+     "気持ちが表れた、話し方や体の動かし方などのようす。"
+    ],
+    "reibun": [
+     "みんなの前で堂々とした態度で話した。"
+    ]
+   }
+  },
+  {
+   "id": "k144530",
+   "hyoki": "大半",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_対比",
+   "hyoki": "対比",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k144670",
+   "hyoki": "台風",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "台風を「うずまき」と言い切るのは形の話だけで、正しくない。強い風と雨をつれてくるあらしだと書く。",
+   "suggest": {
+    "imi": [
+     "夏から秋に、南の海で生まれ、強い風と大雨をふらせるあらし。"
+    ],
+    "reibun": [
+     "台風が近づいて学校が休みになった。"
+    ]
+   }
+  },
+  {
+   "id": "g_帯分数",
+   "hyoki": "帯分数",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k144770",
+   "hyoki": "大変",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k144860",
+   "hyoki": "大木",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k145070",
+   "hyoki": "太陽",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_太陽光",
+   "hyoki": "太陽光",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "例文の「屋根の板」が何のことか子どもに分からない（太陽光パネルのつもり）。身近な場面にする。",
+   "suggest": {
+    "imi": [
+     "昼に空からさしてくる、明るくてあたたかい光。"
+    ],
+    "reibun": [
+     "まどから太陽光が入って、教室が明るい。"
+    ]
+   }
+  },
+  {
+   "id": "k145120",
+   "hyoki": "平ら",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「まっすぐにのびている」は線の説明で、平らの説明になっていない。でこぼこがなく高さがそろっていること。",
+   "suggest": {
+    "imi": [
+     "でこぼこがなくて、どこも同じ高さになっているようす。"
+    ],
+    "reibun": [
+     "土を平らにならして線を引いた。"
+    ]
+   }
+  },
+  {
+   "id": "k145190",
+   "hyoki": "大陸",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k145220",
+   "hyoki": "対立",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k145260",
+   "hyoki": "大量",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k145270",
+   "hyoki": "大漁",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k145280",
+   "hyoki": "体力",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k145330",
+   "hyoki": "田植え",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k145390",
+   "hyoki": "たえず",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k145430",
+   "hyoki": "たえる",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文の「注しゃ」が混ぜ書き。「注射」に。あわせて、noteの漢字「堪える」は、がまんする意味では「耐える」が本来。",
+   "suggest": {
+    "imi": [
+     "つらいことやくるしいことを、じっとがまんする。"
+    ],
+    "reibun": [
+     "注射のいたみをじっとたえた。"
+    ]
+   }
+  },
+  {
+   "id": "k145440",
+   "hyoki": "絶える",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k145470",
+   "hyoki": "たおす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k145490",
+   "hyoki": "タオル",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k145500",
+   "hyoki": "たおれる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k145560",
+   "hyoki": "高い",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_多角形",
+   "hyoki": "多角形",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k145680",
+   "hyoki": "高さ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k145710",
+   "hyoki": "高台",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k145850",
+   "hyoki": "高まる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k145860",
+   "hyoki": "高める",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「上のところまで引き上げる」は物の高さの話。高めるのは力や気持ちの程度。関連語の「高まる」と向きをそろえる。",
+   "suggest": {
+    "imi": [
+     "力や気持ちなどを、前よりも強くする。"
+    ],
+    "reibun": [
+     "毎日走って体の力を高める。"
+    ]
+   }
+  },
+  {
+   "id": "k145880",
+   "hyoki": "宝",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k145920",
+   "hyoki": "宝物",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k145930",
+   "hyoki": "たかる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k145580",
+   "hyoki": "たがい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k145870",
+   "hyoki": "耕す",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k145960",
+   "hyoki": "たき",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k146030",
+   "hyoki": "たきぎ",
+   "verdict": "fix",
+   "flags": [
+    "C",
+    "D"
+   ],
+   "reason": "「もやして火をつける」は同じことを二度言っている。意味は「切ってきた」なのに例文は「ひろって」で食いちがう。",
+   "suggest": {
+    "imi": [
+     "火をたくために集めた、木のえだ。"
+    ],
+    "reibun": [
+     "山でたきぎをひろって火をつけた。"
+    ]
+   }
+  },
+  {
+   "id": "k146120",
+   "hyoki": "たきび",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「もやして、火をたく」は重ね言葉。声に出すとつかえる。",
+   "suggest": {
+    "imi": [
+     "外で落ち葉や木をもやすこと。また、その火。"
+    ],
+    "reibun": [
+     "たきびで手をあたためた。"
+    ]
+   }
+  },
+  {
+   "id": "g_多義語",
+   "hyoki": "多義語",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k146160",
+   "hyoki": "炊く",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  }
+ ]
+}

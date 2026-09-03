@@ -527,22 +527,20 @@ body.no-ruby rt { display: none; }
   margin-top: 6px;
 }
 .kanji-hero .big {
-  font-size: 7rem;
-  line-height: 1.1;
+  font-size: 10rem;
+  line-height: 1;
   font-weight: 400;
+  width: 1.4em; height: 1.4em;
+  display: grid; place-items: center;
   border: 1px solid var(--line);
   border-radius: 6px;
-  padding: 10px 18px;
-  background: var(--paper);
+  background-color: var(--paper);
+  /* 十字は字の後ろ（背景）に引く */
+  background-image: linear-gradient(var(--line-dark) 1px, transparent 1px), linear-gradient(90deg, var(--line-dark) 1px, transparent 1px);
+  background-size: 50% 50%;
+  background-position: -1px -1px;
   position: relative;
 }
-.kanji-hero .big::before, .kanji-hero .big::after {
-  content: "";
-  position: absolute;
-  background: var(--line);
-}
-.kanji-hero .big::before { left: 50%; top: 6px; bottom: 6px; width: 1px; }
-.kanji-hero .big::after { top: 50%; left: 6px; right: 6px; height: 1px; }
 .kanji-hero .facts { display: grid; gap: 4px; font-size: 0.98rem; padding-top: 6px; }
 .kanji-hero .facts .label { color: var(--ink-soft); font-size: 0.82rem; letter-spacing: 0.08em; margin-right: 8px; }
 .kanji-hero .facts .yomi { font-size: 1.2rem; font-weight: 600; }
@@ -579,7 +577,7 @@ body.no-ruby rt { display: none; }
   .kanji-grid { grid-template-columns: repeat(auto-fill, minmax(72px, 1fr)); }
   .kanji-tile .k { font-size: 1.9rem; }
   .kanji-hero { grid-template-columns: 1fr; }
-  .kanji-hero .big { font-size: 5rem; justify-self: start; }
+  .kanji-hero .big { font-size: 7rem; justify-self: start; }
 }
 
 @media (prefers-reduced-motion: reduce) {

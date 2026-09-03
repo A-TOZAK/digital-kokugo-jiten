@@ -1,0 +1,1662 @@
+{
+ "summary": {
+  "total": 200,
+  "ok": 176,
+  "flag_A": 10,
+  "flag_B": 3,
+  "flag_C": 10,
+  "flag_D": 4,
+  "comment": "意味そのものの取りちがえ（同じ読みの別の語と混ざる類い）はなく、全体としてよく書けている。直しの中心は三つ。第一に、そのものの正体が抜けている・限定しすぎ（鉄管に「鉄でできた」がない、停車場にバスを入れて停留所と同じ意味になっている、底面を「上と下」と置く向きで決めている、鉄心を「くぎ」と言い切っている、鉄琴に金属の板がなく木琴と区別がつかない）。第二に、意味と例文の食いちがい（つける＝しるや水なのに例文はぬか、伝える＝話すなのに例文は手紙、つながる＝一本に結びつくなのに例文は電話）。第三に、混ぜ書き（金ぞく3件・校てい・時こく・地そう。関連語にも木きん・書るい・才のうが残っている）。学年に対して難しい言葉（1年のつなに「よりあわせる」、1年のていねいに「なげやり」）は少数。なお、なかまの分類（theme）のずれが20件以上あり（包み=kazu、手=kotogara、出口=katachi、照らす=kokoro など）、意味・例文とは別に一度まとめて直すのがよい。テスト・テレビ・天人は見出しが重複していて、hint も付いていない。"
+ },
+ "items": [
+  {
+   "id": "k161540",
+   "hyoki": "着ける",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k161550",
+   "hyoki": "つける",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "意味は「しるや水の中」なのに、例文は「ぬかにつける」。ぬかは水ではないので食いちがう。漬け物にする言い方を意味に入れる。",
+   "suggest": {
+    "imi": [
+     "野さいなどを、しるやぬかの中に入れたままにしておく。"
+    ],
+    "reibun": [
+     "きゅうりをぬかにつける。"
+    ]
+   }
+  },
+  {
+   "id": "k161560",
+   "hyoki": "告げる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k161570",
+   "hyoki": "都合",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k161620",
+   "hyoki": "伝う",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k161650",
+   "hyoki": "伝える",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "意味①は「話す」だけなのに、例文は「手紙で伝える」。手紙は話していない。書く場合も入れる。",
+   "suggest": {
+    "imi": [
+     "知ったことや思ったことを、話したり書いたりして相手に知らせる。",
+     "昔からのやり方を、次の人にわたしていく。"
+    ],
+    "reibun": [
+     "おれいの気持ちを手紙で伝える。",
+     "祭りのおどりを子どもたちに伝える。"
+    ]
+   }
+  },
+  {
+   "id": "k161670",
+   "hyoki": "伝わる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k161680",
+   "hyoki": "土",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k161690",
+   "hyoki": "つち",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k161900",
+   "hyoki": "つっこむ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k161730",
+   "hyoki": "つつ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k161850",
+   "hyoki": "つつく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k161920",
+   "hyoki": "つつじ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k162040",
+   "hyoki": "包み",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "theme が kazu（数）。包みは mono が合う。"
+  },
+  {
+   "id": "k162050",
+   "hyoki": "つつみ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k162090",
+   "hyoki": "包む",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k161860",
+   "hyoki": "続く",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k161880",
+   "hyoki": "続ける",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k162220",
+   "hyoki": "務め",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k162230",
+   "hyoki": "勤め",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k162260",
+   "hyoki": "努める",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k162270",
+   "hyoki": "務める",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k162280",
+   "hyoki": "勤める",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k162290",
+   "hyoki": "つな",
+   "verdict": "fix",
+   "flags": [
+    "B"
+   ],
+   "reason": "1年の目安なのに「よりあわせて」が1年の子には読めない。",
+   "suggest": {
+    "imi": [
+     "糸をたくさんまとめて作った、太くて強いひも。"
+    ],
+    "reibun": [
+     "みんなでつなを引っぱった。"
+    ]
+   }
+  },
+  {
+   "id": "k162300",
+   "hyoki": "つながり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k162310",
+   "hyoki": "つながる",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "意味は「一本に結びつく」なのに、例文は「電話がやっとつながった」。電話は相手と話せるようになる意味で、意味欄にない使い方になっている。",
+   "suggest": {
+    "imi": [
+     "はなれていた物どうしが、くっついて一つになる。"
+    ],
+    "reibun": [
+     "みんなで手をつないで、長くつながった。"
+    ]
+   }
+  },
+  {
+   "id": "k162330",
+   "hyoki": "つなぎあわせる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_つなぎ言葉",
+   "hyoki": "つなぎ言葉",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k162340",
+   "hyoki": "つなぐ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k162350",
+   "hyoki": "つなひき",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_津波",
+   "hyoki": "津波",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k162380",
+   "hyoki": "常",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k162400",
+   "hyoki": "つねる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k162410",
+   "hyoki": "角",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k162450",
+   "hyoki": "つば",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k162480",
+   "hyoki": "つばき",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k162500",
+   "hyoki": "つばさ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k162510",
+   "hyoki": "つばめ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k162520",
+   "hyoki": "つぶ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k162550",
+   "hyoki": "つぶす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k162590",
+   "hyoki": "つぶやく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k162610",
+   "hyoki": "つぶる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k162630",
+   "hyoki": "つぶれる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k162660",
+   "hyoki": "つぼ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "theme が kokoro。①の入れ物は mono が合う。"
+  },
+  {
+   "id": "k162680",
+   "hyoki": "つぼみ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k162700",
+   "hyoki": "つぼむ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k162720",
+   "hyoki": "妻",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k162740",
+   "hyoki": "つまさき",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k162770",
+   "hyoki": "つまずく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k162850",
+   "hyoki": "つまむ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k162860",
+   "hyoki": "つまようじ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k162870",
+   "hyoki": "つまらない",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "pos が連語。つまらないはふつう形容詞。"
+  },
+  {
+   "id": "k162880",
+   "hyoki": "つまり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "theme が jikan（時間）。pos の「名詞」も使い道がない（実際は接続詞に近い副詞）。"
+  },
+  {
+   "id": "k162890",
+   "hyoki": "つまる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k162900",
+   "hyoki": "罪",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k162920",
+   "hyoki": "積み上げる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k162970",
+   "hyoki": "積み重ねる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k162980",
+   "hyoki": "積み木",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k163010",
+   "hyoki": "つみこむ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k163080",
+   "hyoki": "つむ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k163090",
+   "hyoki": "積む",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k163150",
+   "hyoki": "つむる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k163230",
+   "hyoki": "つめこむ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k163240",
+   "hyoki": "冷たい",
+   "verdict": "fix",
+   "flags": [
+    "B"
+   ],
+   "reason": "2年の目安なのに、例文②の「後かい」が2年の子の言葉ではない。theme も kazu（数）でずれている。",
+   "suggest": {
+    "imi": [
+     "さわったときに、ひやっと感じるようす。",
+     "人にやさしくないようす。"
+    ],
+    "reibun": [
+     "水道の水が冷たくて手がしびれた。",
+     "弟に冷たい言い方をしてしまった。"
+    ]
+   }
+  },
+  {
+   "id": "k163260",
+   "hyoki": "つめる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k163270",
+   "hyoki": "積もり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "見出しの表記。「明日は早く起きるつもりだ」と、ふつうはひらがなで書く語。"
+  },
+  {
+   "id": "k163280",
+   "hyoki": "積もる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k163290",
+   "hyoki": "つや",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k163310",
+   "hyoki": "つやつや",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k163330",
+   "hyoki": "つゆ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k163340",
+   "hyoki": "つゆ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k163390",
+   "hyoki": "強い",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k163430",
+   "hyoki": "強まる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k163440",
+   "hyoki": "強める",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k163470",
+   "hyoki": "つらい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k163530",
+   "hyoki": "つらぬく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k163570",
+   "hyoki": "つり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k163580",
+   "hyoki": "つり合い",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k163590",
+   "hyoki": "つりあう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k163650",
+   "hyoki": "つりざお",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k163710",
+   "hyoki": "つりばり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "note の漢字が「釣針」。ふつうは「釣り針」。"
+  },
+  {
+   "id": "k163740",
+   "hyoki": "つる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "theme が mono だが動詞。①つり下げる（吊る）と②足がつる（攣る）を1項目に同居させている。"
+  },
+  {
+   "id": "k163750",
+   "hyoki": "つる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "theme が shakai。魚をつるは kurashi が合う。"
+  },
+  {
+   "id": "k163840",
+   "hyoki": "つるす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k163850",
+   "hyoki": "つるつる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k163860",
+   "hyoki": "つるはし",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k163920",
+   "hyoki": "連れ出す",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k163970",
+   "hyoki": "連れる",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「いっしょにして、行く」は声に出すとつかえる。連れるは、自分といっしょに行かせること。",
+   "suggest": {
+    "imi": [
+     "人や動物を、自分といっしょに行かせる。"
+    ],
+    "reibun": [
+     "妹を連れて公園まで歩いた。"
+    ]
+   }
+  },
+  {
+   "id": "k164020",
+   "hyoki": "つんつん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k164060",
+   "hyoki": "手",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "theme が kotogara。手は karada が合う。"
+  },
+  {
+   "id": "k164150",
+   "hyoki": "手足",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「体の先についていて」がぼんやりしている。手足は「手と足」と言えばすむのに、遠回しにして分かりにくくなっている。",
+   "suggest": {
+    "imi": [
+     "手と足のこと。物を持ったり歩いたりするのに使う。"
+    ],
+    "reibun": [
+     "プールの前に手足をよく洗った。"
+    ]
+   }
+  },
+  {
+   "id": "g_手当て",
+   "hyoki": "手当て",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k164200",
+   "hyoki": "手当",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_手洗い",
+   "hyoki": "手洗い",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_提案",
+   "hyoki": "提案",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k164460",
+   "hyoki": "定価",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k164660",
+   "hyoki": "体裁",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k164730",
+   "hyoki": "停車場",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "停車場は電車が止まるところ。バスを入れると、同じ回にある停留所（k165240）と同じ意味になってしまう。今は使わない古い言い方だと分かる一言も要る。",
+   "suggest": {
+    "imi": [
+     "電車が止まって、人が乗り下りするところ。駅の古い言い方。"
+    ],
+    "reibun": [
+     "古い歌に停車場が出てきた。"
+    ]
+   }
+  },
+  {
+   "id": "g_提出",
+   "hyoki": "提出",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_提出箱",
+   "hyoki": "提出箱",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k165030",
+   "hyoki": "停電",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k165040",
+   "hyoki": "程度",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k165090",
+   "hyoki": "ていねい",
+   "verdict": "fix",
+   "flags": [
+    "B"
+   ],
+   "reason": "1年の目安なのに「なげやり」が難しい。1年の子が知っている言葉で言い直す。",
+   "suggest": {
+    "imi": [
+     "一つ一つに気をつけて、心をこめてするようす。",
+     "言葉づかいや動きが、やさしくれいぎ正しいようす。"
+    ],
+    "reibun": [
+     "ていねいな字でノートを書いた。",
+     "お客さんにていねいにあいさつした。"
+    ]
+   }
+  },
+  {
+   "id": "g_丁寧語",
+   "hyoki": "丁寧語",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "丁寧語は「やわらかく話す」言い方ではなく、相手にていねいに言う言い方。やわらかさの話にすると、そんけい語・けんじょう語との区別も立たない。",
+   "suggest": {
+    "imi": [
+     "「です」「ます」をつけて、相手にていねいに話すときの言い方。"
+    ],
+    "reibun": [
+     "先生には丁寧語で話しかける。"
+    ]
+   }
+  },
+  {
+   "id": "k165150",
+   "hyoki": "堤防",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_底面",
+   "hyoki": "底面",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「上と下にある」と置く向きで決めてしまうと、横にたおした角柱の底面が分からなくなる。向かい合った同じ形の面が底面。",
+   "suggest": {
+    "imi": [
+     "角柱や円柱で、向かい合っている、同じ形の平らな二つの面。"
+    ],
+    "reibun": [
+     "底面の面積に高さをかけて求めた。"
+    ]
+   }
+  },
+  {
+   "id": "k165240",
+   "hyoki": "停留所",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k165260",
+   "hyoki": "手入れ",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「よい形をたもつ」だと、自転車の手入れ（油をさす・みがく）に合わない。形の話ではなく、ぐあいの話。theme も kokoro でずれている。",
+   "suggest": {
+    "imi": [
+     "いつもよいぐあいでいるように、直したりきれいにしたりすること。"
+    ],
+    "reibun": [
+     "毎週、自転車の手入れをしている。"
+    ]
+   }
+  },
+  {
+   "id": "k165360",
+   "hyoki": "テーブル",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k165340",
+   "hyoki": "テープ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k165410",
+   "hyoki": "ておくれ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k165430",
+   "hyoki": "ておしぐるま",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k165440",
+   "hyoki": "手落ち",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k165470",
+   "hyoki": "てがかり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "theme が basho。てがかりは場所ではない。"
+  },
+  {
+   "id": "k165570",
+   "hyoki": "手紙",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k165580",
+   "hyoki": "てがら",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k165600",
+   "hyoki": "敵",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k165890",
+   "hyoki": "適する",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k166020",
+   "hyoki": "適当",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k166280",
+   "hyoki": "てこ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k166310",
+   "hyoki": "手答え",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "見出しの表記。ふつうは「手応え」。"
+  },
+  {
+   "id": "k166340",
+   "hyoki": "てごろ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "pos が名詞。意味も「〜ようす。」で終わっており、形容動詞。"
+  },
+  {
+   "id": "k166480",
+   "hyoki": "手品",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_テスト",
+   "hyoki": "テスト",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k166620",
+   "hyoki": "テスト",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "g_テストと見出しが重複している。同じ「テスト」が2項目あるので、hint（同じ書き方の別の語）が要る。"
+  },
+  {
+   "id": "k166630",
+   "hyoki": "てすり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k166770",
+   "hyoki": "手帳",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k166840",
+   "hyoki": "鉄管",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "C"
+   ],
+   "reason": "鉄でできていることが抜けている。「うめてある」と限定しすぎで、工場や家の中の鉄管が入らない。「金ぞく」は混ぜ書き。",
+   "suggest": {
+    "imi": [
+     "水やガスを通すために使う、鉄でできたくだ。"
+    ],
+    "reibun": [
+     "工事で古い鉄管を取りかえていた。"
+    ]
+   }
+  },
+  {
+   "id": "g_鉄琴",
+   "hyoki": "鉄琴",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "金属の板をならべた楽器であることが抜けていて、これでは木琴と区別がつかない。theme も kotoba（言葉）でずれている。",
+   "suggest": {
+    "imi": [
+     "鉄などの金属の板をならべたがっき。ばちでたたくと、すんだ音がする。"
+    ],
+    "reibun": [
+     "音楽の時間に鉄琴をたたいた。"
+    ]
+   }
+  },
+  {
+   "id": "g_鉄心",
+   "hyoki": "鉄心",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "鉄心＝くぎ、と言い切っている。鉄心は鉄のしんのことで、授業ではくぎを使うことが多い、が正しい。",
+   "suggest": {
+    "imi": [
+     "コイルの中に入れる鉄のくぎやぼう。じしゃくの力が強くなる。"
+    ],
+    "reibun": [
+     "コイルに鉄心を入れると、よく引きつけた。"
+    ]
+   }
+  },
+  {
+   "id": "k167270",
+   "hyoki": "てっぺん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k167290",
+   "hyoki": "てっぽう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k166780",
+   "hyoki": "鉄",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「金ぞく」は混ぜ書き。ふりがなが付く辞典なので「金属」と書く。",
+   "suggest": {
+    "imi": [
+     "じしゃくにつく、かたくて重い金属。"
+    ],
+    "reibun": [
+     "くぎは鉄でできているとならった。"
+    ]
+   }
+  },
+  {
+   "id": "k167070",
+   "hyoki": "手伝い",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k167080",
+   "hyoki": "手伝う",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k167110",
+   "hyoki": "手続き",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "theme が kokoro。手続きは kurashi が合う。"
+  },
+  {
+   "id": "k167150",
+   "hyoki": "鉄道",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k167280",
+   "hyoki": "鉄棒",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「金ぞく」は混ぜ書き。ふりがなが付く辞典なので「金属」と書く。",
+   "suggest": {
+    "imi": [
+     "にぎってぶら下がったり回ったりする、金属のぼう。"
+    ],
+    "reibun": [
+     "鉄棒でさか上がりができた。"
+    ]
+   }
+  },
+  {
+   "id": "k167490",
+   "hyoki": "てぬかり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k167500",
+   "hyoki": "てぬぐい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k167530",
+   "hyoki": "てのひら",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "theme が kotogara。てのひらは karada が合う。"
+  },
+  {
+   "id": "k167640",
+   "hyoki": "手放す",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k167720",
+   "hyoki": "手引き",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k167790",
+   "hyoki": "てぶくろ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k167910",
+   "hyoki": "手本",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k167920",
+   "hyoki": "手間",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k167940",
+   "hyoki": "手前",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k168010",
+   "hyoki": "手招き",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_手回し発電機",
+   "hyoki": "手回し発電機",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k168220",
+   "hyoki": "手元",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k168250",
+   "hyoki": "寺",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k168280",
+   "hyoki": "照らし合わせる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "theme が kokoro。照らし合わせるは kotogara が合う。"
+  },
+  {
+   "id": "k168290",
+   "hyoki": "照らす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "theme が kokoro。照らすは shizen か kotogara が合う。"
+  },
+  {
+   "id": "k168370",
+   "hyoki": "照る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k168410",
+   "hyoki": "てるてるぼうず",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k168440",
+   "hyoki": "テレビ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_テレビ",
+   "hyoki": "テレビ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "k168440（テレビ）と見出しが重複している。どちらか一方でよい。"
+  },
+  {
+   "id": "k168470",
+   "hyoki": "照れる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k168500",
+   "hyoki": "手分け",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k168530",
+   "hyoki": "天",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "theme が hito。天は shizen が合う。"
+  },
+  {
+   "id": "k168550",
+   "hyoki": "点",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "theme が basho。点は katachi か kazu が合う。"
+  },
+  {
+   "id": "g_展開",
+   "hyoki": "展開",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_展開図",
+   "hyoki": "展開図",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_点画",
+   "hyoki": "点画",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "点画は「点と線（画）」のこと。「短いせん」だと、縦画・横画のような長い画が入らない。",
+   "suggest": {
+    "imi": [
+     "漢字を組み立てている、一つ一つの点と線。"
+    ],
+    "reibun": [
+     "点画のつながりに気をつけて書く。"
+    ]
+   }
+  },
+  {
+   "id": "k168720",
+   "hyoki": "天気",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k168810",
+   "hyoki": "天気予報",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "theme が kotoba。天気予報は shizen が合う。"
+  },
+  {
+   "id": "k168940",
+   "hyoki": "天候",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k168960",
+   "hyoki": "転校",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「学校をやめて」は退学のように読める。転校は、前の学校から次の学校へ移ること。",
+   "suggest": {
+    "imi": [
+     "今までの学校から、ほかの学校に移ること。"
+    ],
+    "reibun": [
+     "なかよしの友だちが転校していった。"
+    ]
+   }
+  },
+  {
+   "id": "k168990",
+   "hyoki": "天国",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k169010",
+   "hyoki": "天才",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k169070",
+   "hyoki": "天使",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k169120",
+   "hyoki": "展示板",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k169210",
+   "hyoki": "天井",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k169270",
+   "hyoki": "天人",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "天人（てんじん）＝天と人、は古い言い方で、3年の子が使う語ではない。例文「天人もおどろくほどの大雪」もこの語の使い方ではない（言うとすれば「天人ともに許さず」）。同じ書き方の天人（てんにん・k169760）もあるので、見出しごと落とすのがよい。残すなら下の形。",
+   "suggest": {
+    "imi": [
+     "天の神と、地上の人。"
+    ],
+    "reibun": [
+     "天人ともにゆるさないひどいおこないだ。"
+    ]
+   }
+  },
+  {
+   "id": "k169330",
+   "hyoki": "点数",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k169440",
+   "hyoki": "天体",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_点対称",
+   "hyoki": "点対称",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k169590",
+   "hyoki": "点々",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k169610",
+   "hyoki": "テント",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k169760",
+   "hyoki": "天人",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "k169270 の天人（てんじん）と書き方が同じ。hint に「同じ書き方の別の語」が要る。"
+  },
+  {
+   "id": "k169770",
+   "hyoki": "転任",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k169830",
+   "hyoki": "天皇",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k169990",
+   "hyoki": "天分",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k170130",
+   "hyoki": "天文台",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k170180",
+   "hyoki": "展覧会",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k164130",
+   "hyoki": "出合う",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_泥岩",
+   "hyoki": "泥岩",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「地そう」は混ぜ書き。ふりがなが付く辞典なので「地層」と書く。",
+   "suggest": {
+    "imi": [
+     "どろが長い年月の間に積もって、固まった石。"
+    ],
+    "reibun": [
+     "地層の中に泥岩の層があった。"
+    ]
+   }
+  },
+  {
+   "id": "k165220",
+   "hyoki": "出入り",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k165230",
+   "hyoki": "出入り口",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "theme が katachi（形）。出入り口は basho が合う。"
+  },
+  {
+   "id": "k165490",
+   "hyoki": "出かける",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k165670",
+   "hyoki": "出来上がる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k165790",
+   "hyoki": "出来事",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「そこで」が何を指すのか、紙の上にない。指すものがない指示語は消す。",
+   "suggest": {
+    "imi": [
+     "身のまわりで起こったこと。"
+    ],
+    "reibun": [
+     "日記に今日の出来事を書いた。"
+    ]
+   }
+  },
+  {
+   "id": "k166130",
+   "hyoki": "できる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k166200",
+   "hyoki": "出口",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "theme が katachi（形）。出口は basho が合う。"
+  },
+  {
+   "id": "k166320",
+   "hyoki": "でこぼこ",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「校てい」は混ぜ書き。ふりがなが付く辞典なので「校庭」と書く。",
+   "suggest": {
+    "imi": [
+     "高いところと低いところがあって、平らでないこと。"
+    ],
+    "reibun": [
+     "校庭のでこぼこを土でならした。"
+    ]
+   }
+  },
+  {
+   "id": "g_デザイン",
+   "hyoki": "デザイン",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k166440",
+   "hyoki": "弟子",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k166500",
+   "hyoki": "でしゃばる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_デジタル",
+   "hyoki": "デジタル",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「時こく」は混ぜ書き。ふりがなが付く辞典なので「時刻」と書く。",
+   "suggest": {
+    "imi": [
+     "音や絵を数字になおして、きかいであつかうやり方。"
+    ],
+    "reibun": [
+     "デジタルの時計は数字で時刻が出る。"
+    ]
+   }
+  },
+  {
+   "id": "k166570",
+   "hyoki": "ですから",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  }
+ ]
+}

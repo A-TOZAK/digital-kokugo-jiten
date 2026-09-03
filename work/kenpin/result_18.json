@@ -1,0 +1,1686 @@
+{
+ "summary": {
+  "total": 200,
+  "ok": 174,
+  "flag_A": 11,
+  "flag_B": 2,
+  "flag_C": 8,
+  "flag_D": 8,
+  "comment": "全体としては読める。落ちているのは意味の広さと、意味と例文のかみ合わせの二つに集中している。いちばん多いのは、書き手が思いうかべた一つの場面をそのまま定義にした限定（たたく＝つよく打つ、たねまき＝春に、建てる＝木や石を組んで、多数決＝手をあげた人）と、たんぼを「畑」、竹を「草」と書くような事実のあやまり。次に、意味は人の話なのに例文は犬（助ける）、意味は目的なのに例文は「妹のために」（ため）といった食いちがい。混ぜ書き（ちょう上・野さい・だん落・くみ立て）は四か所あり、ふりがなが付く辞典なので漢字に直した。AIっぽい言い回し（B系）はほとんど出ていない。かわりに品詞のつけまちがい（ただいま＝名詞、だって＝副詞、多少・確かの副詞用法）と、カタカナ語の yomi がひらがなだったりカタカナだったりする不ぞろい、theme のずれが目についた。"
+ },
+ "items": [
+  {
+   "id": "k146170",
+   "hyoki": "宅",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "例文の「先生の宅に」は言わない。この語はふつう「お宅」の形で使う。意味の言い方もそこに合わせる。",
+   "suggest": {
+    "imi": [
+     "その人が住んでいる家。人の家をていねいに言うときの言い方。"
+    ],
+    "reibun": [
+     "先生のお宅に手紙をとどけた。"
+    ]
+   }
+  },
+  {
+   "id": "k146240",
+   "hyoki": "たくさん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k146250",
+   "hyoki": "タクシー",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_宅配",
+   "hyoki": "宅配",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k146390",
+   "hyoki": "たくましい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k146480",
+   "hyoki": "たくわえる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k146500",
+   "hyoki": "たけ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k146510",
+   "hyoki": "竹",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「草」と言い切っている。竹を草と覚えてしまう。かたいくきという手がかりも落ちている。",
+   "suggest": {
+    "imi": [
+     "くきがかたく、まっすぐにのびて、ふしがある草木。"
+    ],
+    "reibun": [
+     "竹の葉が風にゆれている。"
+    ]
+   }
+  },
+  {
+   "id": "k146540",
+   "hyoki": "たけがき",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k146660",
+   "hyoki": "竹の子",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k146690",
+   "hyoki": "たけやぶ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k146770",
+   "hyoki": "たこ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k146810",
+   "hyoki": "たこあげ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k147010",
+   "hyoki": "確か",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "②「確か、今日は…」は副詞の使い方。品詞が形容動詞だけになっている。意味と例文はよい。"
+  },
+  {
+   "id": "g_たしかめ",
+   "hyoki": "たしかめ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_たし算",
+   "hyoki": "たし算",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「二つの数」に限っている。一年生でも三口のたし算をするので狭い。",
+   "suggest": {
+    "imi": [
+     "いくつかの数を合わせて、ぜんぶでいくつになるかを出す計算。"
+    ],
+    "reibun": [
+     "三と四のたし算をノートにかいた。"
+    ]
+   }
+  },
+  {
+   "id": "k147180",
+   "hyoki": "多少",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "例文は副詞の使い方。品詞は「名詞・副詞」にしたい。"
+  },
+  {
+   "id": "k147230",
+   "hyoki": "足す",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k147250",
+   "hyoki": "多数",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_多数決",
+   "hyoki": "多数決",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「手をあげた人が多いほう」と、学級会の場面をそのまま定義にしている。紙に書いて決めるときも多数決。",
+   "suggest": {
+    "imi": [
+     "話し合いで、賛成する人が多いほうの考えに決めるやり方。"
+    ],
+    "reibun": [
+     "学級会で多数決をとって決めた。"
+    ]
+   }
+  },
+  {
+   "id": "k147310",
+   "hyoki": "助け合う",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "例文の「助け合って作った」は何を作ったのか分からず、場面が立たない。",
+   "suggest": {
+    "imi": [
+     "こまっているときに、たがいに力をかす。"
+    ],
+    "reibun": [
+     "班のみんなで助け合って新聞を作った。"
+    ]
+   }
+  },
+  {
+   "id": "k147330",
+   "hyoki": "助ける",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "意味①は「人を」なのに例文は犬。意味のほうを人と動物に広げる。例文の「助けた人がいる」も新聞の言い方で子どもの文でない。",
+   "suggest": {
+    "imi": [
+     "あぶない目にあっている人や動物を、ぶじにする。",
+     "こまっている人に力をかす。"
+    ],
+    "reibun": [
+     "川でおぼれた子犬を助けた。",
+     "妹のそうじを助けてあげた。"
+    ]
+   }
+  },
+  {
+   "id": "k147360",
+   "hyoki": "たずねる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k147360_訪ねる",
+   "hyoki": "訪ねる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k147460",
+   "hyoki": "たたえる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k147480",
+   "hyoki": "戦い",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k147490",
+   "hyoki": "戦う",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k147570",
+   "hyoki": "たたく",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「つよく打つ」と限定している。かたをたたく、ドアを二回たたく、は強くない。例文とも食いちがう。",
+   "suggest": {
+    "imi": [
+     "手やぼうで、ものを打つ。"
+    ],
+    "reibun": [
+     "ドアを二回たたいて中に入った。"
+    ]
+   }
+  },
+  {
+   "id": "k147710",
+   "hyoki": "たたみ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k147760",
+   "hyoki": "たたむ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k147800",
+   "hyoki": "たたる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k147420",
+   "hyoki": "ただ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k147450",
+   "hyoki": "ただいま",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "品詞が名詞になっているが、①はあいさつの言葉（感動詞）、②は副詞。"
+  },
+  {
+   "id": "k147600",
+   "hyoki": "正しい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k147770",
+   "hyoki": "ただよう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k147840",
+   "hyoki": "たち",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k147910",
+   "hyoki": "立ち上がる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k148050",
+   "hyoki": "断ち切る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k148140",
+   "hyoki": "立ち止まる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k148150",
+   "hyoki": "立ち直る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k148190",
+   "hyoki": "立ち上る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_立場",
+   "hyoki": "立場",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k148290",
+   "hyoki": "たちまち",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k148690",
+   "hyoki": "達する",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k148750",
+   "hyoki": "たった",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k148870",
+   "hyoki": "たっぷり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k148380",
+   "hyoki": "立つ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k148390",
+   "hyoki": "建つ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k148410",
+   "hyoki": "経つ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k148950",
+   "hyoki": "縦",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k149040",
+   "hyoki": "たてがみ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k149130",
+   "hyoki": "立て札",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k149170",
+   "hyoki": "建物",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k149190",
+   "hyoki": "立てる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k149190_建てる",
+   "hyoki": "建てる",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「木や石を組んで」は余計な限定。今の家やビルはそれだけでは建たない。",
+   "suggest": {
+    "imi": [
+     "家やビルなどを、新しく作る。"
+    ],
+    "reibun": [
+     "となりの空き地に家を建てている。"
+    ]
+   }
+  },
+  {
+   "id": "t_たてわり班",
+   "hyoki": "たてわり班",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k149240",
+   "hyoki": "たとえ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k149250",
+   "hyoki": "たとえ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k149260",
+   "hyoki": "たとえば",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k149270",
+   "hyoki": "たとえる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k149290",
+   "hyoki": "たどりつく",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文が「ちょう上」の混ぜ書き。ふりがなが付く辞典なので漢字にする。",
+   "suggest": {
+    "imi": [
+     "やっとのことで、目ざす場所に着く。"
+    ],
+    "reibun": [
+     "山道を歩いて、頂上にたどりついた。"
+    ]
+   }
+  },
+  {
+   "id": "k149300",
+   "hyoki": "たどる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k149330",
+   "hyoki": "たな",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k149370",
+   "hyoki": "七夕",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k149380",
+   "hyoki": "たなびく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k149400",
+   "hyoki": "谷",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k149430",
+   "hyoki": "たにあい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k149440",
+   "hyoki": "谷川",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k149460",
+   "hyoki": "谷底",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k149470",
+   "hyoki": "谷間",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k149480",
+   "hyoki": "他人",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k149500",
+   "hyoki": "たぬき",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k149520",
+   "hyoki": "種",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "theme が kotogara。植物のことなので shizen か ikimono。"
+  },
+  {
+   "id": "k149620",
+   "hyoki": "たねまき",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "C"
+   ],
+   "reason": "「春に」は余計な限定（秋にもまく）。「野さい」は混ぜ書き。",
+   "suggest": {
+    "imi": [
+     "花や野菜のもとになるつぶを、土にまくこと。"
+    ],
+    "reibun": [
+     "学級園のたねまきを手伝った。"
+    ]
+   }
+  },
+  {
+   "id": "k149660",
+   "hyoki": "楽しい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k149670",
+   "hyoki": "楽しみ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k149680",
+   "hyoki": "楽しむ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k149690",
+   "hyoki": "たのみ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k149700",
+   "hyoki": "たのむ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k149710",
+   "hyoki": "たのもしい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k149720",
+   "hyoki": "束",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "「細長い物」に限っているのに、例文は新聞紙。花束・さつの束も束なので意味を広げる。",
+   "suggest": {
+    "imi": [
+     "いくつもの物を一つにまとめて、しばったもの。"
+    ],
+    "reibun": [
+     "新聞紙を束にしてひもでしばった。"
+    ]
+   }
+  },
+  {
+   "id": "k149770",
+   "hyoki": "タバコ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k149800",
+   "hyoki": "束ねる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k149810",
+   "hyoki": "度",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k149820",
+   "hyoki": "旅",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k149830",
+   "hyoki": "たび",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k149910",
+   "hyoki": "たびたび",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k149930",
+   "hyoki": "旅人",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_タブレット",
+   "hyoki": "タブレット",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "yomi がひらがな。タクシー・ダンス・ダイヤモンドはカタカナで入れているので、そろえたい。"
+  },
+  {
+   "id": "k150030",
+   "hyoki": "多分",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k150060",
+   "hyoki": "食べ物",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k150070",
+   "hyoki": "食べる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k150150",
+   "hyoki": "玉",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k150160",
+   "hyoki": "たま",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k150170",
+   "hyoki": "玉入れ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_たまご",
+   "hyoki": "たまご",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「虫や魚が産む」に限っている。子どもがいちばんよく見るにわとりのたまごが入らない。",
+   "suggest": {
+    "imi": [
+     "生き物が産む、中から子どもが生まれてくるもの。"
+    ],
+    "reibun": [
+     "池でめだかのたまごを見つけた。"
+    ]
+   }
+  },
+  {
+   "id": "k150220",
+   "hyoki": "卵",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「鳥が産む」に限っている。魚の卵・虫の卵もこの漢字で書く。ひらがなの「たまご」と意味で分けるのは無理がある。",
+   "suggest": {
+    "imi": [
+     "鳥や魚などが産む、からやまくにつつまれたもの。中から子どもが生まれる。"
+    ],
+    "reibun": [
+     "にわとりの卵をわって焼いた。"
+    ]
+   }
+  },
+  {
+   "id": "k150260",
+   "hyoki": "たましい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k150320",
+   "hyoki": "玉手箱",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_玉どめ",
+   "hyoki": "玉どめ",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「ぬい終わりに…先に作る」は読んでつかえる。玉結び（ぬい始めに先に作る）と取りちがえる。",
+   "suggest": {
+    "imi": [
+     "ぬい終わりに、糸がぬけないように作る小さなこぶ。"
+    ],
+    "reibun": [
+     "さいごに玉どめをして、糸を切った。"
+    ]
+   }
+  },
+  {
+   "id": "g_玉結び",
+   "hyoki": "玉結び",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k150370",
+   "hyoki": "たまらない",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k150410",
+   "hyoki": "たまる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k150500",
+   "hyoki": "ため",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "意味は目的（わけ）なのに、例文は「妹のために」＝相手を思ってする意味。よく使う二つに分ける。",
+   "suggest": {
+    "imi": [
+     "その人のことを思ってすること。",
+     "何かをしようとする、その目当て。"
+    ],
+    "reibun": [
+     "妹のためにケーキを残した。",
+     "勝つために毎日れんしゅうした。"
+    ]
+   }
+  },
+  {
+   "id": "k150530",
+   "hyoki": "ためいき",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k150580",
+   "hyoki": "試す",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k150610",
+   "hyoki": "ためる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k150670",
+   "hyoki": "保つ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k150680",
+   "hyoki": "たもと",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k150700",
+   "hyoki": "たやすい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k150760",
+   "hyoki": "便り",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k150780",
+   "hyoki": "たよる",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "意味は「人の力をかりる」なのに、例文は地図。ものにもたよるので意味を広げる。",
+   "suggest": {
+    "imi": [
+     "自分だけでできないとき、人やものの力をかりる。"
+    ],
+    "reibun": [
+     "地図にたよって、公園まで歩いた。"
+    ]
+   }
+  },
+  {
+   "id": "k150800",
+   "hyoki": "たらい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k150850",
+   "hyoki": "垂らす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k150990",
+   "hyoki": "足りる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k151010",
+   "hyoki": "たる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "theme が kazu。入れものなので mono。"
+  },
+  {
+   "id": "k151070",
+   "hyoki": "たるむ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_たれ",
+   "hyoki": "たれ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k151160",
+   "hyoki": "垂れる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k151280",
+   "hyoki": "俵",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_単位",
+   "hyoki": "単位",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_短歌",
+   "hyoki": "短歌",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_短距離走",
+   "hyoki": "短距離走",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k151650",
+   "hyoki": "探検",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k151740",
+   "hyoki": "炭鉱",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_炭酸水",
+   "hyoki": "炭酸水",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k151990",
+   "hyoki": "短所",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k152020",
+   "hyoki": "誕生",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "「妹が誕生して」とは言わない。人には名詞で使うのがふつう。",
+   "suggest": {
+    "imi": [
+     "人や動物が、この世に生まれること。"
+    ],
+    "reibun": [
+     "赤ちゃんの誕生を家族でよろこんだ。"
+    ]
+   }
+  },
+  {
+   "id": "k152040",
+   "hyoki": "誕生会",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k152050",
+   "hyoki": "誕生日",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k152120",
+   "hyoki": "たんす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_炭水化物",
+   "hyoki": "炭水化物",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k152630",
+   "hyoki": "担任",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_タンバリン",
+   "hyoki": "タンバリン",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「しゃんと音がなる」は副詞の「しゃんと（せすじをのばす）」と読みまちがえる。theme も kotoba でなく mono。",
+   "suggest": {
+    "imi": [
+     "手に持ってたたくと、シャンシャンと音がなる、まるい楽器。"
+    ],
+    "reibun": [
+     "音楽の時間にタンバリンをたたいた。"
+    ]
+   }
+  },
+  {
+   "id": "g_たんぱく質",
+   "hyoki": "たんぱく質",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k152810",
+   "hyoki": "たんぼ",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「畑」と書いている。田と畑は社会科でも理科でも分けて教えるので、これは直す。theme も mono でなく shizen。",
+   "suggest": {
+    "imi": [
+     "水を入れて、いねを育てるところ。"
+    ],
+    "reibun": [
+     "たんぼでかえるを見つけた。"
+    ]
+   }
+  },
+  {
+   "id": "k152860",
+   "hyoki": "たんぼみち",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "theme が mono。田の間の道なので shizen か basho。"
+  },
+  {
+   "id": "k152850",
+   "hyoki": "たんぽぽ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k142370",
+   "hyoki": "大",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k142380",
+   "hyoki": "代",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k142390",
+   "hyoki": "台",
+   "verdict": "fix",
+   "flags": [
+    "B"
+   ],
+   "reason": "二年生の語の説明に「機械」を使っている。身近な物の名前に言いかえる。",
+   "suggest": {
+    "imi": [
+     "物をのせるための、平らで少し高いもの。",
+     "車やテレビなどを数えるときに使う言葉。"
+    ],
+    "reibun": [
+     "台の上に、金魚ばちをのせた。",
+     "げんかんに車が二台とまっている。"
+    ]
+   }
+  },
+  {
+   "id": "k142400",
+   "hyoki": "題",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "theme が kokoro。言葉のなかま（kotoba）。"
+  },
+  {
+   "id": "k142410",
+   "hyoki": "第",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文が「だん落」の混ぜ書き。",
+   "suggest": {
+    "imi": [
+     "数の前につけて、何番目かを表す言葉。"
+    ],
+    "reibun": [
+     "第一段落を声に出して読んだ。"
+    ]
+   }
+  },
+  {
+   "id": "k142720",
+   "hyoki": "大学",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k142960",
+   "hyoki": "代金",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k142970",
+   "hyoki": "大工",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「くみ立てたり」は混ぜ書き。",
+   "suggest": {
+    "imi": [
+     "木を切ったり組み立てたりして、家を作る人。"
+    ],
+    "reibun": [
+     "大工さんが屋根を直していた。"
+    ]
+   }
+  },
+  {
+   "id": "g_台形",
+   "hyoki": "台形",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k143220",
+   "hyoki": "大根",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「野さい」は混ぜ書き。",
+   "suggest": {
+    "imi": [
+     "土の中で太く育つ、白い野菜。"
+    ],
+    "reibun": [
+     "みそしるに大根が入っていた。"
+    ]
+   }
+  },
+  {
+   "id": "k143280",
+   "hyoki": "題材",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k143430",
+   "hyoki": "大事",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_台上前転",
+   "hyoki": "台上前転",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k143720",
+   "hyoki": "だいじょうぶ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k143810",
+   "hyoki": "大臣",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k143840",
+   "hyoki": "大好き",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k144070",
+   "hyoki": "大体",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k144090",
+   "hyoki": "代々",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k144290",
+   "hyoki": "大統領",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k144330",
+   "hyoki": "台所",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k144610",
+   "hyoki": "代表",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_代表委員会",
+   "hyoki": "代表委員会",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k144620",
+   "hyoki": "代表的",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k144660",
+   "hyoki": "大分",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k144710",
+   "hyoki": "大部分",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k144780",
+   "hyoki": "大便",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_題名",
+   "hyoki": "題名",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k144980",
+   "hyoki": "題目",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k145020",
+   "hyoki": "ダイヤモンド",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k145080",
+   "hyoki": "代用",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k145170",
+   "hyoki": "代理",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k145210",
+   "hyoki": "大理石",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_だ液",
+   "hyoki": "だ液",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k145890",
+   "hyoki": "だから",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k145550",
+   "hyoki": "だが",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k146050",
+   "hyoki": "だきしめる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k146070",
+   "hyoki": "だきつく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "note の漢字は「抱き着く」でなく「抱きつく」。"
+  },
+  {
+   "id": "k146190",
+   "hyoki": "だく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_濁音",
+   "hyoki": "濁音",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k146620",
+   "hyoki": "だけど",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k147240",
+   "hyoki": "出す",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k148570",
+   "hyoki": "だっこ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_ダッシュ",
+   "hyoki": "ダッシュ",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "子どもがいちばん使うのは「走る」ほうなのに②になっている。いちばんよく使う意味を①にする。yomi もひらがなで、ほかのカタカナ語とそろっていない。",
+   "suggest": {
+    "imi": [
+     "思いきり速く走ること。",
+     "文の中で使う、横に長い線のしるし。言葉のあとに説明をつけ足すときに使う。"
+    ],
+    "reibun": [
+     "ゴールの前でダッシュした。",
+     "作文でダッシュを一つ使ってみた。"
+    ]
+   }
+  },
+  {
+   "id": "k148800",
+   "hyoki": "だって",
+   "verdict": "fix",
+   "flags": [
+    "B"
+   ],
+   "reason": "二年生の語の説明に「気持ちを強める」という言い方は届かない。品詞も副詞ではなく、①は接続詞、②は助詞。",
+   "suggest": {
+    "imi": [
+     "自分のわけを言い返すときに、はじめにつける言葉。",
+     "ほかのものと同じだと言うときに使う言葉。"
+    ],
+    "reibun": [
+     "だって、まだ五分しかたっていないよ。",
+     "一年生だってなわとびができる。"
+    ]
+   }
+  },
+  {
+   "id": "k150290",
+   "hyoki": "だます",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k150420",
+   "hyoki": "だまる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k150460",
+   "hyoki": "ダム",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k150520",
+   "hyoki": "だめ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k151020",
+   "hyoki": "だるい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k151040",
+   "hyoki": "だるま",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "意味は「たおしても起き上がる」なのに、例文は転がして遊ぶ話。言葉のいちばんの手がかりが例文で消えている。",
+   "suggest": {
+    "imi": [
+     "赤くて丸い形の、たおしても起き上がる人形。"
+    ],
+    "reibun": [
+     "だるまをおしたら、すぐに起き上がった。"
+    ]
+   }
+  },
+  {
+   "id": "k151050",
+   "hyoki": "だるまはこび",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k151100",
+   "hyoki": "だれ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k151350",
+   "hyoki": "段",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k151390",
+   "hyoki": "だん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k151640",
+   "hyoki": "団結",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k151880",
+   "hyoki": "男子",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k152010",
+   "hyoki": "男女",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k152130",
+   "hyoki": "ダンス",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_断水",
+   "hyoki": "断水",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "「断水する」と使うので、品詞は「名詞・する」にしたい。"
+  },
+  {
+   "id": "k152240",
+   "hyoki": "男性",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_断層",
+   "hyoki": "断層",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k152380",
+   "hyoki": "団体",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  }
+ ]
+}

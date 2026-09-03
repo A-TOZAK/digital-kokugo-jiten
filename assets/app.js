@@ -1,4 +1,4 @@
-/* 国語ことば辞典 — 一覧・検索・しぼりこみ・詳細ダイアログ */
+/* デジタル国語辞典 — 一覧・検索・しぼりこみ・詳細ダイアログ */
 const DATA = window.KOKUGO_WORDS;
 const KANJI = (window.KOKUGO_KANJI && window.KOKUGO_KANJI.kanji) || {};
 const CORRECTION_FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSfEdOGc-b0GSouR7Gab7YsTsbL2SntOROlpdBVskjJ4SmtN6A/viewform";

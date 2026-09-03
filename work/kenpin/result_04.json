@@ -1,0 +1,1778 @@
+{
+ "summary": {
+  "total": 200,
+  "ok": 166,
+  "flag_A": 14,
+  "flag_B": 2,
+  "flag_C": 14,
+  "flag_D": 11,
+  "comment": "いちばん多いのは混ぜ書きで、十四件あった。びょう気・校てい・うんどう会・大ぜい・内よう・こく物・家ぞく・事こ・たん生日・時こく・場しょが、意味や例文の中に残っている。ふりがなが付く辞典なので、すべて漢字に直した。次に多いのは、意味をひとつの場面にしぼりすぎて例文と食いちがう型で、「おいかける」（にげるものと書いたのに例文はボール）、「おおげさ」（言うと書いたのに例文は泣く）、「お供」（目上の人と書いたのに例文は妹）などがそれにあたる。例文が意味の言いかえで終わっているもの（おどける・起こす）も見つかった。事実そのものの誤りは少なく、「おに」（かくれんぼのおには追いかけずさがす）と「おの」（刃のことが書いていない）、「おどりだす」のnoteの漢字（躍り出す→踊り出す）、「おく」の品詞（名詞→動詞）が目についた。なお、なかまの分類（theme）のずれは今回の判定に入れていないが、大通り＝hito、お月様＝kotogara、おそろしい＝kazu、おぼれる＝kokoro など、まとまった数がある。"
+ },
+ "items": [
+  {
+   "id": "k23420",
+   "hyoki": "演劇",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_塩酸",
+   "hyoki": "塩酸",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_円周",
+   "hyoki": "円周",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_円周率",
+   "hyoki": "円周率",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k23650",
+   "hyoki": "エンジン",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k23730",
+   "hyoki": "演奏",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「人の前で」が余計な限定。一人で練習しても演奏と言う。",
+   "suggest": {
+    "imi": [
+     "楽器を鳴らして、音楽を聞かせること。"
+    ],
+    "reibun": [
+     "ピアノの演奏をみんなで聞いた。"
+    ]
+   }
+  },
+  {
+   "id": "k23740",
+   "hyoki": "遠足",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "遠足は「日」ではなく出かけること自体。「遠足に行く」が説明できない。",
+   "suggest": {
+    "imi": [
+     "学校のみんなで、公園や山などへ出かけること。"
+    ],
+    "reibun": [
+     "あしたは、たのしみな遠足だ。"
+    ]
+   }
+  },
+  {
+   "id": "g_円柱",
+   "hyoki": "円柱",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k23840",
+   "hyoki": "延長",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k23850",
+   "hyoki": "園長",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k23940",
+   "hyoki": "えんとつ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k24000",
+   "hyoki": "えんぴつ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k24140",
+   "hyoki": "えんりょ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k24170",
+   "hyoki": "お",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k24260",
+   "hyoki": "おい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k24300",
+   "hyoki": "おいおい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k24310",
+   "hyoki": "おいかける",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "意味を「にげるもの」に限定しているのに、例文のボールはにげていない。",
+   "suggest": {
+    "imi": [
+     "先へ進むものの後ろから、走って近づこうとする。"
+    ],
+    "reibun": [
+     "犬がボールをおいかけて走った。"
+    ]
+   }
+  },
+  {
+   "id": "k24380",
+   "hyoki": "おいしい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k24400",
+   "hyoki": "お医者さん",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「びょう気」が混ぜ書き。ふりがなが付くので「病気」に。",
+   "suggest": {
+    "imi": [
+     "病気やけがをした人をみて、なおす仕事の人。"
+    ],
+    "reibun": [
+     "ねつが出たのでお医者さんに行った。"
+    ]
+   }
+  },
+  {
+   "id": "k24440",
+   "hyoki": "生い立ち",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k24480",
+   "hyoki": "追い付く",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k24520",
+   "hyoki": "おいで",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k24540",
+   "hyoki": "おいぬく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k24570",
+   "hyoki": "おいはらう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k24650",
+   "hyoki": "負う",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "例文2「仕事を負う」が不自然。負うのは責任や役目。",
+   "suggest": {
+    "imi": [
+     "せなかにのせて持つ。",
+     "自分の役目として引き受ける。"
+    ],
+    "reibun": [
+     "重いにもつをせなかに負う。",
+     "クラスの代表として責任を負う。"
+    ]
+   }
+  },
+  {
+   "id": "k24660",
+   "hyoki": "追う",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_応急手当",
+   "hyoki": "応急手当",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k24850",
+   "hyoki": "王様",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k24880",
+   "hyoki": "王子",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k25000",
+   "hyoki": "応じる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k25030",
+   "hyoki": "応ずる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k25110",
+   "hyoki": "横断",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_横断歩道",
+   "hyoki": "横断歩道",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k25190",
+   "hyoki": "往復",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k25270",
+   "hyoki": "おうむ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k25280",
+   "hyoki": "応用",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k25290",
+   "hyoki": "往来",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k25340",
+   "hyoki": "終える",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k25360",
+   "hyoki": "おお",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k25390",
+   "hyoki": "多い",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k25410",
+   "hyoki": "おおい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k25420",
+   "hyoki": "大急ぎ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "p_大分県",
+   "hyoki": "大分県",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k25450",
+   "hyoki": "おおう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k25490",
+   "hyoki": "大風",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k25500",
+   "hyoki": "大方",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k25520",
+   "hyoki": "おおかみ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k25530",
+   "hyoki": "大川",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k25540",
+   "hyoki": "大きい",
+   "verdict": "fix",
+   "flags": [
+    "B"
+   ],
+   "reason": "一年生の項目に「たけ」「かさ」は難しい。",
+   "suggest": {
+    "imi": [
+     "形や広さが、ほかのものとくらべて上のようす。"
+    ],
+    "reibun": [
+     "妹のくつが、ぼくのより大きい。"
+    ]
+   }
+  },
+  {
+   "id": "k25550",
+   "hyoki": "大きさ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k25560",
+   "hyoki": "おおきな",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文の「校てい」が混ぜ書き。「校庭」に。",
+   "suggest": {
+    "imi": [
+     "広さやかさが、ほかのものより上であるようす。"
+    ],
+    "reibun": [
+     "校庭のおおきな木にのぼった。"
+    ]
+   }
+  },
+  {
+   "id": "k25580",
+   "hyoki": "多く",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k25620",
+   "hyoki": "おおげさ",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "意味を「言う」に限定しているのに、例文は泣くようす。",
+   "suggest": {
+    "imi": [
+     "本当よりも、ずっと大きく言ったり見せたりするようす。"
+    ],
+    "reibun": [
+     "小さなけがなのにおおげさに泣いた。"
+    ]
+   }
+  },
+  {
+   "id": "k25640",
+   "hyoki": "大声",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文の「うんどう会」が混ぜ書き。意味と例文で「はりあげる」が重なる。",
+   "suggest": {
+    "imi": [
+     "遠くまで聞こえるほど、はりあげて出す声。"
+    ],
+    "reibun": [
+     "運動会で大声を出しておうえんした。"
+    ]
+   }
+  },
+  {
+   "id": "p_大阪府",
+   "hyoki": "大阪府",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k25670",
+   "hyoki": "おおさわぎ",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「大ぜい」が混ぜ書き。見出しにも「大勢」がある。",
+   "suggest": {
+    "imi": [
+     "大勢の人がいっしょになって、うるさくすること。"
+    ],
+    "reibun": [
+     "教室にハチが入っておおさわぎになった。"
+    ]
+   }
+  },
+  {
+   "id": "k25730",
+   "hyoki": "大勢",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k25790",
+   "hyoki": "おおづかみ",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文2の「内よう」が混ぜ書き。",
+   "suggest": {
+    "imi": [
+     "手を大きく広げて、いちどにたくさんつかむこと。",
+     "細かいところは見ないで、だいたいのところをとらえること。"
+    ],
+    "reibun": [
+     "あめをおおづかみにして取った。",
+     "話の内容をおおづかみにまとめた。"
+    ]
+   }
+  },
+  {
+   "id": "k25870",
+   "hyoki": "オートバイ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k25850",
+   "hyoki": "大通り",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k25890",
+   "hyoki": "大波",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k25900",
+   "hyoki": "オーバー",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k25990",
+   "hyoki": "大まか",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k26010",
+   "hyoki": "大水",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k26020",
+   "hyoki": "おおみそか",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k26030",
+   "hyoki": "大昔",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k26040",
+   "hyoki": "大麦",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「こく物」が混ぜ書き。",
+   "suggest": {
+    "imi": [
+     "畑で作る穀物のなかま。実はむぎちゃやむぎごはんになる。"
+    ],
+    "reibun": [
+     "畑いっぱいに大麦のほが実った。"
+    ]
+   }
+  },
+  {
+   "id": "k26170",
+   "hyoki": "大喜び",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k26220",
+   "hyoki": "大笑い",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k26230",
+   "hyoki": "おか",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k26260",
+   "hyoki": "おかあさん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k26270",
+   "hyoki": "おかえり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k26290",
+   "hyoki": "おかげ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k26310",
+   "hyoki": "おかし",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「あまくて」に限りすぎ。せんべいなどが外れてしまう。",
+   "suggest": {
+    "imi": [
+     "あめやケーキ、せんべいなど、食事のほかに食べる物。"
+    ],
+    "reibun": [
+     "おやつにおかしを二つ食べた。"
+    ]
+   }
+  },
+  {
+   "id": "k26320",
+   "hyoki": "おかしい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k26340",
+   "hyoki": "犯す",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "例文の「〜まい」は子どもが使わない言い方。意味（きまり）と例文（まちがい）もずれる。",
+   "suggest": {
+    "imi": [
+     "きまりをやぶって、してはいけないことをする。"
+    ],
+    "reibun": [
+     "二度と同じあやまちを犯さないとちかった。"
+    ]
+   }
+  },
+  {
+   "id": "t_お金",
+   "hyoki": "お金",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "p_岡山県",
+   "hyoki": "岡山県",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_おかわり",
+   "hyoki": "おかわり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k26390",
+   "hyoki": "拝む",
+   "verdict": "fix",
+   "flags": [
+    "C",
+    "D"
+   ],
+   "reason": "「家ぞく」が混ぜ書き。「神社を拝む」は助詞が不自然。",
+   "suggest": {
+    "imi": [
+     "手を合わせて、神様やほとけ様にお願いする。"
+    ],
+    "reibun": [
+     "お正月に家族そろって神社で拝んだ。"
+    ]
+   }
+  },
+  {
+   "id": "k26410",
+   "hyoki": "小川",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k26430",
+   "hyoki": "沖",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k26480",
+   "hyoki": "起き上がる",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "一つの文に「体」が二回出て、声に出すとつかえる。",
+   "suggest": {
+    "imi": [
+     "ねていた人が、体をおこしてすわったり立ったりする。"
+    ],
+    "reibun": [
+     "大きな音がして、ぱっと起き上がった。"
+    ]
+   }
+  },
+  {
+   "id": "k26530",
+   "hyoki": "おきて",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "p_沖縄県",
+   "hyoki": "沖縄県",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k26630",
+   "hyoki": "起きる",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "意味2・例文2の「事こ」が混ぜ書き。",
+   "suggest": {
+    "imi": [
+     "ねむっていた人が目をさまして、ねどこから出る。",
+     "事故や変わったことが、新しく生まれる。"
+    ],
+    "reibun": [
+     "今朝は六時に起きた。",
+     "学校の前で事故が起きた。"
+    ]
+   }
+  },
+  {
+   "id": "k26570",
+   "hyoki": "補う",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_億",
+   "hyoki": "億",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k26650",
+   "hyoki": "おく",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "品詞が「名詞」になっているが動詞。意味も「〜する。」の動詞の型で書かれている。",
+   "suggest": {
+    "imi": [
+     "物を、そこにのせたままにする。"
+    ],
+    "reibun": [
+     "げんかんにかさをおく。"
+    ]
+   }
+  },
+  {
+   "id": "k26660",
+   "hyoki": "おく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k26720",
+   "hyoki": "おくさま",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「けっこんしている」が抜けて広すぎる。「おくさん」の説明とも食いちがう。",
+   "suggest": {
+    "imi": [
+     "よその家の、けっこんしている女の人を、とてもていねいによぶ言葉。"
+    ],
+    "reibun": [
+     "となりの家のおくさまがあいさつをした。"
+    ]
+   }
+  },
+  {
+   "id": "k26730",
+   "hyoki": "おくさん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_送り仮名",
+   "hyoki": "送り仮名",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k26960",
+   "hyoki": "おくりもの",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文の「たん生日」が混ぜ書き。",
+   "suggest": {
+    "imi": [
+     "お祝いやお礼の気持ちをこめて、人にあげる品物。"
+    ],
+    "reibun": [
+     "誕生日のおくりものを用意した。"
+    ]
+   }
+  },
+  {
+   "id": "k26970",
+   "hyoki": "送る",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "B"
+   ],
+   "reason": "意味2の「見とどける」は意味がずれ、二年生には難しい。",
+   "suggest": {
+    "imi": [
+     "物や手紙を、相手のところへとどける。",
+     "出かける人や帰る人といっしょに、とちゅうまで行く。"
+    ],
+    "reibun": [
+     "おじいちゃんに手紙を送る。",
+     "駅まで友だちを送ることにした。"
+    ]
+   }
+  },
+  {
+   "id": "k26980",
+   "hyoki": "おくる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k27010",
+   "hyoki": "おくれる",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「時こく」が混ぜ書き。",
+   "suggest": {
+    "imi": [
+     "決まった時刻よりも、あとになる。"
+    ],
+    "reibun": [
+     "ねぼうして、学校におくれた。"
+    ]
+   }
+  },
+  {
+   "id": "k27020",
+   "hyoki": "おけ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k27070",
+   "hyoki": "起こす",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "例文2の「起こして立てた」が意味の言いかえになっている。",
+   "suggest": {
+    "imi": [
+     "ねている人をよんで、目をさまさせる。",
+     "横になっている物を、立てるようにする。"
+    ],
+    "reibun": [
+     "朝、弟を起こしに行った。",
+     "たおれた自転車を起こした。"
+    ]
+   }
+  },
+  {
+   "id": "k27110",
+   "hyoki": "行い",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k27120",
+   "hyoki": "行う",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k27130",
+   "hyoki": "起こり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k27150",
+   "hyoki": "おこる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k27160",
+   "hyoki": "起こる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k27080",
+   "hyoki": "厳か",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k27250",
+   "hyoki": "幼い",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k27300",
+   "hyoki": "収まる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k27310",
+   "hyoki": "治まる",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "「あれていたものが」が、いたみの例文と合わない。",
+   "suggest": {
+    "imi": [
+     "いたみやさわぎが、なくなってしずかになる。"
+    ],
+    "reibun": [
+     "薬をのんだら歯のいたみが治まった。"
+    ]
+   }
+  },
+  {
+   "id": "k27330_納める",
+   "hyoki": "納める",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k27340",
+   "hyoki": "治める",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k27360",
+   "hyoki": "おさらい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k27420",
+   "hyoki": "おしあう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k27460",
+   "hyoki": "おしい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k27490",
+   "hyoki": "おしいれ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k27520",
+   "hyoki": "教える",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文1の「場しょ」が混ぜ書き。",
+   "suggest": {
+    "imi": [
+     "知っていることを、相手に分かるように話す。",
+     "べんきょうやわざを、できるようにしてやる。"
+    ],
+    "reibun": [
+     "道を聞かれて、駅の場所を教えた。",
+     "兄がなわとびのこつを教えてくれた。"
+    ]
+   }
+  },
+  {
+   "id": "k27640",
+   "hyoki": "おしだす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k27660",
+   "hyoki": "おしつける",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_おしべ",
+   "hyoki": "おしべ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k27760",
+   "hyoki": "おしむ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k27800",
+   "hyoki": "おしゃべり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k27820",
+   "hyoki": "おしょう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k27830",
+   "hyoki": "お正月",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k27400",
+   "hyoki": "おじ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k27470",
+   "hyoki": "おじいさん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k27480",
+   "hyoki": "おじいさん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k27540",
+   "hyoki": "おじぎ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k27610",
+   "hyoki": "おじさん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k27840",
+   "hyoki": "おじょうさん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k27890",
+   "hyoki": "おす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k27910",
+   "hyoki": "おす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k27940",
+   "hyoki": "お世辞",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k27970",
+   "hyoki": "おそい",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "意味2の「時こく」が混ぜ書き。",
+   "suggest": {
+    "imi": [
+     "動きや進み方がゆっくりなようす。",
+     "決まった時刻より後になるようす。"
+    ],
+    "reibun": [
+     "かめの歩き方はとてもおそい。",
+     "今朝は起きるのがおそくなった。"
+    ]
+   }
+  },
+  {
+   "id": "k27980",
+   "hyoki": "おそう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k28000",
+   "hyoki": "おそらく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k28010",
+   "hyoki": "おそるおそる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k28050",
+   "hyoki": "おそれる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k28060",
+   "hyoki": "おそろしい",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "意味2「ひどい」と例文「おそろしい数」が食いちがう。",
+   "suggest": {
+    "imi": [
+     "とてもこわいようす。",
+     "びっくりするほど、数や大きさがすごいようす。"
+    ],
+    "reibun": [
+     "まっ暗な森はおそろしかった。",
+     "おそろしい数のありが列を作っていた。"
+    ]
+   }
+  },
+  {
+   "id": "k28070",
+   "hyoki": "教わる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k28100",
+   "hyoki": "おだてる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k28140",
+   "hyoki": "おだやか",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k28240",
+   "hyoki": "落ち着く",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k28280",
+   "hyoki": "落ち葉",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_お茶",
+   "hyoki": "お茶",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k28330",
+   "hyoki": "落ちる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k28350",
+   "hyoki": "おっかける",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k28400",
+   "hyoki": "おっしゃる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k28450",
+   "hyoki": "夫",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k28360",
+   "hyoki": "お月様",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k28560",
+   "hyoki": "おてて",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k28600",
+   "hyoki": "お天気",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k28630",
+   "hyoki": "音",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k28650",
+   "hyoki": "おとうさん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k28660",
+   "hyoki": "弟",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k28710",
+   "hyoki": "おとぎ",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "意味（話の相手になる）と例文（おとぎ話）が別のものを指している。",
+   "suggest": {
+    "imi": [
+     "そばについて、話の相手になること。また、むかしの話をして聞かせること。"
+    ],
+    "reibun": [
+     "おとぎ話の絵本を妹に読んだ。"
+    ]
+   }
+  },
+  {
+   "id": "k28720",
+   "hyoki": "おとぎばなし",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k28750",
+   "hyoki": "男",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k28780",
+   "hyoki": "男の子",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k28870",
+   "hyoki": "お年玉",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k28900",
+   "hyoki": "落とす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k28930",
+   "hyoki": "訪れる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k28950",
+   "hyoki": "おととい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k28960",
+   "hyoki": "おととし",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k28970",
+   "hyoki": "大人",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k28980",
+   "hyoki": "おとなしい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k29000",
+   "hyoki": "おとひめ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k29020",
+   "hyoki": "お供",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "意味は「目上の人」なのに、例文は妹。",
+   "suggest": {
+    "imi": [
+     "目上の人について行くこと。また、その人。"
+    ],
+    "reibun": [
+     "おじいさんのお供で山にのぼった。"
+    ]
+   }
+  },
+  {
+   "id": "k29090",
+   "hyoki": "おとる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k28700",
+   "hyoki": "おどかす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k28740",
+   "hyoki": "おどける",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "例文が意味の言いかえ（人を笑わせる）になっている。",
+   "suggest": {
+    "imi": [
+     "わざとおかしなことをして、人を笑わせる。"
+    ],
+    "reibun": [
+     "おどけて歩く弟に、ぼくはふき出した。"
+    ]
+   }
+  },
+  {
+   "id": "k29050",
+   "hyoki": "おどり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k29060",
+   "hyoki": "おどりあがる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k29080",
+   "hyoki": "おどりだす",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "noteの漢字が誤り。おどりの意味なら「踊り出す」。「躍り出す」は勢いよく前に出る意味。",
+   "suggest": {
+    "imi": [
+     "音楽に合わせて、体を動かし始める。"
+    ],
+    "reibun": [
+     "曲が流れると、妹がおどりだした。"
+    ]
+   }
+  },
+  {
+   "id": "k29100",
+   "hyoki": "おどる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k29130",
+   "hyoki": "おどろかす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k29160",
+   "hyoki": "おどろく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k29180",
+   "hyoki": "おなか",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k29200",
+   "hyoki": "同じ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k29220",
+   "hyoki": "おに",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "かくれんぼのおには、追いかけるのでなくさがす役。",
+   "suggest": {
+    "imi": [
+     "昔の話に出てくる、つののある大きなばけもの。",
+     "かくれんぼや遊びで、人をさがしたり追いかけたりする役。"
+    ],
+    "reibun": [
+     "豆まきでおにの面をかぶった。",
+     "じゃんけんで負けておにになった。"
+    ]
+   }
+  },
+  {
+   "id": "g_鬼遊び",
+   "hyoki": "鬼遊び",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k29240",
+   "hyoki": "おにごっこ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k29260",
+   "hyoki": "おの",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「重い道具」だけでは、刃のある道具だと分からない。",
+   "suggest": {
+    "imi": [
+     "木を切りたおすときに使う、刃の付いた重い道具。"
+    ],
+    "reibun": [
+     "絵本のきこりがおのをかついでいた。"
+    ]
+   }
+  },
+  {
+   "id": "k29270",
+   "hyoki": "各",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k29470",
+   "hyoki": "おはよう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k29340",
+   "hyoki": "おば",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k29350",
+   "hyoki": "おばあさん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k29360",
+   "hyoki": "おばあさん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k29400",
+   "hyoki": "おばさん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k29520",
+   "hyoki": "お日様",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k29560",
+   "hyoki": "おひめさま",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k29480",
+   "hyoki": "帯",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_帯グラフ",
+   "hyoki": "帯グラフ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k29610",
+   "hyoki": "帯びる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k29730",
+   "hyoki": "覚える",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k29770",
+   "hyoki": "おぼれる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k29820",
+   "hyoki": "おまえ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k29880",
+   "hyoki": "おまわりさん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k29910",
+   "hyoki": "おみなえし",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k29920",
+   "hyoki": "おみやげ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k30020",
+   "hyoki": "おめでとう",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文の「たん生日」が混ぜ書き。",
+   "suggest": {
+    "imi": [
+     "いいことがあった人を、いわうときに言う言葉。"
+    ],
+    "reibun": [
+     "誕生日の朝に「おめでとう」と言われた。"
+    ]
+   }
+  },
+  {
+   "id": "k30050",
+   "hyoki": "主",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  }
+ ]
+}

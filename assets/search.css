@@ -99,6 +99,20 @@
 .ask-buttons button:hover { border-color: var(--ai); }
 .ask-buttons button.primary:hover { background: var(--ai); border-color: var(--ai); }
 
+/* 候補の言葉（選ぶ前の一覧） */
+.list-label { font-size: 0.8rem; color: var(--ink-soft); letter-spacing: 0.08em; padding: 14px 4px 4px; }
+.cand { border-bottom: 1px solid var(--line); }
+.cand button { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; width: 100%; text-align: left; padding: 10px 4px; line-height: 1.6; }
+.cand button:hover { background: var(--paper); }
+.cand .word { font-size: 1.15rem; font-weight: 600; color: var(--ink); }
+.cand .word ruby rt { font-size: 0.42em; }
+.cand .yomi { font-size: 0.85rem; color: var(--ink-soft); }
+.cand .grade { font-size: 0.78rem; color: var(--grade-color, var(--ink-soft)); letter-spacing: 0.06em; }
+.cand .note { font-size: 0.8rem; color: var(--ink-soft); }
+.cand .snip { font-size: 0.88rem; color: var(--ink-soft); flex-basis: 100%; padding-left: 2px; }
+@media (min-width: 600px) { .cand .snip { flex-basis: auto; margin-left: auto; max-width: 52%; text-align: right; } }
+.entry { padding-top: 12px; }
+
 /* 漢字1字のとき */
 .kanji-card { display: grid; grid-template-columns: 96px 1fr; gap: 16px; padding: 16px 4px; border-bottom: 1px solid var(--line); align-items: start; }
 .kanji-card .glyph {

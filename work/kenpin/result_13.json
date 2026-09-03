@@ -1,0 +1,1837 @@
+{
+ "summary": {
+  "total": 200,
+  "ok": 159,
+  "flag_A": 10,
+  "flag_B": 3,
+  "flag_C": 23,
+  "flag_D": 15,
+  "comment": "いちばん多いのは混ぜ書きで、時こく・牛にゅう・自てん車・合かく・展らん会・じゅん番・五しゅう・消ぼうしょ・みょう字・日ぐれと十語あった。ふりがなが付く辞典なので全部漢字にできる。次に多いのが、書き手が思いうかべた一つの場面がそのまま意味になっていて狭いもので、支度は「出かける前」だけ、しつけは人だけ、しばふは草そのもの、主旋律は歌だけになっており、どれも自分の例文と食いちがっている。例文の側の問題は、意味の言いかえ（七月・四分音符）と、指す先のない指示語（首都の「その国の」）と、読みの手本になっていない例文（所は「ところ」と読む）。読みの取りちがえが一件あり、市場（しじょう）に「いちば」の説明が入っていた。品詞の取りちがえも三件（始終・しせつ・主要）。なお themeの取りちがえがかなりある（しっぽがjikan、至急と室がkazu、しげるがkarada、社会科がkokoro）が、意味と例文には影響しないので fix にはしていない。"
+ },
+ "items": [
+  {
+   "id": "k97620",
+   "hyoki": "至急",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k97750",
+   "hyoki": "仕切り",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k97760",
+   "hyoki": "しきりに",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k97780",
+   "hyoki": "仕切る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k97690",
+   "hyoki": "始業",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k97850",
+   "hyoki": "しく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k97910",
+   "hyoki": "しくしく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k97940",
+   "hyoki": "しくじる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k98030",
+   "hyoki": "しけ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k98170",
+   "hyoki": "試験",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_試験管",
+   "hyoki": "試験管",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k98120",
+   "hyoki": "しげみ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k98150",
+   "hyoki": "しげる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k98180",
+   "hyoki": "資源",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_四国",
+   "hyoki": "四国",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_四国地方",
+   "hyoki": "四国地方",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k98440",
+   "hyoki": "仕事",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k98630",
+   "hyoki": "視察",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_脂質",
+   "hyoki": "脂質",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_四捨五入",
+   "hyoki": "四捨五入",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k99060",
+   "hyoki": "支出",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_思春期",
+   "hyoki": "思春期",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_司書",
+   "hyoki": "司書",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_指示語",
+   "hyoki": "指示語",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k98990",
+   "hyoki": "始終",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "品詞が名詞になっているが、意味も例文も副詞の使い方。副詞に直したい（意味と例文はこのままでよい）。",
+   "suggest": {
+    "imi": [
+     "はじめからおわりまで、ずっと。"
+    ],
+    "reibun": [
+     "弟は始終しゃべっていた。"
+    ]
+   }
+  },
+  {
+   "id": "k99200",
+   "hyoki": "市場",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "読みは「しじょう」なのに、意味が「いちば」の説明（人が集まって取り引きするところ）になっている。例文の「外国の市場」と食いちがう。",
+   "suggest": {
+    "imi": [
+     "品物が売り買いされるところ。国や世界のような広いはんいで言う。"
+    ],
+    "reibun": [
+     "日本の車が外国の市場で売れている。"
+    ]
+   }
+  },
+  {
+   "id": "k99370",
+   "hyoki": "詩人",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「みじかい言葉のならびで書き表す」が、声に出して読むとつかえる。",
+   "suggest": {
+    "imi": [
+     "心にうかんだ思いを、みじかい言葉で書き表す人。"
+    ],
+    "reibun": [
+     "詩人の書いた本を借りて読んだ。"
+    ]
+   }
+  },
+  {
+   "id": "p_静岡県",
+   "hyoki": "静岡県",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k99440",
+   "hyoki": "静か",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k99450",
+   "hyoki": "しずく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k99480",
+   "hyoki": "静まり返る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k99490",
+   "hyoki": "静まる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k99510",
+   "hyoki": "しずむ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k99540",
+   "hyoki": "静める",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k99640",
+   "hyoki": "姿勢",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k99740",
+   "hyoki": "しせつ",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "品詞が「名詞・する」だが「しせつする」とは言わない。名詞に直したい（意味と例文はこのままでよい）。",
+   "suggest": {
+    "imi": [
+     "みんなが使えるように作られた、建物や場所。"
+    ],
+    "reibun": [
+     "町のしせつでプールに入った。"
+    ]
+   }
+  },
+  {
+   "id": "k99800",
+   "hyoki": "自然",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_自然教室",
+   "hyoki": "自然教室",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k99980",
+   "hyoki": "子孫",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k100040",
+   "hyoki": "下",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k100050",
+   "hyoki": "舌",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k100170",
+   "hyoki": "したう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_下絵",
+   "hyoki": "下絵",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k100200",
+   "hyoki": "従う",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「きまりの、とおりにする」の読点の位置が悪く、読むとつかえる。",
+   "suggest": {
+    "imi": [
+     "人の言うことやきまりのとおりにする。"
+    ],
+    "reibun": [
+     "係の合図に従って進んだ。"
+    ]
+   }
+  },
+  {
+   "id": "g_下書き",
+   "hyoki": "下書き",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k100230",
+   "hyoki": "したがって",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k100240",
+   "hyoki": "下着",
+   "verdict": "fix",
+   "flags": [
+    "B"
+   ],
+   "reason": "三年生の語に「直接」は重い。シャツやパンツという具体で言えば伝わる。",
+   "suggest": {
+    "imi": [
+     "シャツやパンツのように、服の下に着るもの。"
+    ],
+    "reibun": [
+     "プールの前に下着をたたんだ。"
+    ]
+   }
+  },
+  {
+   "id": "k100250",
+   "hyoki": "支度",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "意味が「出かける前に」だけに限られていて、例文の「朝ごはんの支度」と食いちがう。",
+   "suggest": {
+    "imi": [
+     "何かをする前に、いるものをそろえること。"
+    ],
+    "reibun": [
+     "朝ごはんの支度を手つだった。"
+    ]
+   }
+  },
+  {
+   "id": "k100330",
+   "hyoki": "親しい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k100360",
+   "hyoki": "親しむ",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "意味が「なかよくなる」で人だけを指しているのに、例文は「本に親しむ」。物にも使うことが伝わらない。",
+   "suggest": {
+    "imi": [
+     "よく近づいて、なれて好きになる。"
+    ],
+    "reibun": [
+     "毎朝、本に親しむ時間がある。"
+    ]
+   }
+  },
+  {
+   "id": "g_下敷き",
+   "hyoki": "下敷き",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k100110",
+   "hyoki": "次第",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k100700",
+   "hyoki": "七",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k100750",
+   "hyoki": "七月",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "例文が意味の二文目（夏休み）の言いかえで、場面が見えない。",
+   "suggest": {
+    "imi": [
+     "一年の七ばんめの月。夏休みがはじまるころ。"
+    ],
+    "reibun": [
+     "七月に入ってプールの学習が始まった。"
+    ]
+   }
+  },
+  {
+   "id": "k100830",
+   "hyoki": "七面鳥",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k100990",
+   "hyoki": "しっ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k101090",
+   "hyoki": "しっかり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k101120",
+   "hyoki": "しっき",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k101260",
+   "hyoki": "失敬",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k101670",
+   "hyoki": "質素",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k101920",
+   "hyoki": "失敗",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k102020",
+   "hyoki": "しっぽ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k100970",
+   "hyoki": "室",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "②の例文「理科室が二室ある」は学校のようすとして不自然（理科室はふつう一つ）。①も教室が出るだけで、数え方との差が見えにくい。",
+   "suggest": {
+    "imi": [
+     "へや。たてものの中の、かべでかこまれたところ。",
+     "へやの数を数えるときに使う言葉。"
+    ],
+    "reibun": [
+     "校長室の前でならんで待った。",
+     "この学校には教室が十八室ある。"
+    ]
+   }
+  },
+  {
+   "id": "k100980",
+   "hyoki": "質",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k101170",
+   "hyoki": "失業",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k101240",
+   "hyoki": "しつけ",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "意味が「あいさつやきまり」で人だけを指しているのに、例文は犬。犬にあいさつは教えない。",
+   "suggest": {
+    "imi": [
+     "きまりややり方を教えて、身につけさせること。"
+    ],
+    "reibun": [
+     "犬のしつけを兄といっしょにした。"
+    ]
+   }
+  },
+  {
+   "id": "k101370",
+   "hyoki": "しつこい",
+   "verdict": "fix",
+   "flags": [
+    "B",
+    "C"
+   ],
+   "reason": "②の「こすぎる」はひらがなだと読み分けられない（濃い／小さい）。",
+   "suggest": {
+    "imi": [
+     "同じことを何度もして、うるさく感じるようす。",
+     "味やにおいが強すぎて、いやになるようす。"
+    ],
+    "reibun": [
+     "弟のしつこいさそいにこまった。",
+     "あぶらがしつこくて食べ残した。"
+    ]
+   }
+  },
+  {
+   "id": "k102110",
+   "hyoki": "質問",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k102170",
+   "hyoki": "失礼",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k102240",
+   "hyoki": "指定",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_支点",
+   "hyoki": "支点",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k102430",
+   "hyoki": "指導",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k102660",
+   "hyoki": "しなびる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k102680",
+   "hyoki": "品物",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k102720",
+   "hyoki": "シナリオ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k102910",
+   "hyoki": "死ぬ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k103070",
+   "hyoki": "しのぶ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k103100",
+   "hyoki": "支配",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k103270",
+   "hyoki": "しはらう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k103110",
+   "hyoki": "しばい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k103190",
+   "hyoki": "しばしば",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k103240",
+   "hyoki": "しばふ",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "意味が「草」そのものになっていて、例文の「しばふで食べた」（場所）と合わない。しばふは草の生えているところ。",
+   "suggest": {
+    "imi": [
+     "せの低い草がいちめんに生えているところ。"
+    ],
+    "reibun": [
+     "しばふでおべんとうを食べた。"
+    ]
+   }
+  },
+  {
+   "id": "k103280",
+   "hyoki": "しばらく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k103320",
+   "hyoki": "しばる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_始筆",
+   "hyoki": "始筆",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "二文目「ふでを紙に当てるはじめ。」が体言止めで読みにくく、一文目と同じことを言っている。",
+   "suggest": {
+    "imi": [
+     "毛ふでで字を書きはじめるところ。"
+    ],
+    "reibun": [
+     "始筆に気をつけてふでで書いた。"
+    ]
+   }
+  },
+  {
+   "id": "k103550",
+   "hyoki": "しびれる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k103600",
+   "hyoki": "しぶい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_四分音符",
+   "hyoki": "四分音符",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "例文が意味の「手びょうし」をくり返すだけで、場面になっていない。",
+   "suggest": {
+    "imi": [
+     "歌やえんそうで、手びょうし一つ分の長さのしるし。"
+    ],
+    "reibun": [
+     "音楽の時間に四分音符を書く練習をした。"
+    ]
+   }
+  },
+  {
+   "id": "k103620",
+   "hyoki": "しぶき",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k103940",
+   "hyoki": "四方",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k103960",
+   "hyoki": "死亡",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k103970",
+   "hyoki": "志望",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k103980",
+   "hyoki": "しぼう",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "意味が「体にたくわえられた」ものだけになっていて、例文の牛乳（食べ物のしぼう）と合わない。",
+   "suggest": {
+    "imi": [
+     "人や動物の体にたくわえられる、あぶら。食べ物の中にもある。"
+    ],
+    "reibun": [
+     "牛乳にはしぼうがふくまれる。"
+    ]
+   }
+  },
+  {
+   "id": "k104030",
+   "hyoki": "しぼむ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k104060",
+   "hyoki": "しぼる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k104100",
+   "hyoki": "島",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k104110",
+   "hyoki": "しま",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k104120",
+   "hyoki": "しまい",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "例文の「読んでしまった」が見出し語の「しまい」とまぎらわしく、使い方が伝わらない。",
+   "suggest": {
+    "imi": [
+     "ものごとの終わり。いちばん後のところ。"
+    ],
+    "reibun": [
+     "話をしまいまで聞いた。"
+    ]
+   }
+  },
+  {
+   "id": "k104140",
+   "hyoki": "しまう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k104200",
+   "hyoki": "しまった",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k104190",
+   "hyoki": "始末",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "p_島根県",
+   "hyoki": "島根県",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k104230",
+   "hyoki": "閉まる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k104240",
+   "hyoki": "しまる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k104270",
+   "hyoki": "染み",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k104320",
+   "hyoki": "しみじみ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "j_清水",
+   "hyoki": "清水",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k104360",
+   "hyoki": "しみとおる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k104380",
+   "hyoki": "染みる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k104400",
+   "hyoki": "市民",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k104480",
+   "hyoki": "氏名",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「みょう字」は混ぜ書き。ふりがなが付く辞典なので「名字」に直す（関連語の「みょう字」も同じ）。",
+   "suggest": {
+    "imi": [
+     "名字となまえを、あわせた言い方。"
+    ],
+    "reibun": [
+     "用紙のはじめに氏名を書いた。"
+    ]
+   }
+  },
+  {
+   "id": "k104500",
+   "hyoki": "指名",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k104530",
+   "hyoki": "しめきり",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「時こく」は混ぜ書き。「時刻」に直す。",
+   "suggest": {
+    "imi": [
+     "ここまでに出す、と決められた日や時刻。"
+    ],
+    "reibun": [
+     "作文のしめきりは、来週の月曜日だ。"
+    ]
+   }
+  },
+  {
+   "id": "k104540",
+   "hyoki": "しめきる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k104620",
+   "hyoki": "示す",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k104630",
+   "hyoki": "しめす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k104750",
+   "hyoki": "しめる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k104760",
+   "hyoki": "しめる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k104770",
+   "hyoki": "閉める",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k104780",
+   "hyoki": "しめる",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文の「自てん車」は混ぜ書き。「自転車」に直す。",
+   "suggest": {
+    "imi": [
+     "ひもやベルトを強く引いて、ゆるまないようにする。"
+    ],
+    "reibun": [
+     "自転車のヘルメットのひもをしめる。"
+    ]
+   }
+  },
+  {
+   "id": "k104840",
+   "hyoki": "しも",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k104930",
+   "hyoki": "しもどけ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k105060",
+   "hyoki": "者",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k105220",
+   "hyoki": "社会",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k105230",
+   "hyoki": "社会科",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文の「消ぼうしょ」は混ぜ書き。「消防署」に直す。",
+   "suggest": {
+    "imi": [
+     "まちのしくみや日本のようすを学ぶ勉強。"
+    ],
+    "reibun": [
+     "社会科で消防署のはたらきを調べた。"
+    ]
+   }
+  },
+  {
+   "id": "t_社会科見学",
+   "hyoki": "社会科見学",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文の「牛にゅう」は混ぜ書き。「牛乳」に直す。",
+   "suggest": {
+    "imi": [
+     "クラスのみんなで工場や店へ出かけて、はたらくようすを見ること。"
+    ],
+    "reibun": [
+     "社会科見学で牛乳工場へ行った。"
+    ]
+   }
+  },
+  {
+   "id": "k105280",
+   "hyoki": "しゃがむ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k105640",
+   "hyoki": "車庫",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k105790",
+   "hyoki": "写真",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k105810",
+   "hyoki": "写真屋",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k105900",
+   "hyoki": "車体",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k105950",
+   "hyoki": "シャツ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k106080",
+   "hyoki": "車道",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k106230",
+   "hyoki": "しゃべる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k106240",
+   "hyoki": "シャベル",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k106280",
+   "hyoki": "シャボン玉",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k106430",
+   "hyoki": "車輪",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_市役所",
+   "hyoki": "市役所",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "「住所の紙」という物はない。何をもらったのか分からない例文になっている。",
+   "suggest": {
+    "imi": [
+     "市のしごとをするところ。ひっこしなどのとどけを出しに行く。"
+    ],
+    "reibun": [
+     "見学で市役所の中を見せてもらった。"
+    ]
+   }
+  },
+  {
+   "id": "k106710",
+   "hyoki": "主意",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k106790",
+   "hyoki": "週",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "例文が「来週」でしか出てこず、「週」そのものの使い方が見えない。",
+   "suggest": {
+    "imi": [
+     "日曜から土曜までの七日のまとまり。"
+    ],
+    "reibun": [
+     "週に二回、プールの学習がある。"
+    ]
+   }
+  },
+  {
+   "id": "k106930",
+   "hyoki": "周囲",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文の「五しゅう」は混ぜ書き。「五周」に直す。",
+   "suggest": {
+    "imi": [
+     "あるものを取りまいている、まわり。"
+    ],
+    "reibun": [
+     "校庭の周囲を五周走った。"
+    ]
+   }
+  },
+  {
+   "id": "g_集会",
+   "hyoki": "集会",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k107060",
+   "hyoki": "しゅうかく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k107120",
+   "hyoki": "習慣",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k107140",
+   "hyoki": "週間",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_修学旅行",
+   "hyoki": "修学旅行",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k107260",
+   "hyoki": "宗教",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k107320",
+   "hyoki": "宗教家",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k107270",
+   "hyoki": "修業",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k107500",
+   "hyoki": "集合",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「時こく」は混ぜ書き。「時刻」に直す。",
+   "suggest": {
+    "imi": [
+     "決められた時刻に、一つのところへみんなで来ること。"
+    ],
+    "reibun": [
+     "八時に、校門の前へ集合する。"
+    ]
+   }
+  },
+  {
+   "id": "k107880",
+   "hyoki": "就職",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_修飾語",
+   "hyoki": "修飾語",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_習字",
+   "hyoki": "習字",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k108120",
+   "hyoki": "しゅうぜん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_集団下校",
+   "hyoki": "集団下校",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k108310",
+   "hyoki": "集中",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k108350",
+   "hyoki": "終点",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「いちばん最後」は同じ意味を二度言っている（重言）。",
+   "suggest": {
+    "imi": [
+     "電車やバスが、さいごに着くところ。"
+    ],
+    "reibun": [
+     "バスの終点まで、ねてしまった。"
+    ]
+   }
+  },
+  {
+   "id": "g_シュート",
+   "hyoki": "シュート",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k108510",
+   "hyoki": "収入",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_終筆",
+   "hyoki": "終筆",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k108720",
+   "hyoki": "秋分",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "C"
+   ],
+   "reason": "秋分は九月二十二日か二十三日ごろで、「九月の中ごろ」ではない。例文の「日ぐれ」も混ぜ書き。",
+   "suggest": {
+    "imi": [
+     "九月の終わりごろにある、昼と夜の長さが同じになる日。"
+    ],
+    "reibun": [
+     "秋分をすぎて、日がしずむのが早くなった。"
+    ]
+   }
+  },
+  {
+   "id": "k108990",
+   "hyoki": "修理",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k109270",
+   "hyoki": "修行",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k109460",
+   "hyoki": "祝日",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_縮図",
+   "hyoki": "縮図",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「もとの形と同じ形のまま」で「形」が二度続き、読むとつかえる。",
+   "suggest": {
+    "imi": [
+     "もとのものと同じ形のまま、小さくかいた図。"
+    ],
+    "reibun": [
+     "教室の縮図を方眼紙にかいた。"
+    ]
+   }
+  },
+  {
+   "id": "k109590",
+   "hyoki": "宿題",
+   "verdict": "fix",
+   "flags": [
+    "B"
+   ],
+   "reason": "一年生の語に受け身の「出される」は重い。二十六字と長くもある。",
+   "suggest": {
+    "imi": [
+     "先生が出す、家でやってくるプリントや練習。"
+    ],
+    "reibun": [
+     "今日の宿題は、算数のプリントだ。"
+    ]
+   }
+  },
+  {
+   "id": "k109690",
+   "hyoki": "祝福",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文の「合かく」は混ぜ書き。「合格」に直す。",
+   "suggest": {
+    "imi": [
+     "うれしいことがあった人に、おめでとうと言って喜ぶこと。"
+    ],
+    "reibun": [
+     "合格した兄を、家族で祝福した。"
+    ]
+   }
+  },
+  {
+   "id": "g_主語",
+   "hyoki": "主語",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「だれが、何がにあたる言葉」は読点のせいで読めない。かぎかっこでくくる。",
+   "suggest": {
+    "imi": [
+     "文の中で、「だれが」「何が」にあたる言葉。"
+    ],
+    "reibun": [
+     "この文の主語に、赤い線を引いた。"
+    ]
+   }
+  },
+  {
+   "id": "g_主菜",
+   "hyoki": "主菜",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k110010",
+   "hyoki": "首相",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k110080",
+   "hyoki": "主食",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「毎日のごはんで」の「ごはん」が、二文目の「米」と重なってまぎらわしい。",
+   "suggest": {
+    "imi": [
+     "毎日の食事で、中心になって食べるもの。日本では米が多い。"
+    ],
+    "reibun": [
+     "パンが主食の国もあると習った。"
+    ]
+   }
+  },
+  {
+   "id": "k109980",
+   "hyoki": "手術",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k110100",
+   "hyoki": "主人",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_主人公",
+   "hyoki": "主人公",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_主旋律",
+   "hyoki": "主旋律",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "「歌のふし」と限ると、例文のリコーダー（えんそう）と合わない。",
+   "suggest": {
+    "imi": [
+     "曲の中で、中心になっているふし。"
+    ],
+    "reibun": [
+     "リコーダーで主旋律をふいた。"
+    ]
+   }
+  },
+  {
+   "id": "k110260",
+   "hyoki": "手段",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k110270",
+   "hyoki": "主張",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k110500",
+   "hyoki": "しゅっしゅっ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k110600",
+   "hyoki": "出席",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k110630",
+   "hyoki": "出張",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_出典",
+   "hyoki": "出典",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "出典は「どこから来たかということ」ではなく、もとになった本そのもの。例文の「出典を書く」と合わない。",
+   "suggest": {
+    "imi": [
+     "その話や言葉が、もとにのっていた本。"
+    ],
+    "reibun": [
+     "調べた文の出典を、下に書いた。"
+    ]
+   }
+  },
+  {
+   "id": "k110700",
+   "hyoki": "出発",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「そこをはなれる」の「そこ」が、直前の「行きたいところ」を指すように読めてしまう。",
+   "suggest": {
+    "imi": [
+     "行くところへ向けて、今いるところをはなれること。"
+    ],
+    "reibun": [
+     "朝六時に、バスで出発した。"
+    ]
+   }
+  },
+  {
+   "id": "k110720",
+   "hyoki": "出版",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k110750",
+   "hyoki": "出品",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文の「展らん会」は混ぜ書き。「展覧会」に直す。「絵」も二度出てくる。",
+   "suggest": {
+    "imi": [
+     "作った物を、みんなに見せる会や店に出すこと。"
+    ],
+    "reibun": [
+     "展覧会に、自分のかいた絵を出品した。"
+    ]
+   }
+  },
+  {
+   "id": "k110300",
+   "hyoki": "出演",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k110530",
+   "hyoki": "出場",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_出力",
+   "hyoki": "出力",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k110790",
+   "hyoki": "首都",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "例文が「その国の」で始まっていて、何を指すのか分からない。",
+   "suggest": {
+    "imi": [
+     "その国のせいじの中心になっている町。"
+    ],
+    "reibun": [
+     "外国の首都を地図でさがした。"
+    ]
+   }
+  },
+  {
+   "id": "k110830",
+   "hyoki": "主として",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k110930",
+   "hyoki": "守備",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文の「じゅん番」は混ぜ書き。「順番」に直す。",
+   "suggest": {
+    "imi": [
+     "野球などで、せめてくる相手を止めるほうになること。"
+    ],
+    "reibun": [
+     "二回から、守備につく順番だ。"
+    ]
+   }
+  },
+  {
+   "id": "k111000",
+   "hyoki": "主婦",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k111050",
+   "hyoki": "しゅみ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k111080",
+   "hyoki": "種目",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k111100",
+   "hyoki": "主役",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k111120",
+   "hyoki": "主要",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文が「主要な川」で形容動詞の使い方なのに、品詞が名詞だけ。「名詞・形容動詞」に直したい（意味と例文はこのままでよい）。",
+   "suggest": {
+    "imi": [
+     "たくさんある中で、中心になっていて大事なこと。"
+    ],
+    "reibun": [
+     "日本の主要な川を、地図でたしかめた。"
+    ]
+   }
+  },
+  {
+   "id": "k111210",
+   "hyoki": "種類",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k111420",
+   "hyoki": "しゅんかん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k111960",
+   "hyoki": "春分",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k112040",
+   "hyoki": "所",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "読みは「しょ」なのに、例文の「けがをした所」は「ところ」と読む。読みの手本になっていない。",
+   "suggest": {
+    "imi": [
+     "ばしょ。ほかの言葉のあとにつけて使う。"
+    ],
+    "reibun": [
+     "社会科で発電所について調べた。"
+    ]
+   }
+  },
+  {
+   "id": "k112080",
+   "hyoki": "諸",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  }
+ ]
+}

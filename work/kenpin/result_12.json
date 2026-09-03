@@ -1,0 +1,1704 @@
+{
+ "summary": {
+  "total": 200,
+  "ok": 173,
+  "flag_A": 10,
+  "flag_B": 1,
+  "flag_C": 8,
+  "flag_D": 13,
+  "comment": "全体としてよく書けていて、意味の型・例文の場面はほとんどの語で合格。直した27語のうち多いのは二種類。一つは意味と例文が別のことを言っている食いちがいで、「逆らう」（意味は人にさからう・例文は風）、「盛ん」（意味はにぎやか・例文は米作り）、「左右」（意味は思いどおりに動かす・例文は天気）、「さく」（意味は入らないように・例文は牛が出ないように）がこれにあたる。もう一つは事実の誤りで、「四月＝一年のはじめの月」、「三角定規＝物さし」、「三原色をまぜて緑色」、「札（さつ）に名前の札をはる」は子どもが覚えてしまうと困る種類。混ぜ書き（気おん・時こく・地いき・鉄ぼう）と、算用数字の「4つ」「4本」（同じ回の三角・三角形は漢数字）という表記の不ぞろいも残っている。意味・例文の外では、themeの取りちがえ（さく＝karada、魚＝ie、さる＝mono、サイン/さお/皿/寒い＝kazu）と、g_ で始まる語の品詞に「・する」がない（作詞・作曲・指揮）、「差す」「指す」のhintが自分自身を並べている、の三点が目につく。"
+ },
+ "items": [
+  {
+   "id": "g_最頻値",
+   "hyoki": "最頻値",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k89140",
+   "hyoki": "財布",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k89160",
+   "hyoki": "細分",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k89170",
+   "hyoki": "裁縫",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k89360",
+   "hyoki": "最良",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "「運動会に最良の天気だ」は言い方が不自然。「最良」は方法・やり方をくらべて選ぶときの語で、意味の「くらべた中で」も例文に出ていない",
+   "suggest": {
+    "imi": [
+     "くらべた中で、いちばんよいこと。"
+    ],
+    "reibun": [
+     "話し合って、最良のやり方を決めた。"
+    ]
+   }
+  },
+  {
+   "id": "k89400",
+   "hyoki": "サイレン",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k89420",
+   "hyoki": "幸い",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k89440",
+   "hyoki": "サイン",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k89470",
+   "hyoki": "さえぎる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k89490",
+   "hyoki": "さえずる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k89520",
+   "hyoki": "さお",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k89550",
+   "hyoki": "坂",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "小学生が自転車で登校する場面になっている。次の見出し「坂道」の例文（自転車で長い坂道をのぼった）ともほぼ同じ",
+   "suggest": {
+    "imi": [
+     "ななめになっていて、上ったり下ったりする道。"
+    ],
+    "reibun": [
+     "ボールが坂をころがっていった。"
+    ]
+   }
+  },
+  {
+   "id": "g_逆上がり",
+   "hyoki": "逆上がり",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「鉄ぼう」が混ぜ書き。同じ回の「さお」の意味では「棒」を漢字で書いており、ふりがなの付く辞典なので「鉄棒」にそろえる",
+   "suggest": {
+    "imi": [
+     "鉄棒で、足を空へけって体をくるりと回すわざ。"
+    ],
+    "reibun": [
+     "何度も練習して逆上がりができた。"
+    ]
+   }
+  },
+  {
+   "id": "k89570",
+   "hyoki": "境",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k89600",
+   "hyoki": "栄える",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k89630",
+   "hyoki": "逆さ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k89640",
+   "hyoki": "さかさま",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k89730",
+   "hyoki": "逆立てる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k89750",
+   "hyoki": "魚",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k89760",
+   "hyoki": "さかなつり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k89770",
+   "hyoki": "魚屋",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k89790",
+   "hyoki": "さかのぼる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k89810",
+   "hyoki": "坂道",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k89840",
+   "hyoki": "逆らう",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "意味は「人の言うことに従わない」だけなのに、例文は「強い風に逆らって」で別の意味。意味を二つに分ける",
+   "suggest": {
+    "imi": [
+     "言われたことに従わないで、はんたいのことをする。",
+     "風や流れとむき合って、その中を進む。"
+    ],
+    "reibun": [
+     "兄の言うことに逆らって、しかられた。",
+     "強い風に逆らって、前へ進んだ。"
+    ]
+   }
+  },
+  {
+   "id": "k89850",
+   "hyoki": "盛り",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k89900",
+   "hyoki": "盛ん",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "意味の「にぎやか」と例文の「米作りが盛んだ」が結びつかない。さかんに行われるほうの意味が抜けている",
+   "suggest": {
+    "imi": [
+     "いきおいがよくて、元気なようす。",
+     "多くの人がしていて、広まっているようす。"
+    ],
+    "reibun": [
+     "たき火の火が盛んにもえている。",
+     "この町は米作りが盛んだ。"
+    ]
+   }
+  },
+  {
+   "id": "p_佐賀県",
+   "hyoki": "佐賀県",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k89690",
+   "hyoki": "探す",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k89880",
+   "hyoki": "下がる",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "意2の「気おん」が混ぜ書き（例文は「気温」と漢字）。あわせて「気温が少なくなる」も言い方がおかしいので「ひくくなる」に",
+   "suggest": {
+    "imi": [
+     "高いところから、ひくいところへ動く。",
+     "気温やねだんが、前よりひくくなる。"
+    ],
+    "reibun": [
+     "かべの絵が少し下がっている。",
+     "夕方になって気温が下がった。"
+    ]
+   }
+  },
+  {
+   "id": "g_砂岩",
+   "hyoki": "砂岩",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k89910",
+   "hyoki": "先",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k90150",
+   "hyoki": "さきみだれる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k90170",
+   "hyoki": "作業",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k90220",
+   "hyoki": "さく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "theme が karada（体）。咲くは ikimono か shizen が合う"
+  },
+  {
+   "id": "k90230",
+   "hyoki": "さく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k90260",
+   "hyoki": "さく",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "意味が「入らないように」と一方向に限定されているのに、例文は「牛が出ないように」で逆。さくは出るのも止める",
+   "suggest": {
+    "imi": [
+     "人や動物が通れないように、細いぼうをならべて作ったかこい。"
+    ],
+    "reibun": [
+     "牛が出ないように、さくを直した。"
+    ]
+   }
+  },
+  {
+   "id": "g_索引",
+   "hyoki": "索引",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_作詞",
+   "hyoki": "作詞",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「歌に合わせる言葉」だと曲が先にある場合に限られる。作詞は歌の言葉そのものを作ること。同じ回の「作曲」（新しく考えること）と型もそろえる。品詞も「名詞・する」が正しい",
+   "suggest": {
+    "imi": [
+     "歌の言葉を、新しく考えること。"
+    ],
+    "reibun": [
+     "クラスの歌の作詞をみんなでした。"
+    ]
+   }
+  },
+  {
+   "id": "k90420",
+   "hyoki": "作者",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k90410",
+   "hyoki": "昨日",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "「日記に昨日のできごとを書いた」では「きのう」と読まれる。あらたまった言い方だという意味の手本になっていない",
+   "suggest": {
+    "imi": [
+     "きのうのこと。あらたまった場でつかう言い方。"
+    ],
+    "reibun": [
+     "新聞に昨日の試合の記事がのっていた。"
+    ]
+   }
+  },
+  {
+   "id": "k90480",
+   "hyoki": "作製",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_作戦",
+   "hyoki": "作戦",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k90530",
+   "hyoki": "昨年",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k90550",
+   "hyoki": "作品",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k90570",
+   "hyoki": "作文",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k90590",
+   "hyoki": "作物",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k90600",
+   "hyoki": "昨夜",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k90620",
+   "hyoki": "桜",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k90640",
+   "hyoki": "桜草",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k90710",
+   "hyoki": "探る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k90730",
+   "hyoki": "酒",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k90740",
+   "hyoki": "さけ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k90800",
+   "hyoki": "さけぶ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k90820",
+   "hyoki": "さける",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "「たてに切れる」は余計な限定。例文のズボンのすそは、たてに切れるとはかぎらない",
+   "suggest": {
+    "imi": [
+     "強い力がかかって、二つに分かれるように切れる。"
+    ],
+    "reibun": [
+     "ズボンのすそがびりっとさけた。"
+    ]
+   }
+  },
+  {
+   "id": "k90830",
+   "hyoki": "さける",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k90840",
+   "hyoki": "下げる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k90890",
+   "hyoki": "ささ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k90910",
+   "hyoki": "支え",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k90930",
+   "hyoki": "支える",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k90940",
+   "hyoki": "ささげる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k90970",
+   "hyoki": "ささぶね",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k91030",
+   "hyoki": "ささやぶ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k91040",
+   "hyoki": "ささる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k90960",
+   "hyoki": "さざなみ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k91110",
+   "hyoki": "差し上げる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k91120",
+   "hyoki": "さしあたり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k91150",
+   "hyoki": "さしえ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k91200",
+   "hyoki": "さしかかる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k91260",
+   "hyoki": "さしこむ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k91300",
+   "hyoki": "指図",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k91350",
+   "hyoki": "差し出す",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k91380",
+   "hyoki": "さしつかえる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k91480",
+   "hyoki": "差し引き",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "「おこづかいの差し引きが百円だった」は言い方が不自然。差し引きは「引いてのこった分」なので、引く場面を出す",
+   "suggest": {
+    "imi": [
+     "大きい数から小さい数をひいて、のこった分。"
+    ],
+    "reibun": [
+     "使ったお金を引くと、差し引き百円のこった。"
+    ]
+   }
+  },
+  {
+   "id": "k91580",
+   "hyoki": "さしわたし",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k91100",
+   "hyoki": "さじ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k91590",
+   "hyoki": "差す",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "意2の「ななめに」が余計な限定。日の光は真上からでも差す。hintの「同じ読みの別の語：差す／差す／指す」が自分自身を指していて壊れている",
+   "suggest": {
+    "imi": [
+     "かさを開いて、頭の上に持つ。",
+     "日の光が当たる。"
+    ],
+    "reibun": [
+     "雨がふり出したので、かさを差した。",
+     "まどから朝日が差してきた。"
+    ]
+   }
+  },
+  {
+   "id": "k91590_指す",
+   "hyoki": "指す",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "意2の「時こく」が混ぜ書き。ふりがなの付く辞典なので「時刻」。hintも「差す／差す／差す」で壊れている",
+   "suggest": {
+    "imi": [
+     "ゆびや先の細い物を向けて、そこだと知らせる。",
+     "時計のはりが、その時刻を表す。"
+    ],
+    "reibun": [
+     "地図を指しながら、道を教えてくれた。",
+     "時計のはりが三時を指している。"
+    ]
+   }
+  },
+  {
+   "id": "k91620",
+   "hyoki": "さすが",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k91690",
+   "hyoki": "さする",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k91640",
+   "hyoki": "授かる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k91650",
+   "hyoki": "授ける",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k91720",
+   "hyoki": "させる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k91790",
+   "hyoki": "さそう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k91900",
+   "hyoki": "定める",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k92030",
+   "hyoki": "作家",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_サッカー",
+   "hyoki": "サッカー",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "サッカーを「遊び」と言い切っているのが広すぎる。あいてのゴールに入れて勝ち負けを決めるスポーツ",
+   "suggest": {
+    "imi": [
+     "足でボールをけって、あいてのゴールに入れるスポーツ。"
+    ],
+    "reibun": [
+     "昼休みにサッカーをして遊んだ。"
+    ]
+   }
+  },
+  {
+   "id": "k92120",
+   "hyoki": "さっき",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_作曲",
+   "hyoki": "作曲",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k92220",
+   "hyoki": "さっさと",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k92340",
+   "hyoki": "早速",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k92390",
+   "hyoki": "さっと",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k92450",
+   "hyoki": "さっぱり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k91960",
+   "hyoki": "札",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "読みは「さつ」なのに、意1・例1が「ふだ」の意味になっている（名前の札をはる＝ふだ）。さつは紙のお金だけ",
+   "suggest": {
+    "imi": [
+     "紙でできたお金。"
+    ],
+    "reibun": [
+     "さいふから千円札を出した。"
+    ]
+   }
+  },
+  {
+   "id": "k92000",
+   "hyoki": "さつえい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k92490",
+   "hyoki": "さつまいも",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k92520",
+   "hyoki": "さて",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k92580",
+   "hyoki": "里",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k92600",
+   "hyoki": "砂糖",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k92700",
+   "hyoki": "さとる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k92740",
+   "hyoki": "さなぎ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k92820",
+   "hyoki": "さばく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k92850",
+   "hyoki": "さび",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k92860",
+   "hyoki": "さびしい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k92910",
+   "hyoki": "さびる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k92970",
+   "hyoki": "差別",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k93040",
+   "hyoki": "様",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k93060",
+   "hyoki": "さまざま",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k93070",
+   "hyoki": "冷ます",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k93080",
+   "hyoki": "覚ます",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k93140",
+   "hyoki": "寒い",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k93160",
+   "hyoki": "寒さ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k93170",
+   "hyoki": "さむざむ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k93190",
+   "hyoki": "さむらい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k93220",
+   "hyoki": "冷める",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k93230",
+   "hyoki": "覚める",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k93280",
+   "hyoki": "さや",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k93340",
+   "hyoki": "左右",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "意2の「思いどおりに動かす」が誤り。例文の「天気が遠足を左右する」に思いどおりという気持ちはない",
+   "suggest": {
+    "imi": [
+     "ひだりとみぎ。",
+     "物事のなりゆきを決めてしまうこと。"
+    ],
+    "reibun": [
+     "道をわたる前に左右を見た。",
+     "その日の天気が遠足を左右する。"
+    ]
+   }
+  },
+  {
+   "id": "k93360",
+   "hyoki": "作用",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_作用点",
+   "hyoki": "作用点",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k93380",
+   "hyoki": "さようなら",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k93410",
+   "hyoki": "皿",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k93460",
+   "hyoki": "再来年",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k93470",
+   "hyoki": "さらう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k93540",
+   "hyoki": "さらさら",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "「雨がやんで砂がさらさらになった」は事実に合わない。雨のあとの砂はぬれている",
+   "suggest": {
+    "imi": [
+     "小川や葉が、かるい音を立てるようす。",
+     "水気がなくて、よくすべるようす。"
+    ],
+    "reibun": [
+     "小川がさらさらと流れている。",
+     "かわいた砂が手からさらさらとこぼれた。"
+    ]
+   }
+  },
+  {
+   "id": "k93610",
+   "hyoki": "さらに",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k93700",
+   "hyoki": "去る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k93710",
+   "hyoki": "さる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k93720",
+   "hyoki": "さる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k93820",
+   "hyoki": "される",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k93870",
+   "hyoki": "さわがしい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k93880",
+   "hyoki": "さわぎ",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "「ろうかがさわぎになった」は言い方がおかしい。場所が「さわぎ」になることはない",
+   "suggest": {
+    "imi": [
+     "大きな声や音を出して、あたりがごたごたすること。"
+    ],
+    "reibun": [
+     "教室から鳥がにげて、さわぎになった。"
+    ]
+   }
+  },
+  {
+   "id": "k93900",
+   "hyoki": "さわぐ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k93940",
+   "hyoki": "さわやか",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k93970",
+   "hyoki": "さわる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k93990",
+   "hyoki": "三",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k94090",
+   "hyoki": "参加",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文の「地いき」が混ぜ書き。ふりがなの付く辞典なので「地域」",
+   "suggest": {
+    "imi": [
+     "集まりや行事に、仲間として入ること。"
+    ],
+    "reibun": [
+     "地域のそうじに参加した。"
+    ]
+   }
+  },
+  {
+   "id": "k94210",
+   "hyoki": "三角",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_三角形",
+   "hyoki": "三角形",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "theme が kazu。「三角」「四角」は katachi なので、そろえるなら katachi"
+  },
+  {
+   "id": "g_三角定規",
+   "hyoki": "三角定規",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "C"
+   ],
+   "reason": "「物さし」は長さをはかる別の道具。三角定規は線を引く「じょうぎ」で、算数では二つを区別して教える。「物さし」自体も混ぜ書き",
+   "suggest": {
+    "imi": [
+     "かどが三つあって、その一つが直角になっているじょうぎ。"
+    ],
+    "reibun": [
+     "三角定規で直線を引いた。"
+    ]
+   }
+  },
+  {
+   "id": "t_参観日",
+   "hyoki": "参観日",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k94270",
+   "hyoki": "三月",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k94360",
+   "hyoki": "産業",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_三原色",
+   "hyoki": "三原色",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "「三原色をまぜて緑色を作った」は事実に反する。三色ぜんぶまぜると黒っぽくなる。緑は青と黄の二色",
+   "suggest": {
+    "imi": [
+     "まぜ合わせると、いろいろな色が作れるもとの三つの色。"
+    ],
+    "reibun": [
+     "三原色のうち二色をまぜて、緑を作った。"
+    ]
+   }
+  },
+  {
+   "id": "k94490",
+   "hyoki": "参考",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k94570",
+   "hyoki": "さんざん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k94800",
+   "hyoki": "算数",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_酸性",
+   "hyoki": "酸性",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k94830",
+   "hyoki": "賛成",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k94890",
+   "hyoki": "酸素",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k95020",
+   "hyoki": "産地",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k95280",
+   "hyoki": "産物",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k95370",
+   "hyoki": "山脈",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k88440",
+   "hyoki": "財産",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k89280",
+   "hyoki": "材木",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k89370",
+   "hyoki": "材料",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k90360",
+   "hyoki": "ざくざく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k91240",
+   "hyoki": "ざしき",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k91700",
+   "hyoki": "座席",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k91920",
+   "hyoki": "座談",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k92240",
+   "hyoki": "雑誌",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k92330",
+   "hyoki": "雑草",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k92400",
+   "hyoki": "ざっと",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k92940",
+   "hyoki": "座布団",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k92960",
+   "hyoki": "ざぶん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k93730",
+   "hyoki": "ざる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k95120",
+   "hyoki": "残念",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "品詞が「名詞」だけ。例文が「残念だ」なので「名詞・形容動詞」（同じ回の「幸せ」と同じ）"
+  },
+  {
+   "id": "k95550",
+   "hyoki": "市",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k95560",
+   "hyoki": "死",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k95610",
+   "hyoki": "詩",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k95730",
+   "hyoki": "試合",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k95770",
+   "hyoki": "仕上がる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k95780",
+   "hyoki": "仕上げ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k95790",
+   "hyoki": "仕上げる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k95810",
+   "hyoki": "幸せ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k95830",
+   "hyoki": "思案",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k95930",
+   "hyoki": "飼育",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_飼育委員",
+   "hyoki": "飼育委員",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k96040",
+   "hyoki": "しいて",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k96310",
+   "hyoki": "塩",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k96320",
+   "hyoki": "潮",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k96520",
+   "hyoki": "しおれる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k96560",
+   "hyoki": "しか",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k96660",
+   "hyoki": "司会",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「またその役目の人。」に読点がない。同じ回の「魚屋」「支え」は「また、その…」でそろえている",
+   "suggest": {
+    "imi": [
+     "集まりや話し合いを進める役目。また、その役目の人。"
+    ],
+    "reibun": [
+     "学級会の司会を二人でつとめた。"
+    ]
+   }
+  },
+  {
+   "id": "k96760",
+   "hyoki": "仕返し",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k96780",
+   "hyoki": "四角",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "同じ回の「三角」は「かどが三つ」なのに、ここだけ算用数字の「4つ」。日本語の辞典なので漢数字にそろえる",
+   "suggest": {
+    "imi": [
+     "まっすぐな線でかこまれた、かどが四つある形。"
+    ],
+    "reibun": [
+     "画用紙を四角に切りぬいた。"
+    ]
+   }
+  },
+  {
+   "id": "k96800",
+   "hyoki": "資格",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_四角形",
+   "hyoki": "四角形",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「三角形」が「三本の直線」なのに、こちらは「4本」。漢数字にそろえる",
+   "suggest": {
+    "imi": [
+     "四本の直線でかこまれた形。"
+    ],
+    "reibun": [
+     "三角形と四角形をなかま分けした。"
+    ]
+   }
+  },
+  {
+   "id": "k96860",
+   "hyoki": "しかけ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k96890",
+   "hyoki": "しかし",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k96930",
+   "hyoki": "仕方",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k96950",
+   "hyoki": "仕方ない",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k97120",
+   "hyoki": "しかる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "p_滋賀県",
+   "hyoki": "滋賀県",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k97000",
+   "hyoki": "四月",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「一年のはじめの月」は誤り。一年のはじめは一月。同じ回の「三月」は「一年の三番目の月」と書いている",
+   "suggest": {
+    "imi": [
+     "一年の四番目の月。学校では新しい学年がはじまる。"
+    ],
+    "reibun": [
+     "四月になって二年生になった。"
+    ]
+   }
+  },
+  {
+   "id": "k97060",
+   "hyoki": "しがみつく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_指揮",
+   "hyoki": "指揮",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k97220",
+   "hyoki": "式",
+   "verdict": "fix",
+   "flags": [
+    "B"
+   ],
+   "reason": "一年生の見出しなのに「あらたまった」で説明している。一年生には入学式・卒業式という具体で見せる",
+   "suggest": {
+    "imi": [
+     "入学や卒業のときなどに、みんなが集まってする会。",
+     "算数で、数字を使って書き表したもの。"
+    ],
+    "reibun": [
+     "入学式のあとで写真をとった。",
+     "答えの前に式を書いておく。"
+    ]
+   }
+  },
+  {
+   "id": "k97250",
+   "hyoki": "四季",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "四季は「春夏秋冬の四つの季節」そのもの。「うつりかわり」だと季節の移り変わりのほうの意味になる",
+   "suggest": {
+    "imi": [
+     "春、夏、秋、冬の四つの季節。"
+    ],
+    "reibun": [
+     "日本には四季があると習った。"
+    ]
+   }
+  },
+  {
+   "id": "k97380",
+   "hyoki": "しきさい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_指揮者",
+   "hyoki": "指揮者",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  }
+ ]
+}

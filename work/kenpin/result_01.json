@@ -1,0 +1,1686 @@
+{
+ "summary": {
+  "total": 200,
+  "ok": 174,
+  "flag_A": 9,
+  "flag_B": 3,
+  "flag_C": 11,
+  "flag_D": 8,
+  "comment": "200語のうち174語はそのまま出せる。禁止語の機械検査は0件で、意味も例文も子どもの生活の場面で書けていて、AIっぽい硬い言い回しはほとんどなかった。直しが要る26語でいちばん多かったのは、意味に余計な限定が付いているもの（会う＝「出かけて行って」、開く＝「ひとりでに」、熱い＝「やけどしそうなくらい」、あひる＝「口が平ら」）と、意味と例文が食いちがうもの（愛する＝生き物なのに例文は野球、穴＝くぼみなのに例文はくつ下のつきぬけた穴）だった。次に多いのが、一つの意味欄に別の意味を「また、〜」で同居させている形（雨・雨降り・集まり）と、同じ読みの語との書き分けが弱いもの（表れるが現れると同じ意味になっている、あおぐに note がない、あかあかとの漢字が「明々と」）。学年の言葉では2年の項目に「ひふ」「あらたまった」が入っていて、ひらがなにしたせいで読み分けられない語（味の「した」＝舌、あられの「いって」＝炒って）もあった。ふりがなが付く辞典なので、ここは漢字か別の言い方にしたい。"
+ },
+ "items": [
+  {
+   "id": "k206430",
+   "hyoki": "PTA",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「その学校の」の「その」が何を指すか分からない。辞典は一項目だけで読まれる。",
+   "suggest": {
+    "imi": [
+     "学校ごとに、先生と子どものおうちの人がつくっている会。"
+    ],
+    "reibun": [
+     "PTAの人が校門であいさつをしていた。"
+    ]
+   }
+  },
+  {
+   "id": "k20",
+   "hyoki": "ああ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k110",
+   "hyoki": "ああん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "pos が「その他」。同じ声の言葉「あはは」「あっ」は感動詞にしているので、そろえるか見直したい。中身は直さなくてよい。"
+  },
+  {
+   "id": "k270",
+   "hyoki": "あいこ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k330",
+   "hyoki": "あいさつ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k390",
+   "hyoki": "愛情",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k440",
+   "hyoki": "アイスクリーム",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k460",
+   "hyoki": "愛する",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "意味は「人や生き物を」なのに、例文が野球で食いちがう。野球は生き物ではない。",
+   "suggest": {
+    "imi": [
+     "人や生き物を、心から大事に思う。"
+    ],
+    "reibun": [
+     "おじいさんは動物を愛する人だ。"
+    ]
+   }
+  },
+  {
+   "id": "k420",
+   "hyoki": "合図",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k500",
+   "hyoki": "間",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "p_愛知県",
+   "hyoki": "愛知県",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k560",
+   "hyoki": "相手",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k610",
+   "hyoki": "あいにく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k710",
+   "hyoki": "あいまい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_アイロン",
+   "hyoki": "アイロン",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k800",
+   "hyoki": "合う",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k810",
+   "hyoki": "会う",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「出かけて行って」が余計な限定。学校のろうかで友だちに会うときにも使う。",
+   "suggest": {
+    "imi": [
+     "人と顔をあわせる。"
+    ],
+    "reibun": [
+     "明日、駅でおばあちゃんに会う。"
+    ]
+   }
+  },
+  {
+   "id": "k820",
+   "hyoki": "アウト",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "②の例文が意味の言い換えになっている。①のように、どのスポーツの言葉かも書く。",
+   "suggest": {
+    "imi": [
+     "野球などで、打った人や走る人が、そこで終わりになること。",
+     "テニスなどで、ボールが線の外に出ること。"
+    ],
+    "reibun": [
+     "三人目がアウトになってこうたいだ。",
+     "今の球はアウトだと言われた。"
+    ]
+   }
+  },
+  {
+   "id": "k890",
+   "hyoki": "青",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k900",
+   "hyoki": "あおあお",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k910",
+   "hyoki": "青い",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k990",
+   "hyoki": "青草",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k970",
+   "hyoki": "あおぐ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k980",
+   "hyoki": "あおぐ",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "note がない。同じ読みの「あおぐ（仰ぐ）」と画面で見分けがつかない。「漢字では「扇ぐ」」を入れる。意味と例文はこのままでよい。",
+   "suggest": {
+    "imi": [
+     "うちわや手で風を送って、すずしくする。"
+    ],
+    "reibun": [
+     "あつくて、うちわであおいだ。"
+    ]
+   }
+  },
+  {
+   "id": "k1040",
+   "hyoki": "青空",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k1110",
+   "hyoki": "青葉",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k1140",
+   "hyoki": "あおむけ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "p_青森県",
+   "hyoki": "青森県",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k1210",
+   "hyoki": "赤",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k1220",
+   "hyoki": "あか",
+   "verdict": "fix",
+   "flags": [
+    "B"
+   ],
+   "reason": "2年の見出しなのに「ひふ」が難しい。子どもの言葉は「はだ」。",
+   "suggest": {
+    "imi": [
+     "はだについた、こまかいよごれ。"
+    ],
+    "reibun": [
+     "おふろで首のあかを落とした。"
+    ]
+   }
+  },
+  {
+   "id": "k1230",
+   "hyoki": "あかあかと",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "note の漢字が誤り。意味も例文も「赤く見える」ほうなので「明々と」ではなく「赤々と」。意味と例文はこのままでよい。",
+   "suggest": {
+    "imi": [
+     "火や光が、いきおいよく赤く見えるようす。"
+    ],
+    "reibun": [
+     "たき火があかあかともえている。"
+    ]
+   }
+  },
+  {
+   "id": "k1240",
+   "hyoki": "赤い",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k1290",
+   "hyoki": "赤組",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k1370",
+   "hyoki": "あかずきん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k1380",
+   "hyoki": "赤ちゃん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k1440",
+   "hyoki": "あかとんぼ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k1560",
+   "hyoki": "明るい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k1580",
+   "hyoki": "あかんぼう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k1530",
+   "hyoki": "上がり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k1550",
+   "hyoki": "上がる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k1590",
+   "hyoki": "秋",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k1640",
+   "hyoki": "秋草",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "p_秋田県",
+   "hyoki": "秋田県",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k1680",
+   "hyoki": "空き地",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k1780",
+   "hyoki": "明らか",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k1800",
+   "hyoki": "あきらめる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k1810",
+   "hyoki": "あきる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k1840",
+   "hyoki": "あきれる",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「ちらかしよう」は言い方が変で、声に出すとつかえる（言うなら「ちらかりよう」）。",
+   "suggest": {
+    "imi": [
+     "あんまりひどくて、ものが言えなくなる。"
+    ],
+    "reibun": [
+     "弟がへやをちらかすので、あきれた。"
+    ]
+   }
+  },
+  {
+   "id": "k1870",
+   "hyoki": "開く",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「ひとりでに」が余計な限定。人がおしても戸は開く。",
+   "suggest": {
+    "imi": [
+     "しまっていたものが、ひらいた形になる。"
+    ],
+    "reibun": [
+     "風でまどが開く音がした。"
+    ]
+   }
+  },
+  {
+   "id": "k1870_空く",
+   "hyoki": "空く",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k1880",
+   "hyoki": "悪",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k1970",
+   "hyoki": "あくしゅ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_アクセント",
+   "hyoki": "アクセント",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k2140",
+   "hyoki": "あくび",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k2200",
+   "hyoki": "あくま",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k2210",
+   "hyoki": "あくまで",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k2330",
+   "hyoki": "明くる日",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k2370",
+   "hyoki": "明け方",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k2520",
+   "hyoki": "明ける",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k2520_空ける",
+   "hyoki": "空ける",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k2530",
+   "hyoki": "開ける",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k2540",
+   "hyoki": "あげる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k2540_挙げる",
+   "hyoki": "挙げる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k2600",
+   "hyoki": "あこがれる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k2570",
+   "hyoki": "あご",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k2620",
+   "hyoki": "朝",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k2650",
+   "hyoki": "浅い",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k2670",
+   "hyoki": "あさがお",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k2760",
+   "hyoki": "朝ご飯",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k2790",
+   "hyoki": "あさって",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_朝読書",
+   "hyoki": "朝読書",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_朝の会",
+   "hyoki": "朝の会",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k2880",
+   "hyoki": "朝日",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_朝マラソン",
+   "hyoki": "朝マラソン",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k2960",
+   "hyoki": "あざやか",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k3030",
+   "hyoki": "足",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k3040",
+   "hyoki": "あし",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k3080",
+   "hyoki": "あしあと",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k3090",
+   "hyoki": "足音",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k3260",
+   "hyoki": "足取り",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k3270",
+   "hyoki": "足並み",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k3290",
+   "hyoki": "足場",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k3310",
+   "hyoki": "足下",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k3050",
+   "hyoki": "味",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「した」がひらがなで「下」と読みまちがえる。ふりがなが付く辞典なので「舌」でよい。",
+   "suggest": {
+    "imi": [
+     "食べ物を口に入れたときに、舌でわかるあまさやからさ。"
+    ],
+    "reibun": [
+     "みそしるの味がとてもよかった。"
+    ]
+   }
+  },
+  {
+   "id": "k3150",
+   "hyoki": "あじさい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k3350",
+   "hyoki": "味わう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k3360",
+   "hyoki": "明日",
+   "verdict": "fix",
+   "flags": [
+    "B"
+   ],
+   "reason": "2年の見出しなのに「あらたまった」が難しい。この辞典は「改まる」を5年に置いている。",
+   "suggest": {
+    "imi": [
+     "今日のつぎの日。あしたよりも、ていねいな言い方。"
+    ],
+    "reibun": [
+     "明日の朝、六時に出発する。"
+    ]
+   }
+  },
+  {
+   "id": "k3380",
+   "hyoki": "預かる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k3410",
+   "hyoki": "預ける",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k3500",
+   "hyoki": "あせばむ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k3580",
+   "hyoki": "あせる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k3480",
+   "hyoki": "あぜ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k3550",
+   "hyoki": "あぜみち",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k3610",
+   "hyoki": "あそこ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k3630",
+   "hyoki": "遊び",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k3640",
+   "hyoki": "遊び場",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k3650",
+   "hyoki": "遊ぶ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k3700",
+   "hyoki": "あたえる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k3730",
+   "hyoki": "暖か",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k3740",
+   "hyoki": "暖かい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k3740_温かい",
+   "hyoki": "温かい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k3750",
+   "hyoki": "暖まる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k3750_温まる",
+   "hyoki": "温まる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k3760",
+   "hyoki": "暖める",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k3760_温める",
+   "hyoki": "温める",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k3790",
+   "hyoki": "頭",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k3830",
+   "hyoki": "新しい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k3840",
+   "hyoki": "辺り",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k3850",
+   "hyoki": "当たり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k3880",
+   "hyoki": "当たり前",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k3890",
+   "hyoki": "当たる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k3900",
+   "hyoki": "あちこち",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k3910",
+   "hyoki": "あちら",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k3930",
+   "hyoki": "あっ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k4170",
+   "hyoki": "あっち",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k3940",
+   "hyoki": "厚い",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k3950",
+   "hyoki": "暑い",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k3960",
+   "hyoki": "熱い",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "「やけどしそうなくらい」は言いすぎで、例文の「熱いおふろにゆっくり入った」と合わない。",
+   "suggest": {
+    "imi": [
+     "お湯や火のように、温度がとても高いようす。"
+    ],
+    "reibun": [
+     "熱いおふろにゆっくり入った。"
+    ]
+   }
+  },
+  {
+   "id": "k4000",
+   "hyoki": "あつかう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k4020",
+   "hyoki": "厚紙",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k4100",
+   "hyoki": "厚さ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k4110",
+   "hyoki": "熱さ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k4260",
+   "hyoki": "集まり",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "一つの意味欄に「集まること」と「その会」の二つが同居している。①②に分ける。",
+   "suggest": {
+    "imi": [
+     "人がおおぜい、一つのところに来ること。",
+     "おおぜいの人が来てひらく会。"
+    ],
+    "reibun": [
+     "今日は、みんなの集まりが早かった。",
+     "日曜日に町の集まりがあった。"
+    ]
+   }
+  },
+  {
+   "id": "k4270",
+   "hyoki": "集まる",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "この辞典の「朝の会」は教室でする会。例文の「朝の会で体育館に集まる」とくいちがう。",
+   "suggest": {
+    "imi": [
+     "あちこちにいた人や物が、一つのところに来て、いっしょになる。"
+    ],
+    "reibun": [
+     "休み時間、校庭にみんなが集まる。"
+    ]
+   }
+  },
+  {
+   "id": "k4320",
+   "hyoki": "圧力",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k4430",
+   "hyoki": "あて名",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k4450",
+   "hyoki": "あてはまる",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "「三年生にあてはまる人」が不自然。あてはまるのは、ふつう決まりや言葉のほう。",
+   "suggest": {
+    "imi": [
+     "決められたことや形に、ぴったり合う。"
+    ],
+    "reibun": [
+     "つぎの文にあてはまる言葉をえらぶ。"
+    ]
+   }
+  },
+  {
+   "id": "k4490",
+   "hyoki": "後",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k4500",
+   "hyoki": "あと",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "例文が「足あと」になっていて、別の見出し「あしあと」の例と同じになっている。",
+   "suggest": {
+    "imi": [
+     "物が通ったり、ふれたりしたときに、のこるしるし。"
+    ],
+    "reibun": [
+     "ゆかにくつのあとがついていた。"
+    ]
+   }
+  },
+  {
+   "id": "k4510",
+   "hyoki": "後足",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k4540",
+   "hyoki": "後書き",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k4610",
+   "hyoki": "後始末",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k4620",
+   "hyoki": "あとずさり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k4670",
+   "hyoki": "後回し",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k4710",
+   "hyoki": "穴",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "意味が「くぼんだところ」だけ。例文のくつ下の穴はつきぬけた穴で、意味に入っていない。",
+   "suggest": {
+    "imi": [
+     "地面や物にできた、くぼんだところ。",
+     "物にあいて、むこうがわが見えるところ。"
+    ],
+    "reibun": [
+     "校庭に大きな穴をほった。",
+     "くつ下に穴があいていた。"
+    ]
+   }
+  },
+  {
+   "id": "k4730",
+   "hyoki": "アナウンサー",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k4780",
+   "hyoki": "あなた",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k4860",
+   "hyoki": "姉",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k4900",
+   "hyoki": "あの",
+   "verdict": "fix",
+   "flags": [
+    "B",
+    "C"
+   ],
+   "reason": "「二人から」がどの二人か1年生には分からない。同じ辞典の「あそこ」の言い方にそろえる。",
+   "suggest": {
+    "imi": [
+     "自分からも相手からも遠くにあるものをさす言葉。"
+    ],
+    "reibun": [
+     "あの雲は犬に見えるね。"
+    ]
+   }
+  },
+  {
+   "id": "k4910",
+   "hyoki": "あのね",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k4960",
+   "hyoki": "あはは",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k5020",
+   "hyoki": "暴れる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k4930",
+   "hyoki": "アパート",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k5060",
+   "hyoki": "あひる",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "鳥のそれは「くちばし」。「口が平ら」では何のことか分からない。",
+   "suggest": {
+    "imi": [
+     "くちばしが平らで、水の上をおよぐ白い鳥。人が池などで飼う。"
+    ],
+    "reibun": [
+     "池のあひるにパンをあげた。"
+    ]
+   }
+  },
+  {
+   "id": "k5070",
+   "hyoki": "浴びる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k5240",
+   "hyoki": "あふれる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k5080",
+   "hyoki": "あぶ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k5110",
+   "hyoki": "危ない",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k5120",
+   "hyoki": "油",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k5230",
+   "hyoki": "あぶる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_アプリ",
+   "hyoki": "アプリ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k5260",
+   "hyoki": "あべこべ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k5340",
+   "hyoki": "あまい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k5360",
+   "hyoki": "あまえる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k5430",
+   "hyoki": "雨具",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k5490",
+   "hyoki": "余す",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k5510",
+   "hyoki": "雨垂れ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k5560",
+   "hyoki": "雨戸",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k5660",
+   "hyoki": "あまやかす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_あまり",
+   "hyoki": "あまり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k5690",
+   "hyoki": "余り",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "品詞が「名詞・副詞」なのに、副詞（あまり〜ない）の意味がない。意味を足すか、品詞を名詞だけにする。意味と例文はこのままでよい。",
+   "suggest": {
+    "imi": [
+     "使ったり分けたりしたあとに、のこったもの。"
+    ],
+    "reibun": [
+     "工作の紙の余りで花を作った。"
+    ]
+   }
+  },
+  {
+   "id": "k5700",
+   "hyoki": "余る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k5730",
+   "hyoki": "あみ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k5820",
+   "hyoki": "編み物",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k5830",
+   "hyoki": "編む",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k5840",
+   "hyoki": "雨",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "「落ちてくること」だと、例文の「雨がふって」が二重になる。雨は落ちてくる水そのもの。「また、その水」の同居もやめる。",
+   "suggest": {
+    "imi": [
+     "空からつぶになって落ちてくる水。"
+    ],
+    "reibun": [
+     "雨がふって遠足が中止になった。"
+    ]
+   }
+  },
+  {
+   "id": "k5850",
+   "hyoki": "あめ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k5900",
+   "hyoki": "雨降り",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「また、その日」が一つの意味欄に同居している。例文の「雨降りの日」で足りる。",
+   "suggest": {
+    "imi": [
+     "雨がふっていること。"
+    ],
+    "reibun": [
+     "雨降りの日は教室で本を読む。"
+    ]
+   }
+  },
+  {
+   "id": "k5950",
+   "hyoki": "あやしい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k5990",
+   "hyoki": "操る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k6050",
+   "hyoki": "誤り",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k6060",
+   "hyoki": "誤る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k6070",
+   "hyoki": "謝る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k6100",
+   "hyoki": "歩み",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k6130",
+   "hyoki": "あら",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文の「わ」は今の子どもが使わない言い方。",
+   "suggest": {
+    "imi": [
+     "思いがけないことにおどろいたときに言う言葉。"
+    ],
+    "reibun": [
+     "あら、かさをわすれてきた。"
+    ]
+   }
+  },
+  {
+   "id": "k6140",
+   "hyoki": "あらあらしい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k6160",
+   "hyoki": "あらい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k6170",
+   "hyoki": "あらい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k6210",
+   "hyoki": "洗う",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k6230",
+   "hyoki": "あらかじめ",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文の「席の場所」は同じことを二回言っている。",
+   "suggest": {
+    "imi": [
+     "何かが始まる前に、前もって。"
+    ],
+    "reibun": [
+     "あらかじめ、班の席を決めておいた。"
+    ]
+   }
+  },
+  {
+   "id": "k6280",
+   "hyoki": "あらし",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k6300",
+   "hyoki": "あらす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k6320",
+   "hyoki": "争い",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k6330",
+   "hyoki": "争う",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k6340",
+   "hyoki": "新た",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k6360",
+   "hyoki": "改まる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k6380",
+   "hyoki": "あらためて",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k6390",
+   "hyoki": "改める",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k6460",
+   "hyoki": "あらまし",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k6480",
+   "hyoki": "あらものや",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k6500",
+   "hyoki": "あられ",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "C"
+   ],
+   "reason": "空からふる「あられ」の意味がない。「いって」もひらがなだと「行って」に読める。",
+   "suggest": {
+    "imi": [
+     "もちを小さく切ってほし、やいてつくったおかし。",
+     "空から落ちてくる、小さな氷のつぶ。"
+    ],
+    "reibun": [
+     "お茶といっしょにあられを食べた。",
+     "あられが屋根にあたって音を立てた。"
+    ]
+   }
+  },
+  {
+   "id": "k6520",
+   "hyoki": "表す",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k6520_現す",
+   "hyoki": "現す",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k6530",
+   "hyoki": "著す",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k6540",
+   "hyoki": "表れ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k6550",
+   "hyoki": "表れる",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "意味が「現れる」と同じで、書き分けができない。「表れる」は気持ちや結果が出るとき。例文の「せいか」も漢字（成果）でよい。",
+   "suggest": {
+    "imi": [
+     "気持ちや結果が、人に分かるように外に出てくる。"
+    ],
+    "reibun": [
+     "練習の成果がテストに表れた。"
+    ]
+   }
+  },
+  {
+   "id": "k6550_現れる",
+   "hyoki": "現れる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k6560",
+   "hyoki": "あり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k6630",
+   "hyoki": "ありがたい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k6650",
+   "hyoki": "ありがとう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  }
+ ]
+}

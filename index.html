@@ -4,12 +4,12 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="小学生のための国語辞典。言葉を入れると、その場に意味と例文。漢字1字を入れると読み方と画数も。学習で使う言葉と毎日の言葉、6,600語。全部の漢字にふりがな。">
-    <title>国語ことば辞典 | School Stock</title>
+    <title>デジタル国語辞典 | School Stock</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Klee+One:wght@400;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="assets/styles.css?v=2">
-    <link rel="stylesheet" href="assets/search.css?v=4">
+    <link rel="stylesheet" href="assets/styles.css?v=3">
+    <link rel="stylesheet" href="assets/search.css?v=5">
   </head>
   <body class="search-page">
     <header class="topbar">
@@ -23,19 +23,21 @@
 
     <main class="search-main">
       <section class="hero" id="hero">
-        <h1 class="title"><a href="./">国語<span class="accent">ことば</span>辞典</a></h1>
+        <h1 class="title"><a href="./">デジタル<span class="accent">国語</span>辞典</a></h1>
         <form class="search-form" id="searchForm" role="search" autocomplete="off">
           <label class="visually-hidden" for="q">調べたい言葉</label>
           <input id="q" type="search" placeholder="ことばを入れてね" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search">
           <button type="button" class="clear" id="clearQuery" aria-label="消す" hidden>×</button>
         </form>
-        <p class="hint" id="hint">ひらがなでも漢字でもだいじょうぶ。漢字1字でも、「うれしいの反対は？」のように聞いても。</p>
+        <p class="hint" id="hint">ひらがなでも漢字でもだいじょうぶ。打つと候補が出るので、言葉をえらんでね。漢字1字でも、「うれしいの反対は？」のように聞いても。</p>
         <p class="tries" id="tries">ためしに：<button type="button" data-try="しゅご">しゅご</button><button type="button" data-try="観察">観察</button><button type="button" data-try="うれしい">うれしい</button><button type="button" data-try="観">観</button></p>
       </section>
 
       <section class="results" id="results" aria-live="polite" hidden>
         <p class="result-line" id="resultLine"></p>
         <div id="kanjiSlot"></div>
+        <div id="entrySlot"></div>
+        <p class="list-label" id="listLabel" hidden>ほかの候補</p>
         <ol class="hits" id="hits"></ol>
         <button type="button" class="more" id="more" hidden>つづきを見る</button>
         <p class="none" id="none" hidden>見つかりませんでした。ひらがなで打つか、べつの言い方でさがしてみてください。</p>
@@ -51,6 +53,6 @@
 
     <script src="data/kanji.js?v=1"></script>
     <script src="data/words.js?v=1"></script>
-    <script src="assets/search.js?v=3"></script>
+    <script src="assets/search.js?v=5"></script>
   </body>
 </html>

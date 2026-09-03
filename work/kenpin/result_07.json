@@ -1,0 +1,1687 @@
+{
+ "summary": {
+  "total": 200,
+  "ok": 174,
+  "flag_A": 12,
+  "flag_B": 2,
+  "flag_C": 6,
+  "flag_D": 14,
+  "comment": "いちばん多いのは、書き手が思いうかべた一つの場面をそのまま意味にしてしまった「限定しすぎ」で、カレンダー（かべにかけて見る）・換気（まどをあけて）・看病（ねつを出して）・器具（手に持てるくらい）がこれにあたる。次に多いのが意味と例文の食いちがいで、元来（はじめからずっと／もとは田んぼ）・外国人（よその国にくらしている人／駅で会う親子）・考え付く（主語がずれる）が目立ち、利くは例文の「目薬に利く」が漢字の誤り（薬は効く）、看護は「かぜを看護した」が言葉の誤用。一つの意味欄に別の意味が二つ同居しているもの（ガス・気・がら・かんじょう）も6語あった。AIっぽい語尾や決まり文句、混ぜ書きはほとんど無く、文の調子は人の辞典としておおむね自然。ほかに pos の取りこぼし（寛容＝名詞・形容動詞、鑑賞＝名詞・する）と、なかまの分類（theme）の付けまちがいが目につく（かん＝kazu、関節・肝臓＝shizen、傷・生地・学級日記・ガラス窓＝kotogara）。読み・note の漢字の誤りは見あたらなかった。"
+ },
+ "items": [
+  {
+   "id": "k46370",
+   "hyoki": "かれ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k46380",
+   "hyoki": "かれい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k46440",
+   "hyoki": "かれき",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k46450",
+   "hyoki": "かれくさ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k46510",
+   "hyoki": "かれる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k46550",
+   "hyoki": "カレンダー",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "かべにかけて見るものと、場面を一つに限定している。つくえの上や手帳のカレンダーが入らない。",
+   "suggest": {
+    "imi": [
+     "一年の日づけや曜日を、じゅんにならべて書いた表。"
+    ],
+    "reibun": [
+     "カレンダーに遠足の日に丸をつけた。"
+    ]
+   }
+  },
+  {
+   "id": "k46650",
+   "hyoki": "川",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k46660",
+   "hyoki": "皮",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k46670",
+   "hyoki": "側",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k46680",
+   "hyoki": "かわいい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k46690",
+   "hyoki": "かわいがる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k46700",
+   "hyoki": "かわいそう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k46710",
+   "hyoki": "かわいらしい",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "意味は「見ていて」なのに、例文は歌声で耳の話。目と耳が食いちがっている。",
+   "suggest": {
+    "imi": [
+     "小さくて、いかにもかわいいようす。"
+    ],
+    "reibun": [
+     "一年生のかわいらしい歌声が聞こえた。"
+    ]
+   }
+  },
+  {
+   "id": "k46750",
+   "hyoki": "かわかす",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "意味が「日に当てて」と方法を限定しているのに、例文はストーブ。かわかす道具はほかにもある。",
+   "suggest": {
+    "imi": [
+     "ぬれたものの水気をなくす。"
+    ],
+    "reibun": [
+     "ぬれたくつ下をストーブでかわかす。"
+    ]
+   }
+  },
+  {
+   "id": "k46770",
+   "hyoki": "川上",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k46790",
+   "hyoki": "川岸",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "見出し語「岸」の項目と、意味も例文もほぼ同じ（岸の例文は「川の岸に立って、魚をさがした」）。例文を変えて重なりをなくす。",
+   "suggest": {
+    "imi": [
+     "川の水ぎわの、土のあるところ。"
+    ],
+    "reibun": [
+     "川岸まで下りて、水に手を入れた。"
+    ]
+   }
+  },
+  {
+   "id": "k46810",
+   "hyoki": "かわく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k46850",
+   "hyoki": "川下",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k46930",
+   "hyoki": "かわばた",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k46990",
+   "hyoki": "河原",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k47000",
+   "hyoki": "川原",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "「河原」（k46990）と同じ言葉の書き分けなのに、目安の学年が2と5に分かれている。そろえたい。"
+  },
+  {
+   "id": "k47030",
+   "hyoki": "代わり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_変わり方",
+   "hyoki": "変わり方",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k47090",
+   "hyoki": "代わり番こ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k47110",
+   "hyoki": "代わる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k47120",
+   "hyoki": "変わる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k47130",
+   "hyoki": "かわるがわる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k47140",
+   "hyoki": "かん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "なかまの分類が kazu（数）になっている。入れものなので mono が合う。"
+  },
+  {
+   "id": "k47210",
+   "hyoki": "間",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k47570",
+   "hyoki": "かんかく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k47580",
+   "hyoki": "感覚",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k47640",
+   "hyoki": "かんかん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k47510",
+   "hyoki": "考え",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k47530",
+   "hyoki": "かんがえこむ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k47540",
+   "hyoki": "考え付く",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "意味は「思いつきが頭にうかぶ」で思いつきが主語、例文は「やり方を考え付いた」で人が主語。つながらない。",
+   "suggest": {
+    "imi": [
+     "それまでなかったことを、ふと思いつく。"
+    ],
+    "reibun": [
+     "はっぴょうのやり方を考え付いた。"
+    ]
+   }
+  },
+  {
+   "id": "k47560",
+   "hyoki": "考える",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k47620",
+   "hyoki": "カンガルー",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_換気",
+   "hyoki": "換気",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「まどをあけて」とやり方を一つに限定している（かん気せんもある）。しかも例文と同じことばが重なっている。",
+   "suggest": {
+    "imi": [
+     "へやの中の空気を、外の新しい空気と入れかえること。"
+    ],
+    "reibun": [
+     "そうじの前に、まどをあけて換気した。"
+    ]
+   }
+  },
+  {
+   "id": "k47720",
+   "hyoki": "観客",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_環境",
+   "hyoki": "環境",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k47850",
+   "hyoki": "関係",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k47860",
+   "hyoki": "かんげい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k47880",
+   "hyoki": "感激",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k48070",
+   "hyoki": "観光",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_漢語",
+   "hyoki": "漢語",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k48000",
+   "hyoki": "看護",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "「かぜを看護した」は言葉のつかい方が誤り。せわをする相手は人で、家の中の世話なら「看病」。",
+   "suggest": {
+    "imi": [
+     "病気やけがの人のそばについて、せわをすること。"
+    ],
+    "reibun": [
+     "大きくなったら、人を看護する仕事をしたい。"
+    ]
+   }
+  },
+  {
+   "id": "t_看護師",
+   "hyoki": "看護師",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k48180",
+   "hyoki": "観察",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k48310",
+   "hyoki": "感謝",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「あいてにつたえること」と限定している。感謝は心の中の気持ちそのものを言う。",
+   "suggest": {
+    "imi": [
+     "ありがたいと思う気持ち。"
+    ],
+    "reibun": [
+     "六年生に感謝の手紙を書いた。"
+    ]
+   }
+  },
+  {
+   "id": "k48400",
+   "hyoki": "観衆",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_鑑賞",
+   "hyoki": "鑑賞",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "pos は「名詞・する」が正しい（鑑賞する）。意味と例文は問題なし。"
+  },
+  {
+   "id": "k48610",
+   "hyoki": "感心",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k48240",
+   "hyoki": "感じ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k48260",
+   "hyoki": "漢字",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_漢字辞典",
+   "hyoki": "漢字辞典",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_漢字ドリル",
+   "hyoki": "漢字ドリル",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k48510",
+   "hyoki": "かんじょう",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "意味は「数えること」だけなのに、例文は「お店ではらう」ほうの意味。子どもがいちばん出あう使い方が意味に無い。",
+   "suggest": {
+    "imi": [
+     "品物の数や、お金を数えること。",
+     "お店ではらうお金や、それをはらうこと。"
+    ],
+    "reibun": [
+     "ちょ金ばこのお金をかんじょうした。",
+     "お店でかんじょうをすませて外へ出た。"
+    ]
+   }
+  },
+  {
+   "id": "k48520",
+   "hyoki": "感情",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k48590",
+   "hyoki": "感じる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k48640",
+   "hyoki": "かんじん",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「そこが〜だ、というところ。」は声に出すとつかえる。ふつうの言い方に直す。",
+   "suggest": {
+    "imi": [
+     "いちばんだいじなところ。"
+    ],
+    "reibun": [
+     "かんじんのかぎを家にわすれてきた。"
+    ]
+   }
+  },
+  {
+   "id": "k48670",
+   "hyoki": "関する",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k48690",
+   "hyoki": "完成",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_関節",
+   "hyoki": "関節",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "なかまの分類が shizen。体の部分なので karada が合う（肝臓も同じ）。"
+  },
+  {
+   "id": "k48790",
+   "hyoki": "間接",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_感染症",
+   "hyoki": "感染症",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k48850",
+   "hyoki": "完全",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k48910",
+   "hyoki": "かんそう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k48920",
+   "hyoki": "感想",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k48940",
+   "hyoki": "観測",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_肝臓",
+   "hyoki": "肝臓",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k49040",
+   "hyoki": "簡単",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k49210",
+   "hyoki": "かんづめ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k49260",
+   "hyoki": "寒天",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_乾電池",
+   "hyoki": "乾電池",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_関東地方",
+   "hyoki": "関東地方",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k49390",
+   "hyoki": "かんとく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k49360",
+   "hyoki": "感動",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k49660",
+   "hyoki": "看板",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k49730",
+   "hyoki": "看病",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「ねつを出してねている人」と一つの場面に限定している。けがや、ねつのない病気も看病する。",
+   "suggest": {
+    "imi": [
+     "病気の人のそばにいて、よくなるようにせわをすること。"
+    ],
+    "reibun": [
+     "かぜをひいた妹を、一日中看病した。"
+    ]
+   }
+  },
+  {
+   "id": "g_漢文",
+   "hyoki": "漢文",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k50000",
+   "hyoki": "かんむり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_寛容",
+   "hyoki": "寛容",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "例文の「寛容な気持ち」は形容動詞の使い方。pos は「名詞・形容動詞」が正しい。"
+  },
+  {
+   "id": "g_慣用句",
+   "hyoki": "慣用句",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k32410",
+   "hyoki": "があがあ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k32620",
+   "hyoki": "害",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "「こまらせるもの」だと物のように読める。例文の「体に害がある」は物ではなく、わるいことの意味。",
+   "suggest": {
+    "imi": [
+     "体やものをきずつける、わるいこと。"
+    ],
+    "reibun": [
+     "たばこのけむりは体に害があると習った。"
+    ]
+   }
+  },
+  {
+   "id": "k32670",
+   "hyoki": "害悪",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k33430",
+   "hyoki": "外交",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k33480",
+   "hyoki": "外国",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k33500",
+   "hyoki": "外国人",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "「よその国で生まれて、そこにくらしている人」だと、日本にいる外国人が入らない。例文（駅で会う親子）と合わない。",
+   "suggest": {
+    "imi": [
+     "日本ではない、よその国の人。"
+    ],
+    "reibun": [
+     "駅で外国人の親子に道を教えた。"
+    ]
+   }
+  },
+  {
+   "id": "k33750",
+   "hyoki": "外出",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_概数",
+   "hyoki": "概数",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k34790",
+   "hyoki": "がいとう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k35030",
+   "hyoki": "外部",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k35410",
+   "hyoki": "外来語",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k35570",
+   "hyoki": "街路樹",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k36010",
+   "hyoki": "画家",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k37220",
+   "hyoki": "額",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k37350",
+   "hyoki": "学芸会",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k37520",
+   "hyoki": "学者",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k37550",
+   "hyoki": "学習",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_学習発表会",
+   "hyoki": "学習発表会",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k37660",
+   "hyoki": "学生",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k37750",
+   "hyoki": "楽隊",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k37940",
+   "hyoki": "学年",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_楽譜",
+   "hyoki": "楽譜",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k38120",
+   "hyoki": "学問",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k38240",
+   "hyoki": "学力",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「どれくらい身についているかというちから」は読んでつかえる。力の説明になっていない。",
+   "suggest": {
+    "imi": [
+     "ならったことが身について、つかえるようになったちから。"
+    ],
+    "reibun": [
+     "毎日の音読で学力がついてきた。"
+    ]
+   }
+  },
+  {
+   "id": "k38390",
+   "hyoki": "がけ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k40170",
+   "hyoki": "ガス",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "一つの欄に「空気のような気体ぜんぱん」と「台所のガス」の二つの意味が同居している。例文は台所のほう。",
+   "suggest": {
+    "imi": [
+     "だいどころなどで、もやして使うもの。空気のように形がない。"
+    ],
+    "reibun": [
+     "ガスのにおいがして、まどをあけた。"
+    ]
+   }
+  },
+  {
+   "id": "g_ガスコンロ",
+   "hyoki": "ガスコンロ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k40700",
+   "hyoki": "ガソリン",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k41820",
+   "hyoki": "がちょう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k42060",
+   "hyoki": "がっかり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k42070",
+   "hyoki": "がっかりする",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k42090",
+   "hyoki": "学期",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「学校の」が抜けていて、何の一年を分けるのか分からない。二文目の四月の説明だけがそれを補っている。",
+   "suggest": {
+    "imi": [
+     "学校の一年を二つか三つに分けた、それぞれの区切り。"
+    ],
+    "reibun": [
+     "二学期のはじめに、席がえをした。"
+    ]
+   }
+  },
+  {
+   "id": "k42100",
+   "hyoki": "楽器",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k42130",
+   "hyoki": "学級",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_学級委員",
+   "hyoki": "学級委員",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k42140",
+   "hyoki": "学級会",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_学級通信",
+   "hyoki": "学級通信",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k42150",
+   "hyoki": "学級日記",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k42160",
+   "hyoki": "学級文庫",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k42310",
+   "hyoki": "学校",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_学校探検",
+   "hyoki": "学校探検",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k42320",
+   "hyoki": "学校放送",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k42400",
+   "hyoki": "合唱",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_合奏",
+   "hyoki": "合奏",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k42750",
+   "hyoki": "がっぺい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_画びょう",
+   "hyoki": "画びょう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k44440",
+   "hyoki": "がまん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k44960",
+   "hyoki": "画面",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k45080",
+   "hyoki": "がやがや",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k45210",
+   "hyoki": "画用紙",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k45270",
+   "hyoki": "がら",
+   "verdict": "fix",
+   "flags": [
+    "C",
+    "D"
+   ],
+   "reason": "意味②に「せいかく」と「体つき」の二つが同居し、例文は体つきだけ。例文の「体のがら」も重ねすぎ。",
+   "suggest": {
+    "imi": [
+     "布やふくについている、もよう。",
+     "その人の、体の大きさや形。"
+    ],
+    "reibun": [
+     "妹のスカートのがらが気に入った。",
+     "兄はがらが大きくて、力も強い。"
+    ]
+   }
+  },
+  {
+   "id": "k45380",
+   "hyoki": "がらがら",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k45540",
+   "hyoki": "ガラス",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「わりとかんたんに」は話し言葉で、辞典の説明としてくだけすぎ。",
+   "suggest": {
+    "imi": [
+     "すきとおっていて、われやすいもの。まどやコップに使う。"
+    ],
+    "reibun": [
+     "ボールが当たって、ガラスがわれた。"
+    ]
+   }
+  },
+  {
+   "id": "k45560",
+   "hyoki": "ガラス戸",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k45590",
+   "hyoki": "ガラス窓",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k47290",
+   "hyoki": "がん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k48020",
+   "hyoki": "がんこ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k48290",
+   "hyoki": "元日",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k48540",
+   "hyoki": "がんじょう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k49650",
+   "hyoki": "がんばる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k50200",
+   "hyoki": "元来",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "「はじめからずっとそうである」だと、今はちがう例文（池はもと田んぼ）と合わない。元来は「もとは」の意味。",
+   "suggest": {
+    "imi": [
+     "もともと。はじめのころは。"
+    ],
+    "reibun": [
+     "この池は元来、田んぼだったそうだ。"
+    ]
+   }
+  },
+  {
+   "id": "k50400",
+   "hyoki": "木",
+   "verdict": "fix",
+   "flags": [
+    "B"
+   ],
+   "reason": "一年生の見出しなのに、意味②の「ざいりょう」が上の学年の言葉。「みき」と重なって二つむずかしい語が並ぶ。",
+   "suggest": {
+    "imi": [
+     "土に根をはって、みきやえだが高くのびるもの。",
+     "いすやはこ、家などを作るのに使うもの。"
+    ],
+    "reibun": [
+     "公園の木にせみがとまっている。",
+     "木のはこに、おもちゃをしまった。"
+    ]
+   }
+  },
+  {
+   "id": "k50410",
+   "hyoki": "気",
+   "verdict": "fix",
+   "flags": [
+    "C",
+    "D"
+   ],
+   "reason": "「何かをしようとする心のうごき（やる気）」と「そのときの心もち（気分）」が一つの欄に同居し、例文は後者だけ。",
+   "suggest": {
+    "imi": [
+     "そのときの、心のうごきやようす。"
+    ],
+    "reibun": [
+     "気が合う友だちと同じ班になった。"
+    ]
+   }
+  },
+  {
+   "id": "k50460",
+   "hyoki": "機",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "「機会」（k50930）と意味の文がまったく同じ。どちらかを言いかえたい。"
+  },
+  {
+   "id": "g_キーボード",
+   "hyoki": "キーボード",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k50740",
+   "hyoki": "消える",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k50820",
+   "hyoki": "きおく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k50840",
+   "hyoki": "気温",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k50930",
+   "hyoki": "機会",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k50940",
+   "hyoki": "機械",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k50980",
+   "hyoki": "機械的",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k51010",
+   "hyoki": "きかえる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k51090",
+   "hyoki": "聞かす",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "見出しは「聞かす」なのに、例文は「聞かせた」。この見出しの使い方の手本になっていない。",
+   "suggest": {
+    "imi": [
+     "話や音を、相手の耳に入るようにする。"
+    ],
+    "reibun": [
+     "妹に絵本を読んで聞かす。"
+    ]
+   }
+  },
+  {
+   "id": "k51160",
+   "hyoki": "期間",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k51190",
+   "hyoki": "機関",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "意味が「役所や会社」だけなので、例文の「交通機関」（電車やバスのしくみ）が入らない。",
+   "suggest": {
+    "imi": [
+     "役所や会社のように、決められた仕事をするために作られたしくみ。"
+    ],
+    "reibun": [
+     "町の交通機関について調べた。"
+    ]
+   }
+  },
+  {
+   "id": "k51230",
+   "hyoki": "機関士",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k51250",
+   "hyoki": "機関車",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k51040",
+   "hyoki": "きがかり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k51120",
+   "hyoki": "気軽",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k51400",
+   "hyoki": "聞き方",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k51460",
+   "hyoki": "ききただす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k51500",
+   "hyoki": "聞き付ける",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k51620",
+   "hyoki": "効き目",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k51680",
+   "hyoki": "ききょう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k51800",
+   "hyoki": "利く",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "例文の「目薬に利く」は漢字の使い方が誤り。薬は「効く」。利くはブレーキや鼻など、はたらきが出るほう。",
+   "suggest": {
+    "imi": [
+     "そのはたらきが、よく出る。"
+    ],
+    "reibun": [
+     "この自転車は、ブレーキがよく利く。"
+    ]
+   }
+  },
+  {
+   "id": "k51800_効く",
+   "hyoki": "効く",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k51810",
+   "hyoki": "聞く",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k51820",
+   "hyoki": "きく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k51830",
+   "hyoki": "器具",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「手に持てるくらいの物」と大きさで限定している。運動器具・だんぼう器具のように大きいものも器具。",
+   "suggest": {
+    "imi": [
+     "何かをするときに使う、道具やうつわ。"
+    ],
+    "reibun": [
+     "理科室で、実験の器具をならべた。"
+    ]
+   }
+  },
+  {
+   "id": "k51980",
+   "hyoki": "危険",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k52020",
+   "hyoki": "期限",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k52030",
+   "hyoki": "きげん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k52050",
+   "hyoki": "気候",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k52190",
+   "hyoki": "聞こえる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k52200",
+   "hyoki": "帰国",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k52290",
+   "hyoki": "木こり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_季語",
+   "hyoki": "季語",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k52150",
+   "hyoki": "記号",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k52420",
+   "hyoki": "刻む",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k52450",
+   "hyoki": "岸",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "「川岸」（k46790）と意味も例文もほぼ同じ。川岸のほうの例文を直した。"
+  },
+  {
+   "id": "k52590",
+   "hyoki": "気質",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k52650",
+   "hyoki": "きしむ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k52660",
+   "hyoki": "汽車",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k52810",
+   "hyoki": "気象",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k52900",
+   "hyoki": "気象台",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k52910",
+   "hyoki": "起承転結",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k52480",
+   "hyoki": "生地",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k52490",
+   "hyoki": "記事",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k52600",
+   "hyoki": "期日",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k52720",
+   "hyoki": "起重機",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k52780",
+   "hyoki": "基準",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_奇数",
+   "hyoki": "奇数",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k53050",
+   "hyoki": "傷",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k53080",
+   "hyoki": "築く",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k53220",
+   "hyoki": "寄生",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k53280",
+   "hyoki": "季節",
+   "verdict": "fix",
+   "flags": [
+    "B"
+   ],
+   "reason": "一年生の見出しなのに「区切り」がむずかしい。一年を四つに分けたときの言葉だと書けば伝わる。",
+   "suggest": {
+    "imi": [
+     "一年を春、夏、秋、冬に分けた、それぞれのとき。"
+    ],
+    "reibun": [
+     "季節がかわって、上着がいらなくなった。"
+    ]
+   }
+  },
+  {
+   "id": "k53310",
+   "hyoki": "着せる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  }
+ ]
+}

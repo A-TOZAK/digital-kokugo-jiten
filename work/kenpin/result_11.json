@@ -1,0 +1,1797 @@
+{
+ "summary": {
+  "total": 200,
+  "ok": 163,
+  "flag_A": 13,
+  "flag_B": 1,
+  "flag_C": 18,
+  "flag_D": 7,
+  "comment": "いちばん多いのは混ぜ書きで、校てい・音ぷ・野さい・法りつ・牛にゅう・たん生日・階だん・大ぜい・つみ木・ねん土の十四語。ふりがなが全部に付く辞典なので、ここは漢字に直したい。次に多いのが、同じ見出しが二つ立っていて中身も重なっているもので、こす・こま・ゴムの三組。子どもは二つ並ぶ理由が分からないまま上の項目だけを読む。意味と例文の食いちがいも七語あり、こだわる・細かいのように「意味は昔の使い方、例文は今の使い方」という形が目立った。骨（こつ）・極（ごく）・今日は（こんにちは）は、漢字の見出しのまま例文を書いたために、子どもが「ほね」「きょく」「きょうは」と読んでしまう。ほかにカタカナ語の yomi がひらがな（こぴー）とカタカナ（コップ）で混ざっていて、五十音順の並びが乱れるおそれがある。"
+ },
+ "items": [
+  {
+   "id": "k82510",
+   "hyoki": "故障",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_故事成語",
+   "hyoki": "故事成語",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "故事成語は昔の中国の話がもとになってできた言葉。「昔にあった出来事から生まれた、短い言い方」だけだと、ことわざと区別がつかない。",
+   "suggest": {
+    "imi": [
+     "昔の中国の出来事や話からできた言葉。"
+    ],
+    "reibun": [
+     "五十歩百歩という故事成語を習った。"
+    ]
+   }
+  },
+  {
+   "id": "k82630",
+   "hyoki": "個人",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「大ぜい」は混ぜ書き。全部にふりがなが付く辞典なので「大勢」と書く。",
+   "suggest": {
+    "imi": [
+     "大勢の中の、一人一人。"
+    ],
+    "reibun": [
+     "団体の後に個人の競走がある。"
+    ]
+   }
+  },
+  {
+   "id": "g_個人情報",
+   "hyoki": "個人情報",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k82690",
+   "hyoki": "こす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "同じ見出しの k82700（こす・5年）と中身が重なっている。分け方は k82700 側に書いた。"
+  },
+  {
+   "id": "k82700",
+   "hyoki": "こす",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "同じ見出しの k82690（こす・2年）と意味も例文の型も丸かぶりで、子どもには二つ並ぶ理由が分からない。note も空で漢字が示されていない。分けるなら、こちらは「超す」＝数や量が上回る意味だけに絞る。",
+   "suggest": {
+    "imi": [
+     "決まった数や大きさより、多くなる。"
+    ],
+    "reibun": [
+     "集めたお金が千円をこす。"
+    ]
+   }
+  },
+  {
+   "id": "k82770",
+   "hyoki": "こすずめ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k82790",
+   "hyoki": "コスモス",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k82810",
+   "hyoki": "こする",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k82760",
+   "hyoki": "こずえ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_個性",
+   "hyoki": "個性",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_こそあど言葉",
+   "hyoki": "こそあど言葉",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "意味は「物や場所を指すときに使う言葉」なのに、例文は「文をつないだ」。こそあど言葉は前に出たものを指す働きで、つなぐ働きの接続語とは別。意味と例文が食いちがう。",
+   "suggest": {
+    "imi": [
+     "これ、それ、あれ、どれのように、物や場所を指すときに使う言葉。"
+    ],
+    "reibun": [
+     "こそあど言葉が何を指すかをさがした。"
+    ]
+   }
+  },
+  {
+   "id": "k82930",
+   "hyoki": "こぞう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k83050",
+   "hyoki": "固体",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k83100",
+   "hyoki": "答え",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "一つの意味欄に別の意味が二つ入っている（「また、」でつないでいる）。1年の語なので①②に分けて短くする。",
+   "suggest": {
+    "imi": [
+     "聞かれたことに返す言葉。",
+     "問題をといて出たもの。"
+    ],
+    "reibun": [
+     "先生に聞かれて答えを言った。",
+     "計算の答えをノートに書いた。"
+    ]
+   }
+  },
+  {
+   "id": "k83120",
+   "hyoki": "答える",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k83170",
+   "hyoki": "こたつ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k83070",
+   "hyoki": "古代",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k83160",
+   "hyoki": "木立",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k83190",
+   "hyoki": "こだま",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k83200",
+   "hyoki": "こだわる",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "意味は「小さなことが気になってはなれない」なのに、例文は「くふうして仕上げる」ほうの使い方。今よく使う意味を②として立てる。",
+   "suggest": {
+    "imi": [
+     "小さなことを気にして、そこから気持ちがはなれない。",
+     "気に入るまで手をぬかないで、しあげようとする。"
+    ],
+    "reibun": [
+     "負けたことにいつまでもこだわっている。",
+     "色の組み合わせにこだわって絵をかいた。"
+    ]
+   }
+  },
+  {
+   "id": "k83280",
+   "hyoki": "こちら",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k83320",
+   "hyoki": "国家",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k83340",
+   "hyoki": "国会",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k83410",
+   "hyoki": "国旗",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k83420",
+   "hyoki": "国境",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k83480",
+   "hyoki": "こっけい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k83600",
+   "hyoki": "こっそり",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「たん生日」は混ぜ書き。「誕生日」と書く。",
+   "suggest": {
+    "imi": [
+     "人に見つからないように、しずかに。"
+    ],
+    "reibun": [
+     "誕生日のプレゼントをこっそり用意した。"
+    ]
+   }
+  },
+  {
+   "id": "k83630",
+   "hyoki": "こっち",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k83750",
+   "hyoki": "コップ",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「牛にゅう」は混ぜ書き。「牛乳」と書く。",
+   "suggest": {
+    "imi": [
+     "水やお茶を入れて飲む、取っ手のない入れ物。"
+    ],
+    "reibun": [
+     "コップに牛乳を入れた。"
+    ]
+   }
+  },
+  {
+   "id": "k83300",
+   "hyoki": "骨",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "この意味の「こつ」はふつうひらがなで書く。例文の「骨」は「ほね」と読まれてしまい、意味とつながらない。見出しも「こつ」にして note に「漢字では「骨」」と入れるのが、この辞典のほかの語（こむ・こわい・こす）と同じやり方。",
+   "suggest": {
+    "imi": [
+     "物事をうまくやるための、大事なやり方。"
+    ],
+    "reibun": [
+     "さか上がりのこつがやっと分かった。"
+    ]
+   }
+  },
+  {
+   "id": "k83540",
+   "hyoki": "こつこつ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k83720",
+   "hyoki": "こつばめ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k83360",
+   "hyoki": "こづかい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k83650",
+   "hyoki": "小包",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k83910",
+   "hyoki": "こと",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k83980",
+   "hyoki": "ことがら",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k84010",
+   "hyoki": "ことこと",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k84060",
+   "hyoki": "今年",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k84090",
+   "hyoki": "言付け",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k84120",
+   "hyoki": "異なる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k84130",
+   "hyoki": "ことに",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k84150",
+   "hyoki": "言葉",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k84160",
+   "hyoki": "言葉遊び",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_言葉遣い",
+   "hyoki": "言葉遣い",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k84210",
+   "hyoki": "小鳥",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k84240",
+   "hyoki": "ことわざ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k84270",
+   "hyoki": "断る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k84190",
+   "hyoki": "子ども",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k84200",
+   "hyoki": "子供会",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k84300",
+   "hyoki": "粉",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k84380",
+   "hyoki": "粉雪",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k84450",
+   "hyoki": "こねこ",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "note の漢字が「小猫」。意味が「生まれたばかりの小さいねこ」＝子どものねこなので「子猫」が正しい。意味と例文は直すところなし。",
+   "suggest": {
+    "imi": [
+     "生まれたばかりの、小さいねこ。"
+    ],
+    "reibun": [
+     "こねこが母ねこにくっついてねている。"
+    ]
+   }
+  },
+  {
+   "id": "k84460",
+   "hyoki": "こねずみ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k84470",
+   "hyoki": "こねる",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "意味が「粉に水を入れて」に限られていて、例文のねん土と合わない。あわせて「ねん土」は混ぜ書きなので「粘土」に。",
+   "suggest": {
+    "imi": [
+     "粉や土に水を入れて、手でよくまぜてまとめる。"
+    ],
+    "reibun": [
+     "粘土をこねて動物を作った。"
+    ]
+   }
+  },
+  {
+   "id": "k84480",
+   "hyoki": "この",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k84490",
+   "hyoki": "このあいだ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k84510",
+   "hyoki": "このごろ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k84550",
+   "hyoki": "好ましい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k84590",
+   "hyoki": "好む",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k84630",
+   "hyoki": "こばと",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k84770",
+   "hyoki": "小人",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_コピー",
+   "hyoki": "コピー",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "意味がパソコンの操作だけに限られている。子どもがいちばん先に出会う「コピー機で紙をうつす」使い方が抜けている。",
+   "suggest": {
+    "imi": [
+     "もとの紙とそっくり同じものを、うつして作ること。",
+     "パソコンなどで、文字や絵をうつしとること。"
+    ],
+    "reibun": [
+     "プリントをコピーして友だちにくばった。",
+     "作った文をコピーしてはりつけた。"
+    ]
+   }
+  },
+  {
+   "id": "g_古墳",
+   "hyoki": "古墳",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k84800",
+   "hyoki": "こぶ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k84900",
+   "hyoki": "こぶた",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "note の漢字が「小豚」。子どものぶたのことなので「子豚」が正しい。意味と例文は直すところなし。",
+   "suggest": {
+    "imi": [
+     "生まれたばかりの、小さいぶた。"
+    ],
+    "reibun": [
+     "まきばでこぶたが走り回っていた。"
+    ]
+   }
+  },
+  {
+   "id": "g_古文",
+   "hyoki": "古文",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k85040",
+   "hyoki": "こぼす",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「牛にゅう」は混ぜ書き。「牛乳」と書く。あわせて例文を場面の見える形にした。",
+   "suggest": {
+    "imi": [
+     "入れ物の中の水などを、外に落としてしまう。"
+    ],
+    "reibun": [
+     "牛乳をこぼして、ぞうきんでふいた。"
+    ]
+   }
+  },
+  {
+   "id": "k85050",
+   "hyoki": "こぼれる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k85080",
+   "hyoki": "こま",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "次の項目 k85090（こま・2年「独楽」）と意味も例文もほぼ同じで、同じ語が二つ並んでいる。同じ読みの別の語として立てるなら、こちらは「駒」＝しょうぎなどのこまにする。独楽のままなら一つにまとめて、この項目は消す。",
+   "suggest": {
+    "imi": [
+     "しょうぎやすごろくで、ばんの上を動かす小さな道具。"
+    ],
+    "reibun": [
+     "しょうぎのこまを一つずつならべた。"
+    ]
+   }
+  },
+  {
+   "id": "k85090",
+   "hyoki": "こま",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "同じ見出しの k85080（こま・4年）と中身が重なっている。分け方は k85080 側に書いた。"
+  },
+  {
+   "id": "k85140",
+   "hyoki": "細かい",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "②の意味は「人がよく気がつく」ようすなのに、例文の「細かいこと」は①の小さいことの意味で、②の手本になっていない。①の文末も「〜ようす。」にそろえる。",
+   "suggest": {
+    "imi": [
+     "一つ一つがとても小さいようす。",
+     "小さなところまで、くわしいようす。"
+    ],
+    "reibun": [
+     "紙を細かくちぎってはりつけた。",
+     "先生が作り方を細かく教えてくれた。"
+    ]
+   }
+  },
+  {
+   "id": "k85430",
+   "hyoki": "こむ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k85520",
+   "hyoki": "米",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k85600",
+   "hyoki": "こめる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k85700",
+   "hyoki": "こもる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k85720",
+   "hyoki": "小屋",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k85730",
+   "hyoki": "こやぎ",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "note の漢字が「小山羊」。子どものやぎのことなので「子山羊（子やぎ）」が正しい。意味と例文は直すところなし。",
+   "suggest": {
+    "imi": [
+     "生まれたばかりの、小さいやぎ。"
+    ],
+    "reibun": [
+     "こやぎが草をむしゃむしゃ食べた。"
+    ]
+   }
+  },
+  {
+   "id": "k85750",
+   "hyoki": "小焼け",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k85760",
+   "hyoki": "肥やし",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k85810",
+   "hyoki": "小雪",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k85860",
+   "hyoki": "こよみ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k85880",
+   "hyoki": "こら",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k85910",
+   "hyoki": "こらえる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k85940",
+   "hyoki": "こらしめる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k85950",
+   "hyoki": "こらす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k86040",
+   "hyoki": "こりごり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k86140",
+   "hyoki": "こりる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k86150",
+   "hyoki": "こる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k86180",
+   "hyoki": "これ",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "品詞が「その他」になっている。「こちら」「こっち」と同じ代名詞。意味と例文は直すところなし。",
+   "suggest": {
+    "imi": [
+     "自分に近いものをいうときの言葉。"
+    ],
+    "reibun": [
+     "これはわたしのぼうしです。"
+    ]
+   }
+  },
+  {
+   "id": "k86240",
+   "hyoki": "これこれ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k86310",
+   "hyoki": "ころ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k86340",
+   "hyoki": "転がす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k86350",
+   "hyoki": "転がる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k86390",
+   "hyoki": "転げる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k86400",
+   "hyoki": "ころころ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k86490",
+   "hyoki": "転ぶ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k86500",
+   "hyoki": "衣",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k86530",
+   "hyoki": "こわい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k86560",
+   "hyoki": "こわがる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k86570",
+   "hyoki": "こわごわ",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「階だん」は混ぜ書き。「階段」と書く。",
+   "suggest": {
+    "imi": [
+     "こわいと思いながら、おそるおそるするようす。"
+    ],
+    "reibun": [
+     "こわごわ暗い階段を下りた。"
+    ]
+   }
+  },
+  {
+   "id": "k86580",
+   "hyoki": "こわす",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「つみ木」は混ぜ書き。「積み木」と書く。",
+   "suggest": {
+    "imi": [
+     "物の形をくずして、使えなくする。"
+    ],
+    "reibun": [
+     "弟が積み木の家をこわした。"
+    ]
+   }
+  },
+  {
+   "id": "k86620",
+   "hyoki": "こわれる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k86710",
+   "hyoki": "こんがらがる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k86740",
+   "hyoki": "根気",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_根拠",
+   "hyoki": "根拠",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k86820",
+   "hyoki": "コンクリート",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「校てい」は混ぜ書き。「校庭」と書く。",
+   "suggest": {
+    "imi": [
+     "セメントに砂と水をまぜて、かためたもの。"
+    ],
+    "reibun": [
+     "校庭のすみがコンクリートでかためてある。"
+    ]
+   }
+  },
+  {
+   "id": "k86850",
+   "hyoki": "今月",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k86910",
+   "hyoki": "こんこん",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "note が「（鐘の音，咳の音）」で、漢字が入っていない。こんこんに漢字はないので空にする。意味と例文は直すところなし。",
+   "suggest": {
+    "imi": [
+     "戸やかねを軽くたたいたときに出る音。",
+     "せきが続けて出るときの音。"
+    ],
+    "reibun": [
+     "ドアをこんこんとたたいた。",
+     "弟がこんこんとせきをした。"
+    ]
+   }
+  },
+  {
+   "id": "k86880",
+   "hyoki": "今後",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k86890",
+   "hyoki": "混合",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "絵の具は「混ぜる」で、「混合する」とは言わない。しかも混色の例文と同じ場面になっている。子どもが実際に出会う「男女混合」の場面にする。",
+   "suggest": {
+    "imi": [
+     "ちがうものを、まぜて一つにすること。"
+    ],
+    "reibun": [
+     "運動会は男女混合のチームで走った。"
+    ]
+   }
+  },
+  {
+   "id": "k86950",
+   "hyoki": "混雑",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k87000",
+   "hyoki": "今週",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「月曜から日曜まで」と決めてしまうと、日曜から始まるカレンダーと合わない。今月・今年と同じ形にそろえる。",
+   "suggest": {
+    "imi": [
+     "今すごしている、この一週間。"
+    ],
+    "reibun": [
+     "今週の当番は水やりだ。"
+    ]
+   }
+  },
+  {
+   "id": "g_混色",
+   "hyoki": "混色",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k87190",
+   "hyoki": "献立",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k87240",
+   "hyoki": "昆虫",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_コンデンサー",
+   "hyoki": "コンデンサー",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k87290",
+   "hyoki": "今度",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k87340",
+   "hyoki": "こんな",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k87350",
+   "hyoki": "困難",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k87360",
+   "hyoki": "今日",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k87370",
+   "hyoki": "今日は",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文の頭の「今日は、」は「きょうは」と読まれる。かぎかっこに入れてあいさつだと分かる形にする（ごきげんよう・ごちそうさまと同じ書き方）。見出しも「こんにちは」にして note に「漢字では「今日は」」と入れるほうが読み手には親切。",
+   "suggest": {
+    "imi": [
+     "昼間に人と会ったときに言うあいさつの言葉。"
+    ],
+    "reibun": [
+     "妹が元気に「今日は」とあいさつした。"
+    ]
+   }
+  },
+  {
+   "id": "k87410",
+   "hyoki": "今晩",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_コンパス",
+   "hyoki": "コンパス",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k87400",
+   "hyoki": "コンパス",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "g_コンパス（算数の道具）と同じ見出しなのに、両方とも hint（同じ読みの別の語）が空。こす・こま・採光には入っている。"
+  },
+  {
+   "id": "t_コンビニ",
+   "hyoki": "コンビニ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k87510",
+   "hyoki": "根本",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k87550",
+   "hyoki": "こんもり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k87560",
+   "hyoki": "今夜",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k87620",
+   "hyoki": "こんろ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k74510",
+   "hyoki": "五",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "例文の「長なわ」は混ぜ書きだが、「なわとび」は仮名書きが定着しているので直さなくてよい。"
+  },
+  {
+   "id": "k74520",
+   "hyoki": "後",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "例文の「食事の後」はふつう「あと」と読む。見出しの読み「ご」の手本になっていない。",
+   "suggest": {
+    "imi": [
+     "そのことがすんでから先の時。"
+    ],
+    "reibun": [
+     "五分後に体育館へ集合する。"
+    ]
+   }
+  },
+  {
+   "id": "k74540",
+   "hyoki": "語",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k74880",
+   "hyoki": "号",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "見出しの「号」を「番号」で説明していて循環している。",
+   "suggest": {
+    "imi": [
+     "新聞や雑誌などの、何番目に出したかを表す数。"
+    ],
+    "reibun": [
+     "学級新聞の第五号ができ上がった。"
+    ]
+   }
+  },
+  {
+   "id": "g_合意",
+   "hyoki": "合意",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k75440",
+   "hyoki": "合格",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k75980",
+   "hyoki": "合計",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k76220",
+   "hyoki": "ごうごう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k76920",
+   "hyoki": "強情",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_合同",
+   "hyoki": "合同",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k79500",
+   "hyoki": "号令",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k79900",
+   "hyoki": "ゴール",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k79970",
+   "hyoki": "誤解",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_語感",
+   "hyoki": "語感",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k80060",
+   "hyoki": "五月",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k80220",
+   "hyoki": "ごきげんよう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k80430",
+   "hyoki": "極",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "副詞の「ごく」はふつうひらがなで書く。「極わずか」では「きょく」と読まれかねない。見出しを「ごく」にして note に「漢字では「極」」と入れる形が、この辞典のほかの語と同じやり方。",
+   "suggest": {
+    "imi": [
+     "とても。数や大きさがほんの少しのときによく使う。"
+    ],
+    "reibun": [
+     "池の水はごくわずかしか残っていない。"
+    ]
+   }
+  },
+  {
+   "id": "k81370",
+   "hyoki": "ごくろうさま",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "品詞が形容動詞。同じあいさつの「こんにちは」「ごきげんよう」は感動詞になっていて、そろっていない（ごくろうさん・ごちそうさまも同じ）。"
+  },
+  {
+   "id": "k81380",
+   "hyoki": "ごくろうさん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k81550",
+   "hyoki": "午後",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k82050",
+   "hyoki": "ござ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k82080",
+   "hyoki": "ございます",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_五七五",
+   "hyoki": "五七五",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_五線",
+   "hyoki": "五線",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「音ぷ」は混ぜ書き。ふりがなが付くので「音符」と書く（関連語の「楽ふ」も同じ）。",
+   "suggest": {
+    "imi": [
+     "音符を書くためにひいてある、五本の線。"
+    ],
+    "reibun": [
+     "五線の上に音符をかいた。"
+    ]
+   }
+  },
+  {
+   "id": "k82900",
+   "hyoki": "午前",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k83220",
+   "hyoki": "ごちそう",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「たん生日」は混ぜ書き。「誕生日」と書く。",
+   "suggest": {
+    "imi": [
+     "見た目もあじもよくて、うれしくなる食べ物。",
+     "人におごって、食べさせてあげること。"
+    ],
+    "reibun": [
+     "誕生日には、ごちそうがならぶ。",
+     "おじさんがラーメンをごちそうしてくれた。"
+    ]
+   }
+  },
+  {
+   "id": "k83230",
+   "hyoki": "ごちそうさま",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k83890",
+   "hyoki": "ごてん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k84710",
+   "hyoki": "ご飯",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k84870",
+   "hyoki": "ごぶさた",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k85010",
+   "hyoki": "ごぼう",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「野さい」は混ぜ書き。「野菜」と書く。",
+   "suggest": {
+    "imi": [
+     "土の中に長くのびる根を食べる野菜。細くて茶色い。"
+    ],
+    "reibun": [
+     "きんぴらにしたごぼうがおいしかった。"
+    ]
+   }
+  },
+  {
+   "id": "k85160",
+   "hyoki": "ごまかす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k85330",
+   "hyoki": "ごみ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_ゴム",
+   "hyoki": "ゴム",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "k85440「ゴム」と同じ語が二つ立っていて、意味も重なっている。子どもに「性質のゴム」と「材料のゴム」の区別はつかない。一つにまとめる。",
+   "suggest": {
+    "imi": [
+     "引っぱるとのびて、手をはなすと元にもどる物。タイヤやボールを作るのに使う。"
+    ],
+    "reibun": [
+     "ゴムの力で走る車を作った。"
+    ]
+   }
+  },
+  {
+   "id": "k85440",
+   "hyoki": "ゴム",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "g_ゴムと同じ語が二つ立っている。まとめ方は g_ゴム側に書いた。"
+  },
+  {
+   "id": "k85510",
+   "hyoki": "ごむまり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "見出しは「ゴムまり」が普通。「ごむまり」だと、ゴムの語だと気づきにくい。"
+  },
+  {
+   "id": "k85610",
+   "hyoki": "ごめん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_ごめんなさい",
+   "hyoki": "ごめんなさい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k85920",
+   "hyoki": "ごらく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k85980",
+   "hyoki": "ご覧",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k86420",
+   "hyoki": "ごろごろ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k86520",
+   "hyoki": "ごろり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k87650",
+   "hyoki": "差",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k87700",
+   "hyoki": "さあ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k87820",
+   "hyoki": "最",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k88020",
+   "hyoki": "災害",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k88120",
+   "hyoki": "最近",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k88140",
+   "hyoki": "細工",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k88270",
+   "hyoki": "再検討",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_採光",
+   "hyoki": "採光",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k88350",
+   "hyoki": "最高",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k88280",
+   "hyoki": "最後",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k88530",
+   "hyoki": "採集",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k88540",
+   "hyoki": "最終",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k88570",
+   "hyoki": "最初",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k88600",
+   "hyoki": "最小",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_最小公倍数",
+   "hyoki": "最小公倍数",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k88660",
+   "hyoki": "最新",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k88710",
+   "hyoki": "再生",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k88770",
+   "hyoki": "最善",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k88790",
+   "hyoki": "さいそく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k88820",
+   "hyoki": "最大",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "体育館は教室ではないので、例文が成り立っていない。",
+   "suggest": {
+    "imi": [
+     "いくつかの中で、いちばん大きいこと。"
+    ],
+    "reibun": [
+     "今までで最大の魚がつれてびっくりした。"
+    ]
+   }
+  },
+  {
+   "id": "g_最大公約数",
+   "hyoki": "最大公約数",
+   "verdict": "fix",
+   "flags": [
+    "B"
+   ],
+   "reason": "「二つの数のどちらもわり切れる数」だと、最小公倍数の「どちらでもわり切れる数」と、も／でも のちがいしかなく、5年生には区別がつかない。わる側の数だと分かる書き方にする。",
+   "suggest": {
+    "imi": [
+     "二つの数をどちらもわり切れる数のうち、いちばん大きい数。"
+    ],
+    "reibun": [
+     "12と18の最大公約数は6だ。"
+    ]
+   }
+  },
+  {
+   "id": "k88900",
+   "hyoki": "最中",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k88920",
+   "hyoki": "最低",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k88990",
+   "hyoki": "災難",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k89050",
+   "hyoki": "才能",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k89060",
+   "hyoki": "栽培",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "C"
+   ],
+   "reason": "「野さい」は混ぜ書き。また「水をやって」だけだと、栽培が水やりのことになってしまう。たねをまいて育てるところから書く。",
+   "suggest": {
+    "imi": [
+     "花や野菜のたねをまいて、大きく育てること。"
+    ],
+    "reibun": [
+     "学校の畑でミニトマトを栽培した。"
+    ]
+   }
+  },
+  {
+   "id": "k89100",
+   "hyoki": "裁判",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「法りつ」は混ぜ書き。「法律」と書く。",
+   "suggest": {
+    "imi": [
+     "あらそいやつみについて、どちらが正しいかを法律で決めること。"
+    ],
+    "reibun": [
+     "裁判のようすをニュースで見た。"
+    ]
+   }
+  },
+  {
+   "id": "g_裁判所",
+   "hyoki": "裁判所",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「法りつ」は混ぜ書き。「法律」と書く。",
+   "suggest": {
+    "imi": [
+     "あらそいやつみについて、法律にそって決めるところ。"
+    ],
+    "reibun": [
+     "社会の時間に裁判所のはたらきを習った。"
+    ]
+   }
+  }
+ ]
+}

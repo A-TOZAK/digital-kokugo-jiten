@@ -1,0 +1,1740 @@
+{
+ "summary": {
+  "total": 200,
+  "ok": 168,
+  "flag_A": 12,
+  "flag_B": 1,
+  "flag_C": 16,
+  "flag_D": 8,
+  "comment": "全体としては読める。子どもの場面が入った例文が多く、同じ読みの語（九・急・球、共同と協同、切ると着る）の書き分けもできている。いちばん多いのは混ぜ書きで、「金ぞく」「じょう気」「牛にゅう」「野さい」「れいぞう庫」「一れつ」がそのまま残っている。ふりがなが付く辞典なので全部漢字に直す。次に多いのが、意味と例文の食いちがい。救助は意味が「人」で例文が犬、勤務は意味が「会社や役所」で例文が店、基地は意味が「遠くへ出かける場所」で例文が秘密基地になっている。事実の誤りが二つあり、義務の例文「学校に行くのは子どもの義務」は逆（義務は保護者、子どもは権利）で必ず直す。京都府の「県庁所在地」も府庁所在地が正しい。ほかに、きらきら・きらめくを別の擬態語（ちらちら・ちかちか）で説明しているもの、きりぎりすの鳴き声のまちがい、九（く）の例文が「九こ＝きゅうこ」で読みの手本になっていないものを直した。"
+ },
+ "items": [
+  {
+   "id": "k53340",
+   "hyoki": "汽船",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「じょう気」は混ぜ書き。ふりがなが付く辞典なので「蒸気」と書く。例文の「大きな」も意味とかさなり、漁船の例文とも似てしまう。",
+   "suggest": {
+    "imi": [
+     "蒸気の力で動く、大きな船。"
+    ],
+    "reibun": [
+     "汽船に乗って、島までわたった。"
+    ]
+   }
+  },
+  {
+   "id": "k53450",
+   "hyoki": "規則",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k53510",
+   "hyoki": "北",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k53530",
+   "hyoki": "気体",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k53540",
+   "hyoki": "期待",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「よくなるだろう」だと、悪い状態からの回復にせまくなる。期待は、よいことが起こると思って待つこと。例文も何を期待しているのかがぼやけている。",
+   "suggest": {
+    "imi": [
+     "きっとよいことがあるだろうと思って、楽しみにすること。"
+    ],
+    "reibun": [
+     "今日の給食のデザートを期待している。"
+    ]
+   }
+  },
+  {
+   "id": "g_気体検知管",
+   "hyoki": "気体検知管",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k53600",
+   "hyoki": "きたえる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k53610",
+   "hyoki": "北風",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k53660",
+   "hyoki": "きたない",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k53730",
+   "hyoki": "基地",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "意味は「遠くへ出かけていくための場所」なのに、例文は空き地の秘密基地。子どもが実際に使う「秘密基地」が入るように意味を広げる。",
+   "suggest": {
+    "imi": [
+     "そこをもとにして、出かけたり集まったりする場所。"
+    ],
+    "reibun": [
+     "空き地に、ぼくたちの秘密の基地を作った。"
+    ]
+   }
+  },
+  {
+   "id": "k53850",
+   "hyoki": "貴重",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "意味と例文は通る。例文が「貴重な話」なので、品詞は「名詞・形容動詞」が正しい（今は名詞だけ）。"
+  },
+  {
+   "id": "k53880",
+   "hyoki": "きちょうめん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k53890",
+   "hyoki": "きちんと",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k53950",
+   "hyoki": "きっかけ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k54140",
+   "hyoki": "切手",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k54150",
+   "hyoki": "きっと",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k54180",
+   "hyoki": "きっぷ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k53910",
+   "hyoki": "きつい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k54130",
+   "hyoki": "きつつき",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k54160",
+   "hyoki": "きつね",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k54010",
+   "hyoki": "気付く",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k54240",
+   "hyoki": "規定",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「決めてあること。その決まり。」と、同じことを二度言っている。あとの一文が名詞の言いさしで、声に出すとつかえる。",
+   "suggest": {
+    "imi": [
+     "こうすると細かく決めてあるきまり。"
+    ],
+    "reibun": [
+     "大会の規定で、道具の大きさが決まる。"
+    ]
+   }
+  },
+  {
+   "id": "k54260",
+   "hyoki": "汽笛",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「じょう気」は混ぜ書き。「蒸気」に直す。",
+   "suggest": {
+    "imi": [
+     "船や機関車が、蒸気をふき出して鳴らす合図の音。"
+    ],
+    "reibun": [
+     "港で、船の汽笛が長く鳴った。"
+    ]
+   }
+  },
+  {
+   "id": "k54420",
+   "hyoki": "気取る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k54490",
+   "hyoki": "記入",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k54510",
+   "hyoki": "絹",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k54560",
+   "hyoki": "きね",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k54580",
+   "hyoki": "記念",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k54610",
+   "hyoki": "記念日",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k54620",
+   "hyoki": "昨日",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k54670",
+   "hyoki": "気の毒",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k54680",
+   "hyoki": "木登り",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k54730",
+   "hyoki": "きば",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k54900",
+   "hyoki": "厳しい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k54970",
+   "hyoki": "寄付",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k55040",
+   "hyoki": "気分",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k55130",
+   "hyoki": "基本",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k55110",
+   "hyoki": "希望",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k55200",
+   "hyoki": "決まり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k55210",
+   "hyoki": "決まり悪い",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k55220",
+   "hyoki": "決まる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k55230",
+   "hyoki": "きみ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k55250",
+   "hyoki": "きみ",
+   "verdict": "fix",
+   "flags": [
+    "B"
+   ],
+   "reason": "一年生の見出しなのに「目下の人」という大人の言葉で説明している。",
+   "suggest": {
+    "imi": [
+     "親しい友だちをよぶときに使う言葉。"
+    ],
+    "reibun": [
+     "きみもいっしょに行かないか。"
+    ]
+   }
+  },
+  {
+   "id": "k55300",
+   "hyoki": "きみょう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k55390",
+   "hyoki": "決める",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k55400",
+   "hyoki": "きも",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k55420",
+   "hyoki": "気持ち",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k55430",
+   "hyoki": "気持ち良い",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k55440",
+   "hyoki": "着物",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k55490",
+   "hyoki": "客",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "意味と例文は通る。theme が kazu になっているが、客は人。hito が正しい。"
+  },
+  {
+   "id": "k55830",
+   "hyoki": "キャッチボール",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k55920",
+   "hyoki": "キャラメル",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「牛にゅう」は混ぜ書き。「牛乳」に直す（同じ辞典の「牛乳」の項目は漢字で書いている）。",
+   "suggest": {
+    "imi": [
+     "さとうと牛乳をにつめて固めた、あまいおかし。"
+    ],
+    "reibun": [
+     "おやつにキャラメルを二つ食べた。"
+    ]
+   }
+  },
+  {
+   "id": "k56000",
+   "hyoki": "キャンプ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_球",
+   "hyoki": "球",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k56020",
+   "hyoki": "九",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k56050",
+   "hyoki": "急",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_QRコード",
+   "hyoki": "QRコード",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k56130",
+   "hyoki": "きゅうか",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k56280",
+   "hyoki": "きゅうくつ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "意味と例文は通る。theme が kazu だが、きゅうくつは kotogara。"
+  },
+  {
+   "id": "k56290",
+   "hyoki": "きゅうけい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k56360",
+   "hyoki": "急行",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k56380",
+   "hyoki": "急行列車",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_吸収",
+   "hyoki": "吸収",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "意味と例文は通る。例文が「吸収して」なので、品詞は「名詞・する」が正しい（今は名詞だけ）。"
+  },
+  {
+   "id": "t_九州",
+   "hyoki": "九州",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_九州地方",
+   "hyoki": "九州地方",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_給食",
+   "hyoki": "給食",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_給食委員",
+   "hyoki": "給食委員",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文の「牛にゅう」が混ぜ書き。「牛乳の数」も数え方があいまいなので「牛乳パック」にする。",
+   "suggest": {
+    "imi": [
+     "学校で、みんなの昼ごはんのことを調べたり知らせたりする係。"
+    ],
+    "reibun": [
+     "給食委員として牛乳パックを数えた。"
+    ]
+   }
+  },
+  {
+   "id": "t_給食当番",
+   "hyoki": "給食当番",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_給食袋",
+   "hyoki": "給食袋",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k56520",
+   "hyoki": "休日",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k56590",
+   "hyoki": "救助",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "意味は「人を」なのに例文は犬。救助は動物にも使うので、意味の側を広げて例文の場面を生かす。",
+   "suggest": {
+    "imi": [
+     "あぶない目にあった人や動物を、たすけ出すこと。"
+    ],
+    "reibun": [
+     "川で流された犬を救助した。"
+    ]
+   }
+  },
+  {
+   "id": "g_休符",
+   "hyoki": "休符",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k57360",
+   "hyoki": "急用",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k57380",
+   "hyoki": "きゅうり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k57410",
+   "hyoki": "給料",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k57480",
+   "hyoki": "今日",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k57640",
+   "hyoki": "教育",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_教科",
+   "hyoki": "教科",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k57760",
+   "hyoki": "教会",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k57820",
+   "hyoki": "教科書",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k57910",
+   "hyoki": "競技",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k57980",
+   "hyoki": "教訓",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "意味と例文は通る。ただし「教訓する」とは言わないので、品詞は「名詞」だけでよい。"
+  },
+  {
+   "id": "k58230",
+   "hyoki": "教師",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k58270",
+   "hyoki": "教室",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_強弱",
+   "hyoki": "強弱",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k58340",
+   "hyoki": "教授",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k58580",
+   "hyoki": "競争",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k58590",
+   "hyoki": "競走",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k58650",
+   "hyoki": "兄弟",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k58760",
+   "hyoki": "共通",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_共通語",
+   "hyoki": "共通語",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_共通点",
+   "hyoki": "共通点",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_教頭先生",
+   "hyoki": "教頭先生",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "p_京都府",
+   "hyoki": "京都府",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "府なのに「県庁所在地」と書いている。府庁所在地が正しい。東京都・大阪府の項目も同じ直しがいる。",
+   "suggest": {
+    "imi": [
+     "近畿地方にある府。府庁所在地は京都市。"
+    ],
+    "reibun": [
+     "京都府には古いお寺がたくさんある。"
+    ]
+   }
+  },
+  {
+   "id": "k58830",
+   "hyoki": "共同",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k58840",
+   "hyoki": "協同",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k59040",
+   "hyoki": "共有",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k59120",
+   "hyoki": "協力",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k59130",
+   "hyoki": "強力",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k59190",
+   "hyoki": "許可",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k59270",
+   "hyoki": "曲",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_挙手",
+   "hyoki": "挙手",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「答えたいとき」だけに限定しているが、賛成のときや知らせたいときにも挙手する。「うでを上げる」より「手を上げる」が自然。品詞も「名詞・する」が正しい。",
+   "suggest": {
+    "imi": [
+     "答えるときや賛成するときに、まっすぐ手を上げること。"
+    ],
+    "reibun": [
+     "話し合いで三回も挙手した。"
+    ]
+   }
+  },
+  {
+   "id": "k59910",
+   "hyoki": "きょとん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k59930",
+   "hyoki": "去年",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k60060",
+   "hyoki": "きょり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k57450",
+   "hyoki": "清い",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k57460",
+   "hyoki": "器用",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k60050",
+   "hyoki": "清らか",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k60180",
+   "hyoki": "きらう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k60190",
+   "hyoki": "きらきら",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「ちらちら」は雪や火のようにゆれて見えるようす。きらきらの説明にならない。別の擬態語で擬態語を説明している。",
+   "suggest": {
+    "imi": [
+     "小さな光が、何度もかがやいて見えるようす。"
+    ],
+    "reibun": [
+     "星がきらきらと光っている。"
+    ]
+   }
+  },
+  {
+   "id": "k60210",
+   "hyoki": "気楽",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k60250",
+   "hyoki": "きらめく",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「ちかちか」は目にささる光のことで、きらめくの美しさが消える。擬態語で擬態語を説明している。",
+   "suggest": {
+    "imi": [
+     "光が、またたくように美しくかがやく。"
+    ],
+    "reibun": [
+     "夜空に星がきらめいていた。"
+    ]
+   }
+  },
+  {
+   "id": "k60260",
+   "hyoki": "きらり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k60290",
+   "hyoki": "きり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k60310",
+   "hyoki": "きり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_切り上げ",
+   "hyoki": "切り上げ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k60410",
+   "hyoki": "きりかえる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "意味と例文は通る。note の漢字は「切り替える」が一般的（「切り換える」は機械の切りかえに限られる）。"
+  },
+  {
+   "id": "k60440",
+   "hyoki": "切り株",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k60490",
+   "hyoki": "きりぎりす",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "きりぎりすの鳴き声は「ちりちり」ではない（ギーッチョンと鳴く）。鳴き声を書くよりも、はねをこすって鳴くという特ちょうを書くほうが確かで、理科ともそろう。",
+   "suggest": {
+    "imi": [
+     "草むらにいて、はねをこすり合わせて鳴くみどり色の虫。"
+    ],
+    "reibun": [
+     "草むらできりぎりすが鳴いている。"
+    ]
+   }
+  },
+  {
+   "id": "k60520",
+   "hyoki": "切り口",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_切り捨て",
+   "hyoki": "切り捨て",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k60770",
+   "hyoki": "きりぬく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k60980",
+   "hyoki": "きりん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k60990",
+   "hyoki": "切る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k61000",
+   "hyoki": "着る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k61030",
+   "hyoki": "切れ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k61050",
+   "hyoki": "きれい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k61120",
+   "hyoki": "切れる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k61150",
+   "hyoki": "キロ",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "キロは「長さや重さの前」ではなく、メートルやグラムなどの単位の前につく。",
+   "suggest": {
+    "imi": [
+     "千のことをしめす言葉。メートルやグラムの前につけて使う。"
+    ],
+    "reibun": [
+     "学校まで二キロの道を歩いた。"
+    ]
+   }
+  },
+  {
+   "id": "g_記録文",
+   "hyoki": "記録文",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k61160",
+   "hyoki": "キログラム",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k61170",
+   "hyoki": "キロメートル",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k61300",
+   "hyoki": "きわめて",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k61340",
+   "hyoki": "金",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "意味と例文は通る。theme が jikan だが、①は金ぞくの金なので mono のほうが合う。"
+  },
+  {
+   "id": "k61390",
+   "hyoki": "金色",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k61480",
+   "hyoki": "金額",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_近畿地方",
+   "hyoki": "近畿地方",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k61560",
+   "hyoki": "金魚",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k61810",
+   "hyoki": "禁止",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k61860",
+   "hyoki": "近所",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k61900",
+   "hyoki": "禁じる",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "例文がはり紙の文句で、子どもの場面が見えない。だれが禁じたのかを入れる。",
+   "suggest": {
+    "imi": [
+     "してはいけないと、強く言ってとめる。"
+    ],
+    "reibun": [
+     "先生は、ろうかを走ることを禁じた。"
+    ]
+   }
+  },
+  {
+   "id": "k62060",
+   "hyoki": "金属",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「鉄やどう」の「どう」がひらがなで、読み手には何のことか分からない。ふりがなが付くので「銅」と書く。",
+   "suggest": {
+    "imi": [
+     "鉄や銅のように、かたくてぴかぴか光るもの。電気をよく通す。"
+    ],
+    "reibun": [
+     "金属のスプーンはさわると冷たい。"
+    ]
+   }
+  },
+  {
+   "id": "k62220",
+   "hyoki": "筋肉",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k62380",
+   "hyoki": "勤務",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "意味は「会社や役所」なのに、例文は駅の近くの店。店づとめも勤務なので意味の側を広げる。",
+   "suggest": {
+    "imi": [
+     "会社やお店などに行って、仕事をすること。"
+    ],
+    "reibun": [
+     "母は駅の近くの店に勤務している。"
+    ]
+   }
+  },
+  {
+   "id": "k62410",
+   "hyoki": "金曜",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k62510",
+   "hyoki": "勤労",
+   "verdict": "fix",
+   "flags": [
+    "C",
+    "D"
+   ],
+   "reason": "例文の「かんしゃ」が混ぜ書き。「勤労にかんしゃする日」と分けて書くと祝日の名前としても読みにくい。",
+   "suggest": {
+    "imi": [
+     "体や頭を使って、仕事にはげむこと。"
+    ],
+    "reibun": [
+     "勤労感謝の日に、はたらく人へ手紙を書いた。"
+    ]
+   }
+  },
+  {
+   "id": "g_擬音語",
+   "hyoki": "擬音語",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k50970",
+   "hyoki": "議会",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k52550",
+   "hyoki": "議事",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "意味は「話し合うこと」なのに、例文の「議事をノートに書きとめた」は議事録のこと。議事は「進める」が決まった使い方。",
+   "suggest": {
+    "imi": [
+     "集まった人たちが、決めるために話し合うこと。"
+    ],
+    "reibun": [
+     "議長が学級会の議事を進めた。"
+    ]
+   }
+  },
+  {
+   "id": "k52770",
+   "hyoki": "技術",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_擬態語",
+   "hyoki": "擬態語",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "意味と例文は通る。関連語の「ぎ音語」が混ぜ書き。「擬音語」に直す（見出し語の項目は漢字で立てている）。"
+  },
+  {
+   "id": "k53580",
+   "hyoki": "議題",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k53860",
+   "hyoki": "議長",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "p_岐阜県",
+   "hyoki": "岐阜県",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k55310",
+   "hyoki": "義務",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "「学校に行くのは子どもの義務」は事実として誤り。教育を受けさせる義務は保護者にあり、子どもにあるのは教育を受ける権利。関連語に「権利」を置いているだけに、ここは必ず直す。",
+   "suggest": {
+    "imi": [
+     "決まりとして、かならずしなければならないこと。"
+    ],
+    "reibun": [
+     "決まりを守るのは、みんなの義務だ。"
+    ]
+   }
+  },
+  {
+   "id": "k55450",
+   "hyoki": "疑問",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k55510",
+   "hyoki": "逆",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k55560",
+   "hyoki": "逆算",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k57040",
+   "hyoki": "牛肉",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「うしの体の部分」では、ほねや皮も牛肉になってしまう。食べる肉のことだと書く。",
+   "suggest": {
+    "imi": [
+     "食べるための、うしの肉。"
+    ],
+    "reibun": [
+     "今日のカレーには牛肉が入っている。"
+    ]
+   }
+  },
+  {
+   "id": "k57060",
+   "hyoki": "牛乳",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k57580",
+   "hyoki": "行",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「一れつ」が混ぜ書き。「一列」に直す。",
+   "suggest": {
+    "imi": [
+     "ノートや本で、文字がならんでいる一列。"
+    ],
+    "reibun": [
+     "ノートに三行だけ日記を書いた。"
+    ]
+   }
+  },
+  {
+   "id": "k57920",
+   "hyoki": "ぎょうぎ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k58260",
+   "hyoki": "行事",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k59150",
+   "hyoki": "行列",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k59240",
+   "hyoki": "漁業",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k59790",
+   "hyoki": "漁船",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「大きなふね」と限定しているが、小さな漁船もたくさんある。汽船の項目と説明がかぶるのも困る。",
+   "suggest": {
+    "imi": [
+     "海に出て、魚や貝をとるための船。"
+    ],
+    "reibun": [
+     "朝早く漁船が港を出ていった。"
+    ]
+   }
+  },
+  {
+   "id": "k60200",
+   "hyoki": "ぎらぎら",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k61220",
+   "hyoki": "議論",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k61370",
+   "hyoki": "銀",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「金ぞく」が混ぜ書き。ふりがなが付くので「金属」と書く。",
+   "suggest": {
+    "imi": [
+     "白く光る金属。ゆびわやスプーンに使う。"
+    ],
+    "reibun": [
+     "金と銀のおり紙で星を作った。"
+    ]
+   }
+  },
+  {
+   "id": "k61400",
+   "hyoki": "銀色",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「金ぞく」が混ぜ書き。「いろ」もここは漢字でよい。",
+   "suggest": {
+    "imi": [
+     "みがいた金属のように、白く光る色。"
+    ],
+    "reibun": [
+     "銀色のえんぴつを新しく買った。"
+    ]
+   }
+  },
+  {
+   "id": "k61750",
+   "hyoki": "銀行",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k62520",
+   "hyoki": "九",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "見出しの読みは「く」なのに、例文の「九こ」は「きゅうこ」と読む。読み分けの手本になっていない。「九時」なら「く」と読む。",
+   "suggest": {
+    "imi": [
+     "八の次の数。十より一つ少ない。"
+    ],
+    "reibun": [
+     "九時になったら、体育館へ行く。"
+    ]
+   }
+  },
+  {
+   "id": "k62530",
+   "hyoki": "区",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "意味と例文は通る。theme が hito だが、区は場所なので basho。"
+  },
+  {
+   "id": "k62540",
+   "hyoki": "句",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k62590",
+   "hyoki": "くい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k62760",
+   "hyoki": "クイズ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k62790",
+   "hyoki": "くいちがい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k62800",
+   "hyoki": "くいちがう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k62960",
+   "hyoki": "食う",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文の「野さい」が混ぜ書き。「野菜」に直す。",
+   "suggest": {
+    "imi": [
+     "口に入れてかみ、のみこむ。"
+    ],
+    "reibun": [
+     "畑の野菜が虫に食われていた。"
+    ]
+   }
+  },
+  {
+   "id": "k63000",
+   "hyoki": "空気",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "意味と例文は通る。theme が kotogara だが、空気は shizen。"
+  },
+  {
+   "id": "k63060",
+   "hyoki": "空港",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k63130",
+   "hyoki": "空想",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k63150",
+   "hyoki": "空中",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k63330",
+   "hyoki": "苦学",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k63340",
+   "hyoki": "九月",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k63370",
+   "hyoki": "くき",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k63380",
+   "hyoki": "くぎ",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「金ぞく」が混ぜ書き。「金属」に直す。",
+   "suggest": {
+    "imi": [
+     "木などを打ちつけてとめる、先のとがった細い金属。"
+    ],
+    "reibun": [
+     "金づちでくぎをまっすぐ打った。"
+    ]
+   }
+  },
+  {
+   "id": "k63430",
+   "hyoki": "句切り",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k63440",
+   "hyoki": "句切る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_九九",
+   "hyoki": "九九",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k63480",
+   "hyoki": "くくりつける",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k63490",
+   "hyoki": "くくる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k63560",
+   "hyoki": "草",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k63580",
+   "hyoki": "くさい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k63660",
+   "hyoki": "草取り",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k63690",
+   "hyoki": "草原",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k63680",
+   "hyoki": "草花",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「きれいにさくもの」では何がさくのか分からない。草花は花をさかせる草のこと。",
+   "suggest": {
+    "imi": [
+     "野や庭にはえて、きれいな花をさかせる草。"
+    ],
+    "reibun": [
+     "道ばたの草花をつんで家に持ち帰った。"
+    ]
+   }
+  },
+  {
+   "id": "k63770",
+   "hyoki": "草むら",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k63800",
+   "hyoki": "くさり",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「金ぞく」が混ぜ書き。「金属」に直す。",
+   "suggest": {
+    "imi": [
+     "金属のわを、いくつもつなげたもの。"
+    ],
+    "reibun": [
+     "犬がくさりを引っぱって走り出した。"
+    ]
+   }
+  },
+  {
+   "id": "k63830",
+   "hyoki": "くさる",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文の「れいぞう庫」が混ぜ書き。「冷蔵庫」に直す。",
+   "suggest": {
+    "imi": [
+     "食べ物などがいたんで、においやあじが悪くなる。",
+     "がっかりして、やる気がなくなる。"
+    ],
+    "reibun": [
+     "冷蔵庫のトマトがくさっていた。",
+     "しかられて弟がくさっていた。"
+    ]
+   }
+  }
+ ]
+}

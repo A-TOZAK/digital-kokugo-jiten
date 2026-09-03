@@ -1,8 +1,7 @@
-/* 国語ことば辞典 — 検索が主役の画面。箱に入れた言葉を、その場で引く */
+/* デジタル国語辞典 — 検索が主役の画面。箱に入れると候補の言葉が並び、選ぶと意味と例文 */
 const DATA = window.KOKUGO_WORDS;
 const KANJI = (window.KOKUGO_KANJI && window.KOKUGO_KANJI.kanji) || {};
 const GRADE_COLORS = { 1: "var(--g1)", 2: "var(--g2)", 3: "var(--g3)", 4: "var(--g4)", 5: "var(--g5)", 6: "var(--g6)" };
-const THEME_LABEL = Object.fromEntries(DATA.themes.map((t) => [t.id, t.label]));
 const PAGE = 30;
 const GEMINI_URL = "https://gemini.google.com/app";
 
@@ -24,6 +23,7 @@ function rubyHtml(s) {
 }
 function rubyReadings(s) { const o = []; String(s || "").replace(/\{([^}]*)\}/g, (m, y) => { o.push(y); return m; }); return o.join(""); }
 function noteKanji(w) { const m = /「(.+?)」/.exec(w.note || ""); return m ? m[1] : ""; }
+function hasKanji(s) { return /[一-鿿]/.test(s); }
 
 for (const w of words) {
   w.head = norm(w.hyoki + "|" + w.yomi + "|" + noteKanji(w));
@@ -63,21 +63,19 @@ function search(rawQuery) {
   const byGrade = (a, b) => a.grade - b.grade || (a.sortKey < b.sortKey ? -1 : 1);
   exact.sort(byGrade); prefix.sort(byGrade); inHead.sort(byGrade); inBody.sort(byGrade);
   const kanji = (term.length === 1 && KANJI[term]) ? term : null;
-  return { term, mode, hits: exact.concat(prefix, inHead, inBody), kanji, counts: { exact: exact.length, prefix: prefix.length, body: inBody.length } };
+  return { term, mode, hits: exact.concat(prefix, inHead, inBody), kanji };
 }
 
 /* ===== 表示 ===== */
-const state = { raw: "", shown: PAGE, openIds: new Set(), askKind: new Map(), closedFirst: false };
-
-function gradeWord(g) { return `${g}年`; }
+const state = { raw: "", shown: PAGE, selected: null, askKind: new Map() };
 
 function kanjiChips(hyoki) {
   const seen = new Set(); const out = [];
   for (const ch of hyoki) {
-    if (!/[一-鿿]/.test(ch) || seen.has(ch)) continue;
+    if (!hasKanji(ch) || seen.has(ch)) continue;
     seen.add(ch);
     const k = KANJI[ch];
-    out.push(k ? `<button type="button" data-q="${ch}">${ch}<span class="g">${k.g}年</span></button>` : `<button type="button" data-q="${ch}">${ch}<span class="g">中学校以上</span></button>`);
+    out.push(`<button type="button" data-q="${ch}">${ch}<span class="g">${k ? `${k.g}年` : "中学校以上"}</span></button>`);
   }
   return out.join("");
 }
@@ -108,25 +106,25 @@ function senseHtml(w) {
     </div>`).join("");
 }
 
-function hitHtml(w, open) {
+/* 選んだ語（意味・例文・関連・漢字・Geminiに聞く） */
+function entryHtml(w) {
   const kind = state.askKind.get(w.id) || "kuwashiku";
   const tags = w.tags.filter((t) => t !== "とくべつな読み方");
   return `
-  <li class="hit ${open ? "open" : "brief"}" data-id="${w.id}" style="--grade-color:${GRADE_COLORS[w.grade]}">
-    <div class="hit-head" data-toggle="${w.id}">
+  <article class="hit open entry" data-id="${w.id}" style="--grade-color:${GRADE_COLORS[w.grade]}">
+    <div class="hit-head">
       <span class="word">${rubyHtml(w.hyokiRuby)}</span>
-      ${toHira(w.hyoki) !== w.yomi && !/[一-鿿]/.test(w.hyoki) ? `<span class="yomi">${esc(w.yomi)}</span>` : ""}
-      <span class="grade">${gradeWord(w.grade)}</span>
+      ${!hasKanji(w.hyoki) && toHira(w.hyoki) !== w.yomi ? `<span class="yomi">${esc(w.yomi)}</span>` : ""}
+      <span class="grade">${w.grade}年</span>
       <span class="pos">${esc(w.pos)}</span>
       ${w.note ? `<span class="note">${rubyHtml(w.note)}</span>` : ""}
     </div>
     ${senseHtml(w)}
-    ${!open ? `<button type="button" class="open-more" data-toggle="${w.id}">${w.imi.length > 1 ? `意味が${w.imi.length}つ・` : ""}関連する言葉・Geminiに聞く</button>` : ""}
     <div class="detail">
       <dl>
         ${w.kanren.length ? `<div class="row"><dt>関連する言葉</dt><dd class="chips">${w.kanren.map((k) => `<button type="button" data-q="${esc(k)}">${esc(k)}</button>`).join("")}</dd></div>` : ""}
-        ${/[一-鿿]/.test(w.hyoki) ? `<div class="row"><dt>使われている漢字</dt><dd class="chips">${kanjiChips(w.hyoki)}</dd></div>` : ""}
-        ${tags.length || w.theme ? `<div class="row"><dt>なかま</dt><dd class="chips">${w.theme ? `<a href="ichiran.html?theme=${esc(w.theme)}">${esc(THEME_LABEL[w.theme] || "")}</a>` : ""}${tags.map((t) => `<a href="ichiran.html?subject=${encodeURIComponent(t)}">${esc(t)}</a>`).join("")}</dd></div>` : ""}
+        ${hasKanji(w.hyoki) ? `<div class="row"><dt>使われている漢字</dt><dd class="chips">${kanjiChips(w.hyoki)}</dd></div>` : ""}
+        ${tags.length ? `<div class="row"><dt>学習の言葉</dt><dd class="chips">${tags.map((t) => `<a href="ichiran.html?subject=${encodeURIComponent(t)}">${esc(t)}</a>`).join("")}</dd></div>` : ""}
       </dl>
       <div class="ask" data-ask="${w.id}">
         <div class="ask-head"><span class="label">Geminiに聞く</span><span class="sub">しつもんをコピーして、Geminiにはりつけます</span></div>
@@ -138,6 +136,21 @@ function hitHtml(w, open) {
         </div>
       </div>
     </div>
+  </article>`;
+}
+
+/* 候補の1行：見出し・読み・学年・意味のさわり */
+function candHtml(w) {
+  const snip = stripRuby(w.imi[0] || "");
+  return `
+  <li class="cand" style="--grade-color:${GRADE_COLORS[w.grade]}">
+    <button type="button" data-open="${w.id}">
+      <span class="word">${rubyHtml(w.hyokiRuby)}</span>
+      ${!hasKanji(w.hyoki) && toHira(w.hyoki) !== w.yomi ? `<span class="yomi">${esc(w.yomi)}</span>` : ""}
+      <span class="grade">${w.grade}年</span>
+      ${w.note ? `<span class="note">${rubyHtml(w.note)}</span>` : ""}
+      <span class="snip">${esc(snip.length > 26 ? snip.slice(0, 26) + "…" : snip)}</span>
+    </button>
   </li>`;
 }
 
@@ -158,7 +171,7 @@ function kanjiCardHtml(ch) {
   </div>`;
 }
 
-let lastResult = null;
+let lastHits = [];
 function render() {
   const body = document.body;
   const results = document.querySelector("#results");
@@ -167,36 +180,42 @@ function render() {
   if (!raw.trim()) {
     body.classList.remove("has-query");
     results.hidden = true;
-    lastResult = null;
+    lastHits = [];
     return;
   }
   body.classList.add("has-query");
   results.hidden = false;
   const r = search(raw);
-  lastResult = r;
-  const line = document.querySelector("#resultLine");
-  const hits = r.hits;
+  lastHits = r.hits;
+  if (state.selected && !byId.has(state.selected)) state.selected = null;
+  /* 候補が1つだけなら、そのまま開く */
+  if (!state.selected && r.hits.length === 1 && !r.kanji) state.selected = r.hits[0].id;
+
   const parts = [];
   if (r.term !== raw.trim()) parts.push(`「${esc(r.term)}」で引きました`);
   if (r.mode) parts.push(`${r.mode}は「関連する言葉」を見てください`);
-  parts.push(hits.length ? `${hits.length.toLocaleString("ja-JP")}語` : "");
-  line.innerHTML = parts.filter(Boolean).join("　");
+  parts.push(r.hits.length ? `候補 ${r.hits.length.toLocaleString("ja-JP")}語` : "");
+  document.querySelector("#resultLine").innerHTML = parts.filter(Boolean).join("　");
   document.querySelector("#kanjiSlot").innerHTML = r.kanji ? kanjiCardHtml(r.kanji) : "";
-  const shown = hits.slice(0, state.shown);
-  const ol = document.querySelector("#hits");
-  ol.innerHTML = shown.map((w, i) => hitHtml(w, (i === 0 && !state.closedFirst) || state.openIds.has(w.id))).join("");
-  const rest = hits.length - shown.length;
+
+  const sel = state.selected ? byId.get(state.selected) : null;
+  document.querySelector("#entrySlot").innerHTML = sel ? entryHtml(sel) : "";
+
+  const shown = r.hits.slice(0, state.shown);
+  const others = sel ? shown.filter((w) => w.id !== sel.id) : shown;
+  document.querySelector("#listLabel").hidden = !(sel && others.length);
+  document.querySelector("#hits").innerHTML = others.map(candHtml).join("");
+  const rest = r.hits.length - shown.length;
   const more = document.querySelector("#more");
   more.hidden = rest <= 0;
   if (rest > 0) more.textContent = `つづきを見る（あと${rest.toLocaleString("ja-JP")}語）`;
-  document.querySelector("#none").hidden = hits.length > 0 || !!r.kanji;
+  document.querySelector("#none").hidden = r.hits.length > 0 || !!r.kanji;
 }
 
 function setQuery(raw, { pushHash = true, focus = false } = {}) {
   state.raw = raw;
   state.shown = PAGE;
-  state.openIds = new Set();
-  state.closedFirst = false;
+  state.selected = null;
   const input = document.querySelector("#q");
   if (input.value !== raw) input.value = raw;
   render();
@@ -205,18 +224,16 @@ function setQuery(raw, { pushHash = true, focus = false } = {}) {
   window.scrollTo({ top: 0 });
 }
 
-function openWord(id) {
+function openWord(id, { keepQuery = false } = {}) {
   const w = byId.get(id);
   if (!w) return;
-  state.raw = w.hyoki;
+  if (!keepQuery || !state.raw.trim()) {
+    state.raw = w.hyoki;
+    document.querySelector("#q").value = w.hyoki;
+  }
+  state.selected = id;
   state.shown = PAGE;
-  state.openIds = new Set([id]);
-  document.querySelector("#q").value = w.hyoki;
   render();
-  /* 同じ見出しが複数あるときは、指定された語を先頭に */
-  const ol = document.querySelector("#hits");
-  const li = ol.querySelector(`.hit[data-id="${CSS.escape(id)}"]`);
-  if (li && li !== ol.firstElementChild) ol.prepend(li);
   history.replaceState(null, "", "#w=" + encodeURIComponent(id));
   window.scrollTo({ top: 0 });
 }
@@ -256,7 +273,13 @@ function init() {
     clearTimeout(timer);
     timer = setTimeout(() => setQuery(input.value), 80);
   });
-  document.querySelector("#searchForm").addEventListener("submit", (e) => { e.preventDefault(); setQuery(input.value); input.blur(); });
+  /* Enter＝いちばん上の候補を開く */
+  document.querySelector("#searchForm").addEventListener("submit", (e) => {
+    e.preventDefault();
+    setQuery(input.value);
+    if (!state.selected && lastHits.length) openWord(lastHits[0].id, { keepQuery: true });
+    input.blur();
+  });
   document.querySelector("#clearQuery").addEventListener("click", () => setQuery("", { focus: true }));
   document.querySelector("#tries").addEventListener("click", (e) => {
     const b = e.target.closest("[data-try]"); if (b) setQuery(b.dataset.try);
@@ -273,14 +296,13 @@ function init() {
   document.querySelector("#results").addEventListener("click", async (e) => {
     const t = e.target;
     const q = t.closest("[data-q]");
-    if (q) { setQuery(q.dataset.q, { focus: false }); return; }
+    if (q) { setQuery(q.dataset.q); return; }
     const op = t.closest("[data-open]");
-    if (op) { openWord(op.dataset.open); return; }
+    if (op) { openWord(op.dataset.open, { keepQuery: true }); return; }
     const kind = t.closest("[data-kind]");
     if (kind) {
       const id = kind.closest("[data-ask]").dataset.ask;
       state.askKind.set(id, kind.dataset.kind);
-      state.openIds.add(id);
       render();
       return;
     }
@@ -297,21 +319,6 @@ function init() {
       const ok = await copyText(askText(w, state.askKind.get(w.id) || "kuwashiku"));
       toast(ok ? "コピーしました。Geminiにはりつけてね" : "Geminiをひらきます。しつもんは自分でコピーしてね");
       window.open(GEMINI_URL, "_blank", "noopener");
-      return;
-    }
-    const tg = t.closest("[data-toggle]");
-    if (tg) {
-      const id = tg.dataset.toggle;
-      const li = tg.closest(".hit");
-      if (li.classList.contains("open")) {
-        state.openIds.delete(id);
-        if (li === li.parentElement.firstElementChild) state.closedFirst = true;
-        li.classList.remove("open"); li.classList.add("brief");
-      } else {
-        state.openIds.add(id);
-        if (li === li.parentElement.firstElementChild) state.closedFirst = false;
-        li.classList.add("open"); li.classList.remove("brief");
-      }
       return;
     }
   });

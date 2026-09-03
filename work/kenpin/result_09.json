@@ -1,0 +1,1591 @@
+{
+ "summary": {
+  "total": 200,
+  "ok": 183,
+  "flag_A": 12,
+  "flag_B": 2,
+  "flag_C": 1,
+  "flag_D": 8,
+  "comment": "200語のうち183語はそのまま通る。機械検査は0件で、AIっぽい決まり文句や硬い言い回しはほとんど出ていない。直しの中心は「意味が狭い・余計な限定がある」型で、薬（のむものだけ）・けずる（小刀だけ）・決勝（チームだけ）・くせ（動きだけ）・形式（昔から決まっているものだけ）が代表。次に多いのが例文で、「工夫を考えた」「計算をして答えを出した」のように意味の言いかえになっているものと、「たなから荷物を下して」（正しくは下ろす）「駅前に群集ができて」のように言い方そのものがずれているものがある。ほかに、組みと組・クレヨン・クロールの二重登録と、theme（なかまの分類）が中身と合っていない語（くじら＝mono、首と黒＝shakai、くしと決して＝kazu、口笛と警笛＝kotoba など）が目についた。読み・漢字表記の誤りはこの200語では見つからなかった。"
+ },
+ "items": [
+  {
+   "id": "k63850",
+   "hyoki": "くし",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k64090",
+   "hyoki": "苦心",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k63880",
+   "hyoki": "くじ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k63910",
+   "hyoki": "くじく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k63930",
+   "hyoki": "くじける",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k63970",
+   "hyoki": "くじゃく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k64080",
+   "hyoki": "くじら",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k64160",
+   "hyoki": "くすくす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k64180",
+   "hyoki": "くすぐったい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k64200",
+   "hyoki": "くすぐる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k64250",
+   "hyoki": "くすぶる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k64290",
+   "hyoki": "薬",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "薬を「のむもの」に限定している。ぬり薬・目薬・はり薬が入らない。",
+   "suggest": {
+    "imi": [
+     "びょう気やけがをなおすために、のんだりつけたりするもの。"
+    ],
+    "reibun": [
+     "ねつが出たので薬をのんでねた。"
+    ]
+   }
+  },
+  {
+   "id": "k64120",
+   "hyoki": "くず",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "「切れはし」では狭い。例文の消しゴムのくずは切れはしではなく細かいかす。意味と例文が合っていない。",
+   "suggest": {
+    "imi": [
+     "使ったあとに残った、いらないかけらやかす。"
+    ],
+    "reibun": [
+     "消しゴムのくずを手であつめた。"
+    ]
+   }
+  },
+  {
+   "id": "k64210",
+   "hyoki": "くずす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k64340",
+   "hyoki": "くずれる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k64350",
+   "hyoki": "くせ",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「決まった動き」だけでは狭い。関連語に出ている口ぐせ（言い方のくせ）が入らない。",
+   "suggest": {
+    "imi": [
+     "その人がいつのまにかしてしまう、決まった動きや言い方。"
+    ],
+    "reibun": [
+     "考えるとき、かみをさわるくせがある。"
+    ]
+   }
+  },
+  {
+   "id": "k64410",
+   "hyoki": "管",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k64440",
+   "hyoki": "くだく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k64490",
+   "hyoki": "くだける",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k64500",
+   "hyoki": "くださる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k64520",
+   "hyoki": "下す",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "「たなから荷物を下して」は誤用。棚から荷物は「下ろす」で、下すとは言わない。今の日本語で残っているのは「判定を下す」の意味なので一つにしぼる。",
+   "suggest": {
+    "imi": [
+     "決めたことを、はっきり言いわたす。"
+    ],
+    "reibun": [
+     "先生がすぐに勝ちの判定を下した。"
+    ]
+   }
+  },
+  {
+   "id": "k64560",
+   "hyoki": "果物",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k64570",
+   "hyoki": "くだものや",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k64580",
+   "hyoki": "くだらない",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k64590",
+   "hyoki": "下り",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "意味は「行くこと」なのに、例文の「帰り道は下りだ」は下り坂そのものを指している。意味に坂の側を足す。",
+   "suggest": {
+    "imi": [
+     "高いところから低いところへ行くこと。また、その坂道。"
+    ],
+    "reibun": [
+     "帰り道は下りだから足が軽い。"
+    ]
+   }
+  },
+  {
+   "id": "k64610",
+   "hyoki": "下る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k64620",
+   "hyoki": "口",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k64720",
+   "hyoki": "くちぐせ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k64730",
+   "hyoki": "くちぐち",
+   "verdict": "fix",
+   "flags": [
+    "B"
+   ],
+   "reason": "「めいめい」は3年の子には遠い言葉。ふつうの言葉に直す。",
+   "suggest": {
+    "imi": [
+     "たくさんの人が、それぞれに言うこと。"
+    ],
+    "reibun": [
+     "みんながくちぐちにお礼を言った。"
+    ]
+   }
+  },
+  {
+   "id": "k64800",
+   "hyoki": "口出し",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k64860",
+   "hyoki": "くちばし",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "B"
+   ],
+   "reason": "2年の語なのに説明が「部分」。また「とがった」だけではカモのような平たいくちばしが入らない。",
+   "suggest": {
+    "imi": [
+     "鳥の口の、かたく前につき出たところ。"
+    ],
+    "reibun": [
+     "小鳥がくちばしでえさをつついた。"
+    ]
+   }
+  },
+  {
+   "id": "k64900",
+   "hyoki": "くちびる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k64910",
+   "hyoki": "口笛",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k65000",
+   "hyoki": "口調",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k65120",
+   "hyoki": "くっきり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k65250",
+   "hyoki": "くっする",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k65300",
+   "hyoki": "くっつく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k65310",
+   "hyoki": "くっつける",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k65050",
+   "hyoki": "くつ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k65170",
+   "hyoki": "くつした",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k65390",
+   "hyoki": "くつや",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k65440",
+   "hyoki": "くつわむし",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_句点",
+   "hyoki": "句点",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_句読点",
+   "hyoki": "句読点",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k65470",
+   "hyoki": "くどい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k65560",
+   "hyoki": "国",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k65600",
+   "hyoki": "国中",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k65700",
+   "hyoki": "配る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k65710",
+   "hyoki": "首",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k65830",
+   "hyoki": "工夫",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "意味が「あれこれ考えること」なのに例文が「工夫を考えた」。考えることを考えた、になっている。",
+   "suggest": {
+    "imi": [
+     "うまくいくやり方を、あれこれ考えること。"
+    ],
+    "reibun": [
+     "そうじが早く終わるように工夫した。"
+    ]
+   }
+  },
+  {
+   "id": "k65850",
+   "hyoki": "九分通り",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "例文のとおり副詞のように使う語だが、品詞が「名詞」だけになっている。"
+  },
+  {
+   "id": "k65860",
+   "hyoki": "区分",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k65870",
+   "hyoki": "区別",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k65920",
+   "hyoki": "くぼむ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k65940",
+   "hyoki": "くま",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "p_熊本県",
+   "hyoki": "熊本県",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k65980",
+   "hyoki": "組み",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "C"
+   ],
+   "reason": "意味②が別項目の「組」（学級の意味）とそっくり同じで、しかも学級は送りがなのない「組」と書く。例文「となりの組みと」も表記が誤り。②を落として一つにする。",
+   "suggest": {
+    "imi": [
+     "いっしょにまとまった、二つ以上の人や物。"
+    ],
+    "reibun": [
+     "二人で一組みになって手をつないだ。"
+    ]
+   }
+  },
+  {
+   "id": "t_組",
+   "hyoki": "組",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k66010",
+   "hyoki": "組合",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k66040",
+   "hyoki": "組み合わす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k66050",
+   "hyoki": "組み合わせ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k66060",
+   "hyoki": "組み合わせる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k66070",
+   "hyoki": "組み入れる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k66160",
+   "hyoki": "組み立て",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k66170",
+   "hyoki": "組み立てる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k66220",
+   "hyoki": "組み分け",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k66230",
+   "hyoki": "くむ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k66240",
+   "hyoki": "組む",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k66270",
+   "hyoki": "雲",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k66280",
+   "hyoki": "くも",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k66360",
+   "hyoki": "くもり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k66370",
+   "hyoki": "くもる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k66390",
+   "hyoki": "くやしい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k66470",
+   "hyoki": "蔵",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k66490",
+   "hyoki": "くらい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k66500",
+   "hyoki": "くらい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_クラウド",
+   "hyoki": "クラウド",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k66610",
+   "hyoki": "暮らし",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k66640",
+   "hyoki": "暮らす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k66650",
+   "hyoki": "クラス",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_クラブ",
+   "hyoki": "クラブ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k66730",
+   "hyoki": "比べる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k66760",
+   "hyoki": "くらやみ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k66820",
+   "hyoki": "くり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k66880",
+   "hyoki": "クリーム",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k66900",
+   "hyoki": "くりいれる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_繰り返し",
+   "hyoki": "繰り返し",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k66950",
+   "hyoki": "くりかえす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k67030",
+   "hyoki": "くりさげる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k67050",
+   "hyoki": "クリスマス",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "何をいわう日かが書かれておらず、意味の芯が抜けている。「冬の行事」だけでは他の行事と区別がつかない。",
+   "suggest": {
+    "imi": [
+     "キリストの誕生をいわう、十二月二十五日の行事。"
+    ],
+    "reibun": [
+     "クリスマスにケーキを食べた。"
+    ]
+   }
+  },
+  {
+   "id": "k67060",
+   "hyoki": "クリスマスツリー",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_クリップ",
+   "hyoki": "クリップ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k67090",
+   "hyoki": "くりぬく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k67130",
+   "hyoki": "くる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k67160",
+   "hyoki": "くるう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k67180",
+   "hyoki": "くるくる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k67200",
+   "hyoki": "苦しい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k67220",
+   "hyoki": "苦しむ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k67260",
+   "hyoki": "車",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k67320",
+   "hyoki": "くるむ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k67370",
+   "hyoki": "暮れ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k67380",
+   "hyoki": "クレーン",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k67390",
+   "hyoki": "くれかかる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k67430",
+   "hyoki": "紅",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_クレヨン",
+   "hyoki": "クレヨン",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k67450",
+   "hyoki": "クレヨン",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "g_クレヨンと二重に登録されている（意味はどちらも通る）。棚でどちらを残すか決めたほうがよい。"
+  },
+  {
+   "id": "k67460",
+   "hyoki": "くれる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k67470",
+   "hyoki": "くれる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k67500",
+   "hyoki": "黒",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k67520",
+   "hyoki": "苦労",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_クロール",
+   "hyoki": "クロール",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k67570",
+   "hyoki": "クロール",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "g_クロールと二重に登録されている（意味はどちらも通る）。棚でどちらを残すか決めたほうがよい。"
+  },
+  {
+   "id": "k67640",
+   "hyoki": "黒ずむ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k67780",
+   "hyoki": "くわ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k67790",
+   "hyoki": "くわ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k67800",
+   "hyoki": "加える",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k67810",
+   "hyoki": "くわえる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k67830",
+   "hyoki": "くわだて",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k67840",
+   "hyoki": "くわだてる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k67860",
+   "hyoki": "加わる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k67870",
+   "hyoki": "訓",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k67990",
+   "hyoki": "くんくん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_訓読み",
+   "hyoki": "訓読み",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k68360",
+   "hyoki": "訓練",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k62580",
+   "hyoki": "具合",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k63040",
+   "hyoki": "ぐうぐう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_偶数",
+   "hyoki": "偶数",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k64170",
+   "hyoki": "ぐずぐず",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k65240",
+   "hyoki": "ぐっすり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k65290",
+   "hyoki": "ぐったり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k65320",
+   "hyoki": "ぐっと",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k66550",
+   "hyoki": "グラウンド",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_グラフ",
+   "hyoki": "グラフ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k66750",
+   "hyoki": "グラム",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k67170",
+   "hyoki": "グループ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k67190",
+   "hyoki": "ぐるぐる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k67560",
+   "hyoki": "グローブ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k68000",
+   "hyoki": "ぐんぐん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k68090",
+   "hyoki": "群集",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "「群集ができて」とは言わない（人だかりができる、なら言う）。名詞・するの語なので、する形で場面を見せる。",
+   "suggest": {
+    "imi": [
+     "一つのところに、たくさんの人がむらがること。また、その人たち。"
+    ],
+    "reibun": [
+     "花火の夜、駅前に人が群集した。"
+    ]
+   }
+  },
+  {
+   "id": "k68210",
+   "hyoki": "軍隊",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_群読",
+   "hyoki": "群読",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "p_群馬県",
+   "hyoki": "群馬県",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k68380",
+   "hyoki": "毛",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k68460",
+   "hyoki": "計",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "「みんなでにげ出す計を立てた」は物語の断片で、どこから何からにげるのか分からない。子どもが使う場面に替える。",
+   "suggest": {
+    "imi": [
+     "ぜんぶを足した数。",
+     "うまくいくように、前もって考えたやり方。"
+    ],
+    "reibun": [
+     "男女合わせて計三十人が集まった。",
+     "正月に一年の計を立てた。"
+    ]
+   }
+  },
+  {
+   "id": "k68540",
+   "hyoki": "経営",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k68560",
+   "hyoki": "経過",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k68590",
+   "hyoki": "けいかい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k68600",
+   "hyoki": "計画",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k68620",
+   "hyoki": "警官",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k68710",
+   "hyoki": "経験",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k68730",
+   "hyoki": "けいこ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_敬語",
+   "hyoki": "敬語",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k68860",
+   "hyoki": "警察",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k68870",
+   "hyoki": "警察署",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k68880",
+   "hyoki": "計算",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "例文が意味の言いかえ（意味「答えを出すこと」→例文「計算をして答えを出した」）。また足し算と引き算だけに限っていて、かけ算・わり算の計算が入らない。",
+   "suggest": {
+    "imi": [
+     "たし算やひき算などをして、答えを出すこと。"
+    ],
+    "reibun": [
+     "テストの計算をぜんぶやり直した。"
+    ]
+   }
+  },
+  {
+   "id": "t_計算ドリル",
+   "hyoki": "計算ドリル",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k68840",
+   "hyoki": "経済",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k68890",
+   "hyoki": "軽視",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k68940",
+   "hyoki": "形式",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「昔から決まっている」は余計な限定。今つくった決まりでも形式は形式で、作文の形式・話し合いの形式が入らなくなる。",
+   "suggest": {
+    "imi": [
+     "きまったやり方や、外から見た形。"
+    ],
+    "reibun": [
+     "手紙の形式にそって書いた。"
+    ]
+   }
+  },
+  {
+   "id": "k68970",
+   "hyoki": "けいしゃ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k68920",
+   "hyoki": "けいじ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k68960",
+   "hyoki": "けいじばん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_敬体",
+   "hyoki": "敬体",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k69330",
+   "hyoki": "警笛",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k69340",
+   "hyoki": "毛糸",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k69470",
+   "hyoki": "経費",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k69490",
+   "hyoki": "景品",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_警報",
+   "hyoki": "警報",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k69710",
+   "hyoki": "計略",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_計量カップ",
+   "hyoki": "計量カップ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_計量スプーン",
+   "hyoki": "計量スプーン",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k69820",
+   "hyoki": "ケーキ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k69910",
+   "hyoki": "けが",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k69990",
+   "hyoki": "毛皮",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k70300",
+   "hyoki": "今朝",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k70390",
+   "hyoki": "景色",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k70420",
+   "hyoki": "消しゴム",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "「下までころがった」の下が何の下か分からない。1年の子が読む例文なので場面をはっきりさせる。",
+   "suggest": {
+    "imi": [
+     "えんぴつで書いた字を、こすって見えなくする道具。"
+    ],
+    "reibun": [
+     "消しゴムがつくえの下までころがった。"
+    ]
+   }
+  },
+  {
+   "id": "k70440",
+   "hyoki": "けしつぶ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k70520",
+   "hyoki": "けしょう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k70540",
+   "hyoki": "消す",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k70590",
+   "hyoki": "けずる",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "道具を小刀に限定している（例文のえんぴつはふつう、えんぴつけずりでけずる）。また削るは刃を当てて切り取ることで、「こすって」は不正確。",
+   "suggest": {
+    "imi": [
+     "物の外がわを、少しずつ切り取る。"
+    ],
+    "reibun": [
+     "えんぴつをけずってとがらせた。"
+    ]
+   }
+  },
+  {
+   "id": "k70610",
+   "hyoki": "けた",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k70630",
+   "hyoki": "気高い",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k70720",
+   "hyoki": "けだもの",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k70870",
+   "hyoki": "結果",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k70930",
+   "hyoki": "血管",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k71080",
+   "hyoki": "結構",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "意味②③は副詞・感動詞のはたらきなのに、品詞が「名詞」だけになっている。"
+  },
+  {
+   "id": "k71110",
+   "hyoki": "けっこん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k71140",
+   "hyoki": "けっさく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k71180",
+   "hyoki": "決して",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k71250",
+   "hyoki": "決勝",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「どのチームが一番か」に限定している。かけっこや水泳の決勝は一人ずつの勝負なので入らなくなる。",
+   "suggest": {
+    "imi": [
+     "一番を決めるための、さいごの試合や競走。"
+    ],
+    "reibun": [
+     "決勝でとなりのクラスと当たった。"
+    ]
+   }
+  },
+  {
+   "id": "k71260",
+   "hyoki": "結晶",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k71300",
+   "hyoki": "決心",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k71320",
+   "hyoki": "血清",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k71340",
+   "hyoki": "欠席",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k71460",
+   "hyoki": "決定",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k71470",
+   "hyoki": "欠点",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k70820",
+   "hyoki": "決意",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k70840",
+   "hyoki": "血液",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k70970",
+   "hyoki": "決議",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  }
+ ]
+}

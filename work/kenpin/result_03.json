@@ -1,0 +1,1672 @@
+{
+ "summary": {
+  "total": 200,
+  "ok": 175,
+  "flag_A": 7,
+  "flag_B": 2,
+  "flag_C": 15,
+  "flag_D": 2,
+  "comment": "二百語のうち百七十五語はそのまま出せる。意味も例文も子どもの生活の場面で書けていて、禁止語の機械検査（scripts/check_ai.py）は元のデータで0件だった。直すべき二十五語でいちばん多いのは混ぜ書き（十語）で、「たん生日」「賞じょう」「注しゃ」「野さい」「知しき」「地いき」「ゆう気」「水さい」「花だん」「方位じしん」。この辞典は「誕生日」「注射」「野菜」「知識」「地域」「勇気」「方位磁針」を見出し語として漢字で持っているので、例文だけがひらがな交じりで表記が割れている。次に多いのが意味の広さのずれ（七語）で、「入れ物＝はこやかご」「うっとうしい＝雨が長く続いて」「絵葉書＝写真がのっているはがき」「運動＝体をきたえること」のように、書き手が思いうかべた一つの場面がそのまま定義になっている。事実の誤りは二件（うぐいすを「緑色の鳥」、いろはがるたを「絵ふだと字ふだをとり合う」）で、どちらも一度実物を確かめれば防げる。ほかに、意味と例文の食いちがい（えもの）、一年生の項目に重い言葉（生まれる＝「この世」、売る＝「引きかえに」）、かぎかっこの中の句点の不統一（うん・ええ）、なかまの分類の誤り（色＝hito、魚＝ie、熟れる＝karada、えさ＝ie）、カタカナ語のよみの表記ゆれ（インク＝「インク」／インターネット＝「いんたーねっと」）、「エプロン」の重複項目がある。混ぜ書きと、かぎかっこ内の句点と、よみの表記ゆれは機械で拾えるので、全6500語に同じ検査をかけるとよい。"
+ },
+ "items": [
+  {
+   "id": "k15040",
+   "hyoki": "入れ物",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "意味が「はこやかご」に限定されていて狭い。びんやふくろ、コップも入れ物。例文も「入れ物に分ける」だけで場面が薄い。",
+   "suggest": {
+    "imi": [
+     "物をしまっておく、はこやかご、ふくろなど。"
+    ],
+    "reibun": [
+     "おかしを三つの入れ物に分けた。"
+    ]
+   }
+  },
+  {
+   "id": "k15050",
+   "hyoki": "入れる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k15060",
+   "hyoki": "色",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "なかまの分類が hito（人）になっている。色は形・ようすのなかま。意味と例文はこのままでよい。"
+  },
+  {
+   "id": "k15080",
+   "hyoki": "いろいろ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k15110",
+   "hyoki": "色紙",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "なかまの分類が kotoba になっている。色紙は物のなかま。意味と例文はこのままでよい。"
+  },
+  {
+   "id": "k15140",
+   "hyoki": "色テープ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k15180",
+   "hyoki": "いろはがるた",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "いろはがるたは、読み手がことわざの札を読み、みんなは絵ふだを取り合う遊び。「絵ふだと字ふだを、とり合う」は事実として誤り。",
+   "suggest": {
+    "imi": [
+     "ことわざを読み上げ、その絵ふだをとり合う遊び。"
+    ],
+    "reibun": [
+     "お正月にいろはがるたをした。"
+    ]
+   }
+  },
+  {
+   "id": "k15210",
+   "hyoki": "いろり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k15260",
+   "hyoki": "岩",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k15270",
+   "hyoki": "祝い",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k15280",
+   "hyoki": "祝う",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文の「たん生日」が混ぜ書き。この辞典は「誕生日」を見出し語に持っているので表記がずれている。",
+   "suggest": {
+    "imi": [
+     "めでたいことをよろこんで、言葉やおくり物で気もちを表す。"
+    ],
+    "reibun": [
+     "妹の誕生日をみんなで祝う。"
+    ]
+   }
+  },
+  {
+   "id": "k15310",
+   "hyoki": "いわし",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "p_岩手県",
+   "hyoki": "岩手県",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k15550",
+   "hyoki": "インク",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "よみが「インク」とカタカナ。「インターネット」は「いんたーねっと」とひらがなで、辞典の中で表記がそろっていない。"
+  },
+  {
+   "id": "k15600",
+   "hyoki": "印刷",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k15670",
+   "hyoki": "印象",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_インターネット",
+   "hyoki": "インターネット",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_インタビュー",
+   "hyoki": "インタビュー",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_イントネーション",
+   "hyoki": "イントネーション",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_インフルエンザ",
+   "hyoki": "インフルエンザ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_引用",
+   "hyoki": "引用",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k16080",
+   "hyoki": "引力",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k16250",
+   "hyoki": "ううん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_ウェブサイト",
+   "hyoki": "ウェブサイト",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k16260",
+   "hyoki": "上",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k16360",
+   "hyoki": "植え付ける",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k16370",
+   "hyoki": "うえる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k16380",
+   "hyoki": "植える",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文の「花だん」が混ぜ書き。ふりがなが付く辞典なので「花壇」でよい。",
+   "suggest": {
+    "imi": [
+     "草や木のねを土にうめて、そだつようにする。"
+    ],
+    "reibun": [
+     "花壇にチューリップを植える。"
+    ]
+   }
+  },
+  {
+   "id": "k16400",
+   "hyoki": "魚",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "なかまの分類が ie（家）になっている。魚は生き物のなかま。意味と例文はこのままでよい。"
+  },
+  {
+   "id": "k16430",
+   "hyoki": "うおつり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k16490",
+   "hyoki": "うかがう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k16500",
+   "hyoki": "うかがう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k16550",
+   "hyoki": "うかぶ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k16560",
+   "hyoki": "うかべる",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「ういたようにする」は、浮いたふりをするとも読めて不自然。例文の「せんめん器」も混ぜ書き。",
+   "suggest": {
+    "imi": [
+     "水の上に、うくようにおく。"
+    ],
+    "reibun": [
+     "おふろでおもちゃの船をうかべた。"
+    ]
+   }
+  },
+  {
+   "id": "k16570",
+   "hyoki": "受かる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_うがい",
+   "hyoki": "うがい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k16600",
+   "hyoki": "うき",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k16760",
+   "hyoki": "うく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k16770",
+   "hyoki": "うぐいす",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "うぐいすは茶色っぽい鳥で、緑色ではない。「うぐいす色」やメジロと取りちがえた事実の誤り。",
+   "suggest": {
+    "imi": [
+     "春に「ホーホケキョ」と鳴く、茶色っぽい小さな鳥。"
+    ],
+    "reibun": [
+     "山でうぐいすの声を聞いた。"
+    ]
+   }
+  },
+  {
+   "id": "k16820",
+   "hyoki": "受け入れる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k16910",
+   "hyoki": "受付",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k16920",
+   "hyoki": "受け付ける",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k16950",
+   "hyoki": "受け取る",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「手にとってもらう」は、人にしてもらう意味に読めて逆。受け取るのは自分。例文の「賞じょう」も混ぜ書き。",
+   "suggest": {
+    "imi": [
+     "さし出された物を、手でもらう。"
+    ],
+    "reibun": [
+     "先生から賞状を受け取る。"
+    ]
+   }
+  },
+  {
+   "id": "k16960",
+   "hyoki": "受け身",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k16970",
+   "hyoki": "受け持ち",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k16980",
+   "hyoki": "受け持つ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k16990",
+   "hyoki": "受ける",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "意味②の「注しゃ」が混ぜ書き。この辞典は「注射」を見出し語に持っている。例文の「けんさ」も漢字にそろえる。",
+   "suggest": {
+    "imi": [
+     "とんできたものを、手や体で止める。",
+     "テストや注射などを、自分がしてもらう。"
+    ],
+    "reibun": [
+     "ボールを両手で受ける。",
+     "学校で耳の検査を受ける。"
+    ]
+   }
+  },
+  {
+   "id": "k17020",
+   "hyoki": "動かす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k17030",
+   "hyoki": "動き",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k17040",
+   "hyoki": "動き出す",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k17050",
+   "hyoki": "動く",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k17090",
+   "hyoki": "うさぎ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k17120",
+   "hyoki": "牛",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k17200",
+   "hyoki": "失う",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k17220",
+   "hyoki": "後ろ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k17230",
+   "hyoki": "後ろ足",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k17300",
+   "hyoki": "うす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k17320",
+   "hyoki": "うすい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k17420",
+   "hyoki": "うすぐらい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k17310",
+   "hyoki": "うず",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k17380",
+   "hyoki": "うずくまる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k17510",
+   "hyoki": "うずまき",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k17530",
+   "hyoki": "うずまる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k17590",
+   "hyoki": "うずめる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k17600",
+   "hyoki": "うずもれる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k17650",
+   "hyoki": "うそ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k17710",
+   "hyoki": "歌",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k17730",
+   "hyoki": "歌い出す",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k17750",
+   "hyoki": "歌う",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k17770",
+   "hyoki": "疑う",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k17810",
+   "hyoki": "歌声",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k17870",
+   "hyoki": "うち",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k17880",
+   "hyoki": "うち",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k17950",
+   "hyoki": "打ち明ける",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k17980",
+   "hyoki": "打ち合わす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "「打ち合わす」が3年で「打ち合わせる」「打ち合わせ」が5年。同じ語のなかまで目安の学年がずれている。"
+  },
+  {
+   "id": "k17990",
+   "hyoki": "打ち合わせ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k18000",
+   "hyoki": "打ち合わせる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k18090",
+   "hyoki": "内側",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k18150",
+   "hyoki": "打ち消し",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k18160",
+   "hyoki": "打ち消す",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k18170",
+   "hyoki": "うちこむ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k18240",
+   "hyoki": "打ち出す",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k18390",
+   "hyoki": "宇宙",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k18420",
+   "hyoki": "うちわ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k18470",
+   "hyoki": "うっかり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k18540",
+   "hyoki": "うっすら",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "なかまの分類が kazu（数）になっている。うっすらはようすを表す語。"
+  },
+  {
+   "id": "k18570",
+   "hyoki": "うったえる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k18640",
+   "hyoki": "うっとうしい",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "意味①を「雨が長く続いて」に限定している。くもりや湿気の日にも使う。書き手が思いうかべた一場面がそのまま定義になっている。",
+   "suggest": {
+    "imi": [
+     "天気の悪い日が続いて、気が重くなるようす。",
+     "じゃまで、うるさく感じるようす。"
+    ],
+    "reibun": [
+     "雨がふり続いて、うっとうしい毎日だ。",
+     "前がみが目にかかってうっとうしい。"
+    ]
+   }
+  },
+  {
+   "id": "k18650",
+   "hyoki": "うっとり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k18440",
+   "hyoki": "打つ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k18450",
+   "hyoki": "討つ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k18480",
+   "hyoki": "美しい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k18510",
+   "hyoki": "写す",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k18530",
+   "hyoki": "移す",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k18670",
+   "hyoki": "うつぶせ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k18710",
+   "hyoki": "うつむく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k18770",
+   "hyoki": "移り変わり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k18790",
+   "hyoki": "写る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k18800",
+   "hyoki": "映る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k18810",
+   "hyoki": "移る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k18830",
+   "hyoki": "器",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k18840",
+   "hyoki": "うで",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k18930",
+   "hyoki": "うでまえ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k19070",
+   "hyoki": "うなずく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k19110",
+   "hyoki": "うなる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k19150",
+   "hyoki": "うぬぼれる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k19190",
+   "hyoki": "うねる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k19240",
+   "hyoki": "うばう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k19310",
+   "hyoki": "馬",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k19320",
+   "hyoki": "うまい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k19350",
+   "hyoki": "馬小屋",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "馬小屋は馬をかっておく建物で、「やすませておく」ではない。同じ辞典の「馬屋」（馬をかっておくための建物）と説明がずれている。",
+   "suggest": {
+    "imi": [
+     "馬をかっておくための建物。"
+    ],
+    "reibun": [
+     "牧場の馬小屋をそうじさせてもらった。"
+    ]
+   }
+  },
+  {
+   "id": "k19370",
+   "hyoki": "馬屋",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k19380",
+   "hyoki": "うまる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k19430",
+   "hyoki": "生まれる",
+   "verdict": "fix",
+   "flags": [
+    "B"
+   ],
+   "reason": "一年生の項目に「この世」は重い。だれが読んでも分かる「お母さんのおなかから」に落とす。",
+   "suggest": {
+    "imi": [
+     "赤ちゃんや子どもが、お母さんのおなかから出てくる。"
+    ],
+    "reibun": [
+     "となりの家に赤ちゃんが生まれた。"
+    ]
+   }
+  },
+  {
+   "id": "k19440",
+   "hyoki": "海",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k19450",
+   "hyoki": "うみ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k19500",
+   "hyoki": "海辺",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k19510",
+   "hyoki": "産む",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k19550",
+   "hyoki": "梅",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k19690",
+   "hyoki": "敬う",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k19740",
+   "hyoki": "裏",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k19790",
+   "hyoki": "裏返す",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k19840",
+   "hyoki": "裏切る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k19980",
+   "hyoki": "うらみ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k20000",
+   "hyoki": "うらむ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k20040",
+   "hyoki": "うらやましい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k20170",
+   "hyoki": "売り切れる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k20190",
+   "hyoki": "売り子",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k20380",
+   "hyoki": "売る",
+   "verdict": "fix",
+   "flags": [
+    "B"
+   ],
+   "reason": "一年生の項目に「引きかえに」は難しい。売り買いの説明はもっとやさしい言葉で足りる。",
+   "suggest": {
+    "imi": [
+     "お金をもらって、品物を人にわたす。"
+    ],
+    "reibun": [
+     "お店でパンを売るしごとをしたい。"
+    ]
+   }
+  },
+  {
+   "id": "k20450",
+   "hyoki": "うるさい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k20460",
+   "hyoki": "うるし",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k20550",
+   "hyoki": "うれしい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k20620",
+   "hyoki": "売れる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k20630",
+   "hyoki": "熟れる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "なかまの分類が karada（体）になっている。熟れるは生き物・自然のなかま。"
+  },
+  {
+   "id": "k20680",
+   "hyoki": "うろこ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k20770",
+   "hyoki": "上着",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k20810",
+   "hyoki": "うわさ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_上履き",
+   "hyoki": "上履き",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k20980",
+   "hyoki": "運",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k20990",
+   "hyoki": "うん",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文のかぎかっこの中に句点がある。同じ辞典の「ううん」（「ううん、まだだよ」と答えた。）と形がそろっていない。",
+   "suggest": {
+    "imi": [
+     "さんせいするときや、返事をするときに言う言葉。"
+    ],
+    "reibun": [
+     "「うん、わかった」と大きな声で言った。"
+    ]
+   }
+  },
+  {
+   "id": "k21070",
+   "hyoki": "うんざり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k21130",
+   "hyoki": "運賃",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k21160",
+   "hyoki": "運転",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k21170",
+   "hyoki": "運転手",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k21180",
+   "hyoki": "うんと",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k21190",
+   "hyoki": "運動",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "運動は体を動かすことで、「きたえる」目的に限らない。かるい運動も運動。例文も「毎朝の運動を続けている」だけで何をしているのか見えない。",
+   "suggest": {
+    "imi": [
+     "走ったり泳いだりして、体を動かすこと。"
+    ],
+    "reibun": [
+     "毎朝の運動でなわとびをしている。"
+    ]
+   }
+  },
+  {
+   "id": "k21210",
+   "hyoki": "運動会",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「してきそう日」は声に出すとつかえる。「力をきそう日」と言葉を足すだけで読める。",
+   "suggest": {
+    "imi": [
+     "学校で、かけっこや玉入れをして力をきそう日。"
+    ],
+    "reibun": [
+     "運動会でリレーの選手になった。"
+    ]
+   }
+  },
+  {
+   "id": "k21230",
+   "hyoki": "運動場",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "よみは「うんどうじょう」で正しい。なかまの分類は shakai より basho が合う。"
+  },
+  {
+   "id": "k21260",
+   "hyoki": "運搬",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k21280",
+   "hyoki": "運命",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k21320",
+   "hyoki": "え",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k21330",
+   "hyoki": "絵",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_エアコン",
+   "hyoki": "エアコン",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k21410",
+   "hyoki": "永遠",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k21420",
+   "hyoki": "映画",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k21440",
+   "hyoki": "映画館",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k21480",
+   "hyoki": "永久",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k21490",
+   "hyoki": "えいきょう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k21500",
+   "hyoki": "営業",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k21530",
+   "hyoki": "英語",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k21670",
+   "hyoki": "衛生",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k21870",
+   "hyoki": "えいゆう",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "意味の「ゆう気」が混ぜ書き。この辞典は「勇気」を見出し語に持っている。",
+   "suggest": {
+    "imi": [
+     "すぐれた力や勇気で、大きなことをやりとげた人。"
+    ],
+    "reibun": [
+     "物語のえいゆうにあこがれる。"
+    ]
+   }
+  },
+  {
+   "id": "k21890",
+   "hyoki": "栄養",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文の「野さい」が混ぜ書き。この辞典は「野菜」を見出し語に持っている。",
+   "suggest": {
+    "imi": [
+     "食べ物にふくまれる、体を作り元気にするもとになるもの。"
+    ],
+    "reibun": [
+     "野菜には栄養がたっぷりある。"
+    ]
+   }
+  },
+  {
+   "id": "g_栄養素",
+   "hyoki": "栄養素",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k21960",
+   "hyoki": "ええ",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文二つとも、かぎかっこの中に句点がある。「ううん」の形とそろえる。",
+   "suggest": {
+    "imi": [
+     "返事をしたり、さんせいしたりするときに言う言葉。",
+     "おどろいたときやこまったときに言う言葉。"
+    ],
+    "reibun": [
+     "「ええ、そうです」とうなずいた。",
+     "「ええ、もう終わったの」とおどろいた。"
+    ]
+   }
+  },
+  {
+   "id": "t_AI",
+   "hyoki": "AI",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k22010",
+   "hyoki": "絵かき",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k22020",
+   "hyoki": "えがく",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文の「水さい絵の具」が混ぜ書き。五年生の例文なら「絵の具」だけで場面は足りる。",
+   "suggest": {
+    "imi": [
+     "絵や文で、すがたやようすを書き表す。",
+     "頭の中に、ようすを思いうかべる。"
+    ],
+    "reibun": [
+     "山の風景を絵の具でえがく。",
+     "将来の自分をえがいてみた。"
+    ]
+   }
+  },
+  {
+   "id": "k22060",
+   "hyoki": "駅",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k22070",
+   "hyoki": "駅員",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k22140",
+   "hyoki": "益する",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k22150",
+   "hyoki": "液体",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k22180",
+   "hyoki": "駅長",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k22230",
+   "hyoki": "駅前",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k22340",
+   "hyoki": "えさ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "なかまの分類が ie（家）になっている。えさは生き物のなかま。"
+  },
+  {
+   "id": "g_S極",
+   "hyoki": "S極",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k22490",
+   "hyoki": "枝",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_江戸時代",
+   "hyoki": "江戸時代",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k22740",
+   "hyoki": "絵日記",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_N極",
+   "hyoki": "N極",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文の「方位じしん」が混ぜ書き。この辞典は「方位磁針」を見出し語に持っている。",
+   "suggest": {
+    "imi": [
+     "じしゃくの両はしのうち、北のほうを向くはし。"
+    ],
+    "reibun": [
+     "方位磁針のN極が北を向いた。"
+    ]
+   }
+  },
+  {
+   "id": "k22760",
+   "hyoki": "絵の具",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k22770",
+   "hyoki": "絵葉書",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "絵葉書を「写真がのっているはがき」に限定している。絵のものも絵葉書。見出しの「絵」と食いちがう。",
+   "suggest": {
+    "imi": [
+     "かた面に、景色や生き物の絵や写真がのっているはがき。"
+    ],
+    "reibun": [
+     "旅先から絵葉書を家に送った。"
+    ]
+   }
+  },
+  {
+   "id": "p_愛媛県",
+   "hyoki": "愛媛県",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k22780",
+   "hyoki": "えび",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_エプロン",
+   "hyoki": "エプロン",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "同じ「エプロン」が二項目ある（k22830）。どちらか一つに寄せたほうがよい。よみも「えぷろん」と「エプロン」で表記がそろっていない。"
+  },
+  {
+   "id": "k22830",
+   "hyoki": "エプロン",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "同じ「エプロン」が二項目ある（g_エプロン）。よみが「エプロン」とカタカナで、ほかのカタカナ語（いんたーねっと等）と表記がそろっていない。"
+  },
+  {
+   "id": "k22870",
+   "hyoki": "絵本",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k22920",
+   "hyoki": "えもの",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "意味は「つかまえた」と終わっているのに、例文はまだ追いかけている場面で食いちがう。ねらっている動物もえもの。",
+   "suggest": {
+    "imi": [
+     "かりやつりでとらえる、動物や魚。"
+    ],
+    "reibun": [
+     "ライオンがえものを追いかけた。"
+    ]
+   }
+  },
+  {
+   "id": "k22960",
+   "hyoki": "えらい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k22970",
+   "hyoki": "選ぶ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k22980",
+   "hyoki": "えり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k23050",
+   "hyoki": "えりまき",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k23080",
+   "hyoki": "得る",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文の「知しき」が混ぜ書き。この辞典は「知識」を見出し語に持っている。",
+   "suggest": {
+    "imi": [
+     "ほしかったものや、しりたかったことを自分のものにする。"
+    ],
+    "reibun": [
+     "本を読んで新しい知識を得る。"
+    ]
+   }
+  },
+  {
+   "id": "k23100",
+   "hyoki": "エレベーター",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "よみが「エレベーター」とカタカナ。ほかのカタカナ語のよみと表記がそろっていない。"
+  },
+  {
+   "id": "k23110",
+   "hyoki": "円",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k23140",
+   "hyoki": "えん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k23280",
+   "hyoki": "えんがわ",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「板じき」が混ぜ書き。二年生の項目なので「板のゆか」と言い切るほうが読める。",
+   "suggest": {
+    "imi": [
+     "家の外がわにある、細長い板のゆか。"
+    ],
+    "reibun": [
+     "えんがわにすわってすいかを食べた。"
+    ]
+   }
+  },
+  {
+   "id": "k23300",
+   "hyoki": "延期",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k23350",
+   "hyoki": "遠近",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k23410",
+   "hyoki": "演芸",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文の「地いき」が混ぜ書き。この辞典は「地域」を見出し語に持っている。",
+   "suggest": {
+    "imi": [
+     "人を楽しませるために、大ぜいの前で見せる落語や手品、おどりなど。"
+    ],
+    "reibun": [
+     "地域のお祭りで演芸を見て笑った。"
+    ]
+   }
+  }
+ ]
+}
