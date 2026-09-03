@@ -1,0 +1,1740 @@
+{
+ "summary": {
+  "total": 200,
+  "ok": 169,
+  "flag_A": 16,
+  "flag_B": 3,
+  "flag_C": 14,
+  "flag_D": 5,
+  "comment": "二百語のうち三十一語を直しに回した。いちばん多いのは混ぜ書き（まい日・野さい・心ぞう・時こく・たん生日・天じょう）と、一つの意味欄に別の意味が二つ入っている形で、延ばす・延びる・延べるは伸ばす・伸べるの意味まで抱きこみ、上りは「また、その道。」で二つを同居させていた。次に多いのが、書き手が思いうかべた一つの場面をそのまま定義にした狭さで、はずかしい＝しくじって、話し合い＝決めること、母＝うんで育ててくれた人、発声＝歌うとき、がこれにあたり、そのまま意味と例文の食いちがいになっている。発電と発電所は「電気」という要の言葉を避けたせいで、何を作るところなのか分からなくなっていた。AIっぽい語尾や決まり文句はほとんど無く、例文もよく場面が見えている。メタ情報では、g_・t_ で始まる追加語の品詞に「・する」が抜けていること（排出・配列・発育・発声・発電・発芽・配膳）、学年の目安のばらつき（拍と発表が1年、発表会が6年、計る・測る・量るが1年）、themeの取りちがえ（のど・のんびり・箱・はけ）が目についた。"
+ },
+ "items": [
+  {
+   "id": "k192790",
+   "hyoki": "のぞく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k192820",
+   "hyoki": "望ましい",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "例文の「望ましいと決まった」が意味とぶつかる。望ましいは決まりでなく、そうあってほしいという気持ち。",
+   "suggest": {
+    "imi": [
+     "そうなってほしいと思う、よいようす。"
+    ],
+    "reibun": [
+     "係は三人いるのが望ましい。"
+    ]
+   }
+  },
+  {
+   "id": "k192830",
+   "hyoki": "望み",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k192840",
+   "hyoki": "望む",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k192890",
+   "hyoki": "後",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k192990",
+   "hyoki": "のっそり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k193060",
+   "hyoki": "のど",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "themeがkokoro。のどは体の部分なのでkaradaが合う。"
+  },
+  {
+   "id": "k193070",
+   "hyoki": "のどか",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k193150",
+   "hyoki": "野原",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k193130",
+   "hyoki": "延ばす",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "C"
+   ],
+   "reason": "「長さを長くする」は伸ばすの意味で、延ばすではない。一つの意味欄に別の意味が二つ入っている。",
+   "suggest": {
+    "imi": [
+     "決まっていた日や時間を、あとへずらす。"
+    ],
+    "reibun": [
+     "雨で遠足の日を延ばすことにした。"
+    ]
+   }
+  },
+  {
+   "id": "k193170",
+   "hyoki": "のびあがる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k193200",
+   "hyoki": "延びる",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "C"
+   ],
+   "reason": "「長さが長くなる」は伸びるの意味。延びるは時間や日のほう。二つの意味が同居している。",
+   "suggest": {
+    "imi": [
+     "決まっていた時間や日が、あとの方へ長くなる。"
+    ],
+    "reibun": [
+     "話が延びて、休み時間が短くなった。"
+    ]
+   }
+  },
+  {
+   "id": "k193240",
+   "hyoki": "延べる",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "C"
+   ],
+   "reason": "「まっすぐ長くする」は伸べるの意味。例文（ふとん）と合う「広げてしく」だけにする。客間も家の言葉に。",
+   "suggest": {
+    "imi": [
+     "ふとんなどを広げてしく。"
+    ],
+    "reibun": [
+     "お客さんのふとんを延べておいた。"
+    ]
+   }
+  },
+  {
+   "id": "k193250",
+   "hyoki": "述べる",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「または書く。」が文の切れはし。声に出すとつかえる。",
+   "suggest": {
+    "imi": [
+     "考えたことを、言葉にして言う。"
+    ],
+    "reibun": [
+     "話し合いで自分の考えを述べた。"
+    ]
+   }
+  },
+  {
+   "id": "k193310",
+   "hyoki": "上り",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「また、その道。」で一つの欄に二つの意味。しかも①の例文は道の意味のほうを使っている。",
+   "suggest": {
+    "imi": [
+     "低い所から高い所へ行くこと。",
+     "高い方へつづく坂や道。",
+     "大きな町へ向かって行く電車。"
+    ],
+    "reibun": [
+     "山道の上りで息が切れた。",
+     "上りの坂で足が重くなった。",
+     "上りの電車がホームに入ってきた。"
+    ]
+   }
+  },
+  {
+   "id": "k193350",
+   "hyoki": "上る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k193350_登る",
+   "hyoki": "登る",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「高いところへ上がっていく」では前の項目の上ると同じ意味になり、子どもが使い分けられない。手足を使う点が登るの正体。",
+   "suggest": {
+    "imi": [
+     "山や木などの高い所へ、手足を使って上がる。"
+    ],
+    "reibun": [
+     "夏休みに家族で山に登った。"
+    ]
+   }
+  },
+  {
+   "id": "k193360",
+   "hyoki": "飲ます",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k193380",
+   "hyoki": "のみ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k193460",
+   "hyoki": "のみこむ",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「かまずに」は誤り。よくかんでから飲みこむ場合も飲みこむ。",
+   "suggest": {
+    "imi": [
+     "口の中の物を、のどを通して体の中へ送る。",
+     "話のわけが、よく分かる。"
+    ],
+    "reibun": [
+     "あわてておもちをのみこんだ。",
+     "係の仕事をすぐにのみこんだ。"
+    ]
+   }
+  },
+  {
+   "id": "k193470",
+   "hyoki": "野道",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k193520",
+   "hyoki": "飲み物",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k193530",
+   "hyoki": "飲む",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k193630",
+   "hyoki": "のり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "食べる「のり（海苔）」と見分けがつかない。hintがほしい。"
+  },
+  {
+   "id": "k193770",
+   "hyoki": "のりかえ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k193780",
+   "hyoki": "のりかえる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k193850",
+   "hyoki": "のりこえる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k193890",
+   "hyoki": "のりこむ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k193930",
+   "hyoki": "乗り出す",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k194030",
+   "hyoki": "乗り物",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k194040",
+   "hyoki": "乗る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k194060",
+   "hyoki": "のろい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k194100",
+   "hyoki": "のろのろ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k194110",
+   "hyoki": "のろま",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k194150",
+   "hyoki": "のんき",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k194170",
+   "hyoki": "のんびり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "themeがkazu。数とは関係がない。"
+  },
+  {
+   "id": "k194200",
+   "hyoki": "は",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k194220",
+   "hyoki": "葉",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k194230",
+   "hyoki": "歯",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k194280",
+   "hyoki": "はあ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_ハードル走",
+   "hyoki": "ハードル走",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k194500",
+   "hyoki": "ハーモニカ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k194520",
+   "hyoki": "灰",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k194530",
+   "hyoki": "はい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k194550",
+   "hyoki": "肺",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k194590",
+   "hyoki": "はい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k194620",
+   "hyoki": "はいあがる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k194630",
+   "hyoki": "灰色",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k194950",
+   "hyoki": "ハイキング",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k194960",
+   "hyoki": "俳句",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k195080",
+   "hyoki": "はいし",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_排出",
+   "hyoki": "排出",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "品詞が名詞。「排出する」と使うので名詞・する。"
+  },
+  {
+   "id": "t_配膳",
+   "hyoki": "配膳",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "品詞が名詞。「配膳する」と使うので名詞・する。"
+  },
+  {
+   "id": "k195450",
+   "hyoki": "配達",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k195950",
+   "hyoki": "はいりこむ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k195970",
+   "hyoki": "入る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_配列",
+   "hyoki": "配列",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "品詞が名詞。「配列する」と使うので名詞・する。"
+  },
+  {
+   "id": "k196000",
+   "hyoki": "はう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k196020",
+   "hyoki": "はえ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k196060",
+   "hyoki": "生える",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k196080",
+   "hyoki": "羽音",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k196110",
+   "hyoki": "墓",
+   "verdict": "fix",
+   "flags": [
+    "B"
+   ],
+   "reason": "「ほうむって」は五年生には難しい。うめる、で足りる。",
+   "suggest": {
+    "imi": [
+     "死んだ人をうめて、しるしに石をたてた所。"
+    ],
+    "reibun": [
+     "夏休みにおじいちゃんの墓に行った。"
+    ]
+   }
+  },
+  {
+   "id": "k196220",
+   "hyoki": "博士",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k196250",
+   "hyoki": "はかどる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k196390",
+   "hyoki": "はかり",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "例文が意味の言い換え（重さを調べる道具→重さを調べた）。使う場面が見えない。",
+   "suggest": {
+    "imi": [
+     "物の重さを調べる道具。"
+    ],
+    "reibun": [
+     "ねん土をはかりにのせて目もりを読む。"
+    ]
+   }
+  },
+  {
+   "id": "k196440",
+   "hyoki": "計る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "学年の目安が1年。計る・測る・量るの使い分けは三年以上の内容。themeもkokoroでない。"
+  },
+  {
+   "id": "k196440_測る",
+   "hyoki": "測る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k196440_量る",
+   "hyoki": "量る",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "こねたあとに粉の重さを量るのは順序が逆。ふつうはこねる前に量る。",
+   "suggest": {
+    "imi": [
+     "物の重さやかさを調べる。"
+    ],
+    "reibun": [
+     "小麦粉の重さをはかりで量った。"
+    ]
+   }
+  },
+  {
+   "id": "k196140",
+   "hyoki": "葉書",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k196190",
+   "hyoki": "はがす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k196470",
+   "hyoki": "はがれる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k196630",
+   "hyoki": "はきもの",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_拍",
+   "hyoki": "拍",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "C"
+   ],
+   "reason": "「たんたんと数える音のまとまり」では拍が何なのか分からない。擬音で説明している。学年の目安が1年なのも低すぎる。",
+   "suggest": {
+    "imi": [
+     "音楽で、手びょうしを打つ一つ分の長さ。"
+    ],
+    "reibun": [
+     "四拍を数えてから歌い始めた。"
+    ]
+   }
+  },
+  {
+   "id": "k196690",
+   "hyoki": "はく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k196700",
+   "hyoki": "はく",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「まい日」は混ぜ書き。毎日と書ける。あわせて品詞が名詞になっているが、意味も例文も動詞。",
+   "suggest": {
+    "imi": [
+     "ほうきを使って、ごみをはらい集める。"
+    ],
+    "reibun": [
+     "毎日、教室のゆかをほうきではく。"
+    ]
+   }
+  },
+  {
+   "id": "k196710",
+   "hyoki": "はく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k196970",
+   "hyoki": "はくしゅ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k197220",
+   "hyoki": "白鳥",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k197360",
+   "hyoki": "博物館",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k197500",
+   "hyoki": "歯車",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k197510",
+   "hyoki": "はぐれる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k197540",
+   "hyoki": "はけ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "themeがkotogara。はけは道具なのでmonoが合う。"
+  },
+  {
+   "id": "k197580",
+   "hyoki": "はげいとう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k197600",
+   "hyoki": "激しい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k197620",
+   "hyoki": "はげます",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k197650",
+   "hyoki": "はげむ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k197690",
+   "hyoki": "はげる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k197730",
+   "hyoki": "箱",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "themeがkazu。箱は数と関係がない。"
+  },
+  {
+   "id": "k197780",
+   "hyoki": "運び",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k197790",
+   "hyoki": "運び出す",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k197800",
+   "hyoki": "運ぶ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k197740",
+   "hyoki": "羽子板",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k197880",
+   "hyoki": "はさまる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k197890",
+   "hyoki": "はさみ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k197910",
+   "hyoki": "はさむ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k197960",
+   "hyoki": "はし",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k197970",
+   "hyoki": "はし",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "noteが空。ほかの語にならうなら「漢字では『箸』」がいる。"
+  },
+  {
+   "id": "k197980",
+   "hyoki": "橋",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k198090",
+   "hyoki": "はしご",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k198290",
+   "hyoki": "柱",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "C"
+   ],
+   "reason": "「天じょう」は混ぜ書きで天井と書ける。また意味は「木」と言い切っているのに、例文は体育館の柱（鉄やコンクリート）で食いちがう。",
+   "suggest": {
+    "imi": [
+     "家などで、屋根や天井をささえて立っている太い木。"
+    ],
+    "reibun": [
+     "柱にせいくらべのしるしをつけた。"
+    ]
+   }
+  },
+  {
+   "id": "k198310",
+   "hyoki": "はしらどけい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "柱・時計はどれも小学校の漢字。見出しを「柱時計」にできる（そのときは例文も合わせる）。"
+  },
+  {
+   "id": "g_走り高跳び",
+   "hyoki": "走り高跳び",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k198350",
+   "hyoki": "走り出す",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_走り幅跳び",
+   "hyoki": "走り幅跳び",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k198380",
+   "hyoki": "走り回る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k198390",
+   "hyoki": "走る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k197990",
+   "hyoki": "はじ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k198050",
+   "hyoki": "はじく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k198080",
+   "hyoki": "はじける",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k198120",
+   "hyoki": "始まり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k198130",
+   "hyoki": "始まる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k198140",
+   "hyoki": "初め",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k198150",
+   "hyoki": "はじめて",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k198160",
+   "hyoki": "始める",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k198440",
+   "hyoki": "はす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "水にさく「はす（蓮）」が引けない。hintか別項目がいる。"
+  },
+  {
+   "id": "k198450",
+   "hyoki": "はず",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k198530",
+   "hyoki": "はずかしい",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "「しくじって」に限っているのが狭い。例文のみんなの前で読む場面は失敗していない。ほめられてはずかしい、も入らない。",
+   "suggest": {
+    "imi": [
+     "人に見られたり笑われたりするのが、いやなようす。"
+    ],
+    "reibun": [
+     "みんなの前で読むのははずかしい。"
+    ]
+   }
+  },
+  {
+   "id": "k198580",
+   "hyoki": "外す",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k198610",
+   "hyoki": "はずみ",
+   "verdict": "fix",
+   "flags": [
+    "B"
+   ],
+   "reason": "②を「ひょうし」で説明しているが、〜したひょうしにと〜したはずみには同じ言い方。説明になっていない。",
+   "suggest": {
+    "imi": [
+     "ぶつかったときに、はねかえろうとする力。",
+     "何かをしたそのとき、思いがけずそうなること。"
+    ],
+    "reibun": [
+     "新しいボールははずみがいい。",
+     "転んだはずみに、ひじをすりむいた。"
+    ]
+   }
+  },
+  {
+   "id": "k198620",
+   "hyoki": "はずむ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k198640",
+   "hyoki": "外れ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k198650",
+   "hyoki": "外れる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k198710",
+   "hyoki": "はぜる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k198750",
+   "hyoki": "旗",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k198910",
+   "hyoki": "はたく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k198920",
+   "hyoki": "畑",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「野さい」は混ぜ書き。野菜と書ける。",
+   "suggest": {
+    "imi": [
+     "野菜を作るために、土をたがやした所。"
+    ],
+    "reibun": [
+     "畑でトマトをとった。"
+    ]
+   }
+  },
+  {
+   "id": "k199020",
+   "hyoki": "はたして",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k199040",
+   "hyoki": "果たす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k199050",
+   "hyoki": "はたち",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k199150",
+   "hyoki": "働き",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「心ぞう」は混ぜ書き。心臓と書ける。",
+   "suggest": {
+    "imi": [
+     "その物や体が受け持っている役目。"
+    ],
+    "reibun": [
+     "心臓の働きを理科で調べた。"
+    ]
+   }
+  },
+  {
+   "id": "k199160",
+   "hyoki": "働く",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k198780",
+   "hyoki": "はだ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k198860",
+   "hyoki": "はだか",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k199000",
+   "hyoki": "はだし",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「足のままでいる」が日本語として不自然。声に出すとつかえる。",
+   "suggest": {
+    "imi": [
+     "くつもくつ下もはかないでいること。"
+    ],
+    "reibun": [
+     "すな場ではだしになって遊んだ。"
+    ]
+   }
+  },
+  {
+   "id": "k199220",
+   "hyoki": "八",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "八の読みは、はち／や。例文が「八の段」だけなので、や（八日・八重）の手本がない。"
+  },
+  {
+   "id": "k199230",
+   "hyoki": "はち",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k199240",
+   "hyoki": "はち",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k199290",
+   "hyoki": "八月",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k199300",
+   "hyoki": "はち切れる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_八分音符",
+   "hyoki": "八分音符",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k199340",
+   "hyoki": "はちまき",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k199640",
+   "hyoki": "はっきり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k199810",
+   "hyoki": "発行",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_発光ダイオード",
+   "hyoki": "発光ダイオード",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k199930",
+   "hyoki": "発車",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_発声",
+   "hyoki": "発声",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "歌うときに限っているのが狭い。発声は声を出すこと。「音をひびかせる」も、出すのは音でなく声。品詞も名詞・するが合う。",
+   "suggest": {
+    "imi": [
+     "口を開けて、声を出すこと。"
+    ],
+    "reibun": [
+     "音楽の時間に発声の練習をした。"
+    ]
+   }
+  },
+  {
+   "id": "k200010",
+   "hyoki": "発生",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k200100",
+   "hyoki": "発達",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "例文の台風が発達する（勢いが強くなる）が意味に無い。育つ・よくなるだけでは台風に当てはまらない。",
+   "suggest": {
+    "imi": [
+     "育って大きくなったり、前よりよくなったりすること。",
+     "台風などの勢いが、強くなること。"
+    ],
+    "reibun": [
+     "赤ちゃんの体が少しずつ発達する。",
+     "台風が発達しながら近づいてきた。"
+    ]
+   }
+  },
+  {
+   "id": "k200220",
+   "hyoki": "発展",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k200260",
+   "hyoki": "はっと",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k200380",
+   "hyoki": "葉っぱ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k200460",
+   "hyoki": "発表",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "学年の目安が1年。次の発表会が6年で、そろっていない。"
+  },
+  {
+   "id": "k200470",
+   "hyoki": "発表会",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "学年の目安が6年は高い。発表が1年なので見直したい。"
+  },
+  {
+   "id": "k199440",
+   "hyoki": "発",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「時こく」は混ぜ書き。時刻と書ける。",
+   "suggest": {
+    "imi": [
+     "乗り物が、そこから出ること。時刻や駅の名の下につけて使う。"
+    ],
+    "reibun": [
+     "九時発の電車に乗った。"
+    ]
+   }
+  },
+  {
+   "id": "g_発育",
+   "hyoki": "発育",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "品詞が名詞。「発育する」と使うので名詞・する。"
+  },
+  {
+   "id": "k199520",
+   "hyoki": "発音",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k199540",
+   "hyoki": "二十日",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「たん生日」は混ぜ書き。誕生日と書ける。",
+   "suggest": {
+    "imi": [
+     "月のはじめから数えて、二十番目にあたる日。"
+    ],
+    "reibun": [
+     "五月二十日は妹の誕生日だ。"
+    ]
+   }
+  },
+  {
+   "id": "g_発芽",
+   "hyoki": "発芽",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「め」がひらがなだと目に読める。芽は四年の漢字で、理科の教科書も芽と書く。品詞も名詞・するが合う。",
+   "suggest": {
+    "imi": [
+     "種から芽が出ること。"
+    ],
+    "reibun": [
+     "インゲンマメが発芽して二日たった。"
+    ]
+   }
+  },
+  {
+   "id": "k199780",
+   "hyoki": "発言",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_発電",
+   "hyoki": "発電",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「明かりや機械を動かす力」では何を作るのか分からない。発電は電気をおこすこと。電気という言葉を出さないと引いた意味がない。品詞も名詞・するが合う。",
+   "suggest": {
+    "imi": [
+     "水や風などの力をつかって、電気をおこすこと。"
+    ],
+    "reibun": [
+     "風の力で発電するしくみを調べた。"
+    ]
+   }
+  },
+  {
+   "id": "k200250",
+   "hyoki": "発電所",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "同じく、電気という言葉が消えていて何を作る建物か分からない。",
+   "suggest": {
+    "imi": [
+     "電気をおこして、家や工場へ送り出すところ。"
+    ],
+    "reibun": [
+     "社会の学習で発電所の写真を見た。"
+    ]
+   }
+  },
+  {
+   "id": "k200560",
+   "hyoki": "発明",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k200680",
+   "hyoki": "派手",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k200760",
+   "hyoki": "はと",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k200790",
+   "hyoki": "波戸場",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "見出しの表記があやしい。ふつうは「波止場」と書く。直すときは例文も合わせる。"
+  },
+  {
+   "id": "k200860",
+   "hyoki": "花",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k200880",
+   "hyoki": "鼻",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k200920",
+   "hyoki": "はなお",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k200940",
+   "hyoki": "鼻紙",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k201000",
+   "hyoki": "鼻先",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k200990",
+   "hyoki": "花盛り",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k201010",
+   "hyoki": "話",
+   "verdict": "fix",
+   "flags": [
+    "B"
+   ],
+   "reason": "「ことがら」は一年生の言葉ではない。",
+   "suggest": {
+    "imi": [
+     "人に言って聞かせること。"
+    ],
+    "reibun": [
+     "先生の話を静かに聞いた。"
+    ]
+   }
+  },
+  {
+   "id": "k201020",
+   "hyoki": "話し合い",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「決めること」に限っているのが狭い。決まらない話し合いもある。決めるは例文のほうに置けばよい。",
+   "suggest": {
+    "imi": [
+     "みんなで考えを言い合うこと。"
+    ],
+    "reibun": [
+     "係を決める話し合いをした。"
+    ]
+   }
+  },
+  {
+   "id": "k201030",
+   "hyoki": "話し合う",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "同じく「決めていく」に限っているのが狭い。",
+   "suggest": {
+    "imi": [
+     "何人かで、たがいに考えを言い合う。"
+    ],
+    "reibun": [
+     "班で当番のじゅんばんを話し合った。"
+    ]
+   }
+  },
+  {
+   "id": "k201050",
+   "hyoki": "はなしかける",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k201060",
+   "hyoki": "話し方",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k201070",
+   "hyoki": "話し声",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k201090",
+   "hyoki": "話し出す",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k201120_放す",
+   "hyoki": "放す",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k201160",
+   "hyoki": "花園",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k201180",
+   "hyoki": "花束",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k201300",
+   "hyoki": "はなはだしい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k201310",
+   "hyoki": "はなばなしい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "noteの漢字が誤り。ふつうは「華々しい」と書く。"
+  },
+  {
+   "id": "k201320",
+   "hyoki": "花火",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k201330",
+   "hyoki": "花びら",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k201440",
+   "hyoki": "花屋",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k201450",
+   "hyoki": "花やか",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "見出しの表記。ふつうは「華やか」（華は中学の漢字なので、かなで出す手もある）。"
+  },
+  {
+   "id": "k201490",
+   "hyoki": "はなれじま",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k201510",
+   "hyoki": "はなれる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k201510_放れる",
+   "hyoki": "放れる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_はね",
+   "hyoki": "はね",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k201600",
+   "hyoki": "羽",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k201630",
+   "hyoki": "はねあがる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k201690",
+   "hyoki": "はねかえる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k201700",
+   "hyoki": "はねつき",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k201720",
+   "hyoki": "はねとばす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k201750",
+   "hyoki": "はねまわる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k201770",
+   "hyoki": "はねる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k201790",
+   "hyoki": "母",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「うんで、育ててくれた」は母の意味に要らない。うんだ人と育てている人がちがう子がいる。母は親のうちの女の人。",
+   "suggest": {
+    "imi": [
+     "親のうちの、女の人のほう。"
+    ],
+    "reibun": [
+     "母といっしょに買い物へ行った。"
+    ]
+   }
+  },
+  {
+   "id": "k201880",
+   "hyoki": "母親",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "同じく「うみ、育てている」は要らない。教室で読む子のことを考えると書けない。",
+   "suggest": {
+    "imi": [
+     "子どもから見て、おかあさんにあたる人。"
+    ],
+    "reibun": [
+     "友だちの母親が学校へむかえに来た。"
+    ]
+   }
+  }
+ ]
+}

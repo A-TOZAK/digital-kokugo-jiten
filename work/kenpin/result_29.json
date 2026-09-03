@@ -1,0 +1,1793 @@
+{
+ "summary": {
+  "total": 200,
+  "ok": 164,
+  "flag_A": 9,
+  "flag_B": 1,
+  "flag_C": 25,
+  "flag_D": 7,
+  "comment": "いちばん多いのは混ぜ書きで、かん字・時こく・学しゅう・日やけ・野さい・たん生日・小麦こな・一万円さつ・海べが十四語に出た。ふりがなの付く辞典なので、小学校で習う漢字はそのまま漢字で書けばよい。次に多いのが、書き手が思いうかべた一つの場面をそのまま定義にしてしまった型で、窓際の「日がよく当たるところ」、水入れの「絵の具をとくための水」、まだらの「こい色とうすい色」、右の「おはしを持つほうの手」がこれにあたる。意味と例文の食いちがいも七語あり、みにくい・みがく・みにつける・真っ先のように、例文が意味の言いかえになっているか、別の意味の使い方になっている。重複も二組見つかった。まゆ（k237630とk237640）はどちらも繭で、辞典に眉のまゆが一語もない。回りと周りも意味がそのまま同じで、どちらを使うのか読者に分からない。ほかに、まっしぐら（副詞なのに名詞）とマッチ（するが要る）とまっすぐ（形容動詞が要る）の品詞、見付ける・見付かるの表記、なかまの分類（町がhito、満開がkarada、満足とみそと身軽がkazu、道がkokoro、実がie、水入れがkotoba）のずれが目についた。分類は語ごとではなく、まとめて見直したほうが早い。"
+ },
+ "items": [
+  {
+   "id": "k235750",
+   "hyoki": "または",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k235630",
+   "hyoki": "まだ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k235760",
+   "hyoki": "まだまだ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k235780",
+   "hyoki": "まだら",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "意味が「こい色とうすい色」＝こい・うすいの差に限定されているが、例文は「白と黒」。ちがう色が入りまじる、が正しい。",
+   "suggest": {
+    "imi": [
+     "ちがう色が、ところどころ入りまじっているもよう。"
+    ],
+    "reibun": [
+     "白と黒のまだらの牛がいた。"
+    ]
+   }
+  },
+  {
+   "id": "k235790",
+   "hyoki": "町",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k235830",
+   "hyoki": "待ち合わせる",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「時こく」の混ぜ書き。刻は小学校で習うので「時刻」に。",
+   "suggest": {
+    "imi": [
+     "先に場所と時刻を決めておいて、そこで人と会う。"
+    ],
+    "reibun": [
+     "駅の前で友だちと待ち合わせる。"
+    ]
+   }
+  },
+  {
+   "id": "k235900",
+   "hyoki": "街角",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k235910",
+   "hyoki": "まちかねる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k235860",
+   "hyoki": "まちがい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k235880",
+   "hyoki": "まちがう",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文の「かん字」が混ぜ書き。「漢字」に。",
+   "suggest": {
+    "imi": [
+     "正しくないことをしてしまう。"
+    ],
+    "reibun": [
+     "漢字の書き方をまちがった。"
+    ]
+   }
+  },
+  {
+   "id": "k235890",
+   "hyoki": "まちがえる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_町探検",
+   "hyoki": "町探検",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k235930",
+   "hyoki": "待ち遠しい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k235970",
+   "hyoki": "町外れ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k236020",
+   "hyoki": "まちまち",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文の「時こく」が混ぜ書き。「時刻」に。",
+   "suggest": {
+    "imi": [
+     "一つ一つがそろっていなくて、ばらばらなようす。"
+    ],
+    "reibun": [
+     "集まる時刻がまちまちでこまった。"
+    ]
+   }
+  },
+  {
+   "id": "k235850",
+   "hyoki": "間近",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k236090",
+   "hyoki": "真っ赤",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k236150",
+   "hyoki": "真っ暗",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k236170",
+   "hyoki": "真っ黒",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文の「日やけ」が混ぜ書き。焼は小学校で習うので「日焼け」に。",
+   "suggest": {
+    "imi": [
+     "ほかの色がまじっていない、こい黒色。"
+    ],
+    "reibun": [
+     "一日じゅう外で遊んで真っ黒に日焼けした。"
+    ]
+   }
+  },
+  {
+   "id": "k236250",
+   "hyoki": "真っ青",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k236260",
+   "hyoki": "まっさかさま",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "意味を「頭が下で足が上」＝足のあるものに限定しているのに、例文はぼうし。上下がすっかり反対、が意味の中身。",
+   "suggest": {
+    "imi": [
+     "上と下が、すっかり反対になっているようす。"
+    ],
+    "reibun": [
+     "すべり台からまっさかさまに落ちそうになった。"
+    ]
+   }
+  },
+  {
+   "id": "k236280",
+   "hyoki": "真っ先",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "例文の場面がつながらない。チャイムが鳴って手を上げる子はいない。",
+   "suggest": {
+    "imi": [
+     "いちばんはじめ。だれよりもはやいこと。"
+    ],
+    "reibun": [
+     "先生に聞かれて真っ先に手を上げた。"
+    ]
+   }
+  },
+  {
+   "id": "k236310",
+   "hyoki": "まっしぐら",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "品詞が名詞だが、例文は「まっしぐらに走る」で副詞。意味も名詞の型（〜こと）になっているので「〜ようす」に。品詞の直しも要る。",
+   "suggest": {
+    "imi": [
+     "よそ見をしないで、いきおいよくまっすぐ進むようす。"
+    ],
+    "reibun": [
+     "犬はボールをめがけてまっしぐらに走った。"
+    ]
+   }
+  },
+  {
+   "id": "k236340",
+   "hyoki": "真っ白",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k236350",
+   "hyoki": "真っ白い",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k236360",
+   "hyoki": "まっすぐ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "品詞が副詞だけだが、例文①は「まっすぐな線」で形容動詞の使い方。品詞に形容動詞を足したい（意味と例文はこのままでよい）。"
+  },
+  {
+   "id": "k236400",
+   "hyoki": "まったく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k236440",
+   "hyoki": "マッチ",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「ぼうの先の薬をこすって」は「の」が続いて声に出すとつかえる。②は「マッチする」の形なので品詞に「する」が要る。",
+   "suggest": {
+    "imi": [
+     "先についた薬をこすると火がつく、細い木のぼう。",
+     "二つのものが、よく合うこと。"
+    ],
+    "reibun": [
+     "マッチをすってろうそくに火をつけた。",
+     "くつと服の色がマッチしている。"
+    ]
+   }
+  },
+  {
+   "id": "g_マット運動",
+   "hyoki": "マット運動",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「学しゅう」が混ぜ書き。「学習」に。",
+   "suggest": {
+    "imi": [
+     "体育で、やわらかいしきものの上で前回りや後ろ回りをする学習。"
+    ],
+    "reibun": [
+     "マット運動で前回りができるようになった。"
+    ]
+   }
+  },
+  {
+   "id": "k236050",
+   "hyoki": "待つ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k236510",
+   "hyoki": "松林",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文の「海べ」が混ぜ書き。辺は小学校で習うので「海辺」に。",
+   "suggest": {
+    "imi": [
+     "まつの木がたくさん生えているところ。"
+    ],
+    "reibun": [
+     "海辺の松林でせみの声を聞いた。"
+    ]
+   }
+  },
+  {
+   "id": "k236520",
+   "hyoki": "松原",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "意味の「海べ」が混ぜ書き。「海辺」に。",
+   "suggest": {
+    "imi": [
+     "海辺などに、まつの木がひろく生えているところ。"
+    ],
+    "reibun": [
+     "松原を通って海まで歩いた。"
+    ]
+   }
+  },
+  {
+   "id": "k236580",
+   "hyoki": "松虫",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「小さな生き物」では何なのか分からない。松虫は虫だと書く。",
+   "suggest": {
+    "imi": [
+     "秋の夜に、ちんちろりんと鳴く小さな虫。"
+    ],
+    "reibun": [
+     "草むらから松虫の声が聞こえてきた。"
+    ]
+   }
+  },
+  {
+   "id": "k236610",
+   "hyoki": "祭り",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k236650",
+   "hyoki": "祭る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k236690",
+   "hyoki": "的",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k236800",
+   "hyoki": "まとまり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k236810",
+   "hyoki": "まとまる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k236820",
+   "hyoki": "まとめ",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「学しゅう」が混ぜ書き。「学習」に。",
+   "suggest": {
+    "imi": [
+     "学習したことを、みじかく書いたもの。"
+    ],
+    "reibun": [
+     "ノートの下にまとめを書いた。"
+    ]
+   }
+  },
+  {
+   "id": "k236830",
+   "hyoki": "まとめる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k236840",
+   "hyoki": "まとも",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k236700",
+   "hyoki": "窓",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k236770",
+   "hyoki": "窓ガラス",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k236780",
+   "hyoki": "窓際",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "C"
+   ],
+   "reason": "「日がよく当たるところ」は窓際の意味ではなく、書き手が思いうかべた一つの場面。北向きの窓際もある。",
+   "suggest": {
+    "imi": [
+     "まどのすぐそば。"
+    ],
+    "reibun": [
+     "窓際の席で外をながめていた。"
+    ]
+   }
+  },
+  {
+   "id": "k236790",
+   "hyoki": "窓口",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「お金や紙をやりとりする」の「紙」が何か分からない。窓口はもともと小さなまど。",
+   "suggest": {
+    "imi": [
+     "駅や役所などで、係の人がお金や書類をやりとりする小さなまど。"
+    ],
+    "reibun": [
+     "駅の窓口できっぷを買った。"
+    ]
+   }
+  },
+  {
+   "id": "g_マナー",
+   "hyoki": "マナー",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k236910",
+   "hyoki": "まな板",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「野さい」が混ぜ書き。あわせて「下にしくもの」を「板」と書くと何か分かる。",
+   "suggest": {
+    "imi": [
+     "野菜や魚を切るときに、下にしく板。"
+    ],
+    "reibun": [
+     "まな板の上でにんじんを切った。"
+    ]
+   }
+  },
+  {
+   "id": "k236920",
+   "hyoki": "眼",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k236990",
+   "hyoki": "学ぶ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k237020",
+   "hyoki": "間に合う",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「時こく」が混ぜ書き。「時刻」に。",
+   "suggest": {
+    "imi": [
+     "決められた時刻におくれずにつく。",
+     "今あるもので足りる。"
+    ],
+    "reibun": [
+     "走ったので朝の会に間に合った。",
+     "えんぴつは家にあるので間に合う。"
+    ]
+   }
+  },
+  {
+   "id": "k237070",
+   "hyoki": "まぬがれる",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「よくないことに合わずに」の漢字がちがう。この「あう」は出あうの意味で「合う」ではない。",
+   "suggest": {
+    "imi": [
+     "よくないことにあわないで、うまくのがれる。"
+    ],
+    "reibun": [
+     "早めに家を出て、雨にぬれるのをまぬがれた。"
+    ]
+   }
+  },
+  {
+   "id": "k237090",
+   "hyoki": "まね",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k237130",
+   "hyoki": "招く",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文の「たん生日」が混ぜ書き。「誕生日」に。",
+   "suggest": {
+    "imi": [
+     "人をよんで、来てもらう。",
+     "よくないことをおこす。"
+    ],
+    "reibun": [
+     "誕生日会に友だちを招いた。",
+     "よく見ないで走ると、けがを招く。"
+    ]
+   }
+  },
+  {
+   "id": "k237150",
+   "hyoki": "まねる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k237180",
+   "hyoki": "まばたき",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k237190",
+   "hyoki": "まばゆい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k237200",
+   "hyoki": "まばら",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_マフラー",
+   "hyoki": "マフラー",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k237260",
+   "hyoki": "まぶし",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k237270",
+   "hyoki": "まぶしい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k237320",
+   "hyoki": "まほう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k237360",
+   "hyoki": "まま",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k237400",
+   "hyoki": "ままごと",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k237450",
+   "hyoki": "まみれる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k237480",
+   "hyoki": "豆",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k237540",
+   "hyoki": "まめつぶ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_豆電球",
+   "hyoki": "豆電球",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k237570",
+   "hyoki": "まもなく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k237580",
+   "hyoki": "まもの",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k237610",
+   "hyoki": "守る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k237630",
+   "hyoki": "まゆ",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "k237640「まゆ（繭）」と中身が同じで重複している。辞典に「眉」のまゆが一語もないので、noteのないこちらを眉にするのがよい。noteに「眉」、関連語も目・顔などへ直す。",
+   "suggest": {
+    "imi": [
+     "目の上に、弓の形にならんで生えている毛。"
+    ],
+    "reibun": [
+     "にがい薬をのんで、まゆをよせた。"
+    ]
+   }
+  },
+  {
+   "id": "k237640",
+   "hyoki": "まゆ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "k237630のまゆと中身がほぼ同じ。こちらはnoteに「繭」があるので、直すのは向こう側。"
+  },
+  {
+   "id": "k237700",
+   "hyoki": "迷う",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k237780",
+   "hyoki": "まり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k237810",
+   "hyoki": "まりなげ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k237840",
+   "hyoki": "丸",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "一つの意味欄に「また、」で別の意味が二つ入っている。形のことと、○のしるしのことは分ける。",
+   "suggest": {
+    "imi": [
+     "ボールや○のような、かどのない形。",
+     "正しいというときにつける、○のしるし。"
+    ],
+    "reibun": [
+     "画用紙に大きな丸をかいた。",
+     "テストの答えに丸が三つついた。"
+    ]
+   }
+  },
+  {
+   "id": "k237850",
+   "hyoki": "円い",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k237900",
+   "hyoki": "丸太",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k237940",
+   "hyoki": "まるで",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k237950",
+   "hyoki": "まるのみ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k238020",
+   "hyoki": "丸める",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k238090",
+   "hyoki": "回す",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k238110",
+   "hyoki": "回り",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "C"
+   ],
+   "reason": "「周り」（k238110_周り）と意味も読みも同じで見分けがつかない。まわりを取りかこむ意味は「周り」が正しい表記なので、「回り」はまわることの意味にする。関連語も直す。",
+   "suggest": {
+    "imi": [
+     "ぐるぐるとまわること。"
+    ],
+    "reibun": [
+     "こまの回りがおそくなってきた。"
+    ]
+   }
+  },
+  {
+   "id": "k238110_周り",
+   "hyoki": "周り",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "k238110「回り」と意味が同じで見分けがつかない。取りかこむ意味はこちらが正しい表記なので、直すのは「回り」の側。"
+  },
+  {
+   "id": "k238150",
+   "hyoki": "回り道",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k238160",
+   "hyoki": "回る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k238170",
+   "hyoki": "万",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文の「一万円さつ」が混ぜ書き。札は小学校で習うので「一万円札」に。",
+   "suggest": {
+    "imi": [
+     "千を十こ集めた数。"
+    ],
+    "reibun": [
+     "一万円札を初めて見た。"
+    ]
+   }
+  },
+  {
+   "id": "k238190",
+   "hyoki": "万一",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k238200",
+   "hyoki": "満員",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k238230",
+   "hyoki": "満開",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k238220",
+   "hyoki": "まんが",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_満月",
+   "hyoki": "満月",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k238370",
+   "hyoki": "まんじゅう",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「小麦こな」が混ぜ書き。粉は小学校で習うので「小麦粉」に。",
+   "suggest": {
+    "imi": [
+     "小麦粉の皮であんこをつつんで、むしたおかし。"
+    ],
+    "reibun": [
+     "おみやげのまんじゅうを分けて食べた。"
+    ]
+   }
+  },
+  {
+   "id": "k238470",
+   "hyoki": "満足",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k238500",
+   "hyoki": "満点",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文の「かん字」が混ぜ書き。「漢字」に。",
+   "suggest": {
+    "imi": [
+     "テストで、一つもまちがえずに全部の点をとること。"
+    ],
+    "reibun": [
+     "漢字テストで満点をとった。"
+    ]
+   }
+  },
+  {
+   "id": "k238510",
+   "hyoki": "マント",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k238530",
+   "hyoki": "真ん中",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k238540",
+   "hyoki": "万年筆",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k238650",
+   "hyoki": "真ん丸い",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k238740",
+   "hyoki": "身",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k238750",
+   "hyoki": "実",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k238800",
+   "hyoki": "見上げる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k238840",
+   "hyoki": "見合わす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k238860",
+   "hyoki": "見合わせる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k238870",
+   "hyoki": "みいだす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k238920",
+   "hyoki": "見受ける",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k238940",
+   "hyoki": "見失う",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "p_三重県",
+   "hyoki": "三重県",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k238990",
+   "hyoki": "見える",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k239000",
+   "hyoki": "見送り",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k239010",
+   "hyoki": "見送る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k239040",
+   "hyoki": "見落とす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k239090",
+   "hyoki": "見下ろす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k239110",
+   "hyoki": "未解決",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k239240",
+   "hyoki": "みかけ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k239250",
+   "hyoki": "みかける",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k239260",
+   "hyoki": "見方",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k239270",
+   "hyoki": "味方",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_三日月",
+   "hyoki": "三日月",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k239400",
+   "hyoki": "みかん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k239230",
+   "hyoki": "みがく",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "②の例文が意味の言いかえになっている。意味に「練習して」とあるのに例文も「毎日れんしゅうして」で、場面が見えない。",
+   "suggest": {
+    "imi": [
+     "こすってきれいにする。",
+     "練習して、じょうずにする。"
+    ],
+    "reibun": [
+     "ごはんのあとに歯をみがく。",
+     "けん玉のわざをみがいて大会に出た。"
+    ]
+   }
+  },
+  {
+   "id": "k239330",
+   "hyoki": "身構える",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k239350",
+   "hyoki": "身軽",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k239420",
+   "hyoki": "幹",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k239560",
+   "hyoki": "見極め",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k239570",
+   "hyoki": "見極める",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k239440",
+   "hyoki": "右",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「おはしを持つほうの手」と言い切ると、左ききの子には当てはまらない。多くの人は、と書く。",
+   "suggest": {
+    "imi": [
+     "左の反対がわ。おおくの人が、はしを持つほうの手のがわ。"
+    ],
+    "reibun": [
+     "右の手をまっすぐ上げた。"
+    ]
+   }
+  },
+  {
+   "id": "k239450",
+   "hyoki": "右側",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k239490",
+   "hyoki": "右手",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k239610",
+   "hyoki": "見苦しい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k239620",
+   "hyoki": "三毛",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k239720",
+   "hyoki": "みこみ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k239700",
+   "hyoki": "見事",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k239810",
+   "hyoki": "みさき",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_ミシン",
+   "hyoki": "ミシン",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k239850",
+   "hyoki": "短い",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k239870",
+   "hyoki": "みじめ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k240510",
+   "hyoki": "みすぼらしい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k239970",
+   "hyoki": "水",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k239980",
+   "hyoki": "水遊び",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_水入れ",
+   "hyoki": "水入れ",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「絵の具をとくための水」だけに限定すると、筆をあらう水が入らない。図工の水入れはどちらにも使う。",
+   "suggest": {
+    "imi": [
+     "絵の具をとかしたり、筆をあらったりする水を入れる道具。"
+    ],
+    "reibun": [
+     "水入れの水をかえてから絵をかいた。"
+    ]
+   }
+  },
+  {
+   "id": "k240050",
+   "hyoki": "湖",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k240150",
+   "hyoki": "自ら",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k240240",
+   "hyoki": "水車",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k240380",
+   "hyoki": "みずたまり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k240400",
+   "hyoki": "みずでっぽう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k240470",
+   "hyoki": "みずびたし",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k240520",
+   "hyoki": "みずまき",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k240590",
+   "hyoki": "店",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k240710",
+   "hyoki": "見せびらかす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k240750",
+   "hyoki": "見せる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k240770",
+   "hyoki": "みそ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_みそ汁",
+   "hyoki": "みそ汁",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「しる物」は混ぜ書きで、ひらがなの「しる」が「知る」と読めてしまう。",
+   "suggest": {
+    "imi": [
+     "だしにみそをとかして作る、あたたかいしる。"
+    ],
+    "reibun": [
+     "朝ごはんにわかめのみそ汁を飲んだ。"
+    ]
+   }
+  },
+  {
+   "id": "k240780",
+   "hyoki": "みぞ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k240880",
+   "hyoki": "みぞれ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k240920",
+   "hyoki": "満たす",
+   "verdict": "fix",
+   "flags": [
+    "B",
+    "C"
+   ],
+   "reason": "②の「もとめられているだけのものを、そろえる」は五年生には読み取りにくい。声に出すとつかえる。",
+   "suggest": {
+    "imi": [
+     "入れ物をいっぱいにする。",
+     "決められたことに、すべてあてはまる。"
+    ],
+    "reibun": [
+     "バケツに水を満たしてはこんだ。",
+     "三つの決まりを満たした作品だ。"
+    ]
+   }
+  },
+  {
+   "id": "k240900",
+   "hyoki": "見出し",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k240930",
+   "hyoki": "乱す",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k240990",
+   "hyoki": "乱れる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k241000",
+   "hyoki": "道",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k241050",
+   "hyoki": "みちがえる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k241120",
+   "hyoki": "道筋",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_道のり",
+   "hyoki": "道のり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k241160",
+   "hyoki": "みちばた",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k241200",
+   "hyoki": "導く",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k241230",
+   "hyoki": "満ちる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k241260",
+   "hyoki": "三日",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k241480",
+   "hyoki": "三つ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k241510",
+   "hyoki": "みっともない",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "例文が「泣くこと」をみっともないと決めつけていて、辞典の例文にはできない。",
+   "suggest": {
+    "imi": [
+     "人に見られてはずかしいようす。"
+    ],
+    "reibun": [
+     "シャツが出たままでみっともない。"
+    ]
+   }
+  },
+  {
+   "id": "k241240",
+   "hyoki": "みつ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k241270",
+   "hyoki": "見付かる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k241340",
+   "hyoki": "見付ける",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "見出しの表記が「見付ける」。教科書は「見つける」なので、辞典全体でどちらにするか決めたい（意味と例文はこのままでよい）。"
+  },
+  {
+   "id": "k241530",
+   "hyoki": "みつばち",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k241570",
+   "hyoki": "みつめる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_見積もり",
+   "hyoki": "見積もり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k241660",
+   "hyoki": "見通し",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k241750",
+   "hyoki": "認める",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_見取図",
+   "hyoki": "見取図",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k241810",
+   "hyoki": "みとれる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k241770",
+   "hyoki": "緑",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k241780",
+   "hyoki": "緑色",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k241830",
+   "hyoki": "みな",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_見直し",
+   "hyoki": "見直し",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k241870",
+   "hyoki": "みなぎる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k241910",
+   "hyoki": "みなさん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k241940",
+   "hyoki": "港",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「荷物や人がのりおりする」は言葉のねじれ。荷物はのりおりしない。",
+   "suggest": {
+    "imi": [
+     "船がとまって、人や荷物を乗せたりおろしたりするところ。"
+    ],
+    "reibun": [
+     "港で大きな船を見た。"
+    ]
+   }
+  },
+  {
+   "id": "k241950",
+   "hyoki": "南",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k241970",
+   "hyoki": "南十字星",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k242000",
+   "hyoki": "見習う",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k242010",
+   "hyoki": "みなり",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "C"
+   ],
+   "reason": "「かみの形」はひらがなのため紙とも読める。みなりは着ているもののことで、かみの形が中心ではない。",
+   "suggest": {
+    "imi": [
+     "着ている服やくつなどの、見た目のようす。"
+    ],
+    "reibun": [
+     "発表会の日はみなりを整えて行った。"
+    ]
+   }
+  },
+  {
+   "id": "k242020",
+   "hyoki": "見慣れる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k242030",
+   "hyoki": "みにくい",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "意味は「形やすがた」だけなのに、例文はうばい合いという行いのこと。意味と例文が食いちがっている。",
+   "suggest": {
+    "imi": [
+     "形やすがたが、うつくしくないようす。",
+     "することがいやな感じで、見ていられないようす。"
+    ],
+    "reibun": [
+     "物語のまじょはみにくいすがたで出てくる。",
+     "おかしのうばい合いはみにくいと思った。"
+    ]
+   }
+  },
+  {
+   "id": "k242040",
+   "hyoki": "みにつける",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "意味の「練習して」を例文でもくり返していて、例文が意味の言いかえになっている。",
+   "suggest": {
+    "imi": [
+     "練習して、力やわざを自分のものにする。"
+    ],
+    "reibun": [
+     "毎日つづけて逆上がりをみにつける。"
+    ]
+   }
+  },
+  {
+   "id": "k242050",
+   "hyoki": "みぬく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k242060",
+   "hyoki": "みね",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k242090",
+   "hyoki": "身の上",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k242110",
+   "hyoki": "みのがす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k242150",
+   "hyoki": "身の回り",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k242170",
+   "hyoki": "実り",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k242180",
+   "hyoki": "実る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  }
+ ]
+}

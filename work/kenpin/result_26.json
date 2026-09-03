@@ -1,0 +1,1749 @@
+{
+ "summary": {
+  "total": 200,
+  "ok": 168,
+  "flag_A": 11,
+  "flag_B": 2,
+  "flag_C": 15,
+  "flag_D": 6,
+  "comment": "200語のうち32語を直しとした。いちばん多いのは言い回しのほうで、混ぜ書き（時こく・小麦こな・金ぞく・牛にゅう）、一つの意味欄に二つの意味が同居している形（ひびき「…つたわること。その音。」／票「…出す紙。また、その数。」）、ようすを表す言葉を別のようすを表す言葉で説明したもの（ひょいと＝さっと、びくびく＝おどおど）が並んだ。意味そのもののずれも目立ち、書き手が思いうかべた一場面をそのまま定義にしたもの（昼休み＝外で遊べる時間、一時＝楽しく過ごす間）と、意味がせますぎるもの（一つ・一人・ひらひら・ビール＝お酒だと書いていない）が多い。例文が意味と食いちがうもの（広がる「海が広がる」・ふさがる「両手がふさがる」・ひやひや）は6語あった。「日々（ひにち）」は読みが誤りで、意味も例文も次の「日にち」と丸ごと重なっているので、読みから直すか項目を一つにまとめる必要がある。ほかに、なかまの分類（ひな・ひも・広場・ビル・服）と品詞（不潔・不安定・びんぼう・ひやひや・びくびく）の取りちがえが散らばっていた。"
+ },
+ "items": [
+  {
+   "id": "k210700",
+   "hyoki": "一つ",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「1こだけあること」だと「一つしかない」の意味になる。一つは、ものの数が1であること。",
+   "suggest": {
+    "imi": [
+     "ものの数が1こであること。"
+    ],
+    "reibun": [
+     "あめを一つだけもらった。"
+    ]
+   }
+  },
+  {
+   "id": "k210790",
+   "hyoki": "一通り",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k210810",
+   "hyoki": "一時",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「楽しく過ごす」は書き手が思いうかべた一場面。ひとときは楽しいときにかぎらない。同じ表記で読みのちがう「一時（いちじ）」への手がかりもない。",
+   "suggest": {
+    "imi": [
+     "しばらくつづく、みじかいとき。"
+    ],
+    "reibun": [
+     "家族で楽しい一時を過ごした。"
+    ]
+   }
+  },
+  {
+   "id": "k210860",
+   "hyoki": "ひとなつっこい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k210940",
+   "hyoki": "人々",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「おおぜいのみんな」は言葉が重なっていて、声に出すとつかえる。人々は「人」で受ける。",
+   "suggest": {
+    "imi": [
+     "あちこちにいる、おおぜいの人。"
+    ],
+    "reibun": [
+     "駅前は買い物の人々でいっぱいだ。"
+    ]
+   }
+  },
+  {
+   "id": "k211000",
+   "hyoki": "ひとみ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k211070",
+   "hyoki": "一休み",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「していたことをやめて」だと、やめてしまう意味に読める。一休みはちょっと手を止めて休むこと。「少しの間だけらくにする」も言い方が硬い。",
+   "suggest": {
+    "imi": [
+     "していたことをちょっとやめて、体をらくにすること。"
+    ],
+    "reibun": [
+     "山道のとちゅうで一休みした。"
+    ]
+   }
+  },
+  {
+   "id": "k211100",
+   "hyoki": "一人",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「ほかにだれもいない」の意味しかなく、人の数が1という意味が落ちている。関連語に「二人」があるのに、その意味が本文にない（二人は「人の数が2であること」と書かれていて不ぞろい）。",
+   "suggest": {
+    "imi": [
+     "人の数が1であること。",
+     "ほかにだれもいなくて、じぶんだけであること。"
+    ],
+    "reibun": [
+     "はんに女の子が一人いる。",
+     "弟が一人で留守番をした。"
+    ]
+   }
+  },
+  {
+   "id": "k211160",
+   "hyoki": "独り言",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "「そばにだれもいないのに」は言いすぎ。人がいても、相手に向けずに言うのが独り言。例文の「おもちゃに独り言を言う」は、おもちゃに話しかけていて独り言にならない。",
+   "suggest": {
+    "imi": [
+     "聞く相手がいないのに、じぶんで声に出すことば。"
+    ],
+    "reibun": [
+     "弟が小さな声で独り言を言っている。"
+    ]
+   }
+  },
+  {
+   "id": "k211200",
+   "hyoki": "ひとりでに",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k211230",
+   "hyoki": "独りぼっち",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k210260",
+   "hyoki": "ひどい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k210460",
+   "hyoki": "ひどけい",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「時こく」は混ぜ書き。ふりがなが付く辞典なので「時刻」と書く。",
+   "suggest": {
+    "imi": [
+     "太陽の光でできるかげの向きで、時刻を知る道具。"
+    ],
+    "reibun": [
+     "校庭のひどけいでお昼だと分かった。"
+    ]
+   }
+  },
+  {
+   "id": "k211290",
+   "hyoki": "ひな",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "なかまの分類が hito（人）。ひなは鳥の子どもなので ikimono。"
+  },
+  {
+   "id": "k211350",
+   "hyoki": "日なた",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k211360",
+   "hyoki": "ひなたぼっこ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k211380",
+   "hyoki": "ひなまつり",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "B"
+   ],
+   "reason": "ひなまつりは、女の子が元気に育つことや幸せをねがう行事で、「成長をいわう」ではない。「成長」も三年生には硬い。",
+   "suggest": {
+    "imi": [
+     "三月三日に、人形をかざって女の子の幸せをねがう行事。"
+    ],
+    "reibun": [
+     "ひなまつりの人形をだんにかざった。"
+    ]
+   }
+  },
+  {
+   "id": "g_避難",
+   "hyoki": "避難",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_避難訓練",
+   "hyoki": "避難訓練",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_避難所",
+   "hyoki": "避難所",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k211460",
+   "hyoki": "日々",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「日々」はふつう「ひび」と読み、毎日・一日一日のこと。読みが「ひにち」になっているうえ、意味も例文も次の項目「日にち」と同じで丸ごと重複している。読みから直すか、項目を一つにまとめる。",
+   "suggest": {
+    "imi": [
+     "一日一日とすぎていく毎日。"
+    ],
+    "reibun": [
+     "楽しかった夏休みの日々を思い出す。"
+    ]
+   }
+  },
+  {
+   "id": "t_日にち",
+   "hyoki": "日にち",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k211560",
+   "hyoki": "ひねる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_比の値",
+   "hyoki": "比の値",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k211580",
+   "hyoki": "ひのき",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k211680",
+   "hyoki": "日の丸",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k211700",
+   "hyoki": "ひのみやぐら",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k211740",
+   "hyoki": "ひばち",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k211760",
+   "hyoki": "ひばり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k211880",
+   "hyoki": "批評",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k211810",
+   "hyoki": "ひび",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k211860",
+   "hyoki": "ひびき",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「…つたわること。その音。」と、一つの欄に二つの意味が同居している。①②に分ける。",
+   "suggest": {
+    "imi": [
+     "音が広がって、あたりにつたわること。",
+     "広がってつたわってくる音。"
+    ],
+    "reibun": [
+     "たいこのひびきが体育館に広がる。",
+     "おてらのかねのひびきが聞こえた。"
+    ]
+   }
+  },
+  {
+   "id": "k211870",
+   "hyoki": "ひびく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k211910",
+   "hyoki": "ひふ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k212090",
+   "hyoki": "ひま",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k212140",
+   "hyoki": "ひまわり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k212170",
+   "hyoki": "秘密",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k212200",
+   "hyoki": "ひめ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k212210",
+   "hyoki": "悲鳴",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k212240",
+   "hyoki": "ひも",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "なかまの分類が hito（人）。ひもは mono。"
+  },
+  {
+   "id": "k212330",
+   "hyoki": "百",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "学年の目安が4。同じ回に入っている「百の位」は2で、漢字の百も一年。目安がそろっていない。"
+  },
+  {
+   "id": "g_百の位",
+   "hyoki": "百の位",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_百分率",
+   "hyoki": "百分率",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_百葉箱",
+   "hyoki": "百葉箱",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_百科事典",
+   "hyoki": "百科事典",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k212310",
+   "hyoki": "冷やかす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k212440",
+   "hyoki": "冷やす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k212480",
+   "hyoki": "ひやひや",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "意味は「あぶないことになりそうで」なのに、例文のうでずもうの見物にはあぶなさがない。例文で「ひやひやした」と使うので、品詞に「する」がいる。",
+   "suggest": {
+    "imi": [
+     "あぶないことになりそうで、心配で落ち着かないようす。"
+    ],
+    "reibun": [
+     "ボールが顔にとんできてひやひやした。"
+    ]
+   }
+  },
+  {
+   "id": "g_比喩",
+   "hyoki": "比喩",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k212590",
+   "hyoki": "ひょいと",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "ようすを表す言葉を、別のようすを表す言葉「さっと」で説明している。関連語にも「さっと」があり、引いても同じところをぐるぐる回る。",
+   "suggest": {
+    "imi": [
+     "力を入れずに、かるく手足を動かすようす。"
+    ],
+    "reibun": [
+     "兄がひょいとボールを取った。"
+    ]
+   }
+  },
+  {
+   "id": "k212640",
+   "hyoki": "表",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k212660",
+   "hyoki": "票",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「…出す紙。また、その数。」と、一つの欄に二つの意味が同居している。①②に分ける。",
+   "suggest": {
+    "imi": [
+     "せんきょで、えらんだ人の名前を書いて出す紙。",
+     "集まった、その紙の数。"
+    ],
+    "reibun": [
+     "一人ずつ票を箱に入れた。",
+     "学級会で三十票も集まった。"
+    ]
+   }
+  },
+  {
+   "id": "g_評価",
+   "hyoki": "評価",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k212900",
+   "hyoki": "氷原",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k212910",
+   "hyoki": "表現",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k212940",
+   "hyoki": "標語",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "p_兵庫県",
+   "hyoki": "兵庫県",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k212970",
+   "hyoki": "氷山",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k212980",
+   "hyoki": "拍子",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k212990",
+   "hyoki": "表紙",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k213110",
+   "hyoki": "標準",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k213120",
+   "hyoki": "標準語",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k213320",
+   "hyoki": "評判",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k213360",
+   "hyoki": "標本",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "石は「くさらないように」しない。何のために残すのか（調べる・見せる）も落ちている。",
+   "suggest": {
+    "imi": [
+     "調べたり見せたりするために、生き物や石をそのままの形で残したもの。"
+    ],
+    "reibun": [
+     "夏休みに虫の標本を作った。"
+    ]
+   }
+  },
+  {
+   "id": "k213390",
+   "hyoki": "表面",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k212610",
+   "hyoki": "費用",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k213450",
+   "hyoki": "ひよこ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k213660",
+   "hyoki": "平泳ぎ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k213670",
+   "hyoki": "ひらがな",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k213720",
+   "hyoki": "開く",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k213740",
+   "hyoki": "平たい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k213770",
+   "hyoki": "ひらひら",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「落ちるようす」にしぼると、ちょうや旗がひらひらとぶ使い方が入らない。二年生がまず思いうかべるのはちょうのほう。",
+   "suggest": {
+    "imi": [
+     "うすくて軽いものが、ゆれながらとんだり落ちたりするようす。"
+    ],
+    "reibun": [
+     "花びらがひらひらと落ちてきた。"
+    ]
+   }
+  },
+  {
+   "id": "k213830",
+   "hyoki": "ひらめく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k213910",
+   "hyoki": "肥料",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k213950",
+   "hyoki": "昼",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k214000",
+   "hyoki": "ひるがえす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k214050",
+   "hyoki": "昼ご飯",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k214110",
+   "hyoki": "ひるね",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "なかまの分類が kokoro。ひるねは kurashi。"
+  },
+  {
+   "id": "k214120",
+   "hyoki": "昼間",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_昼休み",
+   "hyoki": "昼休み",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「外で遊べる」は晴れた日の一場面。雨の日にも昼休みはある。給食のあとの休み時間だと書けばよい。",
+   "suggest": {
+    "imi": [
+     "給食のあとにある、長い休み時間。"
+    ],
+    "reibun": [
+     "昼休みに校庭でおにごっこをした。"
+    ]
+   }
+  },
+  {
+   "id": "k214190",
+   "hyoki": "比例",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k214240",
+   "hyoki": "広い",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k214280",
+   "hyoki": "拾う",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k214330",
+   "hyoki": "広がる",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "例文の「目の前に青い海が広がっていた」は、「せまかったものが大きくなる」ではない。意味と例文が食いちがっている。使い方が二つあるので分ける。",
+   "suggest": {
+    "imi": [
+     "せまかったものが、大きくなる。",
+     "どこまでも続いて見える。"
+    ],
+    "reibun": [
+     "水たまりが雨で広がった。",
+     "目の前に青い海が広がっていた。"
+    ]
+   }
+  },
+  {
+   "id": "k214340",
+   "hyoki": "広げる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_広さ",
+   "hyoki": "広さ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "p_広島県",
+   "hyoki": "広島県",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k214370",
+   "hyoki": "広場",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "なかまの分類が mono。広場は basho。"
+  },
+  {
+   "id": "k214400",
+   "hyoki": "広まる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k214410",
+   "hyoki": "広める",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_品質",
+   "hyoki": "品質",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_ビーカー",
+   "hyoki": "ビーカー",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k206520",
+   "hyoki": "ビール",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "ビールはお酒。「大人が飲む苦い飲み物」だと、コーヒーやお茶と見分けがつかない。何から作るかも書く。",
+   "suggest": {
+    "imi": [
+     "むぎから作る、あわの立つ苦いお酒。"
+    ],
+    "reibun": [
+     "父が冷えたビールを飲んでいる。"
+    ]
+   }
+  },
+  {
+   "id": "k207980",
+   "hyoki": "びくびく",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "ようすを表す言葉を、別のようすを表す言葉「おどおど」で説明している。例文で「びくびくしていた」と使うので、品詞に「する」がいる。",
+   "suggest": {
+    "imi": [
+     "わるいことが起こりそうで、こわがるようす。"
+    ],
+    "reibun": [
+     "しかられそうでびくびくしていた。"
+    ]
+   }
+  },
+  {
+   "id": "k208730",
+   "hyoki": "美術",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k208930",
+   "hyoki": "ビスケット",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「小麦こな」は混ぜ書き。「粉」は四年で習うので「小麦粉」と書く。",
+   "suggest": {
+    "imi": [
+     "小麦粉とさとうをまぜて焼いた、かたいおかし。"
+    ],
+    "reibun": [
+     "おやつにビスケットを二まい食べた。"
+    ]
+   }
+  },
+  {
+   "id": "g_微生物",
+   "hyoki": "微生物",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_ビタミン",
+   "hyoki": "ビタミン",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k209540",
+   "hyoki": "びっくり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k209820",
+   "hyoki": "びっしょり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k212690",
+   "hyoki": "びょう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k212710",
+   "hyoki": "秒",
+   "verdict": "fix",
+   "flags": [
+    "B"
+   ],
+   "reason": "「みじかいくぎり」では何のことか分からない。「くぎり」も五年生には手ざわりのない言葉。時間のたんいだと言い切る。",
+   "suggest": {
+    "imi": [
+     "時間の長さを表すたんい。六十集まると一分になる。"
+    ],
+    "reibun": [
+     "五十メートルを十秒で走った。"
+    ]
+   }
+  },
+  {
+   "id": "k212730",
+   "hyoki": "病院",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k212810",
+   "hyoki": "病気",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k213060",
+   "hyoki": "病舎",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "なかまの分類が kotogara。病舎はたてものなので ie か basho。"
+  },
+  {
+   "id": "g_秒速",
+   "hyoki": "秒速",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k213280",
+   "hyoki": "平等",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k213290",
+   "hyoki": "病人",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k213980",
+   "hyoki": "ビル",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "なかまの分類が kotoba。ビルは mono か basho。"
+  },
+  {
+   "id": "k214080",
+   "hyoki": "ビルディング",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k214440",
+   "hyoki": "びわ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k214890",
+   "hyoki": "びんぼう",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「読んだ話の家」は指すものがはっきりせず、声に出すとつかえる。品詞の「する」も合わない（びんぼうするとは言わない。名詞・形容動詞）。",
+   "suggest": {
+    "imi": [
+     "お金がなくて、くらしがくるしいこと。"
+    ],
+    "reibun": [
+     "絵本の中の家族は、びんぼうでも明るかった。"
+    ]
+   }
+  },
+  {
+   "id": "k206340",
+   "hyoki": "ピアノ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k206490",
+   "hyoki": "ぴいぴい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "なかまの分類が shakai。鳴き声を表す言葉なので sonota。"
+  },
+  {
+   "id": "k206920",
+   "hyoki": "ぴかぴか",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k206990",
+   "hyoki": "ぴかり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k209400",
+   "hyoki": "ぴちぴち",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k209910",
+   "hyoki": "ぴったり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k212570",
+   "hyoki": "ぴゅうぴゅう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k213600",
+   "hyoki": "ぴょん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k213610",
+   "hyoki": "ぴょんぴょん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k213540",
+   "hyoki": "ぴよぴよ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k214520",
+   "hyoki": "ピン",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "なかまの分類が kazu。ピンは mono。"
+  },
+  {
+   "id": "g_ピンセット",
+   "hyoki": "ピンセット",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「金ぞく」は混ぜ書き。「属」は五年で習うので「金属」と書く。",
+   "suggest": {
+    "imi": [
+     "小さな物をつまんで持ち上げる、細い金属の道具。"
+    ],
+    "reibun": [
+     "ピンセットで種をそっとつまんだ。"
+    ]
+   }
+  },
+  {
+   "id": "g_ファイル",
+   "hyoki": "ファイル",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k215230",
+   "hyoki": "不安",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k215260",
+   "hyoki": "不安定",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "品詞が名詞だけ。意味は「ようす。」で終わり、例文も「不安定で」と使っているので形容動詞がいる。"
+  },
+  {
+   "id": "k215420",
+   "hyoki": "フィルム",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k215280",
+   "hyoki": "不意",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k215450",
+   "hyoki": "風",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "同じ表記で読みのちがう「風（かぜ）」への手がかりがない。子どもは必ずかぜだと思って引く。学年の目安2も、この抽象的な意味には高すぎる。"
+  },
+  {
+   "id": "k215580",
+   "hyoki": "風景",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k215720",
+   "hyoki": "風船",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k215800",
+   "hyoki": "ふうとう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k215850",
+   "hyoki": "夫婦",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k215950",
+   "hyoki": "ふうりん",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「金ぞく」は混ぜ書き。「金属」と書く。",
+   "suggest": {
+    "imi": [
+     "風でゆれて、ちりんと鳴るガラスや金属のかざり。"
+    ],
+    "reibun": [
+     "ふうりんが鳴ると、すずしく感じる。"
+    ]
+   }
+  },
+  {
+   "id": "k215990",
+   "hyoki": "ふうん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k216010",
+   "hyoki": "笛",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k216060",
+   "hyoki": "増える",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_フォークダンス",
+   "hyoki": "フォークダンス",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「おどるおどり」と同じ言葉が重なって、声に出すとつかえる。",
+   "suggest": {
+    "imi": [
+     "みんなで輪になり、音楽に合わせておどること。"
+    ],
+    "reibun": [
+     "運動会でフォークダンスをおどった。"
+    ]
+   }
+  },
+  {
+   "id": "g_フォルダ",
+   "hyoki": "フォルダ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k216180",
+   "hyoki": "深い",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k216190",
+   "hyoki": "不快",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k216320",
+   "hyoki": "ふかす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k216380",
+   "hyoki": "ふかふか",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k216670",
+   "hyoki": "不規則",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k216680",
+   "hyoki": "ふきだす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k216710",
+   "hyoki": "ふきつける",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k216750",
+   "hyoki": "ふきとばす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k216780",
+   "hyoki": "ふきのとう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k216960",
+   "hyoki": "ふきわたる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k217000",
+   "hyoki": "ふく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "なかまの分類が kotoba。風がふく意味なので shizen。"
+  },
+  {
+   "id": "k217010",
+   "hyoki": "ふく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "「漢字では「拭く」」の note がない。hint が「ふく／服／副」なので、二つある「ふく」のどちらかが見分けられない。なかまの分類 shakai も kurashi が合う。"
+  },
+  {
+   "id": "k217030",
+   "hyoki": "服",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "なかまの分類が kazu（数）。服は mono か kurashi。"
+  },
+  {
+   "id": "k217040",
+   "hyoki": "副",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "p_福井県",
+   "hyoki": "福井県",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "p_福岡県",
+   "hyoki": "福岡県",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_複合語",
+   "hyoki": "複合語",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_副菜",
+   "hyoki": "副菜",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k217180",
+   "hyoki": "複雑",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "p_福島県",
+   "hyoki": "福島県",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k217270",
+   "hyoki": "復習",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "なかまの分類が kokoro。復習は kotoba（勉強）側。"
+  },
+  {
+   "id": "k217320",
+   "hyoki": "副食",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k217430",
+   "hyoki": "服装",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k217590",
+   "hyoki": "ふくむ",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文の「牛にゅう」は混ぜ書き。「乳」は六年で習うので「牛乳」と書く。",
+   "suggest": {
+    "imi": [
+     "中に入っている。",
+     "口の中に入れたままにする。"
+    ],
+    "reibun": [
+     "このおかしは牛乳をふくんでいる。",
+     "水を口にふくんでうがいをした。"
+    ]
+   }
+  },
+  {
+   "id": "k217620",
+   "hyoki": "ふくめる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k217720",
+   "hyoki": "ふくらむ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k217760",
+   "hyoki": "ふくれる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k217780",
+   "hyoki": "ふくろう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k217850",
+   "hyoki": "不潔",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "品詞が名詞だけ。意味は「ようす。」で終わり、例文も「不潔だ」と使っているので形容動詞がいる。"
+  },
+  {
+   "id": "k217880",
+   "hyoki": "ふける",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「時こく」は混ぜ書き。「時刻」と書く。",
+   "suggest": {
+    "imi": [
+     "夜がすすんで、おそい時刻になる。"
+    ],
+    "reibun": [
+     "夜がふけるまで本を読んでいた。"
+    ]
+   }
+  },
+  {
+   "id": "k217950",
+   "hyoki": "不幸",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k218000",
+   "hyoki": "不公平",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「人ごとに」は「ひとごと（他人事）」と読めてしまう。反対語の「平等」が「みんなを同じにあつかって、差をつけないようす」なので、対にして書く。",
+   "suggest": {
+    "imi": [
+     "みんなを同じにあつかわないで、差をつけるようす。"
+    ],
+    "reibun": [
+     "一人だけ多いのは不公平だ。"
+    ]
+   }
+  },
+  {
+   "id": "g_符号",
+   "hyoki": "符号",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k218050",
+   "hyoki": "ふさ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k218110",
+   "hyoki": "ふさがる",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "例文の「両手がふさがっている」は、「あなや通り道が物でうまる」意味ではない。意味と例文が食いちがっているので、使い方を二つに分ける。",
+   "suggest": {
+    "imi": [
+     "あなや通り道が、物でうまって通れなくなる。",
+     "手やせきが、ほかのことに使われていてあいていない。"
+    ],
+    "reibun": [
+     "工事で道がふさがっていた。",
+     "にもつで両手がふさがっている。"
+    ]
+   }
+  },
+  {
+   "id": "k218120",
+   "hyoki": "不作",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k218130",
+   "hyoki": "ふさぐ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k218180",
+   "hyoki": "ふさわしい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k218140",
+   "hyoki": "ふざける",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k218200",
+   "hyoki": "節",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "木のからだは「くき」ではなく幹。木の節はえだのあとで（次の項目の節穴の説明どおり）、竹の節とはでき方がちがう。竹にしぼる。",
+   "suggest": {
+    "imi": [
+     "歌の、音の高さの上がり下がり。",
+     "竹などのくきにある、まるくかたいところ。"
+    ],
+    "reibun": [
+     "知らない歌の節を口ずさんだ。",
+     "竹の節と節の間を切った。"
+    ]
+   }
+  },
+  {
+   "id": "k218210",
+   "hyoki": "不死",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k218270",
+   "hyoki": "節穴",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k218300",
+   "hyoki": "不思議",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k218310",
+   "hyoki": "不自然",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_不審者",
+   "hyoki": "不審者",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "「不審者にあった時の練習をした」は言い方がねじれている。何をする練習かが分かる文にする。",
+   "suggest": {
+    "imi": [
+     "あやしいようすで、うろうろしている知らない人。"
+    ],
+    "reibun": [
+     "学校で不審者からにげる練習をした。"
+    ]
+   }
+  },
+  {
+   "id": "k218650",
+   "hyoki": "不親切",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k218410",
+   "hyoki": "不十分",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k218400",
+   "hyoki": "不自由",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k218630",
+   "hyoki": "夫人",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k218730",
+   "hyoki": "ふすま",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k218770",
+   "hyoki": "不正",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k218830",
+   "hyoki": "防ぐ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k218860",
+   "hyoki": "ふせる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k218900",
+   "hyoki": "不足",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k218920",
+   "hyoki": "付属",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "「そのふろく」の「その」が指すものが文の中にない。おまけである付録に何かが付属する、という説明も回りくどい。",
+   "suggest": {
+    "imi": [
+     "主なものについていて、いっしょになっていること。"
+    ],
+    "reibun": [
+     "買った本に、小さな地図が付属していた。"
+    ]
+   }
+  },
+  {
+   "id": "k218950",
+   "hyoki": "ふた",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k219090",
+   "hyoki": "ふたたび",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k219140",
+   "hyoki": "二人",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k218960",
+   "hyoki": "札",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k219160",
+   "hyoki": "ふだん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  }
+ ]
+}

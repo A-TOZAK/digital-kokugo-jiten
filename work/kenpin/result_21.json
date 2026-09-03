@@ -1,0 +1,1752 @@
+{
+ "summary": {
+  "total": 200,
+  "ok": 168,
+  "flag_A": 6,
+  "flag_B": 5,
+  "flag_C": 16,
+  "flag_D": 6,
+  "comment": "全体としてよく書けていて、意味がまるごと別の語になっているものは無かった。いちばん多いのは書き方の傷で、混ぜ書き（牛にゅう・金ぞく・野さい・たんじょう日・じてん車・地いき・せっし方）と、同じ語のくり返し（「水にまぜて水のようにする」「形をつくり、やいて作った」）、一つの欄に「また、」で二つの意味を入れたものが目立つ。次に多いのが、難しい語で易しい語を説明する型で、「特に」「特別」を「とりわけ」、「とかく」を「どうかすると」で説明していて、引いても分からない。意味と例文の食いちがいは六件あり、電気（力の意味なのに例文は明かり）、とじこめる（意味は戸・例文はかご）、届ける（②の例文が①の場面）が代表。そのほか、k175630とk175640の「とこ」が両方ともふとんの意味で見分けがつかない点、とび・鳥・戸口・とびらのthemeちがい、当然・得意のposに形容動詞が無い点、t_／g_で作った語だけカタカナ語のyomiがひらがなになっている点を、直し案とは別に一言ずつ残した。"
+ },
+ "items": [
+  {
+   "id": "k166740",
+   "hyoki": "でたらめ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k167540",
+   "hyoki": "では",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k167560",
+   "hyoki": "デパート",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "デパートは一つの店。「いろいろな店が集まっている」ではショッピングモールの説明になる。売り場が階ごとに分かれている点を書く",
+   "suggest": {
+    "imi": [
+     "いろいろな品物を、階ごとに分けて売っている大きな店。"
+    ],
+    "reibun": [
+     "デパートでお母さんとくつを買った。"
+    ]
+   }
+  },
+  {
+   "id": "k168140",
+   "hyoki": "でむかえる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k168170",
+   "hyoki": "でも",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "posが「その他」。ところが・ところでと同じ接続詞では"
+  },
+  {
+   "id": "k168390",
+   "hyoki": "出る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k168740",
+   "hyoki": "伝記",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k168750",
+   "hyoki": "電気",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "意味は「電気の力」だけなのに、例文の「へやの電気をつける」は明かりの意味。意味と例文が食いちがう",
+   "suggest": {
+    "imi": [
+     "明かりをつけたり、きかいを動かしたりする力。",
+     "へやをてらす明かり。"
+    ],
+    "reibun": [
+     "かん電池から豆電球に電気が流れた。",
+     "へやの電気をつけて本を読んだ。"
+    ]
+   }
+  },
+  {
+   "id": "t_電気自動車",
+   "hyoki": "電気自動車",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_電子黒板",
+   "hyoki": "電子黒板",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「えやじ」はひらがなだけで読みにくい（絵や字）。ふりがなが付く辞典なので漢字で書く。「きかい」も1年には遠い",
+   "suggest": {
+    "imi": [
+     "大きな画面に、絵や字をうつして見せる道具。"
+    ],
+    "reibun": [
+     "電子黒板に今日の問題がうつった。"
+    ]
+   }
+  },
+  {
+   "id": "t_電子マネー",
+   "hyoki": "電子マネー",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "yomiが「でんしまねー」。k番号のカタカナ語（デパート・トマト等）はカタカナのyomiなので、t_／g_の語だけ書き方がちがう"
+  },
+  {
+   "id": "k169140",
+   "hyoki": "電車",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k169250",
+   "hyoki": "でんしょばと",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「ためにかったハト」の「かった」が買った・勝ったに読める。飼うと漢字で書く",
+   "suggest": {
+    "imi": [
+     "足に手紙をむすんで、遠くまでとどけさせるために飼うハト。"
+    ],
+    "reibun": [
+     "昔の人はでんしょばとで手紙を送った。"
+    ]
+   }
+  },
+  {
+   "id": "t_電子レンジ",
+   "hyoki": "電子レンジ",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文の「牛にゅう」が混ぜ書き。牛乳と書く。「きかい」も機械に",
+   "suggest": {
+    "imi": [
+     "食べ物を中に入れて、短い時間であたためる機械。"
+    ],
+    "reibun": [
+     "牛乳を電子レンジであたためた。"
+    ]
+   }
+  },
+  {
+   "id": "k169310",
+   "hyoki": "電信柱",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_電磁石",
+   "hyoki": "電磁石",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k169370",
+   "hyoki": "伝説",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k169390",
+   "hyoki": "伝染",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k169400",
+   "hyoki": "電線",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k169500",
+   "hyoki": "電池",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k169520",
+   "hyoki": "電柱",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_伝統",
+   "hyoki": "伝統",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k169650",
+   "hyoki": "電灯",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_電熱線",
+   "hyoki": "電熱線",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「金ぞく」が混ぜ書き。金属と書く",
+   "suggest": {
+    "imi": [
+     "電気を流すと熱くなる、細い金属の線。"
+    ],
+    "reibun": [
+     "電熱線で発ぽうスチロールを切った。"
+    ]
+   }
+  },
+  {
+   "id": "k169860",
+   "hyoki": "電波",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_でんぷん",
+   "hyoki": "でんぷん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_電流",
+   "hyoki": "電流",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k170230",
+   "hyoki": "電話",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k170270",
+   "hyoki": "戸",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k170390",
+   "hyoki": "問い",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k170420",
+   "hyoki": "問い合わせる",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「たずねて聞く」は同じことを二回言っている",
+   "suggest": {
+    "imi": [
+     "わからないことを、人や店に聞いてたしかめる。"
+    ],
+    "reibun": [
+     "開いている時間を電話で問い合わせた。"
+    ]
+   }
+  },
+  {
+   "id": "t_トイレ",
+   "hyoki": "トイレ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k170620",
+   "hyoki": "とう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k170630",
+   "hyoki": "等",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k170830",
+   "hyoki": "統一",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k171160",
+   "hyoki": "とうき",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「形をつくり、やいて作った」でつくるが二回。声に出すとつかえる",
+   "suggest": {
+    "imi": [
+     "ねん土をこねて形にし、やいて作った入れ物。"
+    ],
+    "reibun": [
+     "町の店でとうきの茶わんを買った。"
+    ]
+   }
+  },
+  {
+   "id": "p_東京都",
+   "hyoki": "東京都",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「日本の中心」があいまい。首都と書く。例文が徳島県とまったく同じ文で、県の話が何も残らない",
+   "suggest": {
+    "imi": [
+     "関東地方にある都。日本の首都で、都庁は新宿区にある。"
+    ],
+    "reibun": [
+     "東京都には、高い建物がたくさんある。"
+    ]
+   }
+  },
+  {
+   "id": "k171190",
+   "hyoki": "討議",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k171410",
+   "hyoki": "統計",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "「統計に表した」は言い方の誤り。統計はとるもの、表すのは表やグラフ",
+   "suggest": {
+    "imi": [
+     "たくさんの数を集めて、全体のようすが分かるようにまとめたもの。"
+    ],
+    "reibun": [
+     "すきな給食を調べて統計をとった。"
+    ]
+   }
+  },
+  {
+   "id": "k171380",
+   "hyoki": "とうげ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_登校班",
+   "hyoki": "登校班",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_等号",
+   "hyoki": "等号",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "j_父さん",
+   "hyoki": "父さん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_東西南北",
+   "hyoki": "東西南北",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k171810",
+   "hyoki": "当時",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k172090",
+   "hyoki": "登場",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_登場人物",
+   "hyoki": "登場人物",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k172380",
+   "hyoki": "当選",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「投票をして、その人に決まる」は投票する側と選ばれる側がねじれている。当選するのは選ばれた人",
+   "suggest": {
+    "imi": [
+     "投票でえらばれて、決まること。",
+     "くじで、あたりを引くこと。"
+    ],
+    "reibun": [
+     "学級委員に当選した。",
+     "くじに当選して、名前をよばれた。"
+    ]
+   }
+  },
+  {
+   "id": "k172390",
+   "hyoki": "当然",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "例文「勝てて当然だ」は形容動詞の使い方。posが副詞だけになっている"
+  },
+  {
+   "id": "k172530",
+   "hyoki": "灯台",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_倒置",
+   "hyoki": "倒置",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k172620",
+   "hyoki": "とうちゃく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k172680",
+   "hyoki": "とうてい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_読点",
+   "hyoki": "読点",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k172780",
+   "hyoki": "尊い",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k172800",
+   "hyoki": "とうとう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k173050",
+   "hyoki": "当番",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k173100",
+   "hyoki": "投票",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k173160",
+   "hyoki": "東部",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k173240",
+   "hyoki": "当分",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k173320",
+   "hyoki": "東北",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_東北地方",
+   "hyoki": "東北地方",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k173420",
+   "hyoki": "とうもろこし",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k173490",
+   "hyoki": "東洋",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k173690",
+   "hyoki": "討論",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k173720",
+   "hyoki": "十",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k173740",
+   "hyoki": "遠い",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k173770",
+   "hyoki": "十日",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文の「たんじょう日」が混ぜ書き。誕生日と書く",
+   "suggest": {
+    "imi": [
+     "月の十番目の日。",
+     "日にちの数が十であること。"
+    ],
+    "reibun": [
+     "三月十日は、ぼくの誕生日だ。",
+     "かぜが治るまでに十日かかった。"
+    ]
+   }
+  },
+  {
+   "id": "k173790",
+   "hyoki": "遠く",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k173830",
+   "hyoki": "通す",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k173950",
+   "hyoki": "遠回り",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k173980",
+   "hyoki": "通り",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k174010",
+   "hyoki": "とおりかかる",
+   "verdict": "fix",
+   "flags": [
+    "B",
+    "D"
+   ],
+   "reason": "説明の「さしかかる」が見出し語より難しい。例文も「公園をとおりかかる」で、中を通る意味に読める（正しくは前を通る）",
+   "suggest": {
+    "imi": [
+     "たまたま、そのときそこを通る。"
+    ],
+    "reibun": [
+     "公園の前をとおりかかると、犬が鳴いた。"
+    ]
+   }
+  },
+  {
+   "id": "k174050",
+   "hyoki": "通り過ぎる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k174080",
+   "hyoki": "とおりぬける",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k174100",
+   "hyoki": "通る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_ト音記号",
+   "hyoki": "ト音記号",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k174130",
+   "hyoki": "都会",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k174160",
+   "hyoki": "とかく",
+   "verdict": "fix",
+   "flags": [
+    "B"
+   ],
+   "reason": "「どうかすると」は5年の子の言葉ではない。関連語にも同じ語が入っていて、引いても分からない",
+   "suggest": {
+    "imi": [
+     "つい、そうなってしまいやすいようす。"
+    ],
+    "reibun": [
+     "弟はとかくねぼうをしがちだ。"
+    ]
+   }
+  },
+  {
+   "id": "k174180",
+   "hyoki": "とかす",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "熱でとかすのと水にとかすのを一つにまとめたため、さとうを湯にとかしても「水のようなもの」にはならず、例文と合わない。二つに分ける",
+   "suggest": {
+    "imi": [
+     "熱を当てて、かたい物を水のようにする。",
+     "こなやつぶを水にまぜて、見えなくする。"
+    ],
+    "reibun": [
+     "なべでバターをとかす。",
+     "さとうを湯にとかして飲んだ。"
+    ]
+   }
+  },
+  {
+   "id": "k174270",
+   "hyoki": "とがる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k174290",
+   "hyoki": "とき",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k174330",
+   "hyoki": "解き明かす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k174340",
+   "hyoki": "ときおり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k174390",
+   "hyoki": "時々",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k174560",
+   "hyoki": "とく",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「水にまぜて水のようにする」で水が二回。声に出すとつかえる",
+   "suggest": {
+    "imi": [
+     "こなや絵の具に水をくわえて、まぜ合わせる。"
+    ],
+    "reibun": [
+     "絵の具を水でといて、色をぬった。"
+    ]
+   }
+  },
+  {
+   "id": "k174570",
+   "hyoki": "解く",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k174580",
+   "hyoki": "説く",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k174590",
+   "hyoki": "得",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k174650",
+   "hyoki": "得意",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "例文②「得意な顔」は形容動詞の使い方。posが名詞だけになっている"
+  },
+  {
+   "id": "p_徳島県",
+   "hyoki": "徳島県",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k174870",
+   "hyoki": "特色",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k174910",
+   "hyoki": "得する",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k175120",
+   "hyoki": "特長",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k175130",
+   "hyoki": "特徴",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_得点",
+   "hyoki": "得点",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k175220",
+   "hyoki": "特に",
+   "verdict": "fix",
+   "flags": [
+    "B"
+   ],
+   "reason": "「とりわけ」は「特に」より難しい語。難しい語で易しい語を説明している",
+   "suggest": {
+    "imi": [
+     "ほかとくらべて、ずっと。"
+    ],
+    "reibun": [
+     "今日は特に暑くて、水を三回飲んだ。"
+    ]
+   }
+  },
+  {
+   "id": "k175310",
+   "hyoki": "特別",
+   "verdict": "fix",
+   "flags": [
+    "B"
+   ],
+   "reason": "3年の語なのに説明が「とりわけ」。特にと同じ理由で難しい語に置きかえているだけ",
+   "suggest": {
+    "imi": [
+     "ふつうとはちがっていて、そのときだけであるようす。"
+    ],
+    "reibun": [
+     "今日は特別に、外で給食を食べた。"
+    ]
+   }
+  },
+  {
+   "id": "k175420",
+   "hyoki": "特有",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k174610",
+   "hyoki": "研ぐ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k175110",
+   "hyoki": "戸口",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "themeがkatachi。戸口は家の一部なのでieでは"
+  },
+  {
+   "id": "k175520",
+   "hyoki": "時計",
+   "verdict": "fix",
+   "flags": [
+    "B"
+   ],
+   "reason": "1年の語なのに「一日のうちの、今がいつか」が抽象的。はりや数字という見えるものを書く",
+   "suggest": {
+    "imi": [
+     "今が何時何分かを、はりや数字で知らせる道具。"
+    ],
+    "reibun": [
+     "時計を見たら、もう八時だった。"
+    ]
+   }
+  },
+  {
+   "id": "k175530",
+   "hyoki": "とけいや",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k175550",
+   "hyoki": "とけはじめる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k175590",
+   "hyoki": "解ける",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k175500",
+   "hyoki": "とげ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k175600",
+   "hyoki": "とげる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k175630",
+   "hyoki": "とこ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k175640",
+   "hyoki": "とこ",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "k175630の「とこ（床）」と意味がほとんど同じで、二つある意味がない。noteが無い方は別の語のはず（themeがbashoなので「ところ」のくだけた言い方か）。※どちらの語かは要確認。もし両方とも床なら一方を消す",
+   "suggest": {
+    "imi": [
+     "場所やときをあらわす言葉を、みじかくした形。"
+    ],
+    "reibun": [
+     "今のとこ、雨はふっていない。"
+    ]
+   }
+  },
+  {
+   "id": "k175730",
+   "hyoki": "とこのま",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k175770",
+   "hyoki": "ところ",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「人や物がいる」は誤り。物は「ある」",
+   "suggest": {
+    "imi": [
+     "人や物がある、その場。",
+     "ちょうどそのとき。"
+    ],
+    "reibun": [
+     "魚がいるところをそっと見た。",
+     "今、家に着いたところだ。"
+    ]
+   }
+  },
+  {
+   "id": "k175790",
+   "hyoki": "ところが",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k175820",
+   "hyoki": "ところで",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k175840",
+   "hyoki": "ところどころ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k175900",
+   "hyoki": "登山",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k175910",
+   "hyoki": "年",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "②「生まれてから今までの数」では何の数か分からない",
+   "suggest": {
+    "imi": [
+     "一月から十二月までの、十二か月のまとまり。",
+     "生まれてから、いくつになったかということ。"
+    ],
+    "reibun": [
+     "新しい年が始まって、はりきっている。",
+     "妹は、年のわりに走るのが速い。"
+    ]
+   }
+  },
+  {
+   "id": "k175920",
+   "hyoki": "都市",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k176190",
+   "hyoki": "図書",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_図書委員",
+   "hyoki": "図書委員",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k176220",
+   "hyoki": "図書館",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k176240",
+   "hyoki": "図書室",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k176250",
+   "hyoki": "年寄り",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k176030",
+   "hyoki": "とじこめる",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "意味は「戸をしめて」なのに例文はかご。戸のないものに使えなくなる",
+   "suggest": {
+    "imi": [
+     "中に入れたまま、外へ出られないようにする。"
+    ],
+    "reibun": [
+     "かごに虫をとじこめてしまった。"
+    ]
+   }
+  },
+  {
+   "id": "k176140",
+   "hyoki": "とじまり",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "意味と例文の両方に「出かける前に」があってくり返しになる。ねる前の戸じまりも入らない",
+   "suggest": {
+    "imi": [
+     "戸やまどをしめて、かぎをかけること。"
+    ],
+    "reibun": [
+     "出かける前に、とじまりをたしかめた。"
+    ]
+   }
+  },
+  {
+   "id": "k176270",
+   "hyoki": "閉じる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k176460",
+   "hyoki": "とたん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k176480",
+   "hyoki": "トタン",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k176440",
+   "hyoki": "とだな",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k176500",
+   "hyoki": "土地",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "p_栃木県",
+   "hyoki": "栃木県",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k176520",
+   "hyoki": "とちゅう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k176630",
+   "hyoki": "特急",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k176770",
+   "hyoki": "とっさ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "p_鳥取県",
+   "hyoki": "鳥取県",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k177010",
+   "hyoki": "トップ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k176840",
+   "hyoki": "とつぜん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k177080",
+   "hyoki": "とても",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k177160",
+   "hyoki": "整う",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k177170",
+   "hyoki": "整える",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_都道府県",
+   "hyoki": "都道府県",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「地いき」が混ぜ書き。地域と書く",
+   "suggest": {
+    "imi": [
+     "日本を四十七に分けた、地域のまとまり。"
+    ],
+    "reibun": [
+     "都道府県の名前をおぼえるゲームをした。"
+    ]
+   }
+  },
+  {
+   "id": "k177110",
+   "hyoki": "届く",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k177120",
+   "hyoki": "届け",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k177130",
+   "hyoki": "届ける",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "例文②「落とし物を先生に届けた」は①（物を持って行ってわたす）の場面で、②の「知らせる」になっていない",
+   "suggest": {
+    "imi": [
+     "物を持って行って、相手にわたす。",
+     "あったことを知らせる。"
+    ],
+    "reibun": [
+     "となりの家にお皿を届けた。",
+     "かぜで休むことを、学校に届けた。"
+    ]
+   }
+  },
+  {
+   "id": "k177180",
+   "hyoki": "とどまる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k177240",
+   "hyoki": "とどろく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k177260",
+   "hyoki": "唱える",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k177280",
+   "hyoki": "となり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k177320",
+   "hyoki": "となりむら",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k177340",
+   "hyoki": "とにかく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k177390",
+   "hyoki": "とのさま",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k177430",
+   "hyoki": "飛ばす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k177470",
+   "hyoki": "とび",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "themeがhito（人）。とびは鳥なのでikimonoでは"
+  },
+  {
+   "id": "k177490",
+   "hyoki": "飛び上がる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k177530",
+   "hyoki": "とびうお",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k177540",
+   "hyoki": "飛び移る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k177550",
+   "hyoki": "飛び起きる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k177580",
+   "hyoki": "とびかかる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k177640",
+   "hyoki": "とびこむ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k177670",
+   "hyoki": "飛び立つ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k177680",
+   "hyoki": "飛び散る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k177690",
+   "hyoki": "飛び付く",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k177720",
+   "hyoki": "とびのく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_跳び箱",
+   "hyoki": "跳び箱",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k177770",
+   "hyoki": "飛び回る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k177790",
+   "hyoki": "とびら",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "themeがkotoba。とびらはie／monoでは"
+  },
+  {
+   "id": "k177810",
+   "hyoki": "飛ぶ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k177930",
+   "hyoki": "とぼしい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k177980",
+   "hyoki": "トマト",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「野さい」が混ぜ書き。野菜と書く（関連語も同じ）",
+   "suggest": {
+    "imi": [
+     "赤くまるい実がなる野菜。夏によくとれる。"
+    ],
+    "reibun": [
+     "畑のトマトが赤くなった。"
+    ]
+   }
+  },
+  {
+   "id": "k178030",
+   "hyoki": "止まる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k178060",
+   "hyoki": "富む",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "「炭で富んでいた」の炭は、子どもにはバーベキューの炭に読める。石炭と書く",
+   "suggest": {
+    "imi": [
+     "お金や物をたくさん持っている。",
+     "あるものが、たくさんふくまれている。"
+    ],
+    "reibun": [
+     "この町は昔、石炭で富んでいた。",
+     "変化に富んだ話を弟にした。"
+    ]
+   }
+  },
+  {
+   "id": "g_とめ",
+   "hyoki": "とめ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k178140",
+   "hyoki": "止める",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文の「じてん車」が混ぜ書き。自転車と書く",
+   "suggest": {
+    "imi": [
+     "動いているものを、動かないようにする。"
+    ],
+    "reibun": [
+     "自転車を門の横に止める。"
+    ]
+   }
+  },
+  {
+   "id": "k178150",
+   "hyoki": "友",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k178250",
+   "hyoki": "ともしび",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k178300",
+   "hyoki": "友達",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k178330",
+   "hyoki": "ともなう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k178340",
+   "hyoki": "ともに",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "p_富山県",
+   "hyoki": "富山県",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k178460",
+   "hyoki": "とら",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_トライアングル",
+   "hyoki": "トライアングル",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「金ぞく」が混ぜ書き。金属と書く（themeもkotobaだが楽器なのでmono）",
+   "suggest": {
+    "imi": [
+     "三角の形をした金属の楽器。ぼうでたたいて鳴らす。"
+    ],
+    "reibun": [
+     "音楽でトライアングルをたたいた。"
+    ]
+   }
+  },
+  {
+   "id": "k178540",
+   "hyoki": "とらえる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k178580",
+   "hyoki": "トラック",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k178710",
+   "hyoki": "とらわれる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k178720",
+   "hyoki": "トランク",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k178770",
+   "hyoki": "鳥",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "themeがie（家）。鳥なのでikimonoでは"
+  },
+  {
+   "id": "k178830",
+   "hyoki": "取り上げる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k178840",
+   "hyoki": "とりあつかい",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「また、人へのせっし方」で一つの欄に別の意味が二つ入っている。①②に分ける。「せっし方」も混ぜ書き",
+   "suggest": {
+    "imi": [
+     "物の使い方や、しまい方。",
+     "人と接するときの、しかた。"
+    ],
+    "reibun": [
+     "ガラスはとりあつかいに気をつける。",
+     "店の人は、お客のとりあつかいがていねいだ。"
+    ]
+   }
+  },
+  {
+   "id": "k178850",
+   "hyoki": "とりあつかう",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「こわさないように使う」は意味がせますぎる。ていねいに扱う場合だけの説明になっていて、名詞の「とりあつかい」（使い方やしまい方）とも食いちがう",
+   "suggest": {
+    "imi": [
+     "道具や品物を、気をつけて使ったりしまったりする。"
+    ],
+    "reibun": [
+     "実験の道具をそっととりあつかう。"
+    ]
+   }
+  },
+  {
+   "id": "k178890",
+   "hyoki": "取り入れ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k178900",
+   "hyoki": "取り入れる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k178980",
+   "hyoki": "とりかえ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k179000",
+   "hyoki": "取り返す",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k179010",
+   "hyoki": "とりかえっこ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k179020",
+   "hyoki": "とりかえる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k179060",
+   "hyoki": "取り囲む",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k179050",
+   "hyoki": "とりかご",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k179140",
+   "hyoki": "取り組む",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k179160",
+   "hyoki": "取り消す",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k179220",
+   "hyoki": "鳥小屋",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k179290",
+   "hyoki": "とりしまる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  }
+ ]
+}

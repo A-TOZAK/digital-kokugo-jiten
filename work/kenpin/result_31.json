@@ -1,0 +1,1745 @@
+{
+ "summary": {
+  "total": 200,
+  "ok": 168,
+  "flag_A": 7,
+  "flag_B": 3,
+  "flag_C": 20,
+  "flag_D": 4,
+  "comment": "「もっと」から「ゆるめる」までの200語。いちばん多かったのは混ぜ書きの取りこぼしで、「たん生日」「野さい」「家ぞく」（2か所）「気もち」「小づつみ」「まに合わない」の7か所。ふりがなが付く辞典なので漢字にそろえた。次に多いのが、意味の言い方が舌足らずで声に出すとつかえるもので、「前あったところへ返す」（もどす）、「人が立って歩く下のところ」（ゆか）、「手や足の先で、五本に分かれて」（指）、「ずっと前から今と同じで」（もともと）がそれにあたる。意味そのものが事実とずれていたのは、湯気を「あたたかい水から」、野球を「遊び」、宿屋を「店」、門を「入り口にある戸」、物置を「小さな部屋」に限った5語で、どれも例文のほうが正しい使い方をしている。説明の言葉が学年に合わないものが3語（矢の「つがえる」、やかんの「つる」、もっとを「さらに」で説明していて、その「さらに」の項が「今までの上に、もっと。」とたがいを説明し合っている）。ほかに、theme の取りちがえが14語（持つ・山・やっぱり・やはり・ゆくえが jikan、門が kazu、宿・やぶ・雪国が hito など）、例文が形容動詞の使い方なのに pos が「名詞」だけの語が4語（やっかい・有害・ゆうしゅう・有名）、「ものさし」と「物差し」が同じ語で二重に立っている取りこぼしがある。"
+ },
+ "items": [
+  {
+   "id": "k250570",
+   "hyoki": "もったいない",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k250630",
+   "hyoki": "もっと",
+   "verdict": "fix",
+   "flags": [
+    "B",
+    "C"
+   ],
+   "reason": "「今よりさらに。」の「さらに」は、その項目が「今までの上に、もっと。」となっていて、二つの語がたがいを説明し合っている。1年生の語なので、ふつうの言葉で言い直したい。",
+   "suggest": {
+    "imi": [
+     "今よりも多く。今よりも強く。"
+    ],
+    "reibun": [
+     "もっと大きな声で読んでみよう。"
+    ]
+   }
+  },
+  {
+   "id": "k250660",
+   "hyoki": "もっとも",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k250480",
+   "hyoki": "持つ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "theme が jikan（時間）。持つは mono か karada が合う。"
+  },
+  {
+   "id": "k250690",
+   "hyoki": "もつれる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k250750",
+   "hyoki": "持て成す",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k250800",
+   "hyoki": "元",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k250900",
+   "hyoki": "求める",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k250910",
+   "hyoki": "もともと",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "意味の二文目「ずっと前から今と同じで。」が言い切りになっておらず、声に出すと途中で切れる。例文の「もともと川だった」は「今のようになる前は」の使い方で、意味ともずれる。",
+   "suggest": {
+    "imi": [
+     "はじめから。前からずっと。"
+    ],
+    "reibun": [
+     "ぼくはもともと本を読むのがすきだ。"
+    ]
+   }
+  },
+  {
+   "id": "k250850",
+   "hyoki": "もどす",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「前あったところへ」は助詞がぬけていて読みにくい。",
+   "suggest": {
+    "imi": [
+     "もとのところへ返す。"
+    ],
+    "reibun": [
+     "読んだ本を本だなにもどした。"
+    ]
+   }
+  },
+  {
+   "id": "k250950",
+   "hyoki": "もどる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k250990",
+   "hyoki": "もの",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k251000",
+   "hyoki": "もの",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「そこにすむ人」の「そこ」が指すものが、意味の中に出てこない。",
+   "suggest": {
+    "imi": [
+     "人。とくに、あることをする人や、あるところにすむ人。"
+    ],
+    "reibun": [
+     "山おくにすむものたちの話を読んだ。"
+    ]
+   }
+  },
+  {
+   "id": "k251050",
+   "hyoki": "物置",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「小さな部屋」に限ると、庭に立っている物置小屋が入らない。例文のスコップは外の物置から出している。",
+   "suggest": {
+    "imi": [
+     "ふだん使わない道具などをしまっておく小屋や部屋。"
+    ],
+    "reibun": [
+     "物置からスコップを出してきた。"
+    ]
+   }
+  },
+  {
+   "id": "k251070",
+   "hyoki": "物音",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k251080",
+   "hyoki": "物覚え",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k251110",
+   "hyoki": "物語",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k251160",
+   "hyoki": "物事",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_ものさし",
+   "hyoki": "ものさし",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "「ものさし」と「物差し」（k251170）が二重に立っている。hint は「同じ読みの別の語」となっているが、別の語ではなく同じ語。どちらかにまとめたい。"
+  },
+  {
+   "id": "k251170",
+   "hyoki": "物差し",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "「ものさし」（g_ものさし）と同じ語が二つ立っている。意味・例文はどちらもよいので、見出しをまとめる判断が要る。"
+  },
+  {
+   "id": "k251190",
+   "hyoki": "物知り",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "意味が「いろいろなことにくわしい人」なのに、例文は「虫にくわしい」と一つのことに限っていて食いちがう。意味の言葉をそのまま例文にも使っていて、場面が見えない。",
+   "suggest": {
+    "imi": [
+     "いろいろなことをよく知っている人。"
+    ],
+    "reibun": [
+     "クラスの物知りに星の名前を聞いた。"
+    ]
+   }
+  },
+  {
+   "id": "k251210",
+   "hyoki": "ものすごい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k251220",
+   "hyoki": "物足りない",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k251260",
+   "hyoki": "ものほしざお",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k251360",
+   "hyoki": "もはや",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「まに合わない」が混ぜ書き。ふりがなが付くので「間に合わない」に。",
+   "suggest": {
+    "imi": [
+     "今となっては、すでに。"
+    ],
+    "reibun": [
+     "もはや走っても間に合わない。"
+    ]
+   }
+  },
+  {
+   "id": "k251370",
+   "hyoki": "もはん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k251400",
+   "hyoki": "もみ",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "意味②の「かわ」がひらがなで、田んぼの話の中では「川」と読める。「皮」に。",
+   "suggest": {
+    "imi": [
+     "山に生える、まっすぐにのびる高い木。冬も緑の葉をつけている。",
+     "皮がついたままの米つぶ。"
+    ],
+    "reibun": [
+     "山道でもみの木を見上げた。",
+     "田んぼでとれたもみをほした。"
+    ]
+   }
+  },
+  {
+   "id": "k251460",
+   "hyoki": "もみじ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k251470",
+   "hyoki": "もむ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k251480",
+   "hyoki": "もめる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k251490",
+   "hyoki": "もめん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k251510",
+   "hyoki": "もも",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k251520",
+   "hyoki": "ももいろ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k251580",
+   "hyoki": "燃やす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k251600",
+   "hyoki": "模様",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k251610",
+   "hyoki": "もよおし",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k251620",
+   "hyoki": "もよおす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k251670",
+   "hyoki": "もらう",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「たん生日」が混ぜ書き。「誕生日」に。",
+   "suggest": {
+    "imi": [
+     "人から物をわたされて、自分の物にする。"
+    ],
+    "reibun": [
+     "誕生日にえんぴつをもらった。"
+    ]
+   }
+  },
+  {
+   "id": "k251680",
+   "hyoki": "もらす",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "例文①が「穴が水をもらす」となっていて、言い方が不自然。水をもらすのは入れ物のほう。",
+   "suggest": {
+    "imi": [
+     "水や空気を、すきまから外へ出してしまう。",
+     "ひみつにしていたことを、うっかり話す。"
+    ],
+    "reibun": [
+     "古い水とうが水をもらしている。",
+     "弟が計画をもらしてしまった。"
+    ]
+   }
+  },
+  {
+   "id": "k251700",
+   "hyoki": "森",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k251710",
+   "hyoki": "もり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k251750",
+   "hyoki": "盛り上がる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k251790",
+   "hyoki": "盛る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k251800",
+   "hyoki": "もる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k251830",
+   "hyoki": "もれる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k251840",
+   "hyoki": "もろい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k251910",
+   "hyoki": "門",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「入り口にある戸」だけだと、戸のない校門が入らない。例文の「学校の門」は出入り口そのもの。theme が kazu（数）になっているのも直したい。",
+   "suggest": {
+    "imi": [
+     "家や学校の、外から中へ入る出入り口。"
+    ],
+    "reibun": [
+     "学校の門の前で友だちを待つ。"
+    ]
+   }
+  },
+  {
+   "id": "k252000",
+   "hyoki": "文句",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k252090",
+   "hyoki": "問題",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "theme が kokoro。問題は kotogara か学びが合う。"
+  },
+  {
+   "id": "k252210",
+   "hyoki": "矢",
+   "verdict": "fix",
+   "flags": [
+    "B"
+   ],
+   "reason": "「つがえる」は4年生には引けない言葉。",
+   "suggest": {
+    "imi": [
+     "弓で飛ばす、先のとがった細いぼう。"
+    ],
+    "reibun": [
+     "的の真ん中に矢が当たった。"
+    ]
+   }
+  },
+  {
+   "id": "k252260",
+   "hyoki": "屋",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「ものを売る店。また、そこで仕事をする人。」と、一つの欄に二つの意味が入っている。①②に分ける。",
+   "suggest": {
+    "imi": [
+     "ものを売る店。",
+     "その店で仕事をしている人。"
+    ],
+    "reibun": [
+     "パン屋のいいにおいがしてきた。",
+     "となりのおじさんは魚屋だ。"
+    ]
+   }
+  },
+  {
+   "id": "k252270",
+   "hyoki": "やあ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k252390",
+   "hyoki": "八百屋",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「野さい」が混ぜ書き。「野菜」に。",
+   "suggest": {
+    "imi": [
+     "野菜やくだものを売っている店。"
+    ],
+    "reibun": [
+     "八百屋できゅうりを買った。"
+    ]
+   }
+  },
+  {
+   "id": "k252490",
+   "hyoki": "やかましい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k252510",
+   "hyoki": "やかん",
+   "verdict": "fix",
+   "flags": [
+    "B"
+   ],
+   "reason": "「つる」は、この辞典では動詞の「つる」しか引けない。やかんの持ち手のことだと5年生には分からない。",
+   "suggest": {
+    "imi": [
+     "湯をわかすための、口と取っ手のついた入れ物。"
+    ],
+    "reibun": [
+     "やかんでお湯をわかしてお茶を入れた。"
+    ]
+   }
+  },
+  {
+   "id": "k252480",
+   "hyoki": "やがて",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k252730",
+   "hyoki": "野球",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "野球は「遊び」ではなくスポーツ。二組に分かれることも書きたい。",
+   "suggest": {
+    "imi": [
+     "九人ずつの二組に分かれ、ボールを打って走り、点を取り合うスポーツ。"
+    ],
+    "reibun": [
+     "休み時間に野球をして遊んだ。"
+    ]
+   }
+  },
+  {
+   "id": "k252540",
+   "hyoki": "やぎ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k252770",
+   "hyoki": "焼く",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "theme が shakai。焼くは台所の言葉なので kurashi か ie が合う。"
+  },
+  {
+   "id": "k252790",
+   "hyoki": "役",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k252800",
+   "hyoki": "約",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「約十分で歩いて着く」は語のならびが乱れていて、声に出すとつかえる。",
+   "suggest": {
+    "imi": [
+     "だいたいの数を表すときに、数の前につける言葉。"
+    ],
+    "reibun": [
+     "家から学校まで約十分かかる。"
+    ]
+   }
+  },
+  {
+   "id": "k252840",
+   "hyoki": "役員",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k252900",
+   "hyoki": "役所",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_約数",
+   "hyoki": "約数",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k252970",
+   "hyoki": "約束",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k252980",
+   "hyoki": "役立つ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k252990",
+   "hyoki": "役立てる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k253020",
+   "hyoki": "役人",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k253030",
+   "hyoki": "役場",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k253060",
+   "hyoki": "薬品",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_約分",
+   "hyoki": "約分",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k253070",
+   "hyoki": "役目",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k253120",
+   "hyoki": "役割",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k253200",
+   "hyoki": "やけど",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k253240",
+   "hyoki": "焼ける",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k253290",
+   "hyoki": "野菜",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k253320",
+   "hyoki": "易しい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k253330",
+   "hyoki": "優しい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_やさしさ",
+   "hyoki": "やさしさ",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「気もち」が混ぜ書き。辞典のほかの語は「気持ち」で書いている。",
+   "suggest": {
+    "imi": [
+     "人の気持ちを考えて、親切にする心。"
+    ],
+    "reibun": [
+     "重い荷物を持ってくれたやさしさがうれしい。"
+    ]
+   }
+  },
+  {
+   "id": "k253340",
+   "hyoki": "やし",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k253370",
+   "hyoki": "やしき",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k253390",
+   "hyoki": "養う",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "意味・例文の「家ぞく」が混ぜ書き。「家族」に。",
+   "suggest": {
+    "imi": [
+     "食べ物やお金を出して、家族のくらしをささえる。",
+     "力や心を、時間をかけて育てる。"
+    ],
+    "reibun": [
+     "おじいさんは畑で家族を養った。",
+     "毎日の読書で、考える力を養う。"
+    ]
+   }
+  },
+  {
+   "id": "k253510",
+   "hyoki": "安い",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k253520",
+   "hyoki": "やすい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k253580",
+   "hyoki": "休み",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_休み時間",
+   "hyoki": "休み時間",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k253590",
+   "hyoki": "休む",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k253610",
+   "hyoki": "休める",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k253760",
+   "hyoki": "やせる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k253790",
+   "hyoki": "やたら",
+   "verdict": "fix",
+   "flags": [
+    "C",
+    "D"
+   ],
+   "reason": "「むやみにするようす」だと、例文の「のどがかわく」が入らない。「むやみ」も5年生には難しい。",
+   "suggest": {
+    "imi": [
+     "ふつうよりずっと多かったり強かったりするようす。"
+    ],
+    "reibun": [
+     "今日はやたらのどがかわく。"
+    ]
+   }
+  },
+  {
+   "id": "k253850",
+   "hyoki": "やっかい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "pos が名詞だけ。例文「やっかいな仕事だ」は形容動詞の使い方。"
+  },
+  {
+   "id": "k253920",
+   "hyoki": "八つ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k253930",
+   "hyoki": "やっつける",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k253950",
+   "hyoki": "やって来る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k253960",
+   "hyoki": "やっと",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k253990",
+   "hyoki": "やっぱり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "theme が jikan（時間）。時間の言葉ではない。"
+  },
+  {
+   "id": "k253820",
+   "hyoki": "やつ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k254060",
+   "hyoki": "やとう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k254020",
+   "hyoki": "宿",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "theme が hito。とまるところなので basho が合う。"
+  },
+  {
+   "id": "k254130",
+   "hyoki": "宿屋",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "宿屋は「店」ではない。ものを売る所ではなく、人をとめる家。同じバッチの「屋」を「ものを売る店」と定義しているので、なおさら合わない。",
+   "suggest": {
+    "imi": [
+     "たびの人をとめて、お金をもらう家。"
+    ],
+    "reibun": [
+     "昔の道ぞいに、古い宿屋があった。"
+    ]
+   }
+  },
+  {
+   "id": "k254170",
+   "hyoki": "やなぎ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k254220",
+   "hyoki": "屋根",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k254250",
+   "hyoki": "やはり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "theme が jikan（時間）。時間の言葉ではない。"
+  },
+  {
+   "id": "k254290",
+   "hyoki": "やぶ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "theme が hito。草や木のことなので shizen が合う。"
+  },
+  {
+   "id": "k254370",
+   "hyoki": "破る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k254410",
+   "hyoki": "破れる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k254420",
+   "hyoki": "敗れる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k254460",
+   "hyoki": "山",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "theme が jikan（時間）。山は shizen が合う。"
+  },
+  {
+   "id": "k254500",
+   "hyoki": "やまおく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "p_山形県",
+   "hyoki": "山形県",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "p_山口県",
+   "hyoki": "山口県",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k254580",
+   "hyoki": "山小屋",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "p_山梨県",
+   "hyoki": "山梨県",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k254790",
+   "hyoki": "山登り",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文の「家ぞく」が混ぜ書き。「家族」に。",
+   "suggest": {
+    "imi": [
+     "山の上を目ざして、歩いてのぼること。"
+    ],
+    "reibun": [
+     "日曜日に家族で山登りをした。"
+    ]
+   }
+  },
+  {
+   "id": "g_山場",
+   "hyoki": "山場",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k254810",
+   "hyoki": "やまばと",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「少し大きな鳥」では、何とくらべて大きいのか分からない。はとのなかまだと書けば正体が分かる。",
+   "suggest": {
+    "imi": [
+     "山や林にすむ、はとのなかまの鳥。ぽうぽうと鳴く。"
+    ],
+    "reibun": [
+     "朝、やまばとの鳴き声が聞こえた。"
+    ]
+   }
+  },
+  {
+   "id": "k254830",
+   "hyoki": "やまびこ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k254870",
+   "hyoki": "山道",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "theme が mono。山道は basho が合う。"
+  },
+  {
+   "id": "k254920",
+   "hyoki": "やみ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "theme が shakai。やみは shizen が合う。"
+  },
+  {
+   "id": "k254990",
+   "hyoki": "やむ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k255020",
+   "hyoki": "やむをえず",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k255040",
+   "hyoki": "やめる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k255080",
+   "hyoki": "やや",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_弥生時代",
+   "hyoki": "弥生時代",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「むらやくに」がひらがなで続いて読みにくい。「村や国」に。",
+   "suggest": {
+    "imi": [
+     "日本で米作りが広まったころ。村や国ができはじめた。"
+    ],
+    "reibun": [
+     "弥生時代の米作りを社会で習った。"
+    ]
+   }
+  },
+  {
+   "id": "k255130",
+   "hyoki": "やり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k255150",
+   "hyoki": "やり方",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k255250",
+   "hyoki": "やりとおす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k255290",
+   "hyoki": "やりなおす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k255330",
+   "hyoki": "やる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k255340",
+   "hyoki": "やれやれ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k255360",
+   "hyoki": "やわらか",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「ふとんがやわらかで」は声に出すとつかえる。ふつうは「やわらかな」の形で使う。",
+   "suggest": {
+    "imi": [
+     "かたくなくて、ふんわりしているようす。"
+    ],
+    "reibun": [
+     "やわらかなふとんで、よくねむれた。"
+    ]
+   }
+  },
+  {
+   "id": "k255370",
+   "hyoki": "やわらかい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k255450",
+   "hyoki": "湯",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k255650",
+   "hyoki": "有益",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k255670",
+   "hyoki": "遊園地",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "theme が mono。遊園地は basho が合う。"
+  },
+  {
+   "id": "k255780",
+   "hyoki": "夕刊",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k255800",
+   "hyoki": "ゆうかん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k255710",
+   "hyoki": "有害",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "pos が名詞だけ。例文「有害な水」は形容動詞の使い方。同じ組みの「有益」は「名詞・形容動詞」になっている。"
+  },
+  {
+   "id": "k255760",
+   "hyoki": "夕方",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k255820",
+   "hyoki": "勇気",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k255900",
+   "hyoki": "夕暮れ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k256000",
+   "hyoki": "夕ご飯",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k256120",
+   "hyoki": "ゆうしゅう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "pos が名詞だけ。例文「ゆうしゅうな成績」は形容動詞の使い方。"
+  },
+  {
+   "id": "k256140",
+   "hyoki": "優勝",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k256150",
+   "hyoki": "友情",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k256180",
+   "hyoki": "友人",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k256370",
+   "hyoki": "夕立",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k256520",
+   "hyoki": "夕飯",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k256530",
+   "hyoki": "夕日",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k256560",
+   "hyoki": "郵便",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k256580",
+   "hyoki": "郵便局",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k256600",
+   "hyoki": "郵便屋",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「小づつみ」が混ぜ書き。「小包」に。theme が kotogara なのも直したい（hito が合う）。",
+   "suggest": {
+    "imi": [
+     "手紙や荷物を、家までとどけてくれる人。"
+    ],
+    "reibun": [
+     "郵便屋さんが小包を持ってきた。"
+    ]
+   }
+  },
+  {
+   "id": "k256620",
+   "hyoki": "夕べ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k256630",
+   "hyoki": "ゆうべ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k256700",
+   "hyoki": "有名",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "pos が名詞だけ。例文「有名だ」は形容動詞の使い方。"
+  },
+  {
+   "id": "k256780",
+   "hyoki": "夕焼け",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k256800",
+   "hyoki": "ゆうゆう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k256890",
+   "hyoki": "有力",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「そうなりそうな」の「そう」が指すものが、意味の中に出てこない。",
+   "suggest": {
+    "imi": [
+     "ほかより力があって、みとめられそうなようす。"
+    ],
+    "reibun": [
+     "クラスで有力な意見が二つ出た。"
+    ]
+   }
+  },
+  {
+   "id": "k256990",
+   "hyoki": "ゆか",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「人が立って歩く下のところ」は言葉がつまっていて読みにくい。",
+   "suggest": {
+    "imi": [
+     "へやの中で、人が立ったり歩いたりする平らなところ。"
+    ],
+    "reibun": [
+     "ぞうきんでゆかをふいた。"
+    ]
+   }
+  },
+  {
+   "id": "k257000",
+   "hyoki": "ゆかい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k257090",
+   "hyoki": "雪",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k257100",
+   "hyoki": "行き",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k257200",
+   "hyoki": "ゆきかき",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k257240",
+   "hyoki": "雪国",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "theme が hito。雪国は basho が合う。"
+  },
+  {
+   "id": "k257320",
+   "hyoki": "ゆきだるま",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k257360",
+   "hyoki": "ゆきづまる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k257370",
+   "hyoki": "雪解け",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k257500",
+   "hyoki": "ゆく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k257520",
+   "hyoki": "ゆくえ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "theme が jikan（時間）。ゆくえは kotogara が合う。"
+  },
+  {
+   "id": "k257550",
+   "hyoki": "行く手",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k257570",
+   "hyoki": "湯気",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「あたたかい水」からは湯気は立たない。わくくらいまであつくなった水から出るもの。",
+   "suggest": {
+    "imi": [
+     "あつくなった水から白く立ちのぼる、けむりのようなもの。"
+    ],
+    "reibun": [
+     "みそしるから湯気が上がっている。"
+    ]
+   }
+  },
+  {
+   "id": "k257590",
+   "hyoki": "ゆさぶる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k257640",
+   "hyoki": "輸出",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k257670",
+   "hyoki": "ゆすぐ",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "意味は「水の中でふって」なのに、例文は口をゆすぐ話で食いちがう。口の使い方は別の意味として立てる。",
+   "suggest": {
+    "imi": [
+     "水の中でふり動かして、よごれを落とす。",
+     "口に水を入れて動かし、はき出す。"
+    ],
+    "reibun": [
+     "タオルを水でゆすいでしぼった。",
+     "歯をみがいて、口をゆすいだ。"
+    ]
+   }
+  },
+  {
+   "id": "k257680",
+   "hyoki": "ゆすぶる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k257760",
+   "hyoki": "ゆする",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k257780",
+   "hyoki": "ゆずる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k257800",
+   "hyoki": "輸送",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k257810",
+   "hyoki": "豊か",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k257850",
+   "hyoki": "油断",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k257870",
+   "hyoki": "ゆっくり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k257880",
+   "hyoki": "ゆったり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k257900",
+   "hyoki": "ゆでる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "theme が shakai。ゆでるは kurashi か ie が合う。"
+  },
+  {
+   "id": "k257960",
+   "hyoki": "輸入",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k257990",
+   "hyoki": "指",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「手や足の先で、五本に分かれてついているもの」は助詞が合っておらず、声に出すとつかえる。",
+   "suggest": {
+    "imi": [
+     "手や足の先に、五本ずつついている細長いもの。"
+    ],
+    "reibun": [
+     "けがをした指にばんそうこうをはった。"
+    ]
+   }
+  },
+  {
+   "id": "k258000",
+   "hyoki": "指折り",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k258030",
+   "hyoki": "指さす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "theme が kokoro。指さすは karada か kotogara が合う。"
+  },
+  {
+   "id": "k258060",
+   "hyoki": "指輪",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k258080",
+   "hyoki": "弓",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「糸を張って」だけでは、何に張るのかが分からず、弓の形が浮かばない。",
+   "suggest": {
+    "imi": [
+     "木や竹をまげて糸を張った、矢を飛ばす道具。"
+    ],
+    "reibun": [
+     "まとをねらって弓を引いた。"
+    ]
+   }
+  },
+  {
+   "id": "k258100",
+   "hyoki": "弓矢",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k258110",
+   "hyoki": "夢",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k258220",
+   "hyoki": "ゆらゆら",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k258240",
+   "hyoki": "ゆり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k258300",
+   "hyoki": "ゆりかご",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k258310",
+   "hyoki": "ゆる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "「ゆる」は今ではほとんど使わない言い方で、例文の「ゆって」は「言って」と読みまちがえやすい。「ゆする」「ゆすぶる」があるので、見出しに残すかどうかを見直したい。"
+  },
+  {
+   "id": "k258320",
+   "hyoki": "ゆるい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k258360",
+   "hyoki": "許し",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k258370",
+   "hyoki": "許す",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k258380",
+   "hyoki": "ゆるむ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k258390",
+   "hyoki": "ゆるめる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  }
+ ]
+}

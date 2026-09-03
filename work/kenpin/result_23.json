@@ -1,0 +1,1852 @@
+{
+ "summary": {
+  "total": 200,
+  "ok": 159,
+  "flag_A": 12,
+  "flag_B": 8,
+  "flag_C": 21,
+  "flag_D": 15,
+  "comment": "いちばん多いのは表記の乱れで、混ぜ書き（野さい・きゅう食・びょう気・びょういん・土よう日・二ばん目・せつ分）が十語以上ある。ふりがなが付く辞典なので、ここは野菜・給食・病気・病院・土曜日・二番目・節分と書ける。次に例文の粗さが目立つ。意味の言い換えのままのもの（二分音符）、意味と逆の場面（残す＝「残さずに飲みほした」）、言葉の誤用（はしごをかべにねかす／燃料を入れかえる）、事実として変なもの（校舎を長い年月かけて建てる）が並ぶ。意味そのもののずれも十二語あり、読みが「ねん」なのに例文が「とし」（年）、十年ごとの意味しか書いていない（年代）、入場を行進だけに狭めた例が代表。ほかに、「日本」がにっぽん・にほんの二見出しでnoteもhintも無く見分けがつかないこと、yomiがカタカナ（ニュース・ネクタイ）とひらがな（ねっと・のーと）で不統一なこと、themeの割り当てのずれ（ねぎ・日本＝hito、肉・ぬるい＝kazu、にる＝shakai）が気になった。ここは意味・例文とは別に一度そろえたほうがよい。"
+ },
+ "items": [
+  {
+   "id": "k184490",
+   "hyoki": "並ぶ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_並べ方",
+   "hyoki": "並べ方",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "算数の「並べ方」を「じゅんばんの組み合わせ」と説明していて、六年で別に学ぶ「組み合わせ」と混ざる。",
+   "suggest": {
+    "imi": [
+     "いくつかのものを、どんな順で一列に置くかということ。"
+    ],
+    "reibun": [
+     "三人の並べ方は全部で六通りある。"
+    ]
+   }
+  },
+  {
+   "id": "k184510",
+   "hyoki": "並べる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k184610",
+   "hyoki": "成り立ち",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k184620",
+   "hyoki": "成り立つ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k184710",
+   "hyoki": "なる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k184720",
+   "hyoki": "なる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k184750",
+   "hyoki": "なるべく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k184760",
+   "hyoki": "なるほど",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k184840",
+   "hyoki": "慣れる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k184850",
+   "hyoki": "縄",
+   "verdict": "fix",
+   "flags": [
+    "B",
+    "D"
+   ],
+   "reason": "「より合わせて」は二年生には重い。例文の「うんどう会で長い縄を引いた」は綱引きに読めるが、綱引きで使うのは綱。",
+   "suggest": {
+    "imi": [
+     "わらやビニールをよって作った、太くて長いひも。"
+    ],
+    "reibun": [
+     "大きな箱を縄でしばって運んだ。"
+    ]
+   }
+  },
+  {
+   "id": "k184860",
+   "hyoki": "なわしろ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k184870",
+   "hyoki": "なわとび",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k184910",
+   "hyoki": "なん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k185290",
+   "hyoki": "なんだか",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k185310",
+   "hyoki": "なんて",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k185340",
+   "hyoki": "南天",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k185330",
+   "hyoki": "なんでも",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k185360",
+   "hyoki": "なんと",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k185390",
+   "hyoki": "何とか",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k185410",
+   "hyoki": "なんとなく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k185430",
+   "hyoki": "なんとも",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k185370",
+   "hyoki": "何度",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「いくつの回か、たずねる言い方」は声に出すとつかえる。",
+   "suggest": {
+    "imi": [
+     "回数をたずねるときの言い方。",
+     "たびたび。くり返すこと。"
+    ],
+    "reibun": [
+     "リレーの練習は何度あるのですか。",
+     "何度も練習してとべるようになった。"
+    ]
+   }
+  },
+  {
+   "id": "g_何番目",
+   "hyoki": "何番目",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k185590",
+   "hyoki": "なんべん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k185670",
+   "hyoki": "二",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k185680",
+   "hyoki": "荷",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k185710",
+   "hyoki": "似合う",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "p_新潟県",
+   "hyoki": "新潟県",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k185740",
+   "hyoki": "兄さん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k185760",
+   "hyoki": "にいちゃん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k185820",
+   "hyoki": "にえる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k185830",
+   "hyoki": "におい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k185840",
+   "hyoki": "におう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k186000",
+   "hyoki": "にかわ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k185880",
+   "hyoki": "苦い",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "例文が意味に出てくる「薬」をそのままくり返していて、場面が見えない。",
+   "suggest": {
+    "imi": [
+     "薬やお茶のような、口の中に残るいやな味がするようす。"
+    ],
+    "reibun": [
+     "ピーマンが苦くて食べられない。"
+    ]
+   }
+  },
+  {
+   "id": "k185910",
+   "hyoki": "にがす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k185920",
+   "hyoki": "二月",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「二ばん目」「せつ分」が混ぜ書き。ふりがなが付く辞典なので二番目・節分と書ける。文末の「つき」も月でよい。",
+   "suggest": {
+    "imi": [
+     "一年の中で二番目にくる、いちばん寒い月。"
+    ],
+    "reibun": [
+     "二月に節分の豆まきをした。"
+    ]
+   }
+  },
+  {
+   "id": "k185930",
+   "hyoki": "苦手",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k186030",
+   "hyoki": "にぎやか",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k186110",
+   "hyoki": "にぎる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k186130",
+   "hyoki": "にぎわう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k186160",
+   "hyoki": "肉",
+   "verdict": "fix",
+   "flags": [
+    "B"
+   ],
+   "reason": "二年の語の意味に「部分」を使っている。",
+   "suggest": {
+    "imi": [
+     "牛やぶたやとりの、食べられるところ。"
+    ],
+    "reibun": [
+     "きょうの給食は肉のおかずだ。"
+    ]
+   }
+  },
+  {
+   "id": "k186170",
+   "hyoki": "にくい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k186190",
+   "hyoki": "肉眼",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k186260",
+   "hyoki": "肉付け",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k186310",
+   "hyoki": "にくむ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k186330",
+   "hyoki": "にくらしい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k186350",
+   "hyoki": "荷車",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k186420",
+   "hyoki": "にげこむ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k186440",
+   "hyoki": "にげだす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k186470",
+   "hyoki": "にげまわる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k186490",
+   "hyoki": "にげる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k186530",
+   "hyoki": "にこにこ",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「いつも笑っている」だと毎日の癖の意味になり、その場の笑顔をいう例文と合わない。",
+   "suggest": {
+    "imi": [
+     "うれしくて、ずっと笑っているようす。"
+    ],
+    "reibun": [
+     "妹がにこにこして走ってきた。"
+    ]
+   }
+  },
+  {
+   "id": "k186570",
+   "hyoki": "にごる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_二酸化炭素",
+   "hyoki": "二酸化炭素",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k186600",
+   "hyoki": "西",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k186610",
+   "hyoki": "にじ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k186740",
+   "hyoki": "にじむ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k186770",
+   "hyoki": "二重",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k186820",
+   "hyoki": "にせ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k186920",
+   "hyoki": "日",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k186940",
+   "hyoki": "日時",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "C"
+   ],
+   "reason": "日時は日にちと時刻のことで、「きまり」ではない。「なんじ」もひらがなのままでぼやける。",
+   "suggest": {
+    "imi": [
+     "行事などをする日にちと時刻。"
+    ],
+    "reibun": [
+     "遠足の日時がプリントに書いてある。"
+    ]
+   }
+  },
+  {
+   "id": "k187020",
+   "hyoki": "日曜",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「土よう日」が混ぜ書き。土曜日と書ける。",
+   "suggest": {
+    "imi": [
+     "土曜日の次にくる、学校が休みの日。"
+    ],
+    "reibun": [
+     "日曜は家族と山に登った。"
+    ]
+   }
+  },
+  {
+   "id": "k187030",
+   "hyoki": "日曜日",
+   "verdict": "fix",
+   "flags": [
+    "B",
+    "C"
+   ],
+   "reason": "「土よう日」が混ぜ書き。一年の語で二文二十七字は長い。",
+   "suggest": {
+    "imi": [
+     "土曜日の次にくる、学校がお休みの日。"
+    ],
+    "reibun": [
+     "日曜日に家族で公園へ行った。"
+    ]
+   }
+  },
+  {
+   "id": "k187090",
+   "hyoki": "日記",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k187170",
+   "hyoki": "日光",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k187180",
+   "hyoki": "にっこり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_日直",
+   "hyoki": "日直",
+   "verdict": "fix",
+   "flags": [
+    "C",
+    "D"
+   ],
+   "reason": "「黒板けし」は道具の名前に読める。意味が「当番」で終わっているのに例文も「日直の当番だ」で、日直が何をするかが分からない。",
+   "suggest": {
+    "imi": [
+     "その日のあいさつや黒板そうじをする当番。"
+    ],
+    "reibun": [
+     "今日は日直だから朝のあいさつをした。"
+    ]
+   }
+  },
+  {
+   "id": "k187300",
+   "hyoki": "日本",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "k187510「日本（にほん）」と同じ語で、意味も重なる。noteもhintも無く、紙面で二つの見出しの見分けがつかない。本来は一つの見出しに二つの読みを示す形にしたい。分けたままにするなら、こちらは読み方の説明にする。themeがhitoなのも直したい。",
+   "suggest": {
+    "imi": [
+     "国の名前「にほん」の、もう一つの読み方。"
+    ],
+    "reibun": [
+     "みんなで「がんばれ日本」とおうえんした。"
+    ]
+   }
+  },
+  {
+   "id": "g_二等辺三角形",
+   "hyoki": "二等辺三角形",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k187470",
+   "hyoki": "にぶい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_二分音符",
+   "hyoki": "二分音符",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "例文「二分音符を二はく分のばす」が意味の言い換えそのもので、場面になっていない。",
+   "suggest": {
+    "imi": [
+     "白いたまにぼうがついた、二はく分のばす音のしるし。"
+    ],
+    "reibun": [
+     "楽ふの中から二分音符を見つけた。"
+    ]
+   }
+  },
+  {
+   "id": "g_二部合唱",
+   "hyoki": "二部合唱",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k187510",
+   "hyoki": "日本",
+   "verdict": "fix",
+   "flags": [
+    "B",
+    "D"
+   ],
+   "reason": "例文の「春夏秋冬の四つの季節」は同じことを二回言っている。二年生に春夏秋冬は重い。themeがhitoなのも直したい。",
+   "suggest": {
+    "imi": [
+     "わたしたちがくらしている、海にかこまれた国。"
+    ],
+    "reibun": [
+     "日本には四つの季節がある。"
+    ]
+   }
+  },
+  {
+   "id": "k187660",
+   "hyoki": "荷物",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k187680",
+   "hyoki": "にゃあ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k187750",
+   "hyoki": "入院",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「びょう気」「びょういん」が混ぜ書き。病気・病院と書ける。",
+   "suggest": {
+    "imi": [
+     "病気やけがをなおすために、しばらく病院でくらすこと。"
+    ],
+    "reibun": [
+     "おじいちゃんが入院したと聞いた。"
+    ]
+   }
+  },
+  {
+   "id": "k187790",
+   "hyoki": "入学",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「その年から、新しくその学校の」と「その」が重なり、読むとつかえる。「その年から」は何の年か分からない。",
+   "suggest": {
+    "imi": [
+     "新しく学校に入って、そこで勉強を始めること。"
+    ],
+    "reibun": [
+     "妹が四月に入学する。"
+    ]
+   }
+  },
+  {
+   "id": "g_入学式",
+   "hyoki": "入学式",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k187940",
+   "hyoki": "入場",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「そろって進んで行くこと」では入場行進だけになり、一人で入場する場合が入らない。意味が狭い。",
+   "suggest": {
+    "imi": [
+     "会や試合をするところの中へ入ること。"
+    ],
+    "reibun": [
+     "運動会の入場で手をふって歩いた。"
+    ]
+   }
+  },
+  {
+   "id": "k187960",
+   "hyoki": "ニュース",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k188090",
+   "hyoki": "入浴",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_入力",
+   "hyoki": "入力",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_にょう",
+   "hyoki": "にょう",
+   "verdict": "fix",
+   "flags": [
+    "B"
+   ],
+   "reason": "三年の語の意味に「部分」を使っている。",
+   "suggest": {
+    "imi": [
+     "漢字の左がわから下へ回るようにつくところ。"
+    ],
+    "reibun": [
+     "しんにょうは、にょうのなかまだ。"
+    ]
+   }
+  },
+  {
+   "id": "k188260",
+   "hyoki": "にらみあう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k188270",
+   "hyoki": "にらみつける",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k188280",
+   "hyoki": "にらむ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k188300",
+   "hyoki": "似る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k188310",
+   "hyoki": "にる",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "煮るは湯やしるの中で火を通すこと。水気が意味に入っていないので焼く・いためると区別がつかない。意味の「やわらかくする」を例文でもくり返している。",
+   "suggest": {
+    "imi": [
+     "食べ物を、湯やしるの中で火にかけて作る。"
+    ],
+    "reibun": [
+     "なべでかぼちゃをあまくにた。"
+    ]
+   }
+  },
+  {
+   "id": "k188330",
+   "hyoki": "庭",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k188340",
+   "hyoki": "庭石",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k188380",
+   "hyoki": "庭先",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k188410",
+   "hyoki": "にわとり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k188430",
+   "hyoki": "庭番",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k188440",
+   "hyoki": "人",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k188480",
+   "hyoki": "人気",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k188510",
+   "hyoki": "人形",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k188520",
+   "hyoki": "にんぎょうしばい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k188540",
+   "hyoki": "人間",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k188640",
+   "hyoki": "人情",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k188660",
+   "hyoki": "にんじん",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「野さい」「きゅう食」が混ぜ書き。野菜・給食と書ける。",
+   "suggest": {
+    "imi": [
+     "土の中でそだつ、細長くてだいだい色の野菜。"
+    ],
+    "reibun": [
+     "給食のにんじんを全部食べた。"
+    ]
+   }
+  },
+  {
+   "id": "k188680",
+   "hyoki": "人数",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k188870",
+   "hyoki": "ぬいつける",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k188920",
+   "hyoki": "ぬう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k188950",
+   "hyoki": "ぬかす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k189020",
+   "hyoki": "ぬかるみ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k189100",
+   "hyoki": "ぬきだす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k189140",
+   "hyoki": "ぬく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k189150",
+   "hyoki": "ぬぐ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k189180",
+   "hyoki": "ぬぐう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k189250",
+   "hyoki": "ぬけだす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k189300",
+   "hyoki": "ぬける",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k189320",
+   "hyoki": "主",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k189370",
+   "hyoki": "ぬすむ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k189390",
+   "hyoki": "布",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k189410",
+   "hyoki": "ぬま",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k189420",
+   "hyoki": "ぬらす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k189490",
+   "hyoki": "ぬりえ",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「またその紙」で一つの意味欄に二つの意味が同居している。遊びと紙で①②に分ける。",
+   "suggest": {
+    "imi": [
+     "線でかいた形の中に、色をつけて楽しむ遊び。",
+     "色をつけて遊ぶための、線だけがかいてある紙。"
+    ],
+    "reibun": [
+     "妹といっしょにぬりえをした。",
+     "本やさんでぬりえを買ってもらった。"
+    ]
+   }
+  },
+  {
+   "id": "k189560",
+   "hyoki": "ぬる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k189570",
+   "hyoki": "ぬるい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k189650",
+   "hyoki": "ぬれる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k189670",
+   "hyoki": "値",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k189680",
+   "hyoki": "根",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k189700",
+   "hyoki": "値上がり",
+   "verdict": "fix",
+   "flags": [
+    "C",
+    "D"
+   ],
+   "reason": "「野さい」が混ぜ書き。例文の「カレーが高い」は家で作るカレーの話とつながらない。",
+   "suggest": {
+    "imi": [
+     "品物のねだんが前より高くなること。"
+    ],
+    "reibun": [
+     "野菜の値上がりが新聞に出ていた。"
+    ]
+   }
+  },
+  {
+   "id": "k189710",
+   "hyoki": "値上げ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k189760",
+   "hyoki": "音色",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k189770",
+   "hyoki": "値打ち",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k189780",
+   "hyoki": "ねえ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k189790",
+   "hyoki": "姉さん",
+   "verdict": "fix",
+   "flags": [
+    "B",
+    "C"
+   ],
+   "reason": "対になる「兄さん」が「年上の男のきょうだい」なのに、こちらだけ「自分より先に生まれた」で型がそろわない。一年生には長い。",
+   "suggest": {
+    "imi": [
+     "年上の女のきょうだいを呼ぶ言葉。"
+    ],
+    "reibun": [
+     "姉さんとおるすばんをした。"
+    ]
+   }
+  },
+  {
+   "id": "k189970",
+   "hyoki": "ねかす",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "「はしごをかべにねかして置いた」は言葉の誤用。かべに立てかけるのは寝かせるとは言わない。",
+   "suggest": {
+    "imi": [
+     "ねむるようにする。",
+     "物を横にたおして置く。"
+    ],
+    "reibun": [
+     "妹をふとんにねかす。",
+     "長いはしごを地面にねかして置いた。"
+    ]
+   }
+  },
+  {
+   "id": "k189870",
+   "hyoki": "願い",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k189930",
+   "hyoki": "願う",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k190000",
+   "hyoki": "ねぎ",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「野さい」が混ぜ書き。野菜と書ける。themeがhitoなのも直したい。",
+   "suggest": {
+    "imi": [
+     "細長くて、白いところと緑のところがある野菜。"
+    ],
+    "reibun": [
+     "みそしるにねぎを入れた。"
+    ]
+   }
+  },
+  {
+   "id": "k190050",
+   "hyoki": "ネクタイ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k190100",
+   "hyoki": "ねこ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k190230",
+   "hyoki": "ねころぶ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k190250",
+   "hyoki": "値下げ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k190280",
+   "hyoki": "ねじ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k190400",
+   "hyoki": "ねじる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k190460",
+   "hyoki": "ねずみ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k190470",
+   "hyoki": "ねずみいろ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k190510",
+   "hyoki": "ねそべる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k190540",
+   "hyoki": "ねたむ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k190570",
+   "hyoki": "ねだる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k190580",
+   "hyoki": "値段",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k190740",
+   "hyoki": "熱する",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k190770",
+   "hyoki": "熱帯",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k190780",
+   "hyoki": "熱中",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_ネット",
+   "hyoki": "ネット",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k190590",
+   "hyoki": "熱",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k190900",
+   "hyoki": "ねどこ",
+   "verdict": "fix",
+   "flags": [
+    "B",
+    "C"
+   ],
+   "reason": "ベッドは「しく」ものではない。例文の「目がさえている」は三年には重い言い回し。",
+   "suggest": {
+    "imi": [
+     "ねむるためにととのえた、ふとんやベッド。"
+    ],
+    "reibun": [
+     "ねどこに入ってもなかなかねむれない。"
+    ]
+   }
+  },
+  {
+   "id": "k191040",
+   "hyoki": "ねばる",
+   "verdict": "fix",
+   "flags": [
+    "C",
+    "D"
+   ],
+   "reason": "①の例文が「ねばりつく」で別の言葉になっている。意味は「さいご」、例文は「最後」で同じ語の書き方がそろっていない。",
+   "suggest": {
+    "imi": [
+     "やわらかくてよくくっつき、なかなかはなれない。",
+     "あきらめないで、最後までがんばる。"
+    ],
+    "reibun": [
+     "つきたてのもちが手にねばる。",
+     "最後までねばって一点を返した。"
+    ]
+   }
+  },
+  {
+   "id": "k191070",
+   "hyoki": "ねぼう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k191120",
+   "hyoki": "ねむい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k191130",
+   "hyoki": "ねむがりや",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k191180",
+   "hyoki": "ねむる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k191200",
+   "hyoki": "根元",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k191210",
+   "hyoki": "根雪",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k191220",
+   "hyoki": "ねらい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k191230",
+   "hyoki": "ねらう",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "C",
+    "D"
+   ],
+   "reason": "「きかい」がひらがなで、機械と読めてしまう。②の「きかいを待つ」と例文「一位をねらって毎日走りこんだ」は中身が合っていない。",
+   "suggest": {
+    "imi": [
+     "当てようとして、じっと目を向ける。",
+     "手に入れようと、目当てにしてがんばる。"
+    ],
+    "reibun": [
+     "まとをねらってボールを投げた。",
+     "一位をねらって毎日走りこんだ。"
+    ]
+   }
+  },
+  {
+   "id": "k191300",
+   "hyoki": "ねる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k191310",
+   "hyoki": "練る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k191340",
+   "hyoki": "年",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "読みは「ねん」なのに、例文の「年がかわって」「年をとっても」はどちらも「とし」と読む。②の「生まれてからの月日」も「とし」の意味で、この見出しに置くと読み分けの手本にならない。年齢の意味は「とし」の見出しへ移したい。",
+   "suggest": {
+    "imi": [
+     "一月から十二月までの、三百六十五日のまとまり。",
+     "学校で、何年生かを表す言い方。"
+    ],
+    "reibun": [
+     "学校は来年で百年になる。",
+     "兄は六年で、ぼくは三年だ。"
+    ]
+   }
+  },
+  {
+   "id": "k191350",
+   "hyoki": "念",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k191400",
+   "hyoki": "年賀状",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k191500",
+   "hyoki": "年月",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "校舎は長い年月をかけて建てるものではないので、例文が事実として変。",
+   "suggest": {
+    "imi": [
+     "いくつもの季節がすぎていく、長い時。"
+    ],
+    "reibun": [
+     "町のようすが長い年月でかわった。"
+    ]
+   }
+  },
+  {
+   "id": "g_燃焼",
+   "hyoki": "燃焼",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k191590",
+   "hyoki": "年中",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k191670",
+   "hyoki": "年代",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「十ずつのまとまり」は一九九〇年代のような言い方だけの意味。例文の「土器の年代」はいつごろのものかという意味で、意味と例文が食いちがう。",
+   "suggest": {
+    "imi": [
+     "できごとやものが、いつごろのものかを表す時のまとまり。"
+    ],
+    "reibun": [
+     "土器の年代を調べて表にした。"
+    ]
+   }
+  },
+  {
+   "id": "k191710",
+   "hyoki": "粘土",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k191750",
+   "hyoki": "ねんね",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k191770",
+   "hyoki": "ねんねん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k191790",
+   "hyoki": "ねんのため",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「もう一度たしかめておく」だけでは、かさを持っていく例文（もしもの用心）に合わない。",
+   "suggest": {
+    "imi": [
+     "まちがいやもしものことがないように用心する、という意味。"
+    ],
+    "reibun": [
+     "ねんのためかさを持っていく。"
+    ]
+   }
+  },
+  {
+   "id": "g_年表",
+   "hyoki": "年表",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k191900",
+   "hyoki": "燃料",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "燃料は「入れかえる」ではなく「入れる」。言葉の使い方がずれている。",
+   "suggest": {
+    "imi": [
+     "火をつけて、あかりや熱や力をとり出すもとになるもの。"
+    ],
+    "reibun": [
+     "船に燃料を入れて港を出た。"
+    ]
+   }
+  },
+  {
+   "id": "k191930",
+   "hyoki": "野",
+   "verdict": "fix",
+   "flags": [
+    "B"
+   ],
+   "reason": "「野をわたる風が気もちよかった」は大人の文語調で、二年生が言う文になっていない。",
+   "suggest": {
+    "imi": [
+     "家や田畑がなく、草がひろびろとはえているところ。"
+    ],
+    "reibun": [
+     "広い野に出て虫をつかまえた。"
+    ]
+   }
+  },
+  {
+   "id": "k191970",
+   "hyoki": "脳",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k192010",
+   "hyoki": "農園",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「野さい」が混ぜ書き。野菜と書ける。",
+   "suggest": {
+    "imi": [
+     "くだものや野菜を育てて売る、広い畑。"
+    ],
+    "reibun": [
+     "農園でいちごつみを体験した。"
+    ]
+   }
+  },
+  {
+   "id": "k192020",
+   "hyoki": "農家",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「野さい」が混ぜ書き。野菜と書ける。",
+   "suggest": {
+    "imi": [
+     "田や畑で米や野菜を作っている家。"
+    ],
+    "reibun": [
+     "農家の人に米作りの話を聞いた。"
+    ]
+   }
+  },
+  {
+   "id": "k192070",
+   "hyoki": "農業",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "C"
+   ],
+   "reason": "「野さい」が混ぜ書き。牛は田や畑で育てるものではないので、作物と家ちくを分けて書く。",
+   "suggest": {
+    "imi": [
+     "田や畑で米や野菜を作ったり、牛やぶたを育てたりする仕事。"
+    ],
+    "reibun": [
+     "おじいさんは農業をしている。"
+    ]
+   }
+  },
+  {
+   "id": "k192140",
+   "hyoki": "農作物",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「野さい」が混ぜ書き。野菜と書ける。",
+   "suggest": {
+    "imi": [
+     "田や畑で育てて、食べたり売ったりする米や野菜。"
+    ],
+    "reibun": [
+     "大雨で農作物がだめになった。"
+    ]
+   }
+  },
+  {
+   "id": "k192200",
+   "hyoki": "農場",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k192230",
+   "hyoki": "農村",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k192340",
+   "hyoki": "農夫",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k192360",
+   "hyoki": "農民",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k192390",
+   "hyoki": "能率",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k192410",
+   "hyoki": "能力",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "意味は「その人」と人に限っているのに、例文はイルカ。生き物にも使える言葉なので意味の側を広げる。",
+   "suggest": {
+    "imi": [
+     "その人や生き物ができることの、大きさや強さ。"
+    ],
+    "reibun": [
+     "イルカは音を聞き分ける能力が高い。"
+    ]
+   }
+  },
+  {
+   "id": "k192460",
+   "hyoki": "ノート",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_ノート",
+   "hyoki": "ノート",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k192480",
+   "hyoki": "のがれる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k192500",
+   "hyoki": "のぎく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k192580",
+   "hyoki": "のける",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k192600",
+   "hyoki": "のこぎり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k192610",
+   "hyoki": "残す",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "例文が「残さずに飲みほした」で、残すの意味と逆の場面になっている。",
+   "suggest": {
+    "imi": [
+     "全部を使わないで、あとに少しとっておく。"
+    ],
+    "reibun": [
+     "おかずを半分残して弟にあげた。"
+    ]
+   }
+  },
+  {
+   "id": "k192630",
+   "hyoki": "のこらず",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k192640",
+   "hyoki": "残り",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k192670",
+   "hyoki": "残る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k192750",
+   "hyoki": "乗せる",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「上に置く。車や船の中に入れる。」で一つの意味欄に二つの意味が同居している。①②に分ける。",
+   "suggest": {
+    "imi": [
+     "物や人を、何かの上に置く。",
+     "人や物を車や船の中に入れて運ぶ。"
+    ],
+    "reibun": [
+     "お皿にパンを乗せて運んだ。",
+     "バスに一年生を乗せて出発した。"
+    ]
+   }
+  },
+  {
+   "id": "k192770",
+   "hyoki": "のぞきこむ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  }
+ ]
+}

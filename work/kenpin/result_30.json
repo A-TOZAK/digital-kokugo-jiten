@@ -1,0 +1,1711 @@
+{
+ "summary": {
+  "total": 200,
+  "ok": 172,
+  "flag_A": 8,
+  "flag_B": 2,
+  "flag_C": 14,
+  "flag_D": 6,
+  "comment": "200語のうち28語を直した。いちばん多いのは、一つの意味欄に二つの意味を入れている形（見張り・もうしこみ・毛筆・もぐもぐ）と、混ぜ書きの残り（地いき・牛にゅう・合かく・たい長。本体データはどれも漢字で統一されている）。次に多いのが、意味が事実と合っていないもの。面積を長方形の求め方だけで説明し、脈を「血の流れが打つ」と書き、さいころの面に「数が書いてある」と書き、向きの意味が例文の「風の向き」と食いちがっていた。動詞の項目なのに例文が名詞形になっているもの（みまう→みまいに行った、見回る→見回りに来た）も2件あった。直しでは片づかない問題として、なかまの分類（耳＝場所、虫＝人、向こう＝時間）と学年の目安（見守り2年／見守る6年）の信用度、同じ語を二つ立てている項目（めあて／目当て、メモが2つ、むぎわらぼう／むぎわらぼうし）、カタカナ見出しの読みがひらがなとカタカナで割れていることを、まとめて見直したい。"
+ },
+ "items": [
+  {
+   "id": "k242250",
+   "hyoki": "見晴らし",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k242260",
+   "hyoki": "見張り",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "一つの意味欄に「こと」と「その役目の人」の二つが同居している。①②に分ける。",
+   "suggest": {
+    "imi": [
+     "あやしいことがないか、気をつけて見ていること。",
+     "あやしくないかを見て、知らせる役目の人。"
+    ],
+    "reibun": [
+     "かくれんぼで一人が見張りをした。",
+     "入り口に見張りが二人立っていた。"
+    ]
+   }
+  },
+  {
+   "id": "k242280",
+   "hyoki": "みぶり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k242300",
+   "hyoki": "身分",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k242330",
+   "hyoki": "見本",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k242340",
+   "hyoki": "みまい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k242350",
+   "hyoki": "みまう",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "動詞の項目なのに例文が名詞形「みまいに行った」。名詞「みまい」の例文と同じ場面で、動詞の手本になっていない。",
+   "suggest": {
+    "imi": [
+     "病気やけがの人をたずねて、はげます。",
+     "よくないことが、おそいかかる。"
+    ],
+    "reibun": [
+     "入院した友だちをみまった。",
+     "大雨に町がみまわれた。"
+    ]
+   }
+  },
+  {
+   "id": "t_見守り",
+   "hyoki": "見守り",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k242390",
+   "hyoki": "見守る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "見守り（t_見守り）が2年、見守るが6年。同じなかまの言葉で学年の目安が開きすぎている。"
+  },
+  {
+   "id": "k242400",
+   "hyoki": "見回す",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k242420",
+   "hyoki": "見回る",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "動詞の項目なのに例文が名詞形「見回りに来た」。動詞の使い方が伝わらない。",
+   "suggest": {
+    "imi": [
+     "あちこち歩いて、ようすをたしかめる。"
+    ],
+    "reibun": [
+     "先生が教室を見回って声をかけた。"
+    ]
+   }
+  },
+  {
+   "id": "g_未満",
+   "hyoki": "未満",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「その数を入れないこと」が何に入れないのか分からない。二文に分けて言い切る。",
+   "suggest": {
+    "imi": [
+     "ある数より小さいこと。その数は入らない。"
+    ],
+    "reibun": [
+     "十未満の数を全部書き出した。"
+    ]
+   }
+  },
+  {
+   "id": "k242440",
+   "hyoki": "耳",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "なかまの分類が basho（場所・方向）。体の部分なので karada が合う。"
+  },
+  {
+   "id": "k242680",
+   "hyoki": "脈",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "打つのは血の流れではなく血管。「とくとく」も脈の音として不自然。",
+   "suggest": {
+    "imi": [
+     "心臓が血を送るたびに、血管が打つように動くこと。"
+    ],
+    "reibun": [
+     "走ったあと手首で脈をはかった。"
+    ]
+   }
+  },
+  {
+   "id": "g_脈拍",
+   "hyoki": "脈拍",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k242670",
+   "hyoki": "宮",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "p_宮城県",
+   "hyoki": "宮城県",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k242710",
+   "hyoki": "みやげ",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「家の人に買って帰るもの」は狭い。友だちや先生にわたすみやげが入らず、例文（もらった側）とも合いにくい。",
+   "suggest": {
+    "imi": [
+     "出かけた先で買って帰って、人にあげるもの。"
+    ],
+    "reibun": [
+     "旅行のみやげにおかしをもらった。"
+    ]
+   }
+  },
+  {
+   "id": "k242720",
+   "hyoki": "都",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "p_宮崎県",
+   "hyoki": "宮崎県",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k242750",
+   "hyoki": "見破る",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「たしかめて分かる」だと調べて確認する意味になる。見破るは、かくれているものに気づくこと。",
+   "suggest": {
+    "imi": [
+     "かくされたうそやしかけに気づく。"
+    ],
+    "reibun": [
+     "手品のしかけを見破ってしまった。"
+    ]
+   }
+  },
+  {
+   "id": "k242810",
+   "hyoki": "みょう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k242880",
+   "hyoki": "名字",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k242950",
+   "hyoki": "明日",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k243020",
+   "hyoki": "身寄り",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k243030",
+   "hyoki": "未来",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k243110",
+   "hyoki": "みる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k243130",
+   "hyoki": "ミルク",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "関連語が混ぜ書きの「牛にゅう」（本体データは「牛乳」）。読みもカタカナで、ほかのカタカナ見出しとそろっていない。"
+  },
+  {
+   "id": "k243150",
+   "hyoki": "みるみる",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "擬態語を別の擬態語（どんどん）で説明している。",
+   "suggest": {
+    "imi": [
+     "見ているうちに、はやく変わっていくようす。"
+    ],
+    "reibun": [
+     "雨がふって川の水がみるみる増えた。"
+    ]
+   }
+  },
+  {
+   "id": "k243190",
+   "hyoki": "見分ける",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k243220",
+   "hyoki": "みわたす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k243320",
+   "hyoki": "民主主義",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k243420",
+   "hyoki": "みんな",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_民謡",
+   "hyoki": "民謡",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文が混ぜ書きの「地いき」。本体データは「地域」で統一されている。",
+   "suggest": {
+    "imi": [
+     "その土地でむかしから歌いつがれてきた歌。"
+    ],
+    "reibun": [
+     "音楽の時間に地域の民謡を歌った。"
+    ]
+   }
+  },
+  {
+   "id": "k243490",
+   "hyoki": "六日",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k243660",
+   "hyoki": "向かう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k243670",
+   "hyoki": "むかえ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k243680",
+   "hyoki": "むかえる",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "②の「来るのを待つ」と例文「新しい年をむかえた」（もうその時になっている）が食いちがう。",
+   "suggest": {
+    "imi": [
+     "来た人を待ち受けて、中へ入れる。",
+     "その日や時になる。"
+    ],
+    "reibun": [
+     "げんかんでお客さんをむかえた。",
+     "家族みんなで新しい年をむかえた。"
+    ]
+   }
+  },
+  {
+   "id": "k243700",
+   "hyoki": "昔",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k243730",
+   "hyoki": "昔話",
+   "verdict": "fix",
+   "flags": [
+    "B"
+   ],
+   "reason": "一年の見出しに「語りつがれてきた」は難しい。受け身の言い方をやめる。",
+   "suggest": {
+    "imi": [
+     "大むかしからつたわっている、お話。"
+    ],
+    "reibun": [
+     "図書室で昔話の本を借りた。"
+    ]
+   }
+  },
+  {
+   "id": "k243800",
+   "hyoki": "無関係",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k243610",
+   "hyoki": "無害",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k243820",
+   "hyoki": "向き",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "①「前になっている方」だと、例文の「風の向き」に当てはまらない（風に前はない）。進む方も入れる。",
+   "suggest": {
+    "imi": [
+     "正面になっている方。また、風などが進む方。",
+     "その人や物にぴったり合っていること。"
+    ],
+    "reibun": [
+     "風の向きが北に変わった。",
+     "この本は低学年向きに書いてある。"
+    ]
+   }
+  },
+  {
+   "id": "g_無機質",
+   "hyoki": "無機質",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文が混ぜ書きの「牛にゅう」。本体データは「牛乳」で統一されている。",
+   "suggest": {
+    "imi": [
+     "カルシウムや鉄など、ほねや歯をつくるもとになる養分。"
+    ],
+    "reibun": [
+     "牛乳には無機質が多くふくまれる。"
+    ]
+   }
+  },
+  {
+   "id": "k243840",
+   "hyoki": "麦",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k243960",
+   "hyoki": "麦畑",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k243990",
+   "hyoki": "むぎふみ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k244070",
+   "hyoki": "むぎわら",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k244090",
+   "hyoki": "むぎわらぼう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "k244100「むぎわらぼうし」とほとんど同じ項目。見出しを一つにまとめたい。"
+  },
+  {
+   "id": "k244100",
+   "hyoki": "むぎわらぼうし",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k244110",
+   "hyoki": "向く",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k244120",
+   "hyoki": "むく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k244140",
+   "hyoki": "報いる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k244170",
+   "hyoki": "むくどり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k244200",
+   "hyoki": "むくむく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k244250",
+   "hyoki": "向ける",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k244300",
+   "hyoki": "むこ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k244320",
+   "hyoki": "向こう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "なかまの分類が jikan（時間）。basho が合う。"
+  },
+  {
+   "id": "k244340",
+   "hyoki": "向こう側",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k244350",
+   "hyoki": "向こう岸",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k244390",
+   "hyoki": "無言",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k244490",
+   "hyoki": "虫",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "なかまの分類が hito（人・家族・なかま）。ikimono が合う。"
+  },
+  {
+   "id": "k244530",
+   "hyoki": "蒸し暑い",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k244670",
+   "hyoki": "虫めがね",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k244880",
+   "hyoki": "むしる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k244890",
+   "hyoki": "むしろ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "hintの「同じ読みの別の語：むしろ」が自分自身を指していて、見分けの助けになっていない。"
+  },
+  {
+   "id": "k244700",
+   "hyoki": "むじゃき",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k244960",
+   "hyoki": "蒸す",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k244970",
+   "hyoki": "無数",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "例文は「無数の星」で名詞の使い方。品詞が形容動詞だけになっている。"
+  },
+  {
+   "id": "k245010",
+   "hyoki": "むすこ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k245020",
+   "hyoki": "結び",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k245030",
+   "hyoki": "結び付き",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k245050",
+   "hyoki": "結び付ける",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k245060",
+   "hyoki": "結ぶ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k245080",
+   "hyoki": "むすめ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k244980",
+   "hyoki": "難しい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k245140",
+   "hyoki": "無責任",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k245220",
+   "hyoki": "無造作",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k245230",
+   "hyoki": "むだ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k245300",
+   "hyoki": "むち",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k245330",
+   "hyoki": "むちゃ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k245350",
+   "hyoki": "夢中",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k245390",
+   "hyoki": "むっくり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k245400",
+   "hyoki": "六つ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "なかまの分類が jikan（時間）。kazu が合う。"
+  },
+  {
+   "id": "k245560",
+   "hyoki": "胸",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文が混ぜ書きの「合かく」。本体データは「合格」で統一されている。",
+   "suggest": {
+    "imi": [
+     "首とおなかの間の、体の前の方。",
+     "心や気持ちのあるところ。"
+    ],
+    "reibun": [
+     "マラソンのあと胸がどきどきした。",
+     "合格を聞いて胸がいっぱいになった。"
+    ]
+   }
+  },
+  {
+   "id": "k245730",
+   "hyoki": "むやみ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k245770",
+   "hyoki": "むら",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k245780",
+   "hyoki": "村",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k245800",
+   "hyoki": "群がる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k245810",
+   "hyoki": "むらさき",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k245850",
+   "hyoki": "村外れ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k245920",
+   "hyoki": "無料",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k245950",
+   "hyoki": "群れ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_室町時代",
+   "hyoki": "室町時代",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k246020",
+   "hyoki": "目",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "なかまの分類が katachi（形）。karada が合う。"
+  },
+  {
+   "id": "k246030",
+   "hyoki": "芽",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_めあて",
+   "hyoki": "めあて",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "k246070「目当て」と同じ語。「同じ読みの別の語」と案内しているが別語ではない。"
+  },
+  {
+   "id": "k246070",
+   "hyoki": "目当て",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "g_めあて「めあて」と同じ語。書き分けの案内を「同じ読みの別の語」以外の言い方にしたい。"
+  },
+  {
+   "id": "k246080",
+   "hyoki": "名",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k246100",
+   "hyoki": "めい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k246380",
+   "hyoki": "めいし",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k246440",
+   "hyoki": "名所",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_明治時代",
+   "hyoki": "明治時代",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k246480",
+   "hyoki": "命じる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k246510",
+   "hyoki": "名人",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k246580",
+   "hyoki": "命中",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k246690",
+   "hyoki": "名物",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k246760",
+   "hyoki": "めいめい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k246830",
+   "hyoki": "めいよ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k246870",
+   "hyoki": "命令",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文が混ぜ書きの「たい長」。本体データは「隊長」で統一されている。",
+   "suggest": {
+    "imi": [
+     "上の人が下の人に、こうしなさいと言いつけること。"
+    ],
+    "reibun": [
+     "隊長の命令でみんなが動いた。"
+    ]
+   }
+  },
+  {
+   "id": "k246900",
+   "hyoki": "めいわく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k246910",
+   "hyoki": "目上",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k247000",
+   "hyoki": "メートル",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「一つ分が百センチにあたる」は、何の一つ分か分からない。百センチと同じ長さだと言い切る。",
+   "suggest": {
+    "imi": [
+     "長さのたんい。百センチと同じ長さ。"
+    ],
+    "reibun": [
+     "プールの長さは二十五メートルある。"
+    ]
+   }
+  },
+  {
+   "id": "k247010",
+   "hyoki": "めえめえ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_メール",
+   "hyoki": "メール",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k247100",
+   "hyoki": "目方",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k247070",
+   "hyoki": "めがける",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k247110",
+   "hyoki": "眼鏡",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「顔にかけるレンズの道具」は日本語として通らない（レンズでできた道具に読める）。",
+   "suggest": {
+    "imi": [
+     "目がよく見えるように、顔にかけるレンズのついた道具。"
+    ],
+    "reibun": [
+     "兄は本を読むとき眼鏡をかける。"
+    ]
+   }
+  },
+  {
+   "id": "k247130",
+   "hyoki": "女神",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k247160",
+   "hyoki": "めきめき",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k247300",
+   "hyoki": "めくる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k247200",
+   "hyoki": "めぐまれる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k247230",
+   "hyoki": "めぐむ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k247310",
+   "hyoki": "めぐる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k247350",
+   "hyoki": "目差す",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "見出しの表記。今のふつうの書き方は「目指す」（本体データにも目差すが3件ある）。"
+  },
+  {
+   "id": "k247370",
+   "hyoki": "目覚ましい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k247420",
+   "hyoki": "飯",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k247440",
+   "hyoki": "めしあがる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k247460",
+   "hyoki": "目下",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_めしべ",
+   "hyoki": "めしべ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k247560",
+   "hyoki": "目印",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k247570",
+   "hyoki": "めじろ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k247590",
+   "hyoki": "めす",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_メスシリンダー",
+   "hyoki": "メスシリンダー",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k247610",
+   "hyoki": "めずらしい",
+   "verdict": "fix",
+   "flags": [
+    "B"
+   ],
+   "reason": "一年の見出しに「心をひかれる」は難しい言い方。",
+   "suggest": {
+    "imi": [
+     "あまり見かけなくて、めったにないようす。"
+    ],
+    "reibun": [
+     "めずらしい虫を公園で見つけた。"
+    ]
+   }
+  },
+  {
+   "id": "k247630",
+   "hyoki": "メダカ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k247640",
+   "hyoki": "目立つ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k247650",
+   "hyoki": "目玉",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k247660",
+   "hyoki": "メダル",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "メダルは「ふだ」ではなく金属の丸い板。ふだだと名札のような物に読める。",
+   "suggest": {
+    "imi": [
+     "よくがんばった人にわたす、金や銀の丸い板。"
+    ],
+    "reibun": [
+     "大会で銀のメダルをもらった。"
+    ]
+   }
+  },
+  {
+   "id": "k247690",
+   "hyoki": "めちゃめちゃ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k247730",
+   "hyoki": "めっきり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k247800",
+   "hyoki": "めったに",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k247820",
+   "hyoki": "めでたい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k247930",
+   "hyoki": "目の前",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k248010",
+   "hyoki": "めまい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_メモ",
+   "hyoki": "メモ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "k248040「メモ」と二重の項目。中身も重なるので一つにまとめたい。読みも「めも」と「メモ」で割れている。"
+  },
+  {
+   "id": "k248040",
+   "hyoki": "メモ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "g_メモ「メモ」と二重の項目。①の意味がg_メモとほぼ同じ。"
+  },
+  {
+   "id": "k248050",
+   "hyoki": "目盛り",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_メロディー",
+   "hyoki": "メロディー",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k248190",
+   "hyoki": "面",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "さいころの面についているのは目で、数は書いていない。算数のなかまなので、面の数を見せる例文にする。",
+   "suggest": {
+    "imi": [
+     "さいころや箱の、たいらなところ。"
+    ],
+    "reibun": [
+     "さいころには面が六つある。"
+    ]
+   }
+  },
+  {
+   "id": "k248200",
+   "hyoki": "綿",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k248240",
+   "hyoki": "面会",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k248390",
+   "hyoki": "面積",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「たてとよこの長さをかけて」は長方形だけの求め方。三角形や円の面積が入らない。",
+   "suggest": {
+    "imi": [
+     "四角形や三角形などの、たいらな形の広さ。"
+    ],
+    "reibun": [
+     "長方形の面積を計算で出した。"
+    ]
+   }
+  },
+  {
+   "id": "k248450",
+   "hyoki": "めんどう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k248470",
+   "hyoki": "めんどり",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k248620",
+   "hyoki": "もう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "t_もう一度",
+   "hyoki": "もう一度",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k248650",
+   "hyoki": "もうかる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k248690",
+   "hyoki": "もうける",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k248820",
+   "hyoki": "もうしこみ",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「…こと。また、その紙。」で二つの意味が同居している。①②に分ける。",
+   "suggest": {
+    "imi": [
+     "これをしたいと相手に伝えること。",
+     "したいことを書いて出す紙。"
+    ],
+    "reibun": [
+     "マラソン大会のもうしこみをした。",
+     "もうしこみに名前と学年を書いた。"
+    ]
+   }
+  },
+  {
+   "id": "k248830",
+   "hyoki": "もうしこむ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k248970",
+   "hyoki": "申し訳無い",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "見出しの表記。ふつうは「申し訳ない」と書く。"
+  },
+  {
+   "id": "k248810",
+   "hyoki": "もうじき",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k249030",
+   "hyoki": "申す",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "意味は「自分のことを言うとき」なのに、例文は父（身内）のことを言っている。",
+   "suggest": {
+    "imi": [
+     "「言う」のかしこまった言い方。自分や家の人のことを言うときに使う。"
+    ],
+    "reibun": [
+     "父がよろしくと申しておりました。"
+    ]
+   }
+  },
+  {
+   "id": "g_毛筆",
+   "hyoki": "毛筆",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「…道具。また、それで書くこと。」で二つの意味が同居している。①②に分ける。",
+   "suggest": {
+    "imi": [
+     "動物の毛をたばねて作った、字を書く道具。",
+     "その筆で字を書くこと。"
+    ],
+    "reibun": [
+     "毛筆で自分の名前を書いた。",
+     "三年生から毛筆の学習が始まる。"
+    ]
+   }
+  },
+  {
+   "id": "k249150",
+   "hyoki": "毛布",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k249170",
+   "hyoki": "もうもう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k249200",
+   "hyoki": "もうれつ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k249300",
+   "hyoki": "燃える",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k249310",
+   "hyoki": "モーター",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k249360",
+   "hyoki": "もがく",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "「手足をあばれさせる」は言い方が不自然。例文の魚には手足がない。",
+   "suggest": {
+    "imi": [
+     "にげようとして、体や手足をばたばた動かす。"
+    ],
+    "reibun": [
+     "あみにかかった魚がもがいている。"
+    ]
+   }
+  },
+  {
+   "id": "g_目次",
+   "hyoki": "目次",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k249580",
+   "hyoki": "目的",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「行きつきたいところ」だと場所の意味になり、次の項目の目的地と混ざる。",
+   "suggest": {
+    "imi": [
+     "何のためにするのかという、めざすこと。"
+    ],
+    "reibun": [
+     "話し合いの目的をみんなで確かめた。"
+    ]
+   }
+  },
+  {
+   "id": "k249590",
+   "hyoki": "目的地",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_黙読",
+   "hyoki": "黙読",
+   "verdict": "ok",
+   "flags": [],
+   "reason": "例文が「黙読した」なので、品詞は「名詞・する」が合う。"
+  },
+  {
+   "id": "k249660",
+   "hyoki": "目標",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k249680",
+   "hyoki": "もくもく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k249710",
+   "hyoki": "木曜",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k249770",
+   "hyoki": "目録",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k249700",
+   "hyoki": "もぐもぐ",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "かむようすと、口の中で話すようすの二つが一つの意味欄に同居している。①②に分ける。",
+   "suggest": {
+    "imi": [
+     "口を閉じたまま、物をかむようす。",
+     "口を閉じたまま、はっきりしない声で話すようす。"
+    ],
+    "reibun": [
+     "パンをもぐもぐかんで食べた。",
+     "口の中でもぐもぐ言うので聞こえない。"
+    ]
+   }
+  },
+  {
+   "id": "k249740",
+   "hyoki": "もぐりこむ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k249750",
+   "hyoki": "もぐる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k249800",
+   "hyoki": "模型",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k249840",
+   "hyoki": "もし",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k249860",
+   "hyoki": "もしか",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k249890",
+   "hyoki": "もしくは",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k249910",
+   "hyoki": "もしも",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k249920",
+   "hyoki": "もしもし",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k249850",
+   "hyoki": "文字",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k249970",
+   "hyoki": "燃す",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k249980",
+   "hyoki": "もず",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k250090",
+   "hyoki": "もたれる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k250110",
+   "hyoki": "もち",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k250140",
+   "hyoki": "持ち上げる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k250190",
+   "hyoki": "用いる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k250330",
+   "hyoki": "もちつき",
+   "verdict": "fix",
+   "flags": [
+    "C"
+   ],
+   "reason": "例文が混ぜ書きの「地いき」。本体データは「地域」で統一されている。",
+   "suggest": {
+    "imi": [
+     "むした米を、きねでついてもちにすること。"
+    ],
+    "reibun": [
+     "地域の人ともちつきをした。"
+    ]
+   }
+  },
+  {
+   "id": "k250370",
+   "hyoki": "持ち主",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k250440",
+   "hyoki": "持ち物",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "k250470",
+   "hyoki": "もちろん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "g_木琴",
+   "hyoki": "木琴",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  }
+ ]
+}
