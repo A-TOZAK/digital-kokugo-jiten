@@ -51,6 +51,7 @@
 │   ├── build_kanji.py    # 文科省の音訓表＋KANJIDIC2 → data/kanji.js
 │   ├── furigana.py       # ふりがな（fugashi + unidic-lite）
 │   ├── check_ai.py       # AIっぽい表現の機械検査
+│   ├── audit_entries.py  # 執筆結果の形の検査
 │   └── radicals.py       # 部首214の呼び名
 └── work/
     ├── sources/          # 一次資料（出典と利用条件は work/sources/README.md）
@@ -63,7 +64,8 @@
 
 ```bash
 python3 scripts/build_wordlist.py     # 見出し語を選び直す（work/headwords.json・batches/）
-python3 scripts/check_ai.py work/entries/*.jsonl   # 執筆結果の検査
+python3 scripts/check_ai.py work/entries/*.jsonl   # 執筆結果の検査（言葉）
+python3 scripts/audit_entries.py      # 執筆結果の検査（形＝id重複・数・長さ・未執筆）
 python3 scripts/build_data.py         # data/words.js
 python3 scripts/build_kanji.py        # data/kanji.js
 ```

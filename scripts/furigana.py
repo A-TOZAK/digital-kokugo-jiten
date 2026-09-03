@@ -1,38 +1,101 @@
 #!/usr/bin/env python3
-"""ふりがなを付ける道具（fugashi + unidic-lite）。
+"""ふりがなを付ける道具。
 
     from furigana import add_ruby
     add_ruby("学校の北には公園がある。")  -> "学校{がっこう}の北{きた}には公園{こうえん}がある。"
 
-記法：漢字の並びの直後に {よみ} を付ける。送りがなは外に出す（走{はし}る）。
-画面側（app.js）が {…} を <ruby> に展開する。
-読みは UniDic の kana（表記どおりの仮名。キョー ではなく キョウ）を使う。
+記法：漢字の並びの直後に {よみ} を付ける。送りがなは外に出す（走{はし}る）。画面側（app.js）が {…} を <ruby> に展開する。
+
+読みの取り方
+  1. Sudachi（sudachipy + sudachidict_core・分割モードC）を主に使う。無ければ fugashi（unidic-lite）
+  2. 両方あるときは fugashi でも読んで、食い違った漢字の並びを CONFLICTS に積む（あとで人が見る）
+  3. 子どもの辞典として決めている読み（今日→きょう、明日→あした など）で上書きする
+  4. 「毎日本」のように切り方をまちがえやすい並びは、切り方を直す
 """
 import re
-from fugashi import Tagger
 
-_tagger = Tagger()
 KANJI = r'[一-鿿々〆]'
 KANJI_RUN = re.compile(f'{KANJI}+')
 HAS_KANJI = re.compile(KANJI)
+
+try:
+    from sudachipy import Dictionary, SplitMode
+    _sudachi = Dictionary().create()
+    _MODE = SplitMode.C
+except Exception:  # sudachipy が無い
+    _sudachi = None
+try:
+    from fugashi import Tagger
+    _fugashi = Tagger()
+except Exception:
+    _fugashi = None
+
+if _sudachi is None and _fugashi is None:
+    raise SystemExit('sudachipy か fugashi のどちらかが要ります（pip install sudachipy sudachidict_core）')
+
+# 子どもの辞典として決めている読み（表記が完全に一致したときだけ）
+PREFER = {
+    '今日': 'きょう', '明日': 'あした', '昨日': 'きのう', '今年': 'ことし', '今朝': 'けさ', '大人': 'おとな',
+    '一人': 'ひとり', '二人': 'ふたり', '日本': 'にほん', '日本語': 'にほんご', '日本人': 'にほんじん', '上手': 'じょうず',
+    '下手': 'へた', '一日': 'いちにち', '二日': 'ふつか', '一つ': 'ひとつ', '二つ': 'ふたつ', '三つ': 'みっつ', '四つ': 'よっつ',
+    '五つ': 'いつつ', '六つ': 'むっつ', '七つ': 'ななつ', '八つ': 'やっつ', '九つ': 'ここのつ', '十': 'じゅう', '何': 'なに',
+    '今': 'いま', '人々': 'ひとびと', '日々': 'ひび', '時々': 'ときどき', '家': 'いえ', '後': 'あと', '間': 'あいだ',
+    '中': 'なか', '前': 'まえ', '方': 'ほう', '一年生': 'いちねんせい', '二年生': 'にねんせい', '三年生': 'さんねんせい',
+    '四年生': 'よねんせい', '五年生': 'ごねんせい', '六年生': 'ろくねんせい', '母': 'はは', '父': 'ちち', '兄': 'あに',
+    '姉': 'あね', '弟': 'おとうと', '妹': 'いもうと', '友達': 'ともだち', '先生': 'せんせい', '一日中': 'いちにちじゅう',
+}
+# 切り方を直す（表面の並び → 正しい切り方と読み）
+RESPLIT = {
+    ('毎', '日本'): [('毎日', 'まいにち'), ('本', 'ほん')],
+    ('今', '日本'): [('今日', 'きょう'), ('本', 'ほん')],
+    ('昨', '日本'): [('昨日', 'きのう'), ('本', 'ほん')],
+    ('明', '日本'): [('明日', 'あした'), ('本', 'ほん')],
+    ('休', '日本'): [('休日', 'きゅうじつ'), ('本', 'ほん')],
+}
+
+CONFLICTS = []   # (surface, sudachi, fugashi, text)
 
 
 def kata_to_hira(s: str) -> str:
     return ''.join(chr(ord(c) - 0x60) if 'ァ' <= c <= 'ヶ' else c for c in s)
 
 
+def _tokens_sudachi(text):
+    out = []
+    for m in _sudachi.tokenize(text, _MODE):
+        out.append((m.surface(), kata_to_hira(m.reading_form() or '')))
+    return out
+
+
+def _tokens_fugashi(text):
+    out = []
+    for w in _fugashi(text):
+        kana = getattr(w.feature, 'kana', None) or ''
+        out.append((w.surface, kata_to_hira(kana) if kana != '*' else ''))
+    return out
+
+
+def _apply_resplit(tokens):
+    out = []
+    i = 0
+    while i < len(tokens):
+        if i + 1 < len(tokens) and (tokens[i][0], tokens[i + 1][0]) in RESPLIT:
+            out.extend(RESPLIT[(tokens[i][0], tokens[i + 1][0])])
+            i += 2
+            continue
+        out.append(tokens[i])
+        i += 1
+    return out
+
+
 def _align(surface: str, reading: str):
-    """surface（漢字かな交じり）と reading（ひらがな）を突き合わせ、
-    漢字の並びごとに {よみ} を付けた文字列を返す。合わなければ None。"""
-    parts = re.split(f'({KANJI}+)', surface)  # 漢字の並びと、かなの並びを交互に
+    """surface（漢字かな交じり）と reading（ひらがな）を突き合わせ、漢字の並びごとに {よみ} を付ける。合わなければ None。"""
+    parts = re.split(f'({KANJI}+)', surface)
     pattern = ''
     for p in parts:
         if not p:
             continue
-        if KANJI_RUN.fullmatch(p):
-            pattern += '(.+?)'
-        else:
-            pattern += re.escape(kata_to_hira(p))
+        pattern += '(.+?)' if KANJI_RUN.fullmatch(p) else re.escape(kata_to_hira(p))
     m = re.fullmatch(pattern, reading)
     if not m:
         return None
@@ -50,11 +113,38 @@ def _align(surface: str, reading: str):
     return out
 
 
+def _ruby_plain(text: str) -> str:
+    if _sudachi is not None:
+        toks = _apply_resplit(_tokens_sudachi(text))
+        other = _apply_resplit(_tokens_fugashi(text)) if _fugashi is not None else None
+    else:
+        toks = _apply_resplit(_tokens_fugashi(text))
+        other = None
+    # 食い違いの記録（同じ表面の漢字語で読みが違うもの）
+    if other is not None:
+        a = {s: r for s, r in toks if HAS_KANJI.search(s)}
+        b = {s: r for s, r in other if HAS_KANJI.search(s)}
+        for s, r in a.items():
+            if s in b and b[s] and r and b[s] != r and s not in PREFER:
+                CONFLICTS.append((s, r, b[s], text))
+    out = []
+    for s, kana in toks:
+        if not HAS_KANJI.search(s):
+            out.append(s)
+            continue
+        hira = PREFER.get(s, kana)
+        if not hira:
+            out.append(f'{s}{{}}')
+            continue
+        aligned = _align(s, hira)
+        out.append(aligned if aligned else f'{s}{{{hira}}}')
+    return ''.join(out)
+
+
 def add_ruby(text: str) -> str:
     """テキスト全体にふりがな記法を付ける。すでに {…} が付いている箇所はそのまま。"""
     if not HAS_KANJI.search(text):
         return text
-    # すでに付いているルビは壊さない
     chunks = re.split(r'([一-鿿々〆]+\{[^}]*\})', text)
     out = []
     for ch in chunks:
@@ -65,21 +155,12 @@ def add_ruby(text: str) -> str:
     return ''.join(out)
 
 
-def _ruby_plain(text: str) -> str:
-    out = []
-    for w in _tagger(text):
-        s = w.surface
-        if not HAS_KANJI.search(s):
-            out.append(s)
-            continue
-        kana = getattr(w.feature, 'kana', None) or ''
-        if not kana or kana == '*':
-            out.append(f'{s}{{}}')  # 読みが取れない：空ルビで印を残す（検査で拾う）
-            continue
-        hira = kata_to_hira(kana)
-        aligned = _align(s, hira)
-        out.append(aligned if aligned else f'{s}{{{hira}}}')
-    return ''.join(out)
+def reading_of(text: str) -> str:
+    """語や短い文のよみ（ひらがな）を返す。関連語の照合に使う。"""
+    if not HAS_KANJI.search(text):
+        return kata_to_hira(text)
+    toks = _apply_resplit(_tokens_sudachi(text)) if _sudachi is not None else _apply_resplit(_tokens_fugashi(text))
+    return ''.join(PREFER.get(s, r) if HAS_KANJI.search(s) else kata_to_hira(s) for s, r in toks)
 
 
 def strip_ruby(text: str) -> str:
@@ -88,5 +169,7 @@ def strip_ruby(text: str) -> str:
 
 if __name__ == '__main__':
     import sys
-    for line in (sys.argv[1:] or ['学校の北には公園があり、走る犬が見えた。今日は暑い日だった。お茶を飲む。歌い手。']):
+    for line in (sys.argv[1:] or ['休みの間、毎日本を読んだ。', '今日は日本語の勉強をした。', '昨日、今日、明日。', '走る犬が見えた。']):
         print(add_ruby(line))
+    if CONFLICTS:
+        print('食い違い', CONFLICTS)

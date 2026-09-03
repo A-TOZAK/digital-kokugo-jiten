@@ -68,22 +68,7 @@ KANA_ANY = set('''こと もの ところ とき ため わけ ほう ほど ま
 ぼく おれ きみ おてて せいぜい むちゃ めちゃくちゃ おとなしい ばか ばかばかしい めんどうくさい いっぱい'''.split())
 KANA_VERB = set('''ある いる なる する できる ない よい いい よる おる くださる いらっしゃる おっしゃる なさる いたす もらう くれる
 あげる やる しまう おく みる くる いく ゆく つく まいる'''.split())
-KANA_NOUN = set('''ごはん おやつ おもちゃ おなか あご ひざ ひじ のど まぶた ほお くちびる まゆ まゆげ かかと ひとみ こぶし はだ
-しっぽ くちばし つばさ たまご ねこ いぬ うさぎ ねずみ さる きつね たぬき くま しか うし ぶた ひつじ やぎ
-にわとり はと からす すずめ つばめ かもめ はくちょう つる きじ ふくろう こうもり へび かえる とかげ かめ
-さかな くじら いるか さめ たこ いか えび かに かい あさり うに くらげ ひとで あり はち ちょう とんぼ せみ
-ばった こおろぎ すずむし かまきり かぶとむし くわがた てんとうむし ほたる はえ か くも みみず かたつむり
-めだか めじろ とびうお ひばり うぐいす きりん らくだ ぞう かもしか いのしし おおかみ りす もぐら こぶた
-りんご みかん ぶどう もも なし かき くり すいか いちご うめ きゅうり なす とまと かぼちゃ だいこん にんじん
-ごぼう れんこん たまねぎ ねぎ にんにく しょうが じゃがいも さつまいも さといも ほうれんそう きゃべつ はくさい
-まめ えだまめ とうもろこし さくら ふじ つつじ あじさい あさがお ひまわり こすもす きく すみれ たんぽぽ ばら ゆり
-まつ すぎ ひのき かし けやき いちょう かえで もみじ やなぎ たけ ささ こけ きのこ
-すし そば うどん もち だんご まんじゅう せんべい あめ がむ あんこ のり こんぶ わかめ みそ しょうゆ
-おかず つけもの うめぼし なっとう とうふ かまぼこ ちくわ てんぷら そうめん ちゃわん はし さら おわん どんぶり
-やかん なべ ふた ざる まないた ほうちょう おたま しゃもじ ふとん まくら もうふ たたみ ふすま しょうじ
-えんがわ げんかん ろうか かいだん おしいれ たんす ふろ ゆかた はかま ぞうり げた かさ ずきん てぬぐい
-ふろしき さいふ かばん はんかち てぶくろ くつした えり そで すそ ぼたん ぼうし めがね ゆびわ
-くしゃみ あくび しゃっくり いびき ねごと けが やけど かぜ せき はなみず ねつ めまい はきけ'''.split())
+KANA_NOUN = set('''にんじん あさがお おなか とびうお おやつ おもちゃ'''.split())
 
 GO_MAP = {'御飯': 'ご飯', '御馳走': 'ごちそう', '御免': 'ごめん', '御礼': 'お礼', '御土産': 'お土産', '御菓子': 'お菓子',
           '御正月': 'お正月', '御年玉': 'お年玉', '御茶': 'お茶', '御宮': 'お宮', '御寺': 'お寺', '御客': 'お客', '御金': 'お金',
@@ -97,7 +82,7 @@ GO_MAP = {'御飯': 'ご飯', '御馳走': 'ごちそう', '御免': 'ごめん'
           '御国': 'お国', '御宅': 'お宅', '御家': 'お家', '御供': 'お供', '御守り': 'お守り', '御姫様': 'お姫様',
           '御医者': 'お医者', '御天気': 'お天気', '御帰り': 'お帰り', '御休み': 'お休み', '御早う': 'おはよう',
           '御世辞': 'お世辞', '御祖父さん': 'おじいさん', '御祖母さん': 'おばあさん', '御手手': 'お手手', '御土産': 'お土産'}
-RENAME = {'遊場': '遊び場', 'ピーティーエー': 'PTA', '仕合わせ': '幸せ', '小父さん': 'おじさん', '小母さん': 'おばさん'}
+RENAME = {'子供': '子ども', '係り': '係', '内所': 'ないしょ', '何気無い': 'なにげない', '不断': 'ふだん', '相子': 'あいこ', '丁度': 'ちょうど', '目白': 'めじろ', '目高': 'メダカ', 'かたかな': 'カタカナ', '遊場': '遊び場', 'ピーティーエー': 'PTA', '仕合わせ': '幸せ', '小父さん': 'おじさん', '小母さん': 'おばさん'}
 KANA_POS = {'副詞', '接続詞', '連体詞', '感動詞', '代名詞', '連語'}
 
 
@@ -112,15 +97,43 @@ def norm_repeat(h):
     return re.sub(r'^([一-鿿])\1', r'\1々', h)
 
 
+def _variant(v):
+    juku = ('〈' in v) or ('《' in v)
+    vv = re.sub(r'[〈〉《》]', '', v)
+    hyogai = '×' in vv
+    onkun = '△' in vv
+    vv = vv.replace('×', '').replace('△', '')
+    return vv.strip(), hyogai, onkun, juku
+
+
+BAD_VARIANT = {'言い分け', '言い分ける', '後れる', '省みる', '係る', '割く', '訪ねる', '手後れ', '解かす', '縄飛び', '放す', '放れる',
+               '万才', '引き延ばす', '独り', '奮う', '棒高飛び', '辞める'}   # 学年は低いが、その読みでふつう使わない書き方
+
+
 def clean_hyoki(h):
+    """表記の変種（返る・帰る・△還る）から見出しに使う形を選ぶ。
+    最初の変種が印なし・小学校で習う漢字だけならそれ。そうでなければ、印なし・小学校の漢字だけで書ける変種のうち
+    配当学年がいちばん低いもの（ふつう使わない書き方は除く）。なければ最初の変種。"""
     h = re.sub(r'〔[^〕]*〕', '', h)
-    first = h.split('・')[0]
-    juku = ('〈' in first) or ('《' in first)
-    first = re.sub(r'[〈〉《》]', '', first)
-    hyogai = '×' in first
-    onkun = '△' in first
-    first = first.replace('×', '').replace('△', '')
-    return first.strip(), hyogai, onkun, juku
+    variants = [v for v in h.split('・') if v.strip()]
+    if not variants:
+        return '', False, False, False
+    first = _variant(variants[0])
+    if not (first[1] or first[2]) and first[0] and kanji_grade(first[0]) <= 6 and (not first[3] or first[0] in FUHYO_SHO):
+        return first
+    best = None
+    for v in variants[1:]:
+        cand = _variant(v)
+        vv, hyogai, onkun, juku = cand
+        if vv in BAD_VARIANT:
+            continue
+        if not (hyogai or onkun or juku) and vv and kanji_grade(vv) <= 6:
+            g = kanji_grade(vv)
+            if best is None or g < best[0]:
+                best = (g, cand)
+    if best:
+        return best[1]
+    return first
 
 
 def pos_label(p):
@@ -295,7 +308,7 @@ for r in rowsA:
     if r['品詞'] in DROP_POS or not r['見出し']:
         continue
     yomi_raw = r['見出し']
-    if len(yomi_raw) == 1 and r['品詞'] != '名':
+    if len(yomi_raw) == 1 and not r['品詞'].startswith('名'):
         continue
     if not (score(r) >= 4 or in_school_list(r)):
         continue
@@ -306,7 +319,8 @@ for r in rowsA:
     hy = RENAME.get(hy, hy)
     gosyu = r['語種']
     yomi = to_hira(yomi_raw) if gosyu != 'G' else yomi_raw
-    yomi = RENAME.get(yomi, yomi)
+    if RENAME.get(yomi, yomi) == to_hira(RENAME.get(yomi, yomi)):
+        yomi = RENAME.get(yomi, yomi)   # 読みはひらがなのまま（かたかな→カタカナ は見出しだけ）
     # 落とす語
     if hy in DROP or yomi in DROP or to_hira(yomi_raw) in DROP:
         continue
@@ -354,6 +368,28 @@ for r in rowsA:
     })
 print('希少語として落とした', len(rare_dropped), rare_dropped[:40])
 
+# ---------- 別の漢字の形を見出しに足す（国語研は「返る・帰る」を1語にまとめている） ----------
+SPLIT = [('かえる', '返る'), ('かえる', '帰る'), ('はやい', '速い'), ('なおす', '治す'), ('なおる', '治る'), ('のぼる', '登る'),
+         ('まわり', '周り'), ('あたたかい', '暖かい'), ('あたたかい', '温かい'), ('あたたまる', '温まる'), ('あたためる', '温める'),
+         ('はかる', '測る'), ('はかる', '量る'), ('とる', '撮る'), ('かく', '描く'), ('あける', '空ける'), ('あく', '空く'),
+         ('あげる', '挙げる'), ('あらわす', '現す'), ('あらわれる', '現れる'), ('つくる', '造る'), ('きく', '効く'), ('かえる', '代える'),
+         ('さす', '指す'), ('なく', '鳴く'), ('おさめる', '納める'), ('たてる', '建てる'), ('こえる', '超える'), ('まざる', '混ざる'),
+         ('まぜる', '混ぜる'), ('わかれる', '分かれる'), ('とぶ', '跳ぶ'), ('はなす', '放す'), ('はなれる', '放れる'),
+         ('おこる', '起こる'), ('おこす', '起こす'), ('つとめる', '努める'), ('あう', '会う'), ('あう', '合う'), ('たずねる', '訪ねる')]
+_have = {(c['yomi'], c['hyoki']) for c in cands}
+_by_yomi_k = {}
+for c in cands:
+    _by_yomi_k.setdefault(c['yomi'], c)
+for yo, form in SPLIT:
+    if (yo, form) in _have or kanji_grade(form) > 6:
+        continue
+    base = _by_yomi_k.get(yo)
+    if not base:
+        continue
+    c = dict(base)
+    c['id'] = f"{base['id']}_{form}"; c['hyoki'] = form; c['alt'] = ''; c['kgrade'] = kanji_grade(form); c['tags'] = []
+    cands.append(c); _have.add((yo, form))
+
 # ---------- 学年（順位で目標分布に、各語の上下限を守る） ----------
 TARGET = [0.09, 0.15, 0.18, 0.19, 0.20, 0.19]
 cands.sort(key=lambda c: c['cont'])
@@ -387,6 +423,7 @@ for _ in range(4):
 SUBJECT_THEME = {'国語': 'kotoba', '算数': 'kazu', '理科': 'shizen', '社会': 'shakai', '生活': 'kurashi',
                  '学校': 'kurashi', '学び': 'kotoba', '情報': 'mono', '音楽': 'kotoba', '図工': 'kotoba',
                  '体育': 'kurashi', '保健': 'karada', '家庭': 'ie', '道徳': 'kokoro', '特活': 'kurashi', 'くらし': 'kurashi'}
+NO_MERGE = {('かさ', 'かさ')}
 TSV_POS = {'名': '名詞', '動': '動詞', '形': '形容詞', '形動': '形容動詞', '副': '副詞', '連語': '連語'}
 by_key = {}
 by_yomi = collections.defaultdict(list)
@@ -400,10 +437,23 @@ def merge_tsv(path, prefix):
     for row in csv.DictReader(open(path, encoding='utf-8'), delimiter='\t'):
         hy, yo, g, subj, p = row['表記'], row['よみ'], int(row['学年']), row['教科'], row['品詞']
         hit = by_key.get((hy, yo))
+        if hit and (hy, yo) in NO_MERGE:
+            hit = None   # 読みも表記も同じだが別の語（算数の「かさ」と傘）
         if not hit:
+            want = TSV_POS.get(p, '名詞')
             for c in by_yomi.get(yo, []):
-                if c['hyoki'] == hy or c.get('alt') == hy or c['hyoki'] == yo:
+                if c['hyoki'] == hy or c.get('alt') == hy:
                     hit = c; break
+                # かな見出しの語に読みで合わせるのは品詞がそろうときだけ（ようし＝感動詞 に 要旨 を重ねない）。
+                # 「漢字では◯◯」が付いている語は、その字を含む形（水槽→水そう）のときだけ同じ語とみなす
+                # （傘に算数のかさ、水仙に推薦、奥に億 を重ねない）
+                if c['hyoki'] == yo and c['pos'].startswith(want[:2]):
+                    if (hy, yo) in NO_MERGE and c.get('alt'):
+                        continue
+                    alt = c.get('alt') or ''
+                    hk = set(re.findall(r'[一-鿿々]', hy))
+                    if not alt or (hk and hk <= set(re.findall(r'[一-鿿々]', alt))) or (not hk and to_hira(hy) == c['hyoki']):
+                        hit = c; break
         if hit:
             if hit['hyoki'] != hy:
                 hit['alt'] = ''
@@ -415,7 +465,7 @@ def merge_tsv(path, prefix):
                 hit['theme'] = SUBJECT_THEME[subj]
         else:
             counter += 1
-            c = {'id': f'{prefix}{counter:03d}', 'hyoki': hy, 'yomi': yo, 'alt': '', 'pos': TSV_POS.get(p, '名詞'),
+            c = {'id': f'{prefix}_{hy}', 'hyoki': hy, 'yomi': yo, 'alt': '', 'pos': TSV_POS.get(p, '名詞'),
                  'grade': g, 'kgrade': kanji_grade(hy), 'gosyu': '', 'theme': SUBJECT_THEME[subj],
                  'tags': [subj] if subj != 'くらし' else [], 'score': 0, 'thinking': False, 'src': prefix, 'pmw': None}
             cands.append(c); by_key[(hy, yo)] = c; by_yomi[yo].append(c)
@@ -431,7 +481,7 @@ for row in csv.DictReader(open(WORK / 'todofuken.tsv', encoding='utf-8'), delimi
     hy, yo = row['表記'], row['よみ']
     c = by_key.get((hy, yo))
     if not c:
-        c = {'id': f'p{pid:02d}', 'hyoki': hy, 'yomi': yo, 'alt': '', 'pos': '名詞', 'grade': 4, 'kgrade': kanji_grade(hy),
+        c = {'id': f'p_{hy}', 'hyoki': hy, 'yomi': yo, 'alt': '', 'pos': '名詞', 'grade': 4, 'kgrade': kanji_grade(hy),
              'gosyu': 'K', 'theme': 'basho', 'tags': [], 'score': 0, 'thinking': False, 'src': 'todofuken', 'pmw': None}
         cands.append(c); by_key[(hy, yo)] = c; by_yomi[yo].append(c)
     c['tags'].append('社会')
@@ -451,7 +501,7 @@ for f in FUHYO:
     if hit:
         hit['hyoki'] = hy; hit['alt'] = ''; hit['kgrade'] = kanji_grade(hy); hit['tags'].append('とくべつな読み方'); continue
     jid += 1
-    c = {'id': f'j{jid:02d}', 'hyoki': hy, 'yomi': yo, 'alt': '', 'pos': '名詞', 'grade': 2, 'kgrade': kanji_grade(hy),
+    c = {'id': f'j_{hy}', 'hyoki': hy, 'yomi': yo, 'alt': '', 'pos': '名詞', 'grade': 2, 'kgrade': kanji_grade(hy),
          'gosyu': 'W', 'theme': '', 'tags': ['とくべつな読み方'], 'score': 0, 'thinking': False, 'src': 'fuhyo', 'pmw': None}
     cands.append(c); by_key[(hy, yo)] = c; by_yomi[yo].append(c)
 
@@ -471,9 +521,13 @@ for c in cands:
         hint = (hint + ' ' if hint else '') + '同じ読みの別の語：' + '／'.join(others)
     c['hint'] = hint
 
+POS_FIX = {'k26650': '名詞', 'k37100': '名詞', 'k112240': '名詞', 'k196700': '名詞'}
+for c in cands:
+    if c['id'] in POS_FIX:
+        c['pos'] = POS_FIX[c['id']]
 seen = set(); uniq = []
 for c in sorted(cands, key=lambda c: (c['sortKey'], c['id'])):
-    k = (c['hyoki'], c['yomi'])
+    k = (c['hyoki'], c['yomi'], c.get('alt', ''))
     if k in seen:
         continue
     seen.add(k); uniq.append(c)
@@ -497,12 +551,16 @@ head = {
 json.dump(head, open(WORK / 'headwords.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 
 bdir = WORK / 'batches'; bdir.mkdir(exist_ok=True)
+if '--batches' not in sys.argv:
+    print('batches: そのまま（作り直すときは --batches）')
+    sys.exit(0)
 for f in bdir.glob('batch_*.json'):
     f.unlink()
 SIZE = 120
 for i in range(0, len(cands), SIZE):
     chunk = cands[i:i + SIZE]
     out = [{'id': c['id'], 'hyoki': c['hyoki'], 'yomi': c['yomi'], 'pos': c['pos'], 'grade': c['grade'],
-            'theme': THEME_LABEL[c['theme']], 'tags': c['tags'], 'hint': c['hint']} for c in chunk]
+            'theme': THEME_LABEL[c['theme']], 'tags': c['tags'],
+            'hint': ((c['note'] + '。 ' + c['hint']) if c['hint'] else c['note']) if c['note'] else c['hint']} for c in chunk]
     (bdir / f'batch_{i // SIZE + 1:02d}.json').write_text(json.dumps(out, ensure_ascii=False, indent=0), encoding='utf-8')
 print('batches', len(list(bdir.glob('batch_*.json'))))

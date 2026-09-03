@@ -101,7 +101,7 @@ function renderCards() {
     <button class="term-card" data-term-id="${w.id}" type="button" style="--grade-color:${GRADE_COLORS[w.grade]}">
       <span class="grade-label">${w.grade}年</span>
       <span class="term-name">${rubyHtml(w.hyokiRuby)}</span>
-      ${(w.hyoki !== w.yomi || w.note) ? `<span class="reading">${w.hyoki !== w.yomi ? escapeHtml(w.yomi) : ""}${w.note ? (w.hyoki !== w.yomi ? "　" : "") + escapeHtml(stripRuby(w.note)) : ""}</span>` : ""}
+      ${(toHira(w.hyoki) !== w.yomi || w.note) ? `<span class="reading">${toHira(w.hyoki) !== w.yomi ? escapeHtml(w.yomi) : ""}${w.note ? (toHira(w.hyoki) !== w.yomi ? "　" : "") + escapeHtml(stripRuby(w.note)) : ""}</span>` : ""}
       <span class="meaning">${escapeHtml(stripRuby(w.imi[0] || ""))}</span>
       ${w.tags.length ? `<span class="marks">${markHtml(w)}</span>` : ""}
     </button>
@@ -133,7 +133,7 @@ function openTerm(termId, pushHash = true) {
     <div class="dialog-title" style="--grade-color:${GRADE_COLORS[w.grade]}">
       <p class="dialog-meta">${w.grade}年 ／ ${escapeHtml(w.pos)} ／ ${escapeHtml(THEME_LABEL[w.theme] || "")}</p>
       <h2>${rubyHtml(w.hyokiRuby)}</h2>
-      ${(w.hyoki !== w.yomi || w.note) ? `<p class="reading">${w.hyoki !== w.yomi ? escapeHtml(w.yomi) : ""}${w.note ? `<span class="note">${rubyHtml(w.note)}</span>` : ""}</p>` : ""}
+      ${(toHira(w.hyoki) !== w.yomi || w.note) ? `<p class="reading">${toHira(w.hyoki) !== w.yomi ? escapeHtml(w.yomi) : ""}${w.note ? `<span class="note">${rubyHtml(w.note)}</span>` : ""}</p>` : ""}
     </div>
     <ol class="senses">
       ${w.imi.map((s, i) => `
