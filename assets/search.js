@@ -157,7 +157,7 @@ function candHtml(w) {
       ${!hasKanji(w.hyoki) && toHira(w.hyoki) !== w.yomi ? `<span class="yomi">${esc(w.yomi)}</span>` : ""}
       <span class="grade">${w.grade}年</span>
       ${w.note ? `<span class="note">${rubyHtml(w.note)}</span>` : ""}
-      <span class="snip${w.en[0] ? "" : " keep"}">${esc(snip.length > 26 ? snip.slice(0, 26) + "…" : snip)}</span>
+      <span class="snip${w.en[0] ? "" : " keep"}">${esc(snip.length > 38 ? snip.slice(0, 38) + "…" : snip)}</span>
       ${w.en[0] ? `<span class="snip-en">${esc(w.en[0])}</span>` : ""}
     </button>
   </li>`;
