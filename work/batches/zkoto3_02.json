@@ -1,0 +1,641 @@
+[
+{
+"id": "z_小さくとも針は呑まれぬ",
+"hyoki": "小さくとも針は呑まれぬ",
+"yomi": "ちいさくともはりはのまれぬ",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_茶腹も一時",
+"hyoki": "茶腹も一時",
+"yomi": "ちゃばらもいっとき",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_忠言耳に逆らう",
+"hyoki": "忠言耳に逆らう",
+"yomi": "ちゅうげんみみにさからう",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_仲裁は時の氏神",
+"hyoki": "仲裁は時の氏神",
+"yomi": "ちゅうさいはときのうじがみ",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_長者の万灯より貧者の一灯",
+"hyoki": "長者の万灯より貧者の一灯",
+"yomi": "ちょうじゃのまんとうよりひんじゃのいっとう",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_月日に関守なし",
+"hyoki": "月日に関守なし",
+"yomi": "つきひにせきもりなし",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_月満つれば則ち欠く",
+"hyoki": "月満つれば則ち欠く",
+"yomi": "つきみつればすなわちかく",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_釣った魚に餌はやらぬ",
+"hyoki": "釣った魚に餌はやらぬ",
+"yomi": "つったさかなにえさはやらぬ",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_角を矯めて牛を殺す",
+"hyoki": "角を矯めて牛を殺す",
+"yomi": "つのをためてうしをころす",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_爪で拾って箕でこぼす",
+"hyoki": "爪で拾って箕でこぼす",
+"yomi": "つめでひろってみでこぼす",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_敵は本能寺にあり",
+"hyoki": "敵は本能寺にあり",
+"yomi": "てきはほんのうじにあり",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_天知る地知る我知る人知る",
+"hyoki": "天知る地知る我知る人知る",
+"yomi": "てんしるちしるわれしるひとしる",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_泣く子と地頭には勝てぬ",
+"hyoki": "泣く子と地頭には勝てぬ",
+"yomi": "なくことじとうにはかてぬ",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_情けが仇",
+"hyoki": "情けが仇",
+"yomi": "なさけがあだ",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_習い性となる",
+"hyoki": "習い性となる",
+"yomi": "ならいせいとなる",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_汝自身を知れ",
+"hyoki": "汝自身を知れ",
+"yomi": "なんじじしんをしれ",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_二階に上げて梯子を外す",
+"hyoki": "二階に上げて梯子を外す",
+"yomi": "にかいにあげてはしごをはずす",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_日光を見ずして結構と言うなかれ",
+"hyoki": "日光を見ずして結構と言うなかれ",
+"yomi": "にっこうをみずしてけっこうというなかれ",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_盗人猛々しい",
+"hyoki": "盗人猛々しい",
+"yomi": "ぬすびとたけだけしい",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_塗り箸で素麺を食う",
+"hyoki": "塗り箸で素麺を食う",
+"yomi": "ぬりばしでそうめんをくう",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_猫の魚辞退",
+"hyoki": "猫の魚辞退",
+"yomi": "ねこのうおじたい",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_猫は三年の恩を三日で忘れる",
+"hyoki": "猫は三年の恩を三日で忘れる",
+"yomi": "ねこはさんねんのおんをみっかでわすれる",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_熱しやすく冷めやすい",
+"hyoki": "熱しやすく冷めやすい",
+"yomi": "ねっしやすくさめやすい",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_能書きより効き目",
+"hyoki": "能書きより効き目",
+"yomi": "のうがきよりききめ",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_敗軍の将は兵を語らず",
+"hyoki": "敗軍の将は兵を語らず",
+"yomi": "はいぐんのしょうはへいをかたらず",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_掃き溜めに鶴",
+"hyoki": "掃き溜めに鶴",
+"yomi": "はきだめにつる",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_箸より重い物を持たぬ",
+"hyoki": "箸より重い物を持たぬ",
+"yomi": "はしよりおもいものをもたぬ",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_働き一両考え五両",
+"hyoki": "働き一両考え五両",
+"yomi": "はたらきいちりょうかんがえごりょう",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_花は折りたし梢は高し",
+"hyoki": "花は折りたし梢は高し",
+"yomi": "はなはおりたしこずえはたかし",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_花も実もある",
+"hyoki": "花も実もある",
+"yomi": "はなもみもある",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_早合点の早忘れ",
+"hyoki": "早合点の早忘れ",
+"yomi": "はやがてんのはやわすれ",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_針の穴から天を覗く",
+"hyoki": "針の穴から天を覗く",
+"yomi": "はりのあなからてんをのぞく",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_針ほどの事を棒ほどに言う",
+"hyoki": "針ほどの事を棒ほどに言う",
+"yomi": "はりほどのことをぼうほどにいう",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_日暮れて道遠し",
+"hyoki": "日暮れて道遠し",
+"yomi": "ひくれてみちとおし",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_人こそ人の鏡",
+"hyoki": "人こそ人の鏡",
+"yomi": "ひとこそひとのかがみ",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_人は一代名は末代",
+"hyoki": "人は一代名は末代",
+"yomi": "ひとはいちだいなはまつだい",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_人を射んとせば先ず馬を射よ",
+"hyoki": "人を射んとせば先ず馬を射よ",
+"yomi": "ひとをいんとせばまずうまをいよ",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_人を見たら泥棒と思え",
+"hyoki": "人を見たら泥棒と思え",
+"yomi": "ひとをみたらどろぼうとおもえ",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_深い川は静かに流れる",
+"hyoki": "深い川は静かに流れる",
+"yomi": "ふかいかわはしずかにながれる",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_舟は船頭に任せよ",
+"hyoki": "舟は船頭に任せよ",
+"yomi": "ふねはせんどうにまかせよ",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_冬来たりなば春遠からじ",
+"hyoki": "冬来たりなば春遠からじ",
+"yomi": "ふゆきたりなばはるとおからじ",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_古川に水絶えず",
+"hyoki": "古川に水絶えず",
+"yomi": "ふるかわにみずたえず",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_文は人なり",
+"hyoki": "文は人なり",
+"yomi": "ぶんはひとなり",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_下手の道具調べ",
+"hyoki": "下手の道具調べ",
+"yomi": "へたのどうぐしらべ",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_下手の長談義",
+"hyoki": "下手の長談義",
+"yomi": "へたのながだんぎ",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_吠える犬は噛みつかぬ",
+"hyoki": "吠える犬は噛みつかぬ",
+"yomi": "ほえるいぬはかみつかぬ",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_坊主憎けりゃ袈裟まで憎い",
+"hyoki": "坊主憎けりゃ袈裟まで憎い",
+"yomi": "ぼうずにくけりゃけさまでにくい",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_棒ほど願って針ほど叶う",
+"hyoki": "棒ほど願って針ほど叶う",
+"yomi": "ぼうほどねがってはりほどかなう",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_盆と正月が一緒に来たよう",
+"hyoki": "盆と正月が一緒に来たよう",
+"yomi": "ぼんとしょうがつがいっしょにきたよう",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_学ぶに年の老いたるはなし",
+"hyoki": "学ぶに年の老いたるはなし",
+"yomi": "まなぶにとしのおいたるはなし",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_水清ければ魚棲まず",
+"hyoki": "水清ければ魚棲まず",
+"yomi": "みずきよければうおすまず",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_水は方円の器に随う",
+"hyoki": "水は方円の器に随う",
+"yomi": "みずはほうえんのうつわにしたがう",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_見よう見まね",
+"hyoki": "見よう見まね",
+"yomi": "みようみまね",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_六日の菖蒲十日の菊",
+"hyoki": "六日の菖蒲十日の菊",
+"yomi": "むいかのあやめとおかのきく",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_麦は踏まれて強くなる",
+"hyoki": "麦は踏まれて強くなる",
+"yomi": "むぎはふまれてつよくなる",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_名人は人を謗らず",
+"hyoki": "名人は人を謗らず",
+"yomi": "めいじんはひとをそしらず",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_物は相談",
+"hyoki": "物は相談",
+"yomi": "ものはそうだん",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_門前市を成す",
+"hyoki": "門前市を成す",
+"yomi": "もんぜんいちをなす",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_柳に雪折れなし",
+"hyoki": "柳に雪折れなし",
+"yomi": "やなぎにゆきおれなし",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_山高きが故に貴からず",
+"hyoki": "山高きが故に貴からず",
+"yomi": "やまたかきがゆえにたっとからず",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_山より大きな猪は出ぬ",
+"hyoki": "山より大きな猪は出ぬ",
+"yomi": "やまよりおおきないのししはでぬ",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_行きがけの駄賃",
+"hyoki": "行きがけの駄賃",
+"yomi": "ゆきがけのだちん",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_良い花は後から",
+"hyoki": "良い花は後から",
+"yomi": "よいはなはあとから",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_欲に頂きなし",
+"hyoki": "欲に頂きなし",
+"yomi": "よくにいただきなし",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_葦の髄から天井を覗く",
+"hyoki": "葦の髄から天井を覗く",
+"yomi": "よしのずいからてんじょうをのぞく",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_余所は余所うちはうち",
+"hyoki": "余所は余所うちはうち",
+"yomi": "よそはよそうちはうち",
+"kind": "ことわざ",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_世の中は三日見ぬ間の桜かな",
+"hyoki": "世の中は三日見ぬ間の桜かな",
+"yomi": "よのなかはみっかみぬまのさくらかな",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_礼も過ぎれば無礼になる",
+"hyoki": "礼も過ぎれば無礼になる",
+"yomi": "れいもすぎればぶれいになる",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_労多くして功少なし",
+"hyoki": "労多くして功少なし",
+"yomi": "ろうおおくしてこうすくなし",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_我が物と思えば軽し笠の雪",
+"hyoki": "我が物と思えば軽し笠の雪",
+"yomi": "わがものとおもえばかろしかさのゆき",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_笑いは人の薬",
+"hyoki": "笑いは人の薬",
+"yomi": "わらいはひとのくすり",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+}
+]

@@ -1,0 +1,812 @@
+[
+{
+"id": "z_青は藍より出でて藍より青し",
+"hyoki": "青は藍より出でて藍より青し",
+"yomi": "あおはあいよりいでてあいよりあおし",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_商いは牛のよだれ",
+"hyoki": "商いは牛のよだれ",
+"yomi": "あきないはうしのよだれ",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_明けない夜はない",
+"hyoki": "明けない夜はない",
+"yomi": "あけないよるはない",
+"kind": "ことわざ",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_明日ありと思う心の仇桜",
+"hyoki": "明日ありと思う心の仇桜",
+"yomi": "あすありとおもうこころのあだざくら",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_明日の事は明日案じよ",
+"hyoki": "明日の事は明日案じよ",
+"yomi": "あすのことはあすあんじよ",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_頭が動けば尾が動く",
+"hyoki": "頭が動けば尾が動く",
+"yomi": "あたまがうごけばおがうごく",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_羹に懲りて膾を吹く",
+"hyoki": "羹に懲りて膾を吹く",
+"yomi": "あつものにこりてなますをふく",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_飴と鞭",
+"hyoki": "飴と鞭",
+"yomi": "あめとむち",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_蟻の思いも天に届く",
+"hyoki": "蟻の思いも天に届く",
+"yomi": "ありのおもいもてんにとどく",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_慌てる蟹は穴へ入れぬ",
+"hyoki": "慌てる蟹は穴へ入れぬ",
+"yomi": "あわてるかにはあなへいれぬ",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_磯の鮑の片思い",
+"hyoki": "磯の鮑の片思い",
+"yomi": "いそのあわびのかたおもい",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_一芸は道に通ずる",
+"hyoki": "一芸は道に通ずる",
+"yomi": "いちげいはみちにつうずる",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_一日の計は朝にあり",
+"hyoki": "一日の計は朝にあり",
+"yomi": "いちにちのけいはあさにあり",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_一を知って二を知らず",
+"hyoki": "一を知って二を知らず",
+"yomi": "いちをしってにをしらず",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_井戸を掘るなら水の湧くまで掘れ",
+"hyoki": "井戸を掘るなら水の湧くまで掘れ",
+"yomi": "いどをほるならみずのわくまでほれ",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_犬に論語",
+"hyoki": "犬に論語",
+"yomi": "いぬにろんご",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_犬は三日飼えば三年恩を忘れぬ",
+"hyoki": "犬は三日飼えば三年恩を忘れぬ",
+"yomi": "いぬはみっかかえばさんねんおんをわすれぬ",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_入るを量りて出ずるを制す",
+"hyoki": "入るを量りて出ずるを制す",
+"yomi": "いるをはかりていずるをせいす",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_鰯の頭も信心から",
+"hyoki": "鰯の頭も信心から",
+"yomi": "いわしのあたまもしんじんから",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_言わぬは言うにまさる",
+"hyoki": "言わぬは言うにまさる",
+"yomi": "いわぬはいうにまさる",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_陰徳あれば陽報あり",
+"hyoki": "陰徳あれば陽報あり",
+"yomi": "いんとくあればようほうあり",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_兎の登り坂",
+"hyoki": "兎の登り坂",
+"yomi": "うさぎののぼりざか",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_兎も七日なぶれば噛みつく",
+"hyoki": "兎も七日なぶれば噛みつく",
+"yomi": "うさぎもなのかなぶればかみつく",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_牛を馬に乗り換える",
+"hyoki": "牛を馬に乗り換える",
+"yomi": "うしをうまにのりかえる",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_うまい物は小人数",
+"hyoki": "うまい物は小人数",
+"yomi": "うまいものはこにんずう",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_運は天にあり",
+"hyoki": "運は天にあり",
+"yomi": "うんはてんにあり",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_笑顔に矢立たず",
+"hyoki": "笑顔に矢立たず",
+"yomi": "えがおにやたたず",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_縁は異なもの",
+"hyoki": "縁は異なもの",
+"yomi": "えんはいなもの",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_老いたる馬は道を忘れず",
+"hyoki": "老いたる馬は道を忘れず",
+"yomi": "おいたるうまはみちをわすれず",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_大きい薬缶は沸きが遅い",
+"hyoki": "大きい薬缶は沸きが遅い",
+"yomi": "おおきいやかんはわきがおそい",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_起きて半畳寝て一畳",
+"hyoki": "起きて半畳寝て一畳",
+"yomi": "おきてはんじょうねていちじょう",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_小田原評定",
+"hyoki": "小田原評定",
+"yomi": "おだわらひょうじょう",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_己を責めて人を責めるな",
+"hyoki": "己を責めて人を責めるな",
+"yomi": "おのれをせめてひとをせめるな",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_思い内にあれば色外に現る",
+"hyoki": "思い内にあれば色外に現る",
+"yomi": "おもいうちにあればいろそとにあらわる",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_重き荷を負うて遠き道を行くが如し",
+"hyoki": "重き荷を負うて遠き道を行くが如し",
+"yomi": "おもきにをおうてとおきみちをゆくがごとし",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_親思う心にまさる親心",
+"hyoki": "親思う心にまさる親心",
+"yomi": "おやおもうこころにまさるおやごころ",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_親孝行したい時分に親はなし",
+"hyoki": "親孝行したい時分に親はなし",
+"yomi": "おやこうこうしたいじぶんにおやはなし",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_親の意見と茄子の花は千に一つも無駄はない",
+"hyoki": "親の意見と茄子の花は千に一つも無駄はない",
+"yomi": "おやのいけんとなすびのはなはせんにひとつもむだはない",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_親の背を見て子は育つ",
+"hyoki": "親の背を見て子は育つ",
+"yomi": "おやのせをみてこはそだつ",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_尾を振る犬は叩かれず",
+"hyoki": "尾を振る犬は叩かれず",
+"yomi": "おをふるいぬはたたかれず",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_柿が赤くなれば医者が青くなる",
+"hyoki": "柿が赤くなれば医者が青くなる",
+"yomi": "かきがあかくなればいしゃがあおくなる",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_火事あとの釘拾い",
+"hyoki": "火事あとの釘拾い",
+"yomi": "かじあとのくぎひろい",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_堅い木は折れる",
+"hyoki": "堅い木は折れる",
+"yomi": "かたいきはおれる",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_片手で錐は揉まれぬ",
+"hyoki": "片手で錐は揉まれぬ",
+"yomi": "かたてできりはもまれぬ",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_渇しても盗泉の水を飲まず",
+"hyoki": "渇しても盗泉の水を飲まず",
+"yomi": "かっしてもとうせんのみずをのまず",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_河童に水練",
+"hyoki": "河童に水練",
+"yomi": "かっぱにすいれん",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_蟹の横這い",
+"hyoki": "蟹の横這い",
+"yomi": "かにのよこばい",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_彼も人なり我も人なり",
+"hyoki": "彼も人なり我も人なり",
+"yomi": "かれもひとなりわれもひとなり",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_川口で船を破る",
+"hyoki": "川口で船を破る",
+"yomi": "かわぐちでふねをやぶる",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_勘定合って銭足らず",
+"hyoki": "勘定合って銭足らず",
+"yomi": "かんじょうあってぜにたらず",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_聞いた百より見た一つ",
+"hyoki": "聞いた百より見た一つ",
+"yomi": "きいたひゃくよりみたひとつ",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_狐と狸の化かし合い",
+"hyoki": "狐と狸の化かし合い",
+"yomi": "きつねとたぬきのばかしあい",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_昨日の淵は今日の瀬",
+"hyoki": "昨日の淵は今日の瀬",
+"yomi": "きのうのふちはきょうのせ",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_京の夢大阪の夢",
+"hyoki": "京の夢大阪の夢",
+"yomi": "きょうのゆめおおさかのゆめ",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_綺麗な薔薇には棘がある",
+"hyoki": "綺麗な薔薇には棘がある",
+"yomi": "きれいなばらにはとげがある",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_口自慢の仕事下手",
+"hyoki": "口自慢の仕事下手",
+"yomi": "くちじまんのしごとべた",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_口と腹とは違う",
+"hyoki": "口と腹とは違う",
+"yomi": "くちとはらとはちがう",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_君子は豹変す",
+"hyoki": "君子は豹変す",
+"yomi": "くんしはひょうへんす",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "正しい意味＝あやまちに気づいたら、すぐ改める（誤用＝都合しだいで態度をころころ変える）",
+"yomi_by_machine": false
+},
+{
+"id": "z_経験は学問にまさる",
+"hyoki": "経験は学問にまさる",
+"yomi": "けいけんはがくもんにまさる",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_蹴る馬も乗り手次第",
+"hyoki": "蹴る馬も乗り手次第",
+"yomi": "けるうまものりてしだい",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_芸は道によって賢し",
+"hyoki": "芸は道によって賢し",
+"yomi": "げいはみちによってかしこし",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_巧遅は拙速に如かず",
+"hyoki": "巧遅は拙速に如かず",
+"yomi": "こうちはせっそくにしかず",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_紺屋の明後日",
+"hyoki": "紺屋の明後日",
+"yomi": "こうやのあさって",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_心の鬼が身を責める",
+"hyoki": "心の鬼が身を責める",
+"yomi": "こころのおにがみをせめる",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_言葉多きは品少なし",
+"hyoki": "言葉多きは品少なし",
+"yomi": "ことばおおきはしなすくなし",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_言葉は心の使い",
+"hyoki": "言葉は心の使い",
+"yomi": "ことばはこころのつかい",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_子供の喧嘩に親が出る",
+"hyoki": "子供の喧嘩に親が出る",
+"yomi": "こどものけんかにおやがでる",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_子供は風の子",
+"hyoki": "子供は風の子",
+"yomi": "こどもはかぜのこ",
+"kind": "ことわざ",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_子は宝",
+"hyoki": "子は宝",
+"yomi": "こはたから",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_転がる石には苔が生えぬ",
+"hyoki": "転がる石には苔が生えぬ",
+"yomi": "ころがるいしにはこけがはえぬ",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "正しい意味＝落ち着かず動き回る人は身につくものがない（新しい意味＝いつも動いている人はさびつかない）",
+"yomi_by_machine": false
+},
+{
+"id": "z_衣ばかりで和尚はできぬ",
+"hyoki": "衣ばかりで和尚はできぬ",
+"yomi": "ころもばかりでおしょうはできぬ",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_才子才に倒れる",
+"hyoki": "才子才に倒れる",
+"yomi": "さいしさいにたおれる",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_猿に烏帽子",
+"hyoki": "猿に烏帽子",
+"yomi": "さるにえぼし",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_四角い座敷を丸く掃く",
+"hyoki": "四角い座敷を丸く掃く",
+"yomi": "しかくいざしきをまるくはく",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_鹿を追う者は山を見ず",
+"hyoki": "鹿を追う者は山を見ず",
+"yomi": "しかをおうものはやまをみず",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_沈む瀬あれば浮かぶ瀬あり",
+"hyoki": "沈む瀬あれば浮かぶ瀬あり",
+"yomi": "しずむせあればうかぶせあり",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_習慣は第二の天性なり",
+"hyoki": "習慣は第二の天性なり",
+"yomi": "しゅうかんはだいにのてんせいなり",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_春眠暁を覚えず",
+"hyoki": "春眠暁を覚えず",
+"yomi": "しゅんみんあかつきをおぼえず",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_小事は大事",
+"hyoki": "小事は大事",
+"yomi": "しょうじはだいじ",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_少年よ大志を抱け",
+"hyoki": "少年よ大志を抱け",
+"yomi": "しょうねんよたいしをいだけ",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_勝負は下駄を履くまで分からない",
+"hyoki": "勝負は下駄を履くまで分からない",
+"yomi": "しょうぶはげたをはくまでわからない",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_心頭滅却すれば火もまた涼し",
+"hyoki": "心頭滅却すれば火もまた涼し",
+"yomi": "しんとうめっきゃくすればひもまたすずし",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_地震雷火事親父",
+"hyoki": "地震雷火事親父",
+"yomi": "じしんかみなりかじおやじ",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_空き腹にまずい物なし",
+"hyoki": "空き腹にまずい物なし",
+"yomi": "すきばらにまずいものなし",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_相撲に勝って勝負に負ける",
+"hyoki": "相撲に勝って勝負に負ける",
+"yomi": "すもうにかってしょうぶにまける",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_鯛の尾より鰯の頭",
+"hyoki": "鯛の尾より鰯の頭",
+"yomi": "たいのおよりいわしのかしら",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_他人の空似",
+"hyoki": "他人の空似",
+"yomi": "たにんのそらに",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_頼む木の下に雨漏る",
+"hyoki": "頼む木の下に雨漏る",
+"yomi": "たのむきのしたにあめもる",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_矯めるなら若木のうち",
+"hyoki": "矯めるなら若木のうち",
+"yomi": "ためるならわかぎのうち",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_小さく生んで大きく育てる",
+"hyoki": "小さく生んで大きく育てる",
+"yomi": "ちいさくうんでおおきくそだてる",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+}
+]
