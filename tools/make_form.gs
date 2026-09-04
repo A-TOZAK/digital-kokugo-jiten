@@ -16,10 +16,12 @@ function makeKokugoJitenForm() {
   form.setTitle('デジタル国語辞典 まちがい・足りない言葉')
       .setDescription('意味や例文のまちがい、読みちがい、足りない言葉があれば教えてください。1つの言葉につき1回でお願いします。名前やメールアドレスは要りません。')
       .setCollectEmail(false)
-      .setRequireLogin(false)
       .setLimitOneResponsePerUser(false)
       .setProgressBar(false)
       .setConfirmationMessage('ありがとうございます。直したら、辞典の「第◯版」の番号が上がります。');
+  // 「ログインしなくても答えられる」設定は、学校などの組織アカウントでだけ使える。
+  // ふつうの Google アカウントでは「This operation is not supported」で止まるので、失敗しても先へ進む
+  try { form.setRequireLogin(false); } catch (e) {}
 
   const word = form.addTextItem();
   word.setTitle('言葉').setHelpText('例：猿も木から落ちる').setRequired(true);
