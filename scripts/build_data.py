@@ -17,7 +17,7 @@ data/words.js の形：
 """
 import json, pathlib, sys, re, datetime, collections
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from furigana import add_ruby, strip_ruby, CONFLICTS, reading_of
+from furigana import add_ruby, strip_ruby, CONFLICTS, reading_of, _align
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 WORK = ROOT / 'work'
@@ -132,8 +132,15 @@ for h in head['words']:
         if not INCLUDE_MISSING:
             continue
         e = {'imi': [], 'reibun': [], 'kanren': []}
+    # 見出しの読みは分かっているので、漢字の並びごとに当てはめる（陸に上がった河童＝おか・紺屋＝こうや）。
+    # 例文・由来の中に見出しがそのまま入っていれば、そこも同じ読みにする（機械読みの取りちがえを防ぐ）
+    hw_ruby = _align(h['hyoki'], to_hira(h['yomi'])) if re.search(r'[一-鿿々]', h['hyoki']) else None
+    def ruby_text(s):
+        if hw_ruby and h['hyoki'] in s and len(h['hyoki']) >= 2:
+            return hw_ruby.join(add_ruby(p) if p else '' for p in s.split(h['hyoki']))
+        return add_ruby(s)
     imi = [add_ruby(s) for s in e.get('imi', [])]
-    rei = [add_ruby(s) for s in e.get('reibun', [])]
+    rei = [ruby_text(s) for s in e.get('reibun', [])]
     kan = []
     for k in e.get('kanren', []):
         k = k.strip()
@@ -153,7 +160,7 @@ for h in head['words']:
     hyoki_ruby = add_ruby(h['hyoki']) if h['hyoki'] != h['yomi'] else h['hyoki']
     # 見出しの読みは分かっているので、機械読みでなく正しい読みで置き換える（1語全体のルビ）
     if h['hyoki'] != h['yomi'] and re.search(r'[一-鿿々]', h['hyoki']):
-        hyoki_ruby = f"{h['hyoki']}{{{h['yomi']}}}" if not _has_okurigana(h['hyoki']) else hyoki_ruby
+        hyoki_ruby = hw_ruby or (f"{h['hyoki']}{{{h['yomi']}}}" if not _has_okurigana(h['hyoki']) else hyoki_ruby)
     yomi_out = to_hira(h['yomi'])
     en = EN.get(h['id'], [])
     if len(en) != len(imi):
@@ -161,7 +168,7 @@ for h in head['words']:
     rows.append([
         h['id'], h['hyoki'], yomi_out, h['sortKey'], h['row'], h['grade'], h['pos'], h['theme'],
         ','.join(h.get('tags', [])), h.get('kgrade', 0), imi, rei, kan, hyoki_ruby, h.get('note', ''), en,
-        add_ruby(e.get('yurai', '').strip()) if e.get('yurai') else '',
+        ruby_text(e.get('yurai', '').strip()) if e.get('yurai') else '',
     ])
 
 out = {

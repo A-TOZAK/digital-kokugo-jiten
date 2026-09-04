@@ -1,0 +1,812 @@
+[
+{
+"id": "z_開いた口がふさがらない",
+"hyoki": "開いた口がふさがらない",
+"yomi": "あいたくちがふさがらない",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_相づちを打つ",
+"hyoki": "相づちを打つ",
+"yomi": "あいづちをうつ",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_相手のない喧嘩はできぬ",
+"hyoki": "相手のない喧嘩はできぬ",
+"yomi": "あいてのないけんかはできぬ",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_会うは別れの始め",
+"hyoki": "会うは別れの始め",
+"yomi": "あうはわかれのはじめ",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_青菜に塩",
+"hyoki": "青菜に塩",
+"yomi": "あおなにしお",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_赤子の手をひねる",
+"hyoki": "赤子の手をひねる",
+"yomi": "あかごのてをひねる",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_赤の他人",
+"hyoki": "赤の他人",
+"yomi": "あかのたにん",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_明るみに出る",
+"hyoki": "明るみに出る",
+"yomi": "あかるみにでる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_空き樽は音が高い",
+"hyoki": "空き樽は音が高い",
+"yomi": "あきだるはおとがたかい",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_秋の日は釣瓶落とし",
+"hyoki": "秋の日は釣瓶落とし",
+"yomi": "あきのひはつるべおとし",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_悪事千里を走る",
+"hyoki": "悪事千里を走る",
+"yomi": "あくじせんりをはしる",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_悪銭身につかず",
+"hyoki": "悪銭身につかず",
+"yomi": "あくせんみにつかず",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_明けても暮れても",
+"hyoki": "明けても暮れても",
+"yomi": "あけてもくれても",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_あごで使う",
+"hyoki": "あごで使う",
+"yomi": "あごでつかう",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_あごを出す",
+"hyoki": "あごを出す",
+"yomi": "あごをだす",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_浅い川も深く渡れ",
+"hyoki": "浅い川も深く渡れ",
+"yomi": "あさいかわもふかくわたれ",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_朝飯前",
+"hyoki": "朝飯前",
+"yomi": "あさめしまえ",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_足がすくむ",
+"hyoki": "足がすくむ",
+"yomi": "あしがすくむ",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_足が遠のく",
+"hyoki": "足が遠のく",
+"yomi": "あしがとおのく",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_足並みをそろえる",
+"hyoki": "足並みをそろえる",
+"yomi": "あしなみをそろえる",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_足元から鳥が立つ",
+"hyoki": "足元から鳥が立つ",
+"yomi": "あしもとからとりがたつ",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_足元にも及ばない",
+"hyoki": "足元にも及ばない",
+"yomi": "あしもとにもおよばない",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_足をすくわれる",
+"hyoki": "足をすくわれる",
+"yomi": "あしをすくわれる",
+"kind": "慣用句",
+"grade": 4,
+"hint": "正しい意味＝すきをつかれて失敗させられる（誤用＝「足元をすくわれる」と言うのはあやまり）",
+"yomi_by_machine": true
+},
+{
+"id": "z_足を伸ばす",
+"hyoki": "足を伸ばす",
+"yomi": "あしをのばす",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_足を踏み入れる",
+"hyoki": "足を踏み入れる",
+"yomi": "あしをふみいれる",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_足を向けて寝られない",
+"hyoki": "足を向けて寝られない",
+"yomi": "あしをむけてねられない",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_味を占める",
+"hyoki": "味を占める",
+"yomi": "あじをしめる",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_明日の百より今日の五十",
+"hyoki": "明日の百より今日の五十",
+"yomi": "あすのひゃくよりきょうのごじゅう",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_明日は明日の風が吹く",
+"hyoki": "明日は明日の風が吹く",
+"yomi": "あすはあすのかぜがふく",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_汗を流す",
+"hyoki": "汗を流す",
+"yomi": "あせをながす",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_当たって砕けろ",
+"hyoki": "当たって砕けろ",
+"yomi": "あたってくだけろ",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_頭が痛い",
+"hyoki": "頭が痛い",
+"yomi": "あたまがいたい",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_頭が固い",
+"hyoki": "頭が固い",
+"yomi": "あたまがかたい",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_頭が切れる",
+"hyoki": "頭が切れる",
+"yomi": "あたまがきれる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_頭の上のはえを追え",
+"hyoki": "頭の上のはえを追え",
+"yomi": "あたまのうえのはえをおえ",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "正しい意味＝人のことより先に自分のことを始末せよ（誤用＝目の前の小さなことにこだわれ）",
+"yomi_by_machine": false
+},
+{
+"id": "z_頭を下げる",
+"hyoki": "頭を下げる",
+"yomi": "あたまをさげる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_頭を悩ます",
+"hyoki": "頭を悩ます",
+"yomi": "あたまをなやます",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_頭をひねる",
+"hyoki": "頭をひねる",
+"yomi": "あたまをひねる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_頭をもたげる",
+"hyoki": "頭をもたげる",
+"yomi": "あたまをもたげる",
+"kind": "慣用句",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_当たらずといえども遠からず",
+"hyoki": "当たらずといえども遠からず",
+"yomi": "あたらずといえどもとおからず",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_当たるも八卦当たらぬも八卦",
+"hyoki": "当たるも八卦当たらぬも八卦",
+"yomi": "あたるもはっけあたらぬもはっけ",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_あちらを立てればこちらが立たず",
+"hyoki": "あちらを立てればこちらが立たず",
+"yomi": "あちらをたてればこちらがたたず",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_悪口雑言",
+"hyoki": "悪口雑言",
+"yomi": "あっこうぞうごん",
+"kind": "四字熟語",
+"grade": 6,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_暑さ寒さも彼岸まで",
+"hyoki": "暑さ寒さも彼岸まで",
+"yomi": "あつささむさもひがんまで",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_後味が悪い",
+"hyoki": "後味が悪い",
+"yomi": "あとあじがわるい",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_後は野となれ山となれ",
+"hyoki": "後は野となれ山となれ",
+"yomi": "あとはのとなれやまとなれ",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_穴があったら入りたい",
+"hyoki": "穴があったら入りたい",
+"yomi": "あながあったらはいりたい",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_あの手この手",
+"hyoki": "あの手この手",
+"yomi": "あのてこのて",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_危ない橋を渡る",
+"hyoki": "危ない橋を渡る",
+"yomi": "あぶないはしをわたる",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_虻蜂取らず",
+"hyoki": "虻蜂取らず",
+"yomi": "あぶはちとらず",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_油をしぼる",
+"hyoki": "油をしぼる",
+"yomi": "あぶらをしぼる",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_甘い汁を吸う",
+"hyoki": "甘い汁を吸う",
+"yomi": "あまいしるをすう",
+"kind": "慣用句",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_雨垂れ石をうがつ",
+"hyoki": "雨垂れ石をうがつ",
+"yomi": "あまだれいしをうがつ",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_蟻の穴から堤も崩れる",
+"hyoki": "蟻の穴から堤も崩れる",
+"yomi": "ありのあなからつつみもくずれる",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_合わせる顔がない",
+"hyoki": "合わせる顔がない",
+"yomi": "あわせるかおがない",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_泡を食う",
+"hyoki": "泡を食う",
+"yomi": "あわをくう",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_安全第一",
+"hyoki": "安全第一",
+"yomi": "あんぜんだいいち",
+"kind": "四字熟語",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_暗中模索",
+"hyoki": "暗中模索",
+"yomi": "あんちゅうもさく",
+"kind": "四字熟語",
+"grade": 6,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_案の定",
+"hyoki": "案の定",
+"yomi": "あんのじょう",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_言うは易く行うは難し",
+"hyoki": "言うは易く行うは難し",
+"yomi": "いうはやすくおこなうはかたし",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_生き馬の目を抜く",
+"hyoki": "生き馬の目を抜く",
+"yomi": "いきうまのめをぬく",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_息が詰まる",
+"hyoki": "息が詰まる",
+"yomi": "いきがつまる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_息が長い",
+"hyoki": "息が長い",
+"yomi": "いきがながい",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_意気消沈",
+"hyoki": "意気消沈",
+"yomi": "いきしょうちん",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_生き字引",
+"hyoki": "生き字引",
+"yomi": "いきじびき",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_意気揚々",
+"hyoki": "意気揚々",
+"yomi": "いきようよう",
+"kind": "故事成語",
+"grade": 5,
+"hint": "中国の春秋時代、斉の宰相・晏子の馬車を動かす男が、得意そうに馬を走らせていたのを妻にたしなめられた話（史記）。",
+"yomi_by_machine": false
+},
+{
+"id": "z_息を抜く",
+"hyoki": "息を抜く",
+"yomi": "いきをぬく",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_石にかじりついても",
+"hyoki": "石にかじりついても",
+"yomi": "いしにかじりついても",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_石に立つ矢",
+"hyoki": "石に立つ矢",
+"yomi": "いしにたつや",
+"kind": "故事成語",
+"grade": 5,
+"hint": "漢の李広が、草むらの石を虎と見まちがえて矢を射たところ、矢は石につきささったという話（史記）。思いこんで打ちこめばできないことはないということ。",
+"yomi_by_machine": false
+},
+{
+"id": "z_意志薄弱",
+"hyoki": "意志薄弱",
+"yomi": "いしはくじゃく",
+"kind": "四字熟語",
+"grade": 6,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_医者の不養生",
+"hyoki": "医者の不養生",
+"yomi": "いしゃのふようじょう",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_衣食足りて礼節を知る",
+"hyoki": "衣食足りて礼節を知る",
+"yomi": "いしょくたりてれいせつをしる",
+"kind": "故事成語",
+"grade": 5,
+"hint": "中国の書物「管子」の言葉。着る物や食べ物に困らなくなって、はじめて礼儀に気を配れるようになる。",
+"yomi_by_machine": false
+},
+{
+"id": "z_意地を張る",
+"hyoki": "意地を張る",
+"yomi": "いじをはる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_痛くもない腹を探られる",
+"hyoki": "痛くもない腹を探られる",
+"yomi": "いたくもないはらをさぐられる",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_板挟み",
+"hyoki": "板挟み",
+"yomi": "いたばさみ",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_一意専心",
+"hyoki": "一意専心",
+"yomi": "いちいせんしん",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_一か八か",
+"hyoki": "一か八か",
+"yomi": "いちかばちか",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_一から十まで",
+"hyoki": "一から十まで",
+"yomi": "いちからじゅうまで",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_一言一句",
+"hyoki": "一言一句",
+"yomi": "いちごんいっく",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_一事が万事",
+"hyoki": "一事が万事",
+"yomi": "いちじがばんじ",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_一日の長",
+"hyoki": "一日の長",
+"yomi": "いちじつのちょう",
+"kind": "慣用句",
+"grade": 5,
+"hint": "正しい意味＝経験や力が少しだけ上（誤用＝一日だけ長い）",
+"yomi_by_machine": true
+},
+{
+"id": "z_一諾千金",
+"hyoki": "一諾千金",
+"yomi": "いちだくせんきん",
+"kind": "故事成語",
+"grade": 5,
+"hint": "中国の楚の季布は、一度引き受けた約束は必ず守ったので「季布の約束は千金より重い」と言われた（史記）。",
+"yomi_by_machine": false
+},
+{
+"id": "z_一段落つく",
+"hyoki": "一段落つく",
+"yomi": "いちだんらくつく",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_一堂に会する",
+"hyoki": "一堂に会する",
+"yomi": "いちどうにかいする",
+"kind": "慣用句",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_一念発起",
+"hyoki": "一念発起",
+"yomi": "いちねんほっき",
+"kind": "四字熟語",
+"grade": 6,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_一望千里",
+"hyoki": "一望千里",
+"yomi": "いちぼうせんり",
+"kind": "四字熟語",
+"grade": 6,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_一目瞭然",
+"hyoki": "一目瞭然",
+"yomi": "いちもくりょうぜん",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_一葉落ちて天下の秋を知る",
+"hyoki": "一葉落ちて天下の秋を知る",
+"yomi": "いちようおちててんかのあきをしる",
+"kind": "故事成語",
+"grade": 5,
+"hint": "中国の書物「淮南子」から。桐の葉が一まい落ちるのを見て秋が来たと気づくように、小さなしるしから先のことを見ぬくということ。",
+"yomi_by_machine": false
+},
+{
+"id": "z_一攫千金",
+"hyoki": "一攫千金",
+"yomi": "いっかくせんきん",
+"kind": "四字熟語",
+"grade": 6,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_一巻の終わり",
+"hyoki": "一巻の終わり",
+"yomi": "いっかんのおわり",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+}
+]

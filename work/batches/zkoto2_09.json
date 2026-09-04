@@ -1,0 +1,812 @@
+[
+{
+"id": "z_三日天下",
+"hyoki": "三日天下",
+"yomi": "みっかてんか",
+"kind": "四字熟語",
+"grade": 6,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_見所がある",
+"hyoki": "見所がある",
+"yomi": "みどころがある",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_身に付ける",
+"hyoki": "身に付ける",
+"yomi": "みにつける",
+"kind": "慣用句",
+"grade": 3,
+"hint": "同じ読みの別の語：みにつける",
+"yomi_by_machine": true
+},
+{
+"id": "z_身につまされる",
+"hyoki": "身につまされる",
+"yomi": "みにつまされる",
+"kind": "慣用句",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_見ぬが花",
+"hyoki": "見ぬが花",
+"yomi": "みぬがはな",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "正しい意味＝実際に見るより、想像しているほうがよい",
+"yomi_by_machine": false
+},
+{
+"id": "z_耳打ちする",
+"hyoki": "耳打ちする",
+"yomi": "みみうちする",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_耳が遠い",
+"hyoki": "耳が遠い",
+"yomi": "みみがとおい",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_耳にする",
+"hyoki": "耳にする",
+"yomi": "みみにする",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_耳に入る",
+"hyoki": "耳に入る",
+"yomi": "みみにはいる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_耳を傾ける",
+"hyoki": "耳を傾ける",
+"yomi": "みみをかたむける",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_耳をそろえる",
+"hyoki": "耳をそろえる",
+"yomi": "みみをそろえる",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_身もふたもない",
+"hyoki": "身もふたもない",
+"yomi": "みもふたもない",
+"kind": "慣用句",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_身を捨ててこそ浮かぶ瀬もあれ",
+"hyoki": "身を捨ててこそ浮かぶ瀬もあれ",
+"yomi": "みをすててこそうかぶせもあれ",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "正しい意味＝思い切って捨て身になってこそ、道が開ける",
+"yomi_by_machine": false
+},
+{
+"id": "z_身を乗り出す",
+"hyoki": "身を乗り出す",
+"yomi": "みをのりだす",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_身を引く",
+"hyoki": "身を引く",
+"yomi": "みをひく",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_実を結ぶ",
+"hyoki": "実を結ぶ",
+"yomi": "みをむすぶ",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_昔取った杵柄",
+"hyoki": "昔取った杵柄",
+"yomi": "むかしとったきねづか",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "正しい意味＝昔きたえた腕前は、今も落ちていない",
+"yomi_by_machine": false
+},
+{
+"id": "z_虫の知らせ",
+"hyoki": "虫の知らせ",
+"yomi": "むしのしらせ",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_無駄骨を折る",
+"hyoki": "無駄骨を折る",
+"yomi": "むだぼねをおる",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_胸が痛む",
+"hyoki": "胸が痛む",
+"yomi": "むねがいたむ",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_胸がすく",
+"hyoki": "胸がすく",
+"yomi": "むねがすく",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_胸に刻む",
+"hyoki": "胸に刻む",
+"yomi": "むねにきざむ",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_胸を借りる",
+"hyoki": "胸を借りる",
+"yomi": "むねをかりる",
+"kind": "慣用句",
+"grade": 4,
+"hint": "正しい意味＝じつ力が上の相手に、けいこの相手になってもらう（誤用＝人にたよる）",
+"yomi_by_machine": true
+},
+{
+"id": "z_胸を膨らませる",
+"hyoki": "胸を膨らませる",
+"yomi": "むねをふくらませる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_無病息災",
+"hyoki": "無病息災",
+"yomi": "むびょうそくさい",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_無味乾燥",
+"hyoki": "無味乾燥",
+"yomi": "むみかんそう",
+"kind": "四字熟語",
+"grade": 6,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_無用の長物",
+"hyoki": "無用の長物",
+"yomi": "むようのちょうぶつ",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "正しい意味＝あっても役に立たず、かえってじゃまになるもの",
+"yomi_by_machine": false
+},
+{
+"id": "z_名所旧跡",
+"hyoki": "名所旧跡",
+"yomi": "めいしょきゅうせき",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_名物にうまいものなし",
+"hyoki": "名物にうまいものなし",
+"yomi": "めいぶつにうまいものなし",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_明朗快活",
+"hyoki": "明朗快活",
+"yomi": "めいろうかいかつ",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_目が肥える",
+"hyoki": "目が肥える",
+"yomi": "めがこえる",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_目が覚める",
+"hyoki": "目が覚める",
+"yomi": "めがさめる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_目頭が熱くなる",
+"hyoki": "目頭が熱くなる",
+"yomi": "めがしらがあつくなる",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_目が点になる",
+"hyoki": "目が点になる",
+"yomi": "めがてんになる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_芽が出る",
+"hyoki": "芽が出る",
+"yomi": "めがでる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_目が届く",
+"hyoki": "目が届く",
+"yomi": "めがとどく",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_目が離せない",
+"hyoki": "目が離せない",
+"yomi": "めがはなせない",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_目配せする",
+"hyoki": "目配せする",
+"yomi": "めくばせする",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_目玉が飛び出る",
+"hyoki": "目玉が飛び出る",
+"yomi": "めだまがとびでる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_目に付く",
+"hyoki": "目に付く",
+"yomi": "めにつく",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_目に留まる",
+"hyoki": "目に留まる",
+"yomi": "めにとまる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_目の色を変える",
+"hyoki": "目の色を変える",
+"yomi": "めのいろをかえる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_目の敵にする",
+"hyoki": "目の敵にする",
+"yomi": "めのかたきにする",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_目の前が真っ暗になる",
+"hyoki": "目の前が真っ暗になる",
+"yomi": "めのまえがまっくらになる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_目星をつける",
+"hyoki": "目星をつける",
+"yomi": "めぼしをつける",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_目もくれない",
+"hyoki": "目もくれない",
+"yomi": "めもくれない",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_目をかける",
+"hyoki": "目をかける",
+"yomi": "めをかける",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_目を配る",
+"hyoki": "目を配る",
+"yomi": "めをくばる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_目を凝らす",
+"hyoki": "目を凝らす",
+"yomi": "めをこらす",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_目を三角にする",
+"hyoki": "目を三角にする",
+"yomi": "めをさんかくにする",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_目を白黒させる",
+"hyoki": "目を白黒させる",
+"yomi": "めをしろくろさせる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_目をつぶる",
+"hyoki": "目をつぶる",
+"yomi": "めをつぶる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_芽を摘む",
+"hyoki": "芽を摘む",
+"yomi": "めをつむ",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_目を通す",
+"hyoki": "目を通す",
+"yomi": "めをとおす",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_元の木阿弥",
+"hyoki": "元の木阿弥",
+"yomi": "もとのもくあみ",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_物言えば唇寒し秋の風",
+"hyoki": "物言えば唇寒し秋の風",
+"yomi": "ものいえばくちびるさむしあきのかぜ",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "正しい意味＝よけいなことを言うと、あとでわざわいを招く",
+"yomi_by_machine": false
+},
+{
+"id": "z_物ともしない",
+"hyoki": "物ともしない",
+"yomi": "ものともしない",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_物にする",
+"hyoki": "物にする",
+"yomi": "ものにする",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_物は考えよう",
+"hyoki": "物は考えよう",
+"yomi": "ものはかんがえよう",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_物も言いようで角が立つ",
+"hyoki": "物も言いようで角が立つ",
+"yomi": "ものもいいようでかどがたつ",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_桃栗三年柿八年",
+"hyoki": "桃栗三年柿八年",
+"yomi": "ももくりさんねんかきはちねん",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_諸刃の剣",
+"hyoki": "諸刃の剣",
+"yomi": "もろはのつるぎ",
+"kind": "慣用句",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_門外不出",
+"hyoki": "門外不出",
+"yomi": "もんがいふしゅつ",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_門前払い",
+"hyoki": "門前払い",
+"yomi": "もんぜんばらい",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_役不足",
+"hyoki": "役不足",
+"yomi": "やくぶそく",
+"kind": "慣用句",
+"grade": 5,
+"hint": "正しい意味＝その人の力にくらべて役目が軽すぎる（誤用＝力が足りない）",
+"yomi_by_machine": true
+},
+{
+"id": "z_安かろう悪かろう",
+"hyoki": "安かろう悪かろう",
+"yomi": "やすかろうわるかろう",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_矢継ぎ早",
+"hyoki": "矢継ぎ早",
+"yomi": "やつぎばや",
+"kind": "慣用句",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_柳に風",
+"hyoki": "柳に風",
+"yomi": "やなぎにかぜ",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "正しい意味＝逆らわずに、軽く受け流す",
+"yomi_by_machine": false
+},
+{
+"id": "z_山あり谷あり",
+"hyoki": "山あり谷あり",
+"yomi": "やまありたにあり",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_病は気から",
+"hyoki": "病は気から",
+"yomi": "やまいはきから",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_山場を迎える",
+"hyoki": "山場を迎える",
+"yomi": "やまばをむかえる",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_闇夜に鉄砲",
+"hyoki": "闇夜に鉄砲",
+"yomi": "やみよにてっぽう",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_やり玉に挙げる",
+"hyoki": "やり玉に挙げる",
+"yomi": "やりだまにあげる",
+"kind": "慣用句",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_唯一無二",
+"hyoki": "唯一無二",
+"yomi": "ゆいいつむに",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_勇気百倍",
+"hyoki": "勇気百倍",
+"yomi": "ゆうきひゃくばい",
+"kind": "四字熟語",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_夕立は馬の背を分ける",
+"hyoki": "夕立は馬の背を分ける",
+"yomi": "ゆうだちはうまのせをわける",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "正しい意味＝夕立は、ごくせまい範囲にだけ降る",
+"yomi_by_machine": false
+},
+{
+"id": "z_有名無実",
+"hyoki": "有名無実",
+"yomi": "ゆうめいむじつ",
+"kind": "四字熟語",
+"grade": 6,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_勇猛果敢",
+"hyoki": "勇猛果敢",
+"yomi": "ゆうもうかかん",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_夕焼けは晴れ朝焼けは雨",
+"hyoki": "夕焼けは晴れ朝焼けは雨",
+"yomi": "ゆうやけははれあさやけはあめ",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_悠々自適",
+"hyoki": "悠々自適",
+"yomi": "ゆうゆうじてき",
+"kind": "四字熟語",
+"grade": 6,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_幽霊の正体見たり枯れ尾花",
+"hyoki": "幽霊の正体見たり枯れ尾花",
+"yomi": "ゆうれいのしょうたいみたりかれおばな",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "正しい意味＝こわいと思っていたものも、正体を知れば何でもない",
+"yomi_by_machine": false
+},
+{
+"id": "z_指折り数える",
+"hyoki": "指折り数える",
+"yomi": "ゆびおりかぞえる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_湯水のように使う",
+"hyoki": "湯水のように使う",
+"yomi": "ゆみずのようにつかう",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_弓を引く",
+"hyoki": "弓を引く",
+"yomi": "ゆみをひく",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_用心に怪我なし",
+"hyoki": "用心に怪我なし",
+"yomi": "ようじんにけがなし",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_よく学びよく遊べ",
+"hyoki": "よく学びよく遊べ",
+"yomi": "よくまなびよくあそべ",
+"kind": "ことわざ",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_横道にそれる",
+"hyoki": "横道にそれる",
+"yomi": "よこみちにそれる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_寄らば大樹の陰",
+"hyoki": "寄らば大樹の陰",
+"yomi": "よらばたいじゅのかげ",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_弱きを助け強きをくじく",
+"hyoki": "弱きを助け強きをくじく",
+"yomi": "よわきをたすけつよきをくじく",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_来年のことを言えば鬼が笑う",
+"hyoki": "来年のことを言えば鬼が笑う",
+"yomi": "らいねんのことをいえばおにがわらう",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+}
+]

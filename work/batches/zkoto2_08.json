@@ -1,0 +1,812 @@
+[
+{
+"id": "z_腹に据えかねる",
+"hyoki": "腹に据えかねる",
+"yomi": "はらにすえかねる",
+"kind": "慣用句",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_腹の虫が治まらない",
+"hyoki": "腹の虫が治まらない",
+"yomi": "はらのむしがおさまらない",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_腹も身のうち",
+"hyoki": "腹も身のうち",
+"yomi": "はらもみのうち",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "正しい意味＝おなかも自分の体だから、食べすぎに気をつける",
+"yomi_by_machine": false
+},
+{
+"id": "z_腹を抱える",
+"hyoki": "腹を抱える",
+"yomi": "はらをかかえる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_腹を探る",
+"hyoki": "腹を探る",
+"yomi": "はらをさぐる",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_波乱万丈",
+"hyoki": "波乱万丈",
+"yomi": "はらんばんじょう",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_針のむしろ",
+"hyoki": "針のむしろ",
+"yomi": "はりのむしろ",
+"kind": "慣用句",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_判で押したよう",
+"hyoki": "判で押したよう",
+"yomi": "はんでおしたよう",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_場数を踏む",
+"hyoki": "場数を踏む",
+"yomi": "ばかずをふむ",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_ばつが悪い",
+"hyoki": "ばつが悪い",
+"yomi": "ばつがわるい",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_万事休す",
+"hyoki": "万事休す",
+"yomi": "ばんじきゅうす",
+"kind": "慣用句",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_日が浅い",
+"hyoki": "日が浅い",
+"yomi": "ひがあさい",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_引き合いに出す",
+"hyoki": "引き合いに出す",
+"yomi": "ひきあいにだす",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_引けを取らない",
+"hyoki": "引けを取らない",
+"yomi": "ひけをとらない",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_膝を打つ",
+"hyoki": "膝を打つ",
+"yomi": "ひざをうつ",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_膝を突き合わせる",
+"hyoki": "膝を突き合わせる",
+"yomi": "ひざをつきあわせる",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_額に汗する",
+"hyoki": "額に汗する",
+"yomi": "ひたいにあせする",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_羊の皮をかぶった狼",
+"hyoki": "羊の皮をかぶった狼",
+"yomi": "ひつじのかわをかぶったおおかみ",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_必要は発明の母",
+"hyoki": "必要は発明の母",
+"yomi": "ひつようははつめいのはは",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_一息つく",
+"hyoki": "一息つく",
+"yomi": "ひといきつく",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_一筋縄ではいかない",
+"hyoki": "一筋縄ではいかない",
+"yomi": "ひとすじなわではいかない",
+"kind": "慣用句",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_人の口に戸は立てられぬ",
+"hyoki": "人の口に戸は立てられぬ",
+"yomi": "ひとのくちにとはたてられぬ",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_人目を引く",
+"hyoki": "人目を引く",
+"yomi": "ひとめをひく",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_独り相撲",
+"hyoki": "独り相撲",
+"yomi": "ひとりずもう",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_火蓋を切る",
+"hyoki": "火蓋を切る",
+"yomi": "ひぶたをきる",
+"kind": "慣用句",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_百も承知",
+"hyoki": "百も承知",
+"yomi": "ひゃくもしょうち",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_氷山の一角",
+"hyoki": "氷山の一角",
+"yomi": "ひょうざんのいっかく",
+"kind": "慣用句",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_拍子抜け",
+"hyoki": "拍子抜け",
+"yomi": "ひょうしぬけ",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_火を見るより明らか",
+"hyoki": "火を見るより明らか",
+"yomi": "ひをみるよりあきらか",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_貧乏暇なし",
+"hyoki": "貧乏暇なし",
+"yomi": "びんぼうひまなし",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_風光明媚",
+"hyoki": "風光明媚",
+"yomi": "ふうこうめいび",
+"kind": "四字熟語",
+"grade": 6,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_風前の灯火",
+"hyoki": "風前の灯火",
+"yomi": "ふうぜんのともしび",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_風林火山",
+"hyoki": "風林火山",
+"yomi": "ふうりんかざん",
+"kind": "故事成語",
+"grade": 5,
+"hint": "中国の兵法書「孫子」の言葉から。風のように速く、林のように静かに、火のようにはげしく、山のように動かない。武田信玄が旗印にした。",
+"yomi_by_machine": false
+},
+{
+"id": "z_ふぐは食いたし命は惜しし",
+"hyoki": "ふぐは食いたし命は惜しし",
+"yomi": "ふぐはくいたしいのちはおしし",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "正しい意味＝得はしたいが、危ないことはしたくない",
+"yomi_by_machine": false
+},
+{
+"id": "z_布石を打つ",
+"hyoki": "布石を打つ",
+"yomi": "ふせきをうつ",
+"kind": "慣用句",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_ふたを開ける",
+"hyoki": "ふたを開ける",
+"yomi": "ふたをあける",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_筆が立つ",
+"hyoki": "筆が立つ",
+"yomi": "ふでがたつ",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_筆を執る",
+"hyoki": "筆を執る",
+"yomi": "ふでをとる",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_舟に刻みて剣を求む",
+"hyoki": "舟に刻みて剣を求む",
+"yomi": "ふねにきざみてけんをもとむ",
+"kind": "故事成語",
+"grade": 5,
+"hint": "中国の楚の人が、川に落とした剣の場所を舟のふちに刻み、舟が進んだあとでその印の下をさがしたという話（呂氏春秋）。",
+"yomi_by_machine": false
+},
+{
+"id": "z_不平不満",
+"hyoki": "不平不満",
+"yomi": "ふへいふまん",
+"kind": "四字熟語",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_不要不急",
+"hyoki": "不要不急",
+"yomi": "ふようふきゅう",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_振り出しに戻る",
+"hyoki": "振り出しに戻る",
+"yomi": "ふりだしにもどる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_不老不死",
+"hyoki": "不老不死",
+"yomi": "ふろうふし",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_粉骨砕身",
+"hyoki": "粉骨砕身",
+"yomi": "ふんこつさいしん",
+"kind": "四字熟語",
+"grade": 6,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_分が悪い",
+"hyoki": "分が悪い",
+"yomi": "ぶがわるい",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_武士は食わねど高楊枝",
+"hyoki": "武士は食わねど高楊枝",
+"yomi": "ぶしはくわねどたかようじ",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "正しい意味＝苦しくても、平気なふりをして誇りを保つ",
+"yomi_by_machine": false
+},
+{
+"id": "z_文武両道",
+"hyoki": "文武両道",
+"yomi": "ぶんぶりょうどう",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_文明開化",
+"hyoki": "文明開化",
+"yomi": "ぶんめいかいか",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_平行線をたどる",
+"hyoki": "平行線をたどる",
+"yomi": "へいこうせんをたどる",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_へそで茶を沸かす",
+"hyoki": "へそで茶を沸かす",
+"yomi": "へそでちゃをわかす",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "正しい意味＝おかしくてたまらない",
+"yomi_by_machine": false
+},
+{
+"id": "z_へそを曲げる",
+"hyoki": "へそを曲げる",
+"yomi": "へそをまげる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_下手な考え休むに似たり",
+"hyoki": "下手な考え休むに似たり",
+"yomi": "へたなかんがえやすむににたり",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "正しい意味＝よい考えも出ないのに考えこむのは、休んでいるのと同じ",
+"yomi_by_machine": false
+},
+{
+"id": "z_下手な鉄砲も数打てば当たる",
+"hyoki": "下手な鉄砲も数打てば当たる",
+"yomi": "へたなてっぽうもかずうてばあたる",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_下手の横好き",
+"hyoki": "下手の横好き",
+"yomi": "へたのよこずき",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_蛇ににらまれた蛙",
+"hyoki": "蛇ににらまれた蛙",
+"yomi": "へびににらまれたかえる",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_変幻自在",
+"hyoki": "変幻自在",
+"yomi": "へんげんじざい",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_判官びいき",
+"hyoki": "判官びいき",
+"yomi": "ほうがんびいき",
+"kind": "慣用句",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_豊年満作",
+"hyoki": "豊年満作",
+"yomi": "ほうねんまんさく",
+"kind": "四字熟語",
+"grade": 6,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_抱腹絶倒",
+"hyoki": "抱腹絶倒",
+"yomi": "ほうふくぜっとう",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_ほおが落ちる",
+"hyoki": "ほおが落ちる",
+"yomi": "ほおがおちる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_仏作って魂入れず",
+"hyoki": "仏作って魂入れず",
+"yomi": "ほとけつくってたましいいれず",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "正しい意味＝いちばん大事なところが抜けている",
+"yomi_by_machine": false
+},
+{
+"id": "z_ほとぼりが冷める",
+"hyoki": "ほとぼりが冷める",
+"yomi": "ほとぼりがさめる",
+"kind": "慣用句",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_骨折り損のくたびれ儲け",
+"hyoki": "骨折り損のくたびれ儲け",
+"yomi": "ほねおりぞんのくたびれもうけ",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_本腰を入れる",
+"hyoki": "本腰を入れる",
+"yomi": "ほんごしをいれる",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_本領発揮",
+"hyoki": "本領発揮",
+"yomi": "ほんりょうはっき",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_暴飲暴食",
+"hyoki": "暴飲暴食",
+"yomi": "ぼういんぼうしょく",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_棒に振る",
+"hyoki": "棒に振る",
+"yomi": "ぼうにふる",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_墨守",
+"hyoki": "墨守",
+"yomi": "ぼくしゅ",
+"kind": "故事成語",
+"grade": 5,
+"hint": "中国の思想家・墨子が、せめこもうとする相手から城を守りぬいたという話から。昔からのやり方をかたく守り続けること。",
+"yomi_by_machine": false
+},
+{
+"id": "z_間が悪い",
+"hyoki": "間が悪い",
+"yomi": "まがわるい",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_枕を高くして寝る",
+"hyoki": "枕を高くして寝る",
+"yomi": "まくらをたかくしてねる",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_幕を閉じる",
+"hyoki": "幕を閉じる",
+"yomi": "まくをとじる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_負けず劣らず",
+"hyoki": "負けず劣らず",
+"yomi": "まけずおとらず",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_まさかの時の友こそ真の友",
+"hyoki": "まさかの時の友こそ真の友",
+"yomi": "まさかのときのともこそしんのとも",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_真っ赤なうそ",
+"hyoki": "真っ赤なうそ",
+"yomi": "まっかなうそ",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_待ったなし",
+"hyoki": "待ったなし",
+"yomi": "まったなし",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_的外れ",
+"hyoki": "的外れ",
+"yomi": "まとはずれ",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_的を射る",
+"hyoki": "的を射る",
+"yomi": "まとをいる",
+"kind": "慣用句",
+"grade": 4,
+"hint": "正しい意味＝大事なところをうまく言いあてる（誤用＝「的を得る」と言う）",
+"yomi_by_machine": true
+},
+{
+"id": "z_学びて時に之を習う",
+"hyoki": "学びて時に之を習う",
+"yomi": "まなびてときにこれをならう",
+"kind": "故事成語",
+"grade": 5,
+"hint": "孔子の言葉（論語）の書き出し。習ったことをおりにふれて復習するのは、うれしいことだ。",
+"yomi_by_machine": false
+},
+{
+"id": "z_眉唾物",
+"hyoki": "眉唾物",
+"yomi": "まゆつばもの",
+"kind": "慣用句",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_見栄を張る",
+"hyoki": "見栄を張る",
+"yomi": "みえをはる",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_見切りをつける",
+"hyoki": "見切りをつける",
+"yomi": "みきりをつける",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_見ざる聞かざる言わざる",
+"hyoki": "見ざる聞かざる言わざる",
+"yomi": "みざるきかざるいわざる",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_水入らず",
+"hyoki": "水入らず",
+"yomi": "みずいらず",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_水臭い",
+"hyoki": "水臭い",
+"yomi": "みずくさい",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_水と油",
+"hyoki": "水と油",
+"yomi": "みずとあぶら",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_水を打ったよう",
+"hyoki": "水を打ったよう",
+"yomi": "みずをうったよう",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_水を得た魚",
+"hyoki": "水を得た魚",
+"yomi": "みずをえたうお",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_水を向ける",
+"hyoki": "水を向ける",
+"yomi": "みずをむける",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_味噌を付ける",
+"hyoki": "味噌を付ける",
+"yomi": "みそをつける",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_道草を食う",
+"hyoki": "道草を食う",
+"yomi": "みちくさをくう",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+}
+]

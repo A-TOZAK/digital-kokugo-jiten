@@ -10,7 +10,7 @@ import csv, json, pathlib, sys
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 WORK = ROOT / 'work'
 got = {}
-for f in sorted((WORK / 'entries').glob('zkoto_*.jsonl')):
+for f in sorted((WORK / 'entries').glob('zkoto*.jsonl')):
     for line in f.read_text(encoding='utf-8').splitlines():
         if not line.strip():
             continue

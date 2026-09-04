@@ -1,0 +1,812 @@
+[
+{
+"id": "z_旧態依然",
+"hyoki": "旧態依然",
+"yomi": "きゅうたいいぜん",
+"kind": "四字熟語",
+"grade": 6,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_急場をしのぐ",
+"hyoki": "急場をしのぐ",
+"yomi": "きゅうばをしのぐ",
+"kind": "慣用句",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_共存共栄",
+"hyoki": "共存共栄",
+"yomi": "きょうぞんきょうえい",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_今日の一針明日の十針",
+"hyoki": "今日の一針明日の十針",
+"yomi": "きょうのひとはりあすのとはり",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_興味津々",
+"hyoki": "興味津々",
+"yomi": "きょうみしんしん",
+"kind": "四字熟語",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_器用貧乏",
+"hyoki": "器用貧乏",
+"yomi": "きようびんぼう",
+"kind": "四字熟語",
+"grade": 6,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_切り札",
+"hyoki": "切り札",
+"yomi": "きりふだ",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_気を落とす",
+"hyoki": "気を落とす",
+"yomi": "きをおとす",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_気を取り直す",
+"hyoki": "気を取り直す",
+"yomi": "きをとりなおす",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_気を回す",
+"hyoki": "気を回す",
+"yomi": "きをまわす",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_琴線に触れる",
+"hyoki": "琴線に触れる",
+"yomi": "きんせんにふれる",
+"kind": "慣用句",
+"grade": 5,
+"hint": "正しい意味＝すばらしいものに心から感動する（誤用＝おこらせる）",
+"yomi_by_machine": true
+},
+{
+"id": "z_義を見てせざるは勇無きなり",
+"hyoki": "義を見てせざるは勇無きなり",
+"yomi": "ぎをみてせざるはゆうなきなり",
+"kind": "故事成語",
+"grade": 5,
+"hint": "孔子の言葉（論語）。正しいと分かっていながらしないのは、勇気がないということ。",
+"yomi_by_machine": false
+},
+{
+"id": "z_釘付けになる",
+"hyoki": "釘付けになる",
+"yomi": "くぎづけになる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_釘を刺す",
+"hyoki": "釘を刺す",
+"yomi": "くぎをさす",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_臭い物にふたをする",
+"hyoki": "臭い物にふたをする",
+"yomi": "くさいものにふたをする",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_草の根を分けて探す",
+"hyoki": "草の根を分けて探す",
+"yomi": "くさのねをわけてさがす",
+"kind": "慣用句",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_草分け",
+"hyoki": "草分け",
+"yomi": "くさわけ",
+"kind": "慣用句",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_薬も過ぎれば毒となる",
+"hyoki": "薬も過ぎれば毒となる",
+"yomi": "くすりもすぎればどくとなる",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_口裏を合わせる",
+"hyoki": "口裏を合わせる",
+"yomi": "くちうらをあわせる",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_口が重い",
+"hyoki": "口が重い",
+"yomi": "くちがおもい",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_口が肥える",
+"hyoki": "口が肥える",
+"yomi": "くちがこえる",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_口が過ぎる",
+"hyoki": "口が過ぎる",
+"yomi": "くちがすぎる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_口が減らない",
+"hyoki": "口が減らない",
+"yomi": "くちがへらない",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_口が悪い",
+"hyoki": "口が悪い",
+"yomi": "くちがわるい",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_口では大阪の城も建つ",
+"hyoki": "口では大阪の城も建つ",
+"yomi": "くちではおおさかのしろもたつ",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_口に合う",
+"hyoki": "口に合う",
+"yomi": "くちにあう",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_くちびるをかむ",
+"hyoki": "くちびるをかむ",
+"yomi": "くちびるをかむ",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_口火を切る",
+"hyoki": "口火を切る",
+"yomi": "くちびをきる",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_口をきく",
+"hyoki": "口をきく",
+"yomi": "くちをきく",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_口を酸っぱくする",
+"hyoki": "口を酸っぱくする",
+"yomi": "くちをすっぱくする",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_口をつぐむ",
+"hyoki": "口をつぐむ",
+"yomi": "くちをつぐむ",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_口をとがらせる",
+"hyoki": "口をとがらせる",
+"yomi": "くちをとがらせる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_口を挟む",
+"hyoki": "口を挟む",
+"yomi": "くちをはさむ",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_首が回らない",
+"hyoki": "首が回らない",
+"yomi": "くびがまわらない",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_首を縦に振る",
+"hyoki": "首を縦に振る",
+"yomi": "くびをたてにふる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_首をひねる",
+"hyoki": "首をひねる",
+"yomi": "くびをひねる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_首を横に振る",
+"hyoki": "首を横に振る",
+"yomi": "くびをよこにふる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_くもの子を散らす",
+"hyoki": "くもの子を散らす",
+"yomi": "くものこをちらす",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_雲行きが怪しい",
+"hyoki": "雲行きが怪しい",
+"yomi": "くもゆきがあやしい",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_食わず嫌い",
+"hyoki": "食わず嫌い",
+"yomi": "くわずぎらい",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_軍配が上がる",
+"hyoki": "軍配が上がる",
+"yomi": "ぐんばいがあがる",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_群雄割拠",
+"hyoki": "群雄割拠",
+"yomi": "ぐんゆうかっきょ",
+"kind": "四字熟語",
+"grade": 6,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_継続は力なり",
+"hyoki": "継続は力なり",
+"yomi": "けいぞくはちからなり",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_けじめをつける",
+"hyoki": "けじめをつける",
+"yomi": "けじめをつける",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_けたが違う",
+"hyoki": "けたが違う",
+"yomi": "けたがちがう",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_煙に巻く",
+"hyoki": "煙に巻く",
+"yomi": "けむにまく",
+"kind": "慣用句",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_けりをつける",
+"hyoki": "けりをつける",
+"yomi": "けりをつける",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_けんかするほど仲がよい",
+"hyoki": "けんかするほど仲がよい",
+"yomi": "けんかするほどなかがよい",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_捲土重来",
+"hyoki": "捲土重来",
+"yomi": "けんどちょうらい",
+"kind": "故事成語",
+"grade": 5,
+"hint": "中国の詩人・杜牧が、戦いに敗れた項羽をしのび「土けむりを巻き上げてもう一度せめてきていたら」と詩によんだことから。",
+"yomi_by_machine": false
+},
+{
+"id": "z_芸がない",
+"hyoki": "芸がない",
+"yomi": "げいがない",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_下駄を預ける",
+"hyoki": "下駄を預ける",
+"yomi": "げたをあずける",
+"kind": "慣用句",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_下馬評",
+"hyoki": "下馬評",
+"yomi": "げばひょう",
+"kind": "慣用句",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_言行一致",
+"hyoki": "言行一致",
+"yomi": "げんこういっち",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_鯉の滝登り",
+"hyoki": "鯉の滝登り",
+"yomi": "こいのたきのぼり",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_甲乙つけがたい",
+"hyoki": "甲乙つけがたい",
+"yomi": "こうおつつけがたい",
+"kind": "慣用句",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_巧言令色",
+"hyoki": "巧言令色",
+"yomi": "こうげんれいしょく",
+"kind": "故事成語",
+"grade": 5,
+"hint": "孔子の言葉「巧言令色、鮮し仁」から（論語）。口先だけうまく顔つきをかざる人には、思いやりが少ないということ。",
+"yomi_by_machine": false
+},
+{
+"id": "z_荒唐無稽",
+"hyoki": "荒唐無稽",
+"yomi": "こうとうむけい",
+"kind": "四字熟語",
+"grade": 6,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_紺屋の白袴",
+"hyoki": "紺屋の白袴",
+"yomi": "こうやのしろばかま",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_声を大にする",
+"hyoki": "声を大にする",
+"yomi": "こえをだいにする",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_声をひそめる",
+"hyoki": "声をひそめる",
+"yomi": "こえをひそめる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_国士無双",
+"hyoki": "国士無双",
+"yomi": "こくしむそう",
+"kind": "故事成語",
+"grade": 5,
+"hint": "漢の蕭何が、韓信のことを「国じゅうに二人といない人物です」と主君の劉邦にすすめた言葉（史記）。",
+"yomi_by_machine": false
+},
+{
+"id": "z_孤軍奮闘",
+"hyoki": "孤軍奮闘",
+"yomi": "こぐんふんとう",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_心に残る",
+"hyoki": "心に残る",
+"yomi": "こころにのこる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_心にもない",
+"hyoki": "心にもない",
+"yomi": "こころにもない",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_心待ちにする",
+"hyoki": "心待ちにする",
+"yomi": "こころまちにする",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_心を入れ替える",
+"hyoki": "心を入れ替える",
+"yomi": "こころをいれかえる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_心を奪われる",
+"hyoki": "心を奪われる",
+"yomi": "こころをうばわれる",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_心を砕く",
+"hyoki": "心を砕く",
+"yomi": "こころをくだく",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_心を込める",
+"hyoki": "心を込める",
+"yomi": "こころをこめる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_心を許す",
+"hyoki": "心を許す",
+"yomi": "こころをゆるす",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_腰が重い",
+"hyoki": "腰が重い",
+"yomi": "こしがおもい",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_腰が引ける",
+"hyoki": "腰が引ける",
+"yomi": "こしがひける",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_虎視眈々",
+"hyoki": "虎視眈々",
+"yomi": "こしたんたん",
+"kind": "四字熟語",
+"grade": 6,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_胡蝶の夢",
+"hyoki": "胡蝶の夢",
+"yomi": "こちょうのゆめ",
+"kind": "故事成語",
+"grade": 5,
+"hint": "中国の思想家・荘子が、蝶になって飛ぶ夢を見て目ざめ、自分が蝶の夢を見たのか蝶が自分の夢を見ているのか分からなくなったという話（荘子）。",
+"yomi_by_machine": false
+},
+{
+"id": "z_事なきを得る",
+"hyoki": "事なきを得る",
+"yomi": "ことなきをえる",
+"kind": "慣用句",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_子はかすがい",
+"hyoki": "子はかすがい",
+"yomi": "こはかすがい",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_小耳に挟む",
+"hyoki": "小耳に挟む",
+"yomi": "こみみにはさむ",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_転んでもただでは起きない",
+"hyoki": "転んでもただでは起きない",
+"yomi": "ころんでもただではおきない",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_子を持って知る親の恩",
+"hyoki": "子を持って知る親の恩",
+"yomi": "こをもってしるおやのおん",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_業を煮やす",
+"hyoki": "業を煮やす",
+"yomi": "ごうをにやす",
+"kind": "慣用句",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_五穀豊穣",
+"hyoki": "五穀豊穣",
+"yomi": "ごこくほうじょう",
+"kind": "四字熟語",
+"grade": 6,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_五臓六腑",
+"hyoki": "五臓六腑",
+"yomi": "ごぞうろっぷ",
+"kind": "四字熟語",
+"grade": 6,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_五分五分",
+"hyoki": "五分五分",
+"yomi": "ごぶごぶ",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_ごまをする",
+"hyoki": "ごまをする",
+"yomi": "ごまをする",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_歳月人を待たず",
+"hyoki": "歳月人を待たず",
+"yomi": "さいげつひとをまたず",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "正しい意味＝時は待ってくれないから今できることをする（誤用＝年月がたつのは早いというなげき）",
+"yomi_by_machine": false
+},
+{
+"id": "z_再三再四",
+"hyoki": "再三再四",
+"yomi": "さいさんさいし",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_財布のひもが固い",
+"hyoki": "財布のひもが固い",
+"yomi": "さいふのひもがかたい",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_さじ加減",
+"hyoki": "さじ加減",
+"yomi": "さじかげん",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_鯖を読む",
+"hyoki": "鯖を読む",
+"yomi": "さばをよむ",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_様になる",
+"hyoki": "様になる",
+"yomi": "さまになる",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+}
+]

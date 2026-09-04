@@ -1,0 +1,812 @@
+[
+{
+"id": "z_全身全霊",
+"hyoki": "全身全霊",
+"yomi": "ぜんしんぜんれい",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_前人未到",
+"hyoki": "前人未到",
+"yomi": "ぜんじんみとう",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_前途有望",
+"hyoki": "前途有望",
+"yomi": "ぜんとゆうぼう",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_全力投球",
+"hyoki": "全力投球",
+"yomi": "ぜんりょくとうきゅう",
+"kind": "四字熟語",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_創意工夫",
+"hyoki": "創意工夫",
+"yomi": "そういくふう",
+"kind": "四字熟語",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_そうは問屋が卸さない",
+"hyoki": "そうは問屋が卸さない",
+"yomi": "そうはとんやがおろさない",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_速戦即決",
+"hyoki": "速戦即決",
+"yomi": "そくせんそっけつ",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_底が浅い",
+"hyoki": "底が浅い",
+"yomi": "そこがあさい",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_底をつく",
+"hyoki": "底をつく",
+"yomi": "そこをつく",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_そっぽを向く",
+"hyoki": "そっぽを向く",
+"yomi": "そっぽをむく",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_反りが合わない",
+"hyoki": "反りが合わない",
+"yomi": "そりがあわない",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_対岸の火事",
+"hyoki": "対岸の火事",
+"yomi": "たいがんのかじ",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_大義名分",
+"hyoki": "大義名分",
+"yomi": "たいぎめいぶん",
+"kind": "四字熟語",
+"grade": 6,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_大言壮語",
+"hyoki": "大言壮語",
+"yomi": "たいげんそうご",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_泰然自若",
+"hyoki": "泰然自若",
+"yomi": "たいぜんじじゃく",
+"kind": "四字熟語",
+"grade": 6,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_高嶺の花",
+"hyoki": "高嶺の花",
+"yomi": "たかねのはな",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_高飛車に出る",
+"hyoki": "高飛車に出る",
+"yomi": "たかびしゃにでる",
+"kind": "慣用句",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_宝の持ち腐れ",
+"hyoki": "宝の持ち腐れ",
+"yomi": "たからのもちぐされ",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_たがが外れる",
+"hyoki": "たがが外れる",
+"yomi": "たががはずれる",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_多種多様",
+"hyoki": "多種多様",
+"yomi": "たしゅたよう",
+"kind": "四字熟語",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_多勢に無勢",
+"hyoki": "多勢に無勢",
+"yomi": "たぜいにぶぜい",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_叩けば埃が出る",
+"hyoki": "叩けば埃が出る",
+"yomi": "たたけばほこりがでる",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "正しい意味＝細かく調べれば、どんな人にも欠点は見つかる",
+"yomi_by_machine": false
+},
+{
+"id": "z_畳の上の水練",
+"hyoki": "畳の上の水練",
+"yomi": "たたみのうえのすいれん",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "正しい意味＝理屈は分かっていても、実際の役には立たない",
+"yomi_by_machine": false
+},
+{
+"id": "z_ただより高い物はない",
+"hyoki": "ただより高い物はない",
+"yomi": "ただよりたかいものはない",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_太刀打ちできない",
+"hyoki": "太刀打ちできない",
+"yomi": "たちうちできない",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_立っている者は親でも使え",
+"hyoki": "立っている者は親でも使え",
+"yomi": "たっているものはおやでもつかえ",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "正しい意味＝急ぐときは、そばに立っている人ならだれにでも手伝ってもらう",
+"yomi_by_machine": false
+},
+{
+"id": "z_立つ瀬がない",
+"hyoki": "立つ瀬がない",
+"yomi": "たつせがない",
+"kind": "慣用句",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_他人行儀",
+"hyoki": "他人行儀",
+"yomi": "たにんぎょうぎ",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_狸寝入り",
+"hyoki": "狸寝入り",
+"yomi": "たぬきねいり",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_玉磨かざれば器を成さず",
+"hyoki": "玉磨かざれば器を成さず",
+"yomi": "たまみがかざればうつわをなさず",
+"kind": "故事成語",
+"grade": 5,
+"hint": "中国の書物「礼記」の言葉。宝石も磨かなければ器にならないように、人も学ばなければ立派にならない。",
+"yomi_by_machine": false
+},
+{
+"id": "z_玉磨かざれば光なし",
+"hyoki": "玉磨かざれば光なし",
+"yomi": "たまみがかざればひかりなし",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_便りのないのはよい便り",
+"hyoki": "便りのないのはよい便り",
+"yomi": "たよりのないのはよいたより",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_単純明快",
+"hyoki": "単純明快",
+"yomi": "たんじゅんめいかい",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_大黒柱",
+"hyoki": "大黒柱",
+"yomi": "だいこくばしら",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_大事の前の小事",
+"hyoki": "大事の前の小事",
+"yomi": "だいじのまえのしょうじ",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "正しい意味＝大きなことをなしとげるには、小さなことにも手をぬかない",
+"yomi_by_machine": false
+},
+{
+"id": "z_台無しにする",
+"hyoki": "台無しにする",
+"yomi": "だいなしにする",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_断崖絶壁",
+"hyoki": "断崖絶壁",
+"yomi": "だんがいぜっぺき",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_知恵は万代の宝",
+"hyoki": "知恵は万代の宝",
+"yomi": "ちえはばんだいのたから",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_地産地消",
+"hyoki": "地産地消",
+"yomi": "ちさんちしょう",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_地に足が着く",
+"hyoki": "地に足が着く",
+"yomi": "ちにあしがつく",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_知は力なり",
+"hyoki": "知は力なり",
+"yomi": "ちはちからなり",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_血は水よりも濃い",
+"hyoki": "血は水よりも濃い",
+"yomi": "ちはみずよりもこい",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_茶々を入れる",
+"hyoki": "茶々を入れる",
+"yomi": "ちゃちゃをいれる",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_注意散漫",
+"hyoki": "注意散漫",
+"yomi": "ちゅういさんまん",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_中途半端",
+"hyoki": "中途半端",
+"yomi": "ちゅうとはんぱ",
+"kind": "四字熟語",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_宙に浮く",
+"hyoki": "宙に浮く",
+"yomi": "ちゅうにうく",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_帳消しにする",
+"hyoki": "帳消しにする",
+"yomi": "ちょうけしにする",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_調子に乗る",
+"hyoki": "調子に乗る",
+"yomi": "ちょうしにのる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_提灯に釣り鐘",
+"hyoki": "提灯に釣り鐘",
+"yomi": "ちょうちんにつりがね",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "正しい意味＝形は似ていても、重さや値打ちが比べものにならない",
+"yomi_by_machine": false
+},
+{
+"id": "z_朝令暮改",
+"hyoki": "朝令暮改",
+"yomi": "ちょうれいぼかい",
+"kind": "四字熟語",
+"grade": 6,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_猪突猛進",
+"hyoki": "猪突猛進",
+"yomi": "ちょとつもうしん",
+"kind": "四字熟語",
+"grade": 6,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_束の間",
+"hyoki": "束の間",
+"yomi": "つかのま",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_月並み",
+"hyoki": "月並み",
+"yomi": "つきなみ",
+"kind": "慣用句",
+"grade": 4,
+"hint": "正しい意味＝ありふれていてつまらない（誤用＝毎月のこと）",
+"yomi_by_machine": true
+},
+{
+"id": "z_月に叢雲花に風",
+"hyoki": "月に叢雲花に風",
+"yomi": "つきにむらくもはなにかぜ",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "正しい意味＝よいことには、じゃまが入りやすい",
+"yomi_by_machine": false
+},
+{
+"id": "z_つじつまが合う",
+"hyoki": "つじつまが合う",
+"yomi": "つじつまがあう",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_燕が低く飛ぶと雨",
+"hyoki": "燕が低く飛ぶと雨",
+"yomi": "つばめがひくくとぶとあめ",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_罪を憎んで人を憎まず",
+"hyoki": "罪を憎んで人を憎まず",
+"yomi": "つみをにくんでひとをにくまず",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_つむじを曲げる",
+"hyoki": "つむじを曲げる",
+"yomi": "つむじをまげる",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_爪に火をともす",
+"hyoki": "爪に火をともす",
+"yomi": "つめにひをともす",
+"kind": "慣用句",
+"grade": 5,
+"hint": "正しい意味＝ひどくけんやくしてくらす（誤用＝わずかな明かりでくろうして勉強する）",
+"yomi_by_machine": true
+},
+{
+"id": "z_鶴は千年亀は万年",
+"hyoki": "鶴は千年亀は万年",
+"yomi": "つるはせんねんかめはまんねん",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_手当たり次第",
+"hyoki": "手当たり次第",
+"yomi": "てあたりしだい",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_手が込む",
+"hyoki": "手が込む",
+"yomi": "てがこむ",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_手が付けられない",
+"hyoki": "手が付けられない",
+"yomi": "てがつけられない",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_手が届く",
+"hyoki": "手が届く",
+"yomi": "てがとどく",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_手が離せない",
+"hyoki": "手が離せない",
+"yomi": "てがはなせない",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_敵に塩を送る",
+"hyoki": "敵に塩を送る",
+"yomi": "てきにしおをおくる",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_手ぐすねを引く",
+"hyoki": "手ぐすねを引く",
+"yomi": "てぐすねをひく",
+"kind": "慣用句",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_手玉に取る",
+"hyoki": "手玉に取る",
+"yomi": "てだまにとる",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_徹頭徹尾",
+"hyoki": "徹頭徹尾",
+"yomi": "てっとうてつび",
+"kind": "四字熟語",
+"grade": 6,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_手取り足取り",
+"hyoki": "手取り足取り",
+"yomi": "てとりあしとり",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_手に余る",
+"hyoki": "手に余る",
+"yomi": "てにあまる",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_手に負えない",
+"hyoki": "手に負えない",
+"yomi": "てにおえない",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_手に取るよう",
+"hyoki": "手に取るよう",
+"yomi": "てにとるよう",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_手前味噌",
+"hyoki": "手前味噌",
+"yomi": "てまえみそ",
+"kind": "慣用句",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_手を切る",
+"hyoki": "手を切る",
+"yomi": "てをきる",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_手を組む",
+"hyoki": "手を組む",
+"yomi": "てをくむ",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_手をこまねく",
+"hyoki": "手をこまねく",
+"yomi": "てをこまねく",
+"kind": "慣用句",
+"grade": 5,
+"hint": "正しい意味＝何もしないでそばで見ている（誤用＝じゅんびして待ちかまえる）",
+"yomi_by_machine": true
+},
+{
+"id": "z_手を差し伸べる",
+"hyoki": "手を差し伸べる",
+"yomi": "てをさしのべる",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_手を尽くす",
+"hyoki": "手を尽くす",
+"yomi": "てをつくす",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_手を抜く",
+"hyoki": "手を抜く",
+"yomi": "てをぬく",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_手を引く",
+"hyoki": "手を引く",
+"yomi": "てをひく",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_天下一品",
+"hyoki": "天下一品",
+"yomi": "てんかいっぴん",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_天下泰平",
+"hyoki": "天下泰平",
+"yomi": "てんかたいへい",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_天災は忘れた頃にやって来る",
+"hyoki": "天災は忘れた頃にやって来る",
+"yomi": "てんさいはわすれたころにやってくる",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_天井知らず",
+"hyoki": "天井知らず",
+"yomi": "てんじょうしらず",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_天地無用",
+"hyoki": "天地無用",
+"yomi": "てんちむよう",
+"kind": "四字熟語",
+"grade": 6,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_天に唾する",
+"hyoki": "天に唾する",
+"yomi": "てんにつばする",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "正しい意味＝人を害そうとして、かえって自分がひどい目にあう（誤用＝えらそうにふるまう）",
+"yomi_by_machine": false
+},
+{
+"id": "z_天は自ら助くる者を助く",
+"hyoki": "天は自ら助くる者を助く",
+"yomi": "てんはみずからたすくるものをたすく",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "正しい意味＝人にたよらず努力する人を、天は助ける",
+"yomi_by_machine": false
+},
+{
+"id": "z_天秤にかける",
+"hyoki": "天秤にかける",
+"yomi": "てんびんにかける",
+"kind": "慣用句",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_天網恢恢疎にして漏らさず",
+"hyoki": "天網恢恢疎にして漏らさず",
+"yomi": "てんもうかいかいそにしてもらさず",
+"kind": "故事成語",
+"grade": 5,
+"hint": "中国の老子の言葉。天が張った網は目があらいようで、悪いことをした者を決して見のがさない。",
+"yomi_by_machine": false
+}
+]

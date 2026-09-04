@@ -1,0 +1,164 @@
+[
+{
+"id": "z_楽は苦の種苦は楽の種",
+"hyoki": "楽は苦の種苦は楽の種",
+"yomi": "らくはくのたねくはらくのたね",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "正しい意味＝楽をすればあとで苦しみ、苦労すればあとで楽になる",
+"yomi_by_machine": false
+},
+{
+"id": "z_らちが明かない",
+"hyoki": "らちが明かない",
+"yomi": "らちがあかない",
+"kind": "慣用句",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_理屈と膏薬はどこへでもつく",
+"hyoki": "理屈と膏薬はどこへでもつく",
+"yomi": "りくつとこうやくはどこへでもつく",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "正しい意味＝理屈は、どんなことにでも後からつけられる",
+"yomi_by_machine": false
+},
+{
+"id": "z_立身出世",
+"hyoki": "立身出世",
+"yomi": "りっしんしゅっせ",
+"kind": "四字熟語",
+"grade": 6,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_両雄並び立たず",
+"hyoki": "両雄並び立たず",
+"yomi": "りょうゆうならびたたず",
+"kind": "故事成語",
+"grade": 5,
+"hint": "中国の書物「史記」から。同じくらいすぐれた二人の英雄は、いっしょには並び立てないということ。",
+"yomi_by_machine": false
+},
+{
+"id": "z_瑠璃も玻璃も照らせば光る",
+"hyoki": "瑠璃も玻璃も照らせば光る",
+"yomi": "るりもはりもてらせばひかる",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "正しい意味＝すぐれた人は、どこにいても目立つ",
+"yomi_by_machine": false
+},
+{
+"id": "z_歴史は繰り返す",
+"hyoki": "歴史は繰り返す",
+"yomi": "れきしはくりかえす",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_連戦連勝",
+"hyoki": "連戦連勝",
+"yomi": "れんせんれんしょう",
+"kind": "四字熟語",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_ローマは一日にして成らず",
+"hyoki": "ローマは一日にして成らず",
+"yomi": "ろーまはいちにちにしてならず",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_論語読みの論語知らず",
+"hyoki": "論語読みの論語知らず",
+"yomi": "ろんごよみのろんごしらず",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "正しい意味＝書物の字面は読めても、その中身を実行できない",
+"yomi_by_machine": false
+},
+{
+"id": "z_わが身をつねって人の痛さを知れ",
+"hyoki": "わが身をつねって人の痛さを知れ",
+"yomi": "わがみをつねってひとのいたさをしれ",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_和気あいあい",
+"hyoki": "和気あいあい",
+"yomi": "わきあいあい",
+"kind": "四字熟語",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_脇目も振らず",
+"hyoki": "脇目も振らず",
+"yomi": "わきめもふらず",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_和して同ぜず",
+"hyoki": "和して同ぜず",
+"yomi": "わしてどうぜず",
+"kind": "故事成語",
+"grade": 5,
+"hint": "孔子の言葉（論語）。人と仲よくするが、なんでも人の言いなりにはならないということ。",
+"yomi_by_machine": false
+},
+{
+"id": "z_渡りに船",
+"hyoki": "渡りに船",
+"yomi": "わたりにふね",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_割を食う",
+"hyoki": "割を食う",
+"yomi": "わりをくう",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_輪をかける",
+"hyoki": "輪をかける",
+"yomi": "わをかける",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_和を以て貴しと為す",
+"hyoki": "和を以て貴しと為す",
+"yomi": "わをもってとうとしとなす",
+"kind": "故事成語",
+"grade": 5,
+"hint": "聖徳太子が定めたとされる十七条の憲法の第一条の言葉。人と争わず、仲よくすることをいちばん大事にする。",
+"yomi_by_machine": false
+}
+]

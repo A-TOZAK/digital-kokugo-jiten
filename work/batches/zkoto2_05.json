@@ -1,0 +1,812 @@
+[
+{
+"id": "z_猿の尻笑い",
+"hyoki": "猿の尻笑い",
+"yomi": "さるのしりわらい",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_去る者は日々に疎し",
+"hyoki": "去る者は日々に疎し",
+"yomi": "さるものはひびにうとし",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_山椒は小粒でもぴりりと辛い",
+"hyoki": "山椒は小粒でもぴりりと辛い",
+"yomi": "さんしょうはこつぶでもぴりりとからい",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_三度の飯より好き",
+"hyoki": "三度の飯より好き",
+"yomi": "さんどのめしよりすき",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_三度目の正直",
+"hyoki": "三度目の正直",
+"yomi": "さんどめのしょうじき",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_三拍子そろう",
+"hyoki": "三拍子そろう",
+"yomi": "さんびょうしそろう",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_座が白ける",
+"hyoki": "座が白ける",
+"yomi": "ざがしらける",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_座右の銘",
+"hyoki": "座右の銘",
+"yomi": "ざゆうのめい",
+"kind": "故事成語",
+"grade": 4,
+"hint": "昔の中国で、いましめの言葉を自分の席の右がわに書いて置き、いつも見ていたことから。",
+"yomi_by_machine": false
+},
+{
+"id": "z_潮時",
+"hyoki": "潮時",
+"yomi": "しおどき",
+"kind": "慣用句",
+"grade": 4,
+"hint": "正しい意味＝ちょうどよい時期（誤用＝終わりにする時）",
+"yomi_by_machine": true
+},
+{
+"id": "z_四角四面",
+"hyoki": "四角四面",
+"yomi": "しかくしめん",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_敷居が高い",
+"hyoki": "敷居が高い",
+"yomi": "しきいがたかい",
+"kind": "慣用句",
+"grade": 5,
+"hint": "正しい意味＝しくじった相手の家に行きにくい（誤用＝上品すぎて入りにくい）",
+"yomi_by_machine": true
+},
+{
+"id": "z_四季折々",
+"hyoki": "四季折々",
+"yomi": "しきおりおり",
+"kind": "四字熟語",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_試行錯誤",
+"hyoki": "試行錯誤",
+"yomi": "しこうさくご",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_獅子奮迅",
+"hyoki": "獅子奮迅",
+"yomi": "ししふんじん",
+"kind": "四字熟語",
+"grade": 6,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_舌が回る",
+"hyoki": "舌が回る",
+"yomi": "したがまわる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_舌鼓を打つ",
+"hyoki": "舌鼓を打つ",
+"yomi": "したつづみをうつ",
+"kind": "慣用句",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_七転八起",
+"hyoki": "七転八起",
+"yomi": "しちてんはっき",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_質素倹約",
+"hyoki": "質素倹約",
+"yomi": "しっそけんやく",
+"kind": "四字熟語",
+"grade": 6,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_失敗は成功のもと",
+"hyoki": "失敗は成功のもと",
+"yomi": "しっぱいはせいこうのもと",
+"kind": "ことわざ",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_しっぽを出す",
+"hyoki": "しっぽを出す",
+"yomi": "しっぽをだす",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_質疑応答",
+"hyoki": "質疑応答",
+"yomi": "しつぎおうとう",
+"kind": "四字熟語",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_四の五の言う",
+"hyoki": "四の五の言う",
+"yomi": "しのごのいう",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_終始一貫",
+"hyoki": "終始一貫",
+"yomi": "しゅうしいっかん",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_主客転倒",
+"hyoki": "主客転倒",
+"yomi": "しゅかくてんとう",
+"kind": "四字熟語",
+"grade": 6,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_取捨選択",
+"hyoki": "取捨選択",
+"yomi": "しゅしゃせんたく",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_首尾一貫",
+"hyoki": "首尾一貫",
+"yomi": "しゅびいっかん",
+"kind": "四字熟語",
+"grade": 6,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_正真正銘",
+"hyoki": "正真正銘",
+"yomi": "しょうしんしょうめい",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_正直は一生の宝",
+"hyoki": "正直は一生の宝",
+"yomi": "しょうじきはいっしょうのたから",
+"kind": "ことわざ",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_少年老い易く学成り難し",
+"hyoki": "少年老い易く学成り難し",
+"yomi": "しょうねんおいやすくがくなりがたし",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_勝負は時の運",
+"hyoki": "勝負は時の運",
+"yomi": "しょうぶはときのうん",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_食指が動く",
+"hyoki": "食指が動く",
+"yomi": "しょくしがうごく",
+"kind": "故事成語",
+"grade": 5,
+"hint": "中国の春秋時代、鄭の子公は人さし指が動くとごちそうにありつくと言い、その日も王のスッポン料理にありついた話（春秋左氏伝）。",
+"yomi_by_machine": false
+},
+{
+"id": "z_初志貫徹",
+"hyoki": "初志貫徹",
+"yomi": "しょしかんてつ",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_知らぬ顔の半兵衛",
+"hyoki": "知らぬ顔の半兵衛",
+"yomi": "しらぬかおのはんべえ",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_白羽の矢が立つ",
+"hyoki": "白羽の矢が立つ",
+"yomi": "しらはのやがたつ",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_白を切る",
+"hyoki": "白を切る",
+"yomi": "しらをきる",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_尻切れとんぼ",
+"hyoki": "尻切れとんぼ",
+"yomi": "しりきれとんぼ",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_尻込みする",
+"hyoki": "尻込みする",
+"yomi": "しりごみする",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_支離滅裂",
+"hyoki": "支離滅裂",
+"yomi": "しりめつれつ",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_尻をたたく",
+"hyoki": "尻をたたく",
+"yomi": "しりをたたく",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_四六時中",
+"hyoki": "四六時中",
+"yomi": "しろくじちゅう",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_白黒をつける",
+"hyoki": "白黒をつける",
+"yomi": "しろくろをつける",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_真剣勝負",
+"hyoki": "真剣勝負",
+"yomi": "しんけんしょうぶ",
+"kind": "四字熟語",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_神出鬼没",
+"hyoki": "神出鬼没",
+"yomi": "しんしゅつきぼつ",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_新陳代謝",
+"hyoki": "新陳代謝",
+"yomi": "しんちんたいしゃ",
+"kind": "四字熟語",
+"grade": 6,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_辛抱する木に金がなる",
+"hyoki": "辛抱する木に金がなる",
+"yomi": "しんぼうするきにかねがなる",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_親身になる",
+"hyoki": "親身になる",
+"yomi": "しんみになる",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_森羅万象",
+"hyoki": "森羅万象",
+"yomi": "しんらばんしょう",
+"kind": "四字熟語",
+"grade": 6,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_時間厳守",
+"hyoki": "時間厳守",
+"yomi": "じかんげんしゅ",
+"kind": "四字熟語",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_自己満足",
+"hyoki": "自己満足",
+"yomi": "じこまんぞく",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_地獄で仏",
+"hyoki": "地獄で仏",
+"yomi": "じごくでほとけ",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_地獄の沙汰も金次第",
+"hyoki": "地獄の沙汰も金次第",
+"yomi": "じごくのさたもかねしだい",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_地獄耳",
+"hyoki": "地獄耳",
+"yomi": "じごくみみ",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_自作自演",
+"hyoki": "自作自演",
+"yomi": "じさくじえん",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_自信満々",
+"hyoki": "自信満々",
+"yomi": "じしんまんまん",
+"kind": "四字熟語",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_事実は小説より奇なり",
+"hyoki": "事実は小説より奇なり",
+"yomi": "じじつはしょうせつよりきなり",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_事実無根",
+"hyoki": "事実無根",
+"yomi": "じじつむこん",
+"kind": "四字熟語",
+"grade": 6,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_時代錯誤",
+"hyoki": "時代錯誤",
+"yomi": "じだいさくご",
+"kind": "四字熟語",
+"grade": 6,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_地団駄を踏む",
+"hyoki": "地団駄を踏む",
+"yomi": "じだんだをふむ",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_十中八九",
+"hyoki": "十中八九",
+"yomi": "じっちゅうはっく",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_自腹を切る",
+"hyoki": "自腹を切る",
+"yomi": "じばらをきる",
+"kind": "慣用句",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_自暴自棄",
+"hyoki": "自暴自棄",
+"yomi": "じぼうじき",
+"kind": "四字熟語",
+"grade": 6,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_自問自答",
+"hyoki": "自問自答",
+"yomi": "じもんじとう",
+"kind": "四字熟語",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_重箱の隅をつつく",
+"hyoki": "重箱の隅をつつく",
+"yomi": "じゅうばこのすみをつつく",
+"kind": "慣用句",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_柔よく剛を制す",
+"hyoki": "柔よく剛を制す",
+"yomi": "じゅうよくごうをせいす",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_準備万端",
+"hyoki": "準備万端",
+"yomi": "じゅんびばんたん",
+"kind": "四字熟語",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_自由奔放",
+"hyoki": "自由奔放",
+"yomi": "じゆうほんぽう",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_過ぎたるは猶及ばざるが如し",
+"hyoki": "過ぎたるは猶及ばざるが如し",
+"yomi": "すぎたるはなおおよばざるがごとし",
+"kind": "故事成語",
+"grade": 5,
+"hint": "孔子の言葉（論語）。やりすぎるのは、足りないのと同じでよくない。",
+"yomi_by_machine": false
+},
+{
+"id": "z_筋が通る",
+"hyoki": "筋が通る",
+"yomi": "すじがとおる",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_涼しい顔",
+"hyoki": "涼しい顔",
+"yomi": "すずしいかお",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_砂をかむよう",
+"hyoki": "砂をかむよう",
+"yomi": "すなをかむよう",
+"kind": "慣用句",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_すべての道はローマに通ず",
+"hyoki": "すべての道はローマに通ず",
+"yomi": "すべてのみちはろーまにつうず",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_隅に置けない",
+"hyoki": "隅に置けない",
+"yomi": "すみにおけない",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_精神一到何事か成らざらん",
+"hyoki": "精神一到何事か成らざらん",
+"yomi": "せいしんいっとうなにごとかならざらん",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "正しい意味＝心を一つに集中すれば、できないことはない",
+"yomi_by_machine": false
+},
+{
+"id": "z_誠心誠意",
+"hyoki": "誠心誠意",
+"yomi": "せいしんせいい",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_青天の霹靂",
+"hyoki": "青天の霹靂",
+"yomi": "せいてんのへきれき",
+"kind": "故事成語",
+"grade": 5,
+"hint": "中国の南宋の詩人・陸游が、病の床から急に筆を取ったようすを「青空に急に雷が鳴るようだ」と詩に書いたことから。",
+"yomi_by_machine": false
+},
+{
+"id": "z_清廉潔白",
+"hyoki": "清廉潔白",
+"yomi": "せいれんけっぱく",
+"kind": "四字熟語",
+"grade": 6,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_精を出す",
+"hyoki": "精を出す",
+"yomi": "せいをだす",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_責任転嫁",
+"hyoki": "責任転嫁",
+"yomi": "せきにんてんか",
+"kind": "四字熟語",
+"grade": 6,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_世間は広いようで狭い",
+"hyoki": "世間は広いようで狭い",
+"yomi": "せけんはひろいようでせまい",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_背筋が寒くなる",
+"hyoki": "背筋が寒くなる",
+"yomi": "せすじがさむくなる",
+"kind": "慣用句",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_切磋琢磨",
+"hyoki": "切磋琢磨",
+"yomi": "せっさたくま",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_背中を押す",
+"hyoki": "背中を押す",
+"yomi": "せなかをおす",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_背伸びをする",
+"hyoki": "背伸びをする",
+"yomi": "せのびをする",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_戦々恐々",
+"hyoki": "戦々恐々",
+"yomi": "せんせんきょうきょう",
+"kind": "四字熟語",
+"grade": 6,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_栴檀は双葉より芳し",
+"hyoki": "栴檀は双葉より芳し",
+"yomi": "せんだんはふたばよりかんばし",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "正しい意味＝すぐれた人は、幼いころからぬきんでている",
+"yomi_by_machine": false
+},
+{
+"id": "z_先手必勝",
+"hyoki": "先手必勝",
+"yomi": "せんてひっしょう",
+"kind": "四字熟語",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_千里の堤も蟻の穴から",
+"hyoki": "千里の堤も蟻の穴から",
+"yomi": "せんりのつつみもありのあなから",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_絶体絶命",
+"hyoki": "絶体絶命",
+"yomi": "ぜったいぜつめい",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_銭は天下の回り物",
+"hyoki": "銭は天下の回り物",
+"yomi": "ぜにはてんかのまわりもの",
+"kind": "ことわざ",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_前車の轍を踏む",
+"hyoki": "前車の轍を踏む",
+"yomi": "ぜんしゃのてつをふむ",
+"kind": "故事成語",
+"grade": 5,
+"hint": "中国の書物「漢書」から。前を行く車がひっくり返った車輪のあとをそのまま通れば、自分も同じ失敗をする。",
+"yomi_by_machine": false
+}
+]
