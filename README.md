@@ -67,6 +67,7 @@
 │   ├── words.js          # 辞典データ（scripts/build_data.py が作る。英語の説明も入る）
 │   └── kanji.js          # 漢字データ（scripts/build_kanji.py が作る）
 ├── docs/                 # AIっぽい表現の定義・書き方の型・執筆依頼テンプレ
+├── tools/make_form.gs    # まちがい報告フォームを作る Google Apps Script
 ├── scripts/
 │   ├── build_wordlist.py # 見出し語の選定 → work/headwords.json, work/batches/
 │   ├── plan_kotowaza.py  # ことわざ等の執筆バッチ（work/batches/zkoto_NN.json）
@@ -86,6 +87,12 @@
     ├── kenpin/           # 2周目検品の判定と直し案
     └── en/               # 英語の説明（意味ごと）
 ```
+
+## まちがい・足りない言葉を送るフォーム
+
+フォームは Google フォーム。**URL は `assets/config.js` の1か所**に書く（`formUrl`）。空のままだと導線は出ない。
+作り方は `tools/make_form.gs`（Google Apps Script。貼って実行すると、自分のドライブにフォームができて、実行ログに URL と entry 番号が出る）。
+`formWordEntry` を書いておくと、語の画面の「この言葉のまちがいを見つけたら教える」から開いたとき、その言葉が「言葉」の欄に入った状態で開く。
 
 ## 組み直し方
 

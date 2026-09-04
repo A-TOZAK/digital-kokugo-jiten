@@ -169,6 +169,7 @@ function entryHtml(w) {
           <button type="button" class="primary" data-gemini="${w.id}">Geminiをひらく</button>
         </div>
       </div>
+      ${window.KOKUGO_FORM && window.KOKUGO_FORM.link("fix", w.hyoki) ? `<p class="report"><a href="${esc(window.KOKUGO_FORM.link("fix", w.hyoki))}" target="_blank" rel="noopener">この言葉のまちがいを見つけたら教える</a></p>` : ""}
     </div>
   </article>`;
 }

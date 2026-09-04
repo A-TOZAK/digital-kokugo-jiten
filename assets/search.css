@@ -167,3 +167,8 @@ body.show-en .cand .snip:not(.keep) { display: none; }   /* 英語がまだ無�
 .hit .yurai { margin: 12px 0 4px; padding: 10px 14px; background: var(--paper); border-left: 3px solid var(--line-dark); }
 .hit .yurai .lab { display: block; font-size: 0.8rem; color: var(--ink-soft); margin-bottom: 2px; }
 .hit .yurai p { margin: 0; line-height: 1.9; }
+
+/* 語の画面の、まちがい報告の導線 */
+.hit .report { margin: 10px 0 0; font-size: 0.85rem; text-align: right; }
+.hit .report a { color: var(--ink-soft); }
+.hit .report a:hover { color: var(--ai); }

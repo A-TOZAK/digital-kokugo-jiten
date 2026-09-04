@@ -1,7 +1,6 @@
 /* デジタル国語辞典 — 一覧・検索・しぼりこみ・詳細ダイアログ */
 const DATA = window.KOKUGO_WORDS;
 const KANJI = (window.KOKUGO_KANJI && window.KOKUGO_KANJI.kanji) || {};
-const CORRECTION_FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSfEdOGc-b0GSouR7Gab7YsTsbL2SntOROlpdBVskjJ4SmtN6A/viewform";
 const GRADE_COLORS = { 1: "var(--g1)", 2: "var(--g2)", 3: "var(--g3)", 4: "var(--g4)", 5: "var(--g5)", 6: "var(--g6)" };
 const THEME_LABEL = Object.fromEntries(DATA.themes.map((t) => [t.id, t.label]));
 const PAGE_SIZE = 60;
@@ -157,7 +156,7 @@ function openTerm(termId, pushHash = true) {
     </dl>
     <div class="dialog-foot">
       <span>意味・例文は自作。ふりがなは機械付け。学年は目安。</span>
-      <a href="${CORRECTION_FORM_URL}" target="_blank" rel="noopener">まちがいを見つけたら教える</a>
+      ${window.KOKUGO_FORM && window.KOKUGO_FORM.link("fix", w.hyoki) ? `<a href="${escapeHtml(window.KOKUGO_FORM.link("fix", w.hyoki))}" target="_blank" rel="noopener">まちがいを見つけたら教える</a>` : ""}
     </div>
   `;
   if (typeof dialog.showModal === "function" && !dialog.open) dialog.showModal();

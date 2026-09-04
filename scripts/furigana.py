@@ -134,11 +134,16 @@ def _ruby_plain(text: str) -> str:
             if s in b and b[s] and r and b[s] != r and s not in PREFER:
                 CONFLICTS.append((s, r, b[s], text))
     out = []
+    prev = ''
     for s, kana in toks:
         if not HAS_KANJI.search(s):
-            out.append(s)
+            out.append(s); prev = s
             continue
         hira = PREFER.get(s, kana)
+        # 「食べ方・読み方」の 方 は かた（解析器が かた と言うときは信じる。「うしろの方」は ほう のまま）
+        if s == '方' and kana == 'かた' and prev != 'の':
+            hira = 'かた'
+        prev = s
         if not hira:
             out.append(f'{s}{{}}')
             continue
