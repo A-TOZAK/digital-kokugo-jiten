@@ -33,15 +33,19 @@ targets = [w for w in head['words'] if w.get('kind')]
 todo = []
 for w in targets:
     e = entries.get(w['id'], {})
-    done = bool(e.get('imi')) and (w['kind'] != '故事成語' or bool(e.get('yurai'))) and w['id'].startswith('z_')
+    done = bool(e.get('imi')) and (w['kind'] != '故事成語' or bool(e.get('yurai'))) and (w['id'].startswith('z_') or e.get('yurai') or w['kind'] != '故事成語')
     if done:
         continue
     todo.append((w, e))
 print('対象', len(targets), '／書く', len(todo), dict(collections.Counter(w['kind'] for w, _ in todo)))
 if '--dry' in sys.argv:
     sys.exit(0)
+PREFIX = 'zkoto'
+for a in sys.argv:
+    if a.startswith('--prefix='):
+        PREFIX = a.split('=', 1)[1]   # 2回目以降は zkoto2 など。前の執筆結果（zkoto_NN.jsonl）を上書きしないため
 bdir = WORK / 'batches'
-for f in bdir.glob('zkoto_*.json'):
+for f in bdir.glob(f'{PREFIX}_*.json'):
     f.unlink()
 SIZE = 90
 for i in range(0, len(todo), SIZE):
@@ -53,6 +57,6 @@ for i in range(0, len(todo), SIZE):
             item['reason'] = 'すでに載っている語。current の意味と例文を見て、この種類（' + w['kind'] + '）として正しければそのまま返し、足りなければ直す'
             item['current'] = {'imi': e.get('imi', []), 'reibun': e.get('reibun', []), 'kanren': e.get('kanren', [])}
         out.append(item)
-    p = bdir / f'zkoto_{i // SIZE + 1:02d}.json'
+    p = bdir / f'{PREFIX}_{i // SIZE + 1:02d}.json'
     p.write_text(json.dumps(out, ensure_ascii=False, indent=0), encoding='utf-8')
     print('wrote', p.name, len(out))

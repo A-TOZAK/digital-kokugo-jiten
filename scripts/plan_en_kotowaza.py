@@ -15,7 +15,7 @@ for f in (WORK / 'en').glob('en_*.jsonl'):
             except Exception:
                 pass
 items = []
-for f in sorted((WORK / 'entries').glob('zkoto_*.jsonl')):
+for f in sorted((WORK / 'entries').glob('zkoto*.jsonl')):
     for line in f.read_text(encoding='utf-8').splitlines():
         if not line.strip():
             continue
@@ -28,8 +28,12 @@ for f in sorted((WORK / 'entries').glob('zkoto_*.jsonl')):
 print('英語がまだない語', len(items))
 if '--dry' in sys.argv:
     sys.exit(0)
+PREFIX = 'k'
+for a in sys.argv:
+    if a.startswith('--prefix='):
+        PREFIX = a.split('=', 1)[1]   # 2回目は k2 など（en_k01.jsonl を上書きしない）
 SIZE = 180
 for i in range(0, len(items), SIZE):
-    p = WORK / 'en' / f'batch_k{i // SIZE + 1:02d}.json'
+    p = WORK / 'en' / f'batch_{PREFIX}{i // SIZE + 1:02d}.json'
     p.write_text(json.dumps(items[i:i + SIZE], ensure_ascii=False, indent=0), encoding='utf-8')
     print('wrote', p.name, len(items[i:i + SIZE]))

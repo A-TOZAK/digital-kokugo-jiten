@@ -65,7 +65,33 @@ function search(rawQuery) {
   const byGrade = (a, b) => a.grade - b.grade || (a.sortKey < b.sortKey ? -1 : 1);
   exact.sort(byGrade); prefix.sort(byGrade); inHead.sort(byGrade); inBody.sort(byGrade);
   const kanji = (term.length === 1 && KANJI[term]) ? term : null;
-  return { term, mode, hits: exact.concat(prefix, inHead, inBody), kanji };
+  let hits = exact.concat(prefix, inHead, inBody);
+  let loose = false;
+  if (!hits.length && hasKanji(term) && term.length >= 4) {
+    hits = looseSearch(term); loose = hits.length > 0;
+  }
+  return { term, mode, hits, kanji, loose };
+}
+
+/* 漢字が1字ちがう・送りがながちがう（笑う角には福きたる／笑う門には福来たる）ときの、近い形の言葉さがし。
+   かなの部分（2字以上）が全部その言葉の読みに入っていて、漢字の半分以上が見出しに入っている語を、漢字の一致が多い順に出す */
+function looseSearch(term) {
+  const t = toHira(term);
+  const runs = (t.match(/[ぁ-ゖー]{2,}/g) || []);
+  const ks = Array.from(new Set(t.match(/[一-鿿々]/g) || []));
+  if (!runs.length && ks.length < 2) return [];
+  const need = Math.ceil(ks.length / 2);
+  const out = [];
+  for (const w of words) {
+    if (w.hyoki.length < 3) continue;
+    const yomi = toHira(w.yomi);
+    if (!runs.every((r) => yomi.includes(r))) continue;
+    const hit = ks.filter((k) => w.hyoki.includes(k)).length;
+    if (ks.length && hit < need) continue;
+    out.push([hit, w]);
+  }
+  out.sort((a, b) => b[0] - a[0] || a[1].grade - b[1].grade);
+  return out.slice(0, 20).map((x) => x[1]);
 }
 
 /* ===== 表示 ===== */
@@ -203,6 +229,7 @@ function render() {
   const parts = [];
   if (r.term !== raw.trim()) parts.push(`「${esc(r.term)}」で引きました`);
   if (r.mode) parts.push(`${r.mode}は「関連する言葉」を見てください`);
+  if (r.loose) parts.push("その形の言葉はないので、近い形の言葉を出しています");
   parts.push(r.hits.length ? `候補 ${r.hits.length.toLocaleString("ja-JP")}語` : "");
   document.querySelector("#resultLine").innerHTML = parts.filter(Boolean).join("　");
   document.querySelector("#kanjiSlot").innerHTML = r.kanji ? kanjiCardHtml(r.kanji) : "";
