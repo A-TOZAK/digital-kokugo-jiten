@@ -62,7 +62,10 @@ def check_entry(e, headword=None):
     stem = ''
     pos = e.get('pos') or HEAD.get(e.get('id', ''), {}).get('pos', '')
     if headword:
-        stem = headword[:-1] if pos.startswith(('動詞', '形容詞')) else headword
+        # 慣用句・ことわざは活用して使う（腹を割って話す）ので、最後の1字を落とした形で見る
+        stem = headword[:-1] if pos.startswith(('動詞', '形容詞', '慣用句', 'ことわざ', '故事成語')) else headword
+        if pos.startswith(('慣用句', 'ことわざ', '故事成語')) and headword.endswith('する'):
+            stem = headword[:-2]   # 首を長くする → 首を長くして待つ
     for s in rei:
         for h in scan_text(s, headword or ''):
             problems.append(h)
@@ -70,7 +73,8 @@ def check_entry(e, headword=None):
         if stem and len(stem) >= 2 and stem not in plain:
             problems.append(('E7', plain[:16], '例文に見出し語が入っていない'))
         n = len(plain)
-        if n > 32:
+        limit = 40 if pos in ('ことわざ', '故事成語') else 32   # 見出しが長いことわざは40字まで
+        if n > limit:
             problems.append(('E5', s[:20], f'例文が長い（{n}字）'))
         if n < 6:
             problems.append(('E6', s, '例文が短い'))

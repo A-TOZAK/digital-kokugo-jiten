@@ -7,7 +7,7 @@ const GEMINI_URL = "https://gemini.google.com/app";
 
 const words = DATA.words.map((r) => ({
   id: r[0], hyoki: r[1], yomi: r[2], sortKey: r[3], row: r[4], grade: r[5], pos: r[6], theme: r[7],
-  tags: r[8] ? r[8].split(",") : [], kgrade: r[9], imi: r[10], reibun: r[11], kanren: r[12], hyokiRuby: r[13], note: r[14], en: r[15] || [],
+  tags: r[8] ? r[8].split(",") : [], kgrade: r[9], imi: r[10], reibun: r[11], kanren: r[12], hyokiRuby: r[13], note: r[14], en: r[15] || [], yurai: r[16] || "",
 }));
 words.sort((a, b) => (a.sortKey < b.sortKey ? -1 : a.sortKey > b.sortKey ? 1 : 0));
 const byId = new Map(words.map((w) => [w.id, w]));
@@ -22,13 +22,15 @@ function rubyHtml(s) {
   return esc(s).replace(/([一-鿿々〆]+)\{([^}]*)\}/g, (m, k, y) => (y ? `<ruby>${k}<rt>${y}</rt></ruby>` : k));
 }
 function rubyReadings(s) { const o = []; String(s || "").replace(/\{([^}]*)\}/g, (m, y) => { o.push(y); return m; }); return o.join(""); }
+/* 「ことわざ」「四字熟語」と打てば、その種類の語が一覧で出るように、種類のタグも検索の中身に入れる */
+const KIND_TAGS = ["ことわざ", "故事成語", "慣用句", "四字熟語"];
 function noteKanji(w) { const m = /「(.+?)」/.exec(w.note || ""); return m ? m[1] : ""; }
 function hasKanji(s) { return /[一-鿿]/.test(s); }
 
 for (const w of words) {
   w.head = norm(w.hyoki + "|" + w.yomi + "|" + noteKanji(w));
   w.headExact = [norm(w.hyoki), norm(w.yomi), norm(noteKanji(w))].filter(Boolean);
-  w.body = norm(w.imi.map(stripRuby).join("|") + "|" + w.imi.map(rubyReadings).join("|") + "|" + w.reibun.map(stripRuby).join("|") + "|" + w.kanren.join("|"));
+  w.body = norm(w.imi.map(stripRuby).join("|") + "|" + w.imi.map(rubyReadings).join("|") + "|" + w.reibun.map(stripRuby).join("|") + "|" + w.kanren.join("|") + "|" + stripRuby(w.yurai) + "|" + w.tags.filter((t) => KIND_TAGS.includes(t)).join("|"));
 }
 
 /* 「うれしいの反対は？」「観察とは」のような聞き方から、引く言葉を取り出す */
@@ -125,6 +127,7 @@ function entryHtml(w) {
       ${w.note ? `<span class="note">${rubyHtml(w.note)}</span>` : ""}
     </div>
     ${senseHtml(w)}
+    ${w.yurai ? `<div class="yurai"><span class="lab">もとになった話</span><p>${rubyHtml(w.yurai)}</p></div>` : ""}
     <div class="detail">
       <dl>
         ${w.kanren.length ? `<div class="row"><dt>関連する言葉</dt><dd class="chips">${w.kanren.map((k) => `<button type="button" data-q="${esc(k)}">${esc(k)}</button>`).join("")}</dd></div>` : ""}
@@ -154,7 +157,7 @@ function candHtml(w) {
       ${!hasKanji(w.hyoki) && toHira(w.hyoki) !== w.yomi ? `<span class="yomi">${esc(w.yomi)}</span>` : ""}
       <span class="grade">${w.grade}年</span>
       ${w.note ? `<span class="note">${rubyHtml(w.note)}</span>` : ""}
-      <span class="snip">${esc(snip.length > 26 ? snip.slice(0, 26) + "…" : snip)}</span>
+      <span class="snip${w.en[0] ? "" : " keep"}">${esc(snip.length > 26 ? snip.slice(0, 26) + "…" : snip)}</span>
       ${w.en[0] ? `<span class="snip-en">${esc(w.en[0])}</span>` : ""}
     </button>
   </li>`;
@@ -299,6 +302,8 @@ function init() {
   });
   try {
     if (localStorage.getItem("kokugo-en") === "1") { enToggle.checked = true; document.body.classList.add("show-en"); }
+    /* ?en=1 で開いたときも English 入りにする（先生が英語つきのリンクを配るとき用） */
+    if (new URLSearchParams(location.search).get("en") === "1") { enToggle.checked = true; document.body.classList.add("show-en"); }
   } catch (err) { /* そのまま */ }
   document.querySelector("#rubyToggle").addEventListener("change", (e) => {
     document.body.classList.toggle("no-ruby", !e.target.checked);

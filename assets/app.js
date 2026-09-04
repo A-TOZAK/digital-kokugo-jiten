@@ -12,7 +12,7 @@ const KANA_ROWS = ["あ", "か", "さ", "た", "な", "は", "ま", "や", "ら"
 /* データを扱いやすい形に */
 const words = DATA.words.map((r) => ({
   id: r[0], hyoki: r[1], yomi: r[2], sortKey: r[3], row: r[4], grade: r[5], pos: r[6], theme: r[7],
-  tags: r[8] ? r[8].split(",") : [], kgrade: r[9], imi: r[10], reibun: r[11], kanren: r[12], hyokiRuby: r[13], note: r[14],
+  tags: r[8] ? r[8].split(",") : [], kgrade: r[9], imi: r[10], reibun: r[11], kanren: r[12], hyokiRuby: r[13], note: r[14], yurai: r[16] || "",
 }));
 words.sort((a, b) => (a.sortKey < b.sortKey ? -1 : a.sortKey > b.sortKey ? 1 : 0));
 const byId = new Map(words.map((w) => [w.id, w]));
@@ -143,6 +143,7 @@ function openTerm(termId, pushHash = true) {
           ${w.reibun[i] ? `<p class="rei">${rubyHtml(w.reibun[i])}</p>` : ""}
         </li>`).join("")}
     </ol>
+    ${w.yurai ? `<div class="yurai"><span class="lab">もとになった話</span><p>${rubyHtml(w.yurai)}</p></div>` : ""}
     <dl class="term-detail">
       ${w.kanren.length ? `
       <dt>関連する言葉</dt>

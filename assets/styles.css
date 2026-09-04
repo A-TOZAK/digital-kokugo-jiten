@@ -591,3 +591,8 @@ body.no-ruby rt { display: none; }
   .kanji-grid { grid-template-columns: repeat(10, 1fr); gap: 4px; }
   .kanji-tile { break-inside: avoid; }
 }
+
+/* 故事成語の「もとになった話」（一覧の説明の窓） */
+.dialog-content .yurai, #dialogContent .yurai { margin: 12px 0 4px; padding: 10px 14px; background: var(--paper); border-left: 3px solid var(--line-dark); }
+#dialogContent .yurai .lab { display: block; font-size: 0.8rem; color: var(--ink-soft); margin-bottom: 2px; }
+#dialogContent .yurai p { margin: 0; line-height: 1.9; }

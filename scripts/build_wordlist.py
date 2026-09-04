@@ -481,6 +481,28 @@ merge_tsv(WORK / 'gakushu_yogo.tsv', 'g')
 merge_tsv(WORK / 'tsuika.tsv', 't')
 merge_tsv(WORK / 'tsuika2.tsv', 'a')   # 追加（福岡県の市町村・地名／ICT・生成AI・学習活動）2026-09-03
 
+# ---------- ことわざ・故事成語・慣用句・四字熟語（work/kotowaza.tsv）2026-09-04 ----------
+# 列: 表記 / よみ（空なら機械読み。四字熟語は手で付けてある）/ 種類 / 学年 / hint（故事成語は由来のあらすじ）
+# すでに載っている語（推敲・起承転結など）は、種類のタグと hint を足すだけ（意味は執筆者が current を見て直す）
+KOTOWAZA_KINDS = ('ことわざ', '故事成語', '慣用句', '四字熟語')
+sys.path.insert(0, str(ROOT / 'scripts'))
+from furigana import reading_of as _reading_of
+for row in csv.DictReader(open(WORK / 'kotowaza.tsv', encoding='utf-8'), delimiter='\t'):
+    hy, kind, g = row['表記'], row['種類'], int(row['学年'])
+    yo = to_hira(row['よみ'].strip()) or to_hira(_reading_of(hy))
+    row_hint = (row.get('hint') or '').strip()
+    hit = by_key.get((hy, yo)) or next((c for c in by_yomi.get(yo, []) if c['hyoki'] == hy), None)
+    if hit:
+        hit['tags'].append('国語'); hit['tags'].append(kind)
+        hit['kind'] = kind
+        if row_hint:
+            hit['hint'] = (hit.get('hint', '') + ' ' + row_hint).strip()
+        continue
+    c = {'id': f'z_{hy}', 'hyoki': hy, 'yomi': yo, 'alt': '', 'pos': kind, 'grade': g, 'kgrade': kanji_grade(hy),
+         'gosyu': '', 'theme': 'kotoba', 'tags': ['国語', kind], 'score': 0, 'thinking': False, 'src': 'kotowaza', 'pmw': None,
+         'hint': row_hint, 'kind': kind}
+    cands.append(c); by_key[(hy, yo)] = c; by_yomi[yo].append(c)
+
 # ---------- 都道府県 ----------
 pid = 0
 for row in csv.DictReader(open(WORK / 'todofuken.tsv', encoding='utf-8'), delimiter='\t'):
@@ -578,9 +600,9 @@ print('漢字では', sum(1 for c in cands if c['alt']))
 head = {
     'editionLabel': '第1版',
     'themes': [{'id': t[0], 'label': t[1]} for t in THEMES],
-    'pos': ['名詞', '名詞・する', '動詞', '形容詞', '形容動詞', '名詞・形容動詞', '副詞', '名詞・副詞', '連体詞', '接続詞', '感動詞', '代名詞', '連語', 'その他'],
-    'subjects': ['国語', '算数', '理科', '社会', '生活', '学校', '学び', '情報', '音楽', '図工', '体育', '保健', '家庭', '道徳', '特活', '考える言葉', 'とくべつな読み方'],
-    'words': [{k: c[k] for k in ('id', 'hyoki', 'yomi', 'alt', 'pos', 'grade', 'kgrade', 'theme', 'tags', 'sortKey', 'row', 'note', 'hint')} for c in cands],
+    'pos': ['名詞', '名詞・する', '動詞', '形容詞', '形容動詞', '名詞・形容動詞', '副詞', '名詞・副詞', '連体詞', '接続詞', '感動詞', '代名詞', '連語', 'ことわざ', '故事成語', '慣用句', '四字熟語', 'その他'],
+    'subjects': ['国語', '算数', '理科', '社会', '生活', '学校', '学び', '情報', '音楽', '図工', '体育', '保健', '家庭', '道徳', '特活', 'ことわざ', '故事成語', '慣用句', '四字熟語', '考える言葉', 'とくべつな読み方'],
+    'words': [{k: c[k] for k in ('id', 'hyoki', 'yomi', 'alt', 'pos', 'grade', 'kgrade', 'theme', 'tags', 'sortKey', 'row', 'note', 'hint', 'kind') if k in c} for c in cands],
 }
 json.dump(head, open(WORK / 'headwords.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 

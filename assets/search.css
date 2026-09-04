@@ -119,7 +119,7 @@
 body.show-en .hit .sense .en { display: block; }
 .cand .snip-en { display: none; font-size: 0.85rem; color: var(--ink-soft); flex-basis: 100%; }
 body.show-en .cand .snip-en { display: block; }
-body.show-en .cand .snip { display: none; }
+body.show-en .cand .snip:not(.keep) { display: none; }   /* 英語がまだ無い語は日本語のさわりを残す */
 @media (min-width: 600px) { body.show-en .cand .snip-en { flex-basis: auto; margin-left: auto; max-width: 52%; text-align: right; } }
 
 /* 漢字1字のとき */
@@ -162,3 +162,8 @@ body.show-en .cand .snip { display: none; }
   .kanji-card .glyph { width: 80px; height: 80px; font-size: 52px; }
   .hit.open .hit-head .word { font-size: 1.45rem; }
 }
+
+/* 故事成語の「もとになった話」 */
+.hit .yurai { margin: 12px 0 4px; padding: 10px 14px; background: var(--paper); border-left: 3px solid var(--line-dark); }
+.hit .yurai .lab { display: block; font-size: 0.8rem; color: var(--ink-soft); margin-bottom: 2px; }
+.hit .yurai p { margin: 0; line-height: 1.9; }

@@ -1,0 +1,812 @@
+[
+{
+"id": "z_悪戦苦闘",
+"hyoki": "悪戦苦闘",
+"yomi": "あくせんくとう",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_揚げ足を取る",
+"hyoki": "揚げ足を取る",
+"yomi": "あげあしをとる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_足が出る",
+"hyoki": "足が出る",
+"yomi": "あしがでる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_足が早い",
+"hyoki": "足が早い",
+"yomi": "あしがはやい",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_足が棒になる",
+"hyoki": "足が棒になる",
+"yomi": "あしがぼうになる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_足元を見る",
+"hyoki": "足元を見る",
+"yomi": "あしもとをみる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_足を洗う",
+"hyoki": "足を洗う",
+"yomi": "あしをあらう",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_足を運ぶ",
+"hyoki": "足を運ぶ",
+"yomi": "あしをはこぶ",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_足を引っ張る",
+"hyoki": "足を引っ張る",
+"yomi": "あしをひっぱる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_頭隠して尻隠さず",
+"hyoki": "頭隠して尻隠さず",
+"yomi": "あたまかくしてしりかくさず",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_頭が上がらない",
+"hyoki": "頭が上がらない",
+"yomi": "あたまがあがらない",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_頭が下がる",
+"hyoki": "頭が下がる",
+"yomi": "あたまがさがる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_頭に来る",
+"hyoki": "頭に来る",
+"yomi": "あたまにくる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_頭を抱える",
+"hyoki": "頭を抱える",
+"yomi": "あたまをかかえる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_頭を冷やす",
+"hyoki": "頭を冷やす",
+"yomi": "あたまをひやす",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_圧巻",
+"hyoki": "圧巻",
+"yomi": "あっかん",
+"kind": "故事成語",
+"grade": 4,
+"hint": "昔の中国の試験で、いちばんよい答案をいちばん上に置いた（他の巻を圧した）ことから",
+"yomi_by_machine": false
+},
+{
+"id": "z_後の祭り",
+"hyoki": "後の祭り",
+"yomi": "あとのまつり",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_油が乗る",
+"hyoki": "油が乗る",
+"yomi": "あぶらがのる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_油を売る",
+"hyoki": "油を売る",
+"yomi": "あぶらをうる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_雨降って地固まる",
+"hyoki": "雨降って地固まる",
+"yomi": "あめふってじかたまる",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_案ずるより産むが易し",
+"hyoki": "案ずるより産むが易し",
+"yomi": "あんずるよりうむがやすし",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_息が合う",
+"hyoki": "息が合う",
+"yomi": "いきがあう",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_意気投合",
+"hyoki": "意気投合",
+"yomi": "いきとうごう",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_息を殺す",
+"hyoki": "息を殺す",
+"yomi": "いきをころす",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_息をのむ",
+"hyoki": "息をのむ",
+"yomi": "いきをのむ",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_息を吹き返す",
+"hyoki": "息を吹き返す",
+"yomi": "いきをふきかえす",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_異口同音",
+"hyoki": "異口同音",
+"yomi": "いくどうおん",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_石の上にも三年",
+"hyoki": "石の上にも三年",
+"yomi": "いしのうえにもさんねん",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_石橋を叩いて渡る",
+"hyoki": "石橋を叩いて渡る",
+"yomi": "いしばしをたたいてわたる",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_以心伝心",
+"hyoki": "以心伝心",
+"yomi": "いしんでんしん",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_急がば回れ",
+"hyoki": "急がば回れ",
+"yomi": "いそがばまわれ",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_板につく",
+"hyoki": "板につく",
+"yomi": "いたにつく",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_一期一会",
+"hyoki": "一期一会",
+"yomi": "いちごいちえ",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_一日千秋",
+"hyoki": "一日千秋",
+"yomi": "いちじつせんしゅう",
+"kind": "故事成語",
+"grade": 4,
+"hint": "一日が千年のように長く感じる、という詩経の言葉",
+"yomi_by_machine": false
+},
+{
+"id": "z_一難去ってまた一難",
+"hyoki": "一難去ってまた一難",
+"yomi": "いちなんさってまたいちなん",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_一日一善",
+"hyoki": "一日一善",
+"yomi": "いちにちいちぜん",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_一年の計は元旦にあり",
+"hyoki": "一年の計は元旦にあり",
+"yomi": "いちねんのけいはがんたんにあり",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_一部始終",
+"hyoki": "一部始終",
+"yomi": "いちぶしじゅう",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_一網打尽",
+"hyoki": "一網打尽",
+"yomi": "いちもうだじん",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_一目置く",
+"hyoki": "一目置く",
+"yomi": "いちもくおく",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_一問一答",
+"hyoki": "一問一答",
+"yomi": "いちもんいっとう",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_一を聞いて十を知る",
+"hyoki": "一を聞いて十を知る",
+"yomi": "いちをきいてじゅうをしる",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_一喜一憂",
+"hyoki": "一喜一憂",
+"yomi": "いっきいちゆう",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_一挙両得",
+"hyoki": "一挙両得",
+"yomi": "いっきょりょうとく",
+"kind": "故事成語",
+"grade": 4,
+"hint": "一つの行いで二つの利益を得る、という晋書の言葉",
+"yomi_by_machine": false
+},
+{
+"id": "z_一生懸命",
+"hyoki": "一生懸命",
+"yomi": "いっしょうけんめい",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "同じ読みの別の語：いっしょうけんめい",
+"yomi_by_machine": false
+},
+{
+"id": "z_一進一退",
+"hyoki": "一進一退",
+"yomi": "いっしんいったい",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_一心同体",
+"hyoki": "一心同体",
+"yomi": "いっしんどうたい",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_一寸先は闇",
+"hyoki": "一寸先は闇",
+"yomi": "いっすんさきはやみ",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_一寸の虫にも五分の魂",
+"hyoki": "一寸の虫にも五分の魂",
+"yomi": "いっすんのむしにもごぶのたましい",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_一石二鳥",
+"hyoki": "一石二鳥",
+"yomi": "いっせきにちょう",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_一致団結",
+"hyoki": "一致団結",
+"yomi": "いっちだんけつ",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_一朝一夕",
+"hyoki": "一朝一夕",
+"yomi": "いっちょういっせき",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_一長一短",
+"hyoki": "一長一短",
+"yomi": "いっちょういったん",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_一刀両断",
+"hyoki": "一刀両断",
+"yomi": "いっとうりょうだん",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_犬も歩けば棒に当たる",
+"hyoki": "犬も歩けば棒に当たる",
+"yomi": "いぬもあるけばぼうにあたる",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_命あっての物種",
+"hyoki": "命あっての物種",
+"yomi": "いのちあってのものだね",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_井の中の蛙大海を知らず",
+"hyoki": "井の中の蛙大海を知らず",
+"yomi": "いのなかのかわずたいかいをしらず",
+"kind": "故事成語",
+"grade": 4,
+"hint": "荘子の言葉。井戸の中の蛙は海の広さを知らない",
+"yomi_by_machine": false
+},
+{
+"id": "z_意味深長",
+"hyoki": "意味深長",
+"yomi": "いみしんちょう",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_言わぬが花",
+"hyoki": "言わぬが花",
+"yomi": "いわぬがはな",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_因果応報",
+"hyoki": "因果応報",
+"yomi": "いんがおうほう",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_上には上がある",
+"hyoki": "上には上がある",
+"yomi": "うえにはうえがある",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_右往左往",
+"hyoki": "右往左往",
+"yomi": "うおうさおう",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_魚心あれば水心",
+"hyoki": "魚心あれば水心",
+"yomi": "うおごころあればみずごころ",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_氏より育ち",
+"hyoki": "氏より育ち",
+"yomi": "うじよりそだち",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_嘘から出た実",
+"hyoki": "嘘から出た実",
+"yomi": "うそからでたまこと",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_腕が上がる",
+"hyoki": "腕が上がる",
+"yomi": "うでがあがる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_腕が立つ",
+"hyoki": "腕が立つ",
+"yomi": "うでがたつ",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_腕が鳴る",
+"hyoki": "腕が鳴る",
+"yomi": "うでがなる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_腕によりをかける",
+"hyoki": "腕によりをかける",
+"yomi": "うでによりをかける",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_腕を磨く",
+"hyoki": "腕を磨く",
+"yomi": "うでをみがく",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_馬が合う",
+"hyoki": "馬が合う",
+"yomi": "うまがあう",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_馬の耳に念仏",
+"hyoki": "馬の耳に念仏",
+"yomi": "うまのみみにねんぶつ",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_売り言葉に買い言葉",
+"hyoki": "売り言葉に買い言葉",
+"yomi": "うりことばにかいことば",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_噂をすれば影",
+"hyoki": "噂をすれば影",
+"yomi": "うわさをすればかげ",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_上の空",
+"hyoki": "上の空",
+"yomi": "うわのそら",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_雲泥の差",
+"hyoki": "雲泥の差",
+"yomi": "うんでいのさ",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_絵に描いた餅",
+"hyoki": "絵に描いた餅",
+"yomi": "えにかいたもち",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_海老で鯛を釣る",
+"hyoki": "海老で鯛を釣る",
+"yomi": "えびでたいをつる",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_縁の下の力持ち",
+"hyoki": "縁の下の力持ち",
+"yomi": "えんのしたのちからもち",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_老いては子に従え",
+"hyoki": "老いては子に従え",
+"yomi": "おいてはこにしたがえ",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_音を上げる",
+"hyoki": "音を上げる",
+"yomi": "おとをあげる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_同じ穴の狢",
+"hyoki": "同じ穴の狢",
+"yomi": "おなじあなのむじな",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_鬼に金棒",
+"hyoki": "鬼に金棒",
+"yomi": "おににかなぼう",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_鬼の居ぬ間に洗濯",
+"hyoki": "鬼の居ぬ間に洗濯",
+"yomi": "おにのいぬまにせんたく",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_鬼の目にも涙",
+"hyoki": "鬼の目にも涙",
+"yomi": "おにのめにもなみだ",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_帯に短し襷に長し",
+"hyoki": "帯に短し襷に長し",
+"yomi": "おびにみじかしたすきにながし",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_溺れる者は藁をもつかむ",
+"hyoki": "溺れる者は藁をもつかむ",
+"yomi": "おぼれるものはわらをもつかむ",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_思い立ったが吉日",
+"hyoki": "思い立ったが吉日",
+"yomi": "おもいたったがきちじつ",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_親の心子知らず",
+"hyoki": "親の心子知らず",
+"yomi": "おやのこころこしらず",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_折り紙付き",
+"hyoki": "折り紙付き",
+"yomi": "おりがみつき",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+}
+]

@@ -1,0 +1,826 @@
+[
+{
+"id": "z_虎穴に入らずんば虎子を得ず",
+"hyoki": "虎穴に入らずんば虎子を得ず",
+"yomi": "こけつにいらずんばこじをえず",
+"kind": "故事成語",
+"grade": 4,
+"hint": "班超が「虎の穴に入らなければ虎の子はとれない」と言って、少人数で敵に夜襲をかけて勝った話（後漢書）",
+"yomi_by_machine": false
+},
+{
+"id": "z_心が広い",
+"hyoki": "心が広い",
+"yomi": "こころがひろい",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_心を打つ",
+"hyoki": "心を打つ",
+"yomi": "こころをうつ",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_心を鬼にする",
+"hyoki": "心を鬼にする",
+"yomi": "こころをおににする",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_古今東西",
+"hyoki": "古今東西",
+"yomi": "ここんとうざい",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_腰が低い",
+"hyoki": "腰が低い",
+"yomi": "こしがひくい",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_腰を上げる",
+"hyoki": "腰を上げる",
+"yomi": "こしをあげる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_腰を据える",
+"hyoki": "腰を据える",
+"yomi": "こしをすえる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_腰を抜かす",
+"hyoki": "腰を抜かす",
+"yomi": "こしをぬかす",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_転ばぬ先の杖",
+"hyoki": "転ばぬ先の杖",
+"yomi": "ころばぬさきのつえ",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_郷に入っては郷に従え",
+"hyoki": "郷に入っては郷に従え",
+"yomi": "ごうにいってはごうにしたがえ",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_呉越同舟",
+"hyoki": "呉越同舟",
+"yomi": "ごえつどうしゅう",
+"kind": "故事成語",
+"grade": 4,
+"hint": "仲の悪い呉と越の人でも、同じ舟で嵐にあえば助け合うという孫子の話",
+"yomi_by_machine": false
+},
+{
+"id": "z_五十歩百歩",
+"hyoki": "五十歩百歩",
+"yomi": "ごじっぽひゃっぽ",
+"kind": "故事成語",
+"grade": 4,
+"hint": "戦いで五十歩逃げた兵が百歩逃げた兵を笑ったが、逃げたことに変わりはないという孟子の話",
+"yomi_by_machine": false
+},
+{
+"id": "z_五里霧中",
+"hyoki": "五里霧中",
+"yomi": "ごりむちゅう",
+"kind": "故事成語",
+"grade": 4,
+"hint": "五里四方に霧を起こす術を使った人の話（後漢書）",
+"yomi_by_machine": false
+},
+{
+"id": "z_言語道断",
+"hyoki": "言語道断",
+"yomi": "ごんごどうだん",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_塞翁が馬",
+"hyoki": "塞翁が馬",
+"yomi": "さいおうがうま",
+"kind": "故事成語",
+"grade": 4,
+"hint": "国境の老人の馬が逃げたが名馬を連れて帰り、息子がその馬から落ちて骨を折ったが、そのおかげで戦争に行かずにすんだ話（淮南子）。「人間万事塞翁が馬」",
+"yomi_by_machine": false
+},
+{
+"id": "z_先んずれば人を制す",
+"hyoki": "先んずれば人を制す",
+"yomi": "さきんずればひとをせいす",
+"kind": "故事成語",
+"grade": 4,
+"hint": "史記の言葉。人より先に動けば有利になる",
+"yomi_by_machine": false
+},
+{
+"id": "z_さじを投げる",
+"hyoki": "さじを投げる",
+"yomi": "さじをなげる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_猿も木から落ちる",
+"hyoki": "猿も木から落ちる",
+"yomi": "さるもきからおちる",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_触らぬ神に祟りなし",
+"hyoki": "触らぬ神に祟りなし",
+"yomi": "さわらぬかみにたたりなし",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_三寒四温",
+"hyoki": "三寒四温",
+"yomi": "さんかんしおん",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_三顧の礼",
+"hyoki": "三顧の礼",
+"yomi": "さんこのれい",
+"kind": "故事成語",
+"grade": 4,
+"hint": "劉備が諸葛孔明の家を三度たずねて、軍師になってくれるようたのんだ話（三国志）",
+"yomi_by_machine": false
+},
+{
+"id": "z_三々五々",
+"hyoki": "三々五々",
+"yomi": "さんさんごご",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_山紫水明",
+"hyoki": "山紫水明",
+"yomi": "さんしすいめい",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_三十六計逃げるに如かず",
+"hyoki": "三十六計逃げるに如かず",
+"yomi": "さんじゅうろっけいにげるにしかず",
+"kind": "故事成語",
+"grade": 4,
+"hint": "兵法の三十六の計略の中で、困ったときは逃げるのがいちばん、という言葉",
+"yomi_by_machine": false
+},
+{
+"id": "z_三人寄れば文殊の知恵",
+"hyoki": "三人寄れば文殊の知恵",
+"yomi": "さんにんよればもんじゅのちえ",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_四苦八苦",
+"hyoki": "四苦八苦",
+"yomi": "しくはっく",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_親しき仲にも礼儀あり",
+"hyoki": "親しき仲にも礼儀あり",
+"yomi": "したしきなかにもれいぎあり",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_舌の根の乾かぬうちに",
+"hyoki": "舌の根の乾かぬうちに",
+"yomi": "したのねのかわかぬうちに",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_舌を出す",
+"hyoki": "舌を出す",
+"yomi": "したをだす",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_舌を巻く",
+"hyoki": "舌を巻く",
+"yomi": "したをまく",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_七転八倒",
+"hyoki": "七転八倒",
+"yomi": "しちてんばっとう",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_質実剛健",
+"hyoki": "質実剛健",
+"yomi": "しつじつごうけん",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_四方八方",
+"hyoki": "四方八方",
+"yomi": "しほうはっぽう",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_四面楚歌",
+"hyoki": "四面楚歌",
+"yomi": "しめんそか",
+"kind": "故事成語",
+"grade": 4,
+"hint": "項羽が敵に囲まれ、四方から自分の故郷の楚の歌が聞こえて、味方がみな敵についたと思った話（史記）",
+"yomi_by_machine": false
+},
+{
+"id": "z_釈迦に説法",
+"hyoki": "釈迦に説法",
+"yomi": "しゃかにせっぽう",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_守株",
+"hyoki": "守株",
+"yomi": "しゅしゅ",
+"kind": "故事成語",
+"grade": 4,
+"hint": "切り株にぶつかって死んだうさぎを拾った農民が、また拾えると思って毎日切り株を見張って笑われた話（韓非子）。「株を守る」",
+"yomi_by_machine": false
+},
+{
+"id": "z_出藍の誉れ",
+"hyoki": "出藍の誉れ",
+"yomi": "しゅつらんのほまれ",
+"kind": "故事成語",
+"grade": 4,
+"hint": "青は藍という草から作るが藍より青い、という荀子の言葉。弟子が先生を超えること",
+"yomi_by_machine": false
+},
+{
+"id": "z_朱に交われば赤くなる",
+"hyoki": "朱に交われば赤くなる",
+"yomi": "しゅにまじわればあかくなる",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_春夏秋冬",
+"hyoki": "春夏秋冬",
+"yomi": "しゅんかしゅうとう",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_正直の頭に神宿る",
+"hyoki": "正直の頭に神宿る",
+"yomi": "しょうじきのこうべにかみやどる",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_諸行無常",
+"hyoki": "諸行無常",
+"yomi": "しょぎょうむじょう",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_初心忘るべからず",
+"hyoki": "初心忘るべからず",
+"yomi": "しょしんわするべからず",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_知らぬが仏",
+"hyoki": "知らぬが仏",
+"yomi": "しらぬがほとけ",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_尻馬に乗る",
+"hyoki": "尻馬に乗る",
+"yomi": "しりうまにのる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_尻に火がつく",
+"hyoki": "尻に火がつく",
+"yomi": "しりにひがつく",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_白い目で見る",
+"hyoki": "白い目で見る",
+"yomi": "しろいめでみる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_心機一転",
+"hyoki": "心機一転",
+"yomi": "しんきいってん",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_針小棒大",
+"hyoki": "針小棒大",
+"yomi": "しんしょうぼうだい",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_自画自賛",
+"hyoki": "自画自賛",
+"yomi": "じがじさん",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_時期尚早",
+"hyoki": "時期尚早",
+"yomi": "じきしょうそう",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_自給自足",
+"hyoki": "自給自足",
+"yomi": "じきゅうじそく",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_自業自得",
+"hyoki": "自業自得",
+"yomi": "じごうじとく",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_弱肉強食",
+"hyoki": "弱肉強食",
+"yomi": "じゃくにくきょうしょく",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_蛇の道は蛇",
+"hyoki": "蛇の道は蛇",
+"yomi": "じゃのみちはへび",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_縦横無尽",
+"hyoki": "縦横無尽",
+"yomi": "じゅうおうむじん",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_十人十色",
+"hyoki": "十人十色",
+"yomi": "じゅうにんといろ",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_順風満帆",
+"hyoki": "順風満帆",
+"yomi": "じゅんぷうまんぱん",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_自由自在",
+"hyoki": "自由自在",
+"yomi": "じゆうじざい",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_上手の手から水が漏れる",
+"hyoki": "上手の手から水が漏れる",
+"yomi": "じょうずのてからみずがもれる",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_助長",
+"hyoki": "助長",
+"yomi": "じょちょう",
+"kind": "故事成語",
+"grade": 4,
+"hint": "苗を早く伸ばそうと引っぱって、枯らしてしまった人の話（孟子）",
+"yomi_by_machine": false
+},
+{
+"id": "z_人事を尽くして天命を待つ",
+"hyoki": "人事を尽くして天命を待つ",
+"yomi": "じんじをつくしててんめいをまつ",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_水魚の交わり",
+"hyoki": "水魚の交わり",
+"yomi": "すいぎょのまじわり",
+"kind": "故事成語",
+"grade": 4,
+"hint": "劉備が諸葛孔明との関係を「魚に水があるようなものだ」と言った話（三国志）",
+"yomi_by_machine": false
+},
+{
+"id": "g_推敲",
+"hyoki": "推敲",
+"yomi": "すいこう",
+"kind": "故事成語",
+"grade": 5,
+"hint": "詩人の賈島が「僧は推す月下の門」の「推す」を「敲く」にするか迷い、韓愈に相談した話",
+"yomi_by_machine": false,
+"reason": "すでに載っている語。current の意味と例文を見て、この種類（故事成語）として正しければそのまま返し、足りなければ直す",
+"current": {
+"imi": [
+"書いた文章を読み直して、よりよい言葉に直すこと。"
+],
+"reibun": [
+"作文を推敲して、書き出しを変えた。"
+],
+"kanren": [
+"書き直す",
+"作文",
+"文章"
+]
+}
+},
+{
+"id": "z_好きこそ物の上手なれ",
+"hyoki": "好きこそ物の上手なれ",
+"yomi": "すきこそもののじょうずなれ",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_雀の涙",
+"hyoki": "雀の涙",
+"yomi": "すずめのなみだ",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_雀百まで踊り忘れず",
+"hyoki": "雀百まで踊り忘れず",
+"yomi": "すずめひゃくまでおどりわすれず",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_捨てる神あれば拾う神あり",
+"hyoki": "捨てる神あれば拾う神あり",
+"yomi": "すてるかみあればひろうかみあり",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_住めば都",
+"hyoki": "住めば都",
+"yomi": "すめばみやこ",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_杜撰",
+"hyoki": "杜撰",
+"yomi": "ずさん",
+"kind": "故事成語",
+"grade": 4,
+"hint": "杜黙という人の詩が決まりを守っていなかったことから",
+"yomi_by_machine": false
+},
+{
+"id": "z_図に乗る",
+"hyoki": "図に乗る",
+"yomi": "ずにのる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_図星",
+"hyoki": "図星",
+"yomi": "ずぼし",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_晴耕雨読",
+"hyoki": "晴耕雨読",
+"yomi": "せいこううどく",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_正々堂々",
+"hyoki": "正々堂々",
+"yomi": "せいせいどうどう",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_急いては事を仕損じる",
+"hyoki": "急いては事を仕損じる",
+"yomi": "せいてはことをしそんじる",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_背に腹は代えられぬ",
+"hyoki": "背に腹は代えられぬ",
+"yomi": "せにはらはかえられぬ",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_世話を焼く",
+"hyoki": "世話を焼く",
+"yomi": "せわをやく",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_背を向ける",
+"hyoki": "背を向ける",
+"yomi": "せをむける",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_千客万来",
+"hyoki": "千客万来",
+"yomi": "せんきゃくばんらい",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_千差万別",
+"hyoki": "千差万別",
+"yomi": "せんさばんべつ",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_千載一遇",
+"hyoki": "千載一遇",
+"yomi": "せんざいいちぐう",
+"kind": "故事成語",
+"grade": 4,
+"hint": "千年に一度出会うかどうか、という文選の言葉",
+"yomi_by_machine": false
+},
+{
+"id": "z_船頭多くして船山に登る",
+"hyoki": "船頭多くして船山に登る",
+"yomi": "せんどうおおくしてふねやまにのぼる",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_千変万化",
+"hyoki": "千変万化",
+"yomi": "せんぺんばんか",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_千里眼",
+"hyoki": "千里眼",
+"yomi": "せんりがん",
+"kind": "故事成語",
+"grade": 4,
+"hint": "千里先まで見通せる目。魏書の話",
+"yomi_by_machine": false
+},
+{
+"id": "z_千里の道も一歩から",
+"hyoki": "千里の道も一歩から",
+"yomi": "せんりのみちもいっぽから",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_前代未聞",
+"hyoki": "前代未聞",
+"yomi": "ぜんだいみもん",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_前途多難",
+"hyoki": "前途多難",
+"yomi": "ぜんとたなん",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_善は急げ",
+"hyoki": "善は急げ",
+"yomi": "ぜんはいそげ",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_前門の虎後門の狼",
+"hyoki": "前門の虎後門の狼",
+"yomi": "ぜんもんのとらこうもんのおおかみ",
+"kind": "故事成語",
+"grade": 4,
+"hint": "前の門で虎を防いだら、後ろの門から狼が来た、という話",
+"yomi_by_machine": false
+},
+{
+"id": "z_袖振り合うも多生の縁",
+"hyoki": "袖振り合うも多生の縁",
+"yomi": "そでふりあうもたしょうのえん",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+}
+]

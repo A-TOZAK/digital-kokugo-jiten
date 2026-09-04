@@ -10,7 +10,8 @@ data/words.js の形：
     config:{editionLabel, count, built},
     themes:[{id,label}], pos:[...], grades:[1..6],
     words:[ [id, hyoki, yomi, sortKey, initialRow, grade, posLabel, themeId, tagsCsv, kgrade,
-             imiRuby[], reibunRuby[], kanren[], hyokiRuby, note, en[]], ... ]
+             imiRuby[], reibunRuby[], kanren[], hyokiRuby, note, en[], yuraiRuby], ... ]
+  yurai … 故事成語の「もとになった話」（ない語は空文字）
   }
   文字列の中の 漢字{よみ} は画面側で <ruby> に展開する。
 """
@@ -41,6 +42,9 @@ for f in sorted((WORK / 'entries').glob('*.jsonl')):
             continue
         if e.get('id'):
             e['id'] = ID_MAP.get(e['id'], e['id'])
+            # 由来は、あとのファイル（検品・手直し）に無くても消さない
+            if not e.get('yurai') and entries.get(e['id'], {}).get('yurai'):
+                e['yurai'] = entries[e['id']]['yurai']
             entries[e['id']] = e
 
 def to_hira(s):
@@ -157,6 +161,7 @@ for h in head['words']:
     rows.append([
         h['id'], h['hyoki'], yomi_out, h['sortKey'], h['row'], h['grade'], h['pos'], h['theme'],
         ','.join(h.get('tags', [])), h.get('kgrade', 0), imi, rei, kan, hyoki_ruby, h.get('note', ''), en,
+        add_ruby(e.get('yurai', '').strip()) if e.get('yurai') else '',
     ])
 
 out = {

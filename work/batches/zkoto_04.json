@@ -1,0 +1,812 @@
+[
+{
+"id": "z_備えあれば憂いなし",
+"hyoki": "備えあれば憂いなし",
+"yomi": "そなえあればうれいなし",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_損して得取れ",
+"hyoki": "損して得取れ",
+"yomi": "そんしてとくとれ",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_大器晩成",
+"hyoki": "大器晩成",
+"yomi": "たいきばんせい",
+"kind": "故事成語",
+"grade": 4,
+"hint": "大きな器は作るのに時間がかかる、という老子の言葉",
+"yomi_by_machine": false
+},
+{
+"id": "z_太公望",
+"hyoki": "太公望",
+"yomi": "たいこうぼう",
+"kind": "故事成語",
+"grade": 4,
+"hint": "周の文王が、川で釣りをしていた呂尚を見つけて軍師にした話",
+"yomi_by_machine": false
+},
+{
+"id": "z_太鼓判を押す",
+"hyoki": "太鼓判を押す",
+"yomi": "たいこばんをおす",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_大山鳴動して鼠一匹",
+"hyoki": "大山鳴動して鼠一匹",
+"yomi": "たいざんめいどうしてねずみいっぴき",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_高をくくる",
+"hyoki": "高をくくる",
+"yomi": "たかをくくる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_竹を割ったよう",
+"hyoki": "竹を割ったよう",
+"yomi": "たけをわったよう",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_他山の石",
+"hyoki": "他山の石",
+"yomi": "たざんのいし",
+"kind": "故事成語",
+"grade": 4,
+"hint": "よその山の粗い石でも自分の玉をみがくのに使える、という詩経の言葉",
+"yomi_by_machine": false
+},
+{
+"id": "z_立つ鳥跡を濁さず",
+"hyoki": "立つ鳥跡を濁さず",
+"yomi": "たつとりあとをにごさず",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_立て板に水",
+"hyoki": "立て板に水",
+"yomi": "たていたにみず",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_蓼食う虫も好き好き",
+"hyoki": "蓼食う虫も好き好き",
+"yomi": "たでくうむしもすきずき",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_棚から牡丹餅",
+"hyoki": "棚から牡丹餅",
+"yomi": "たなからぼたもち",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_棚に上げる",
+"hyoki": "棚に上げる",
+"yomi": "たなにあげる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_旅の恥はかき捨て",
+"hyoki": "旅の恥はかき捨て",
+"yomi": "たびのはじはかきすて",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_旅は道連れ世は情け",
+"hyoki": "旅は道連れ世は情け",
+"yomi": "たびはみちづれよはなさけ",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_玉に瑕",
+"hyoki": "玉に瑕",
+"yomi": "たまにきず",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_短気は損気",
+"hyoki": "短気は損気",
+"yomi": "たんきはそんき",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_単刀直入",
+"hyoki": "単刀直入",
+"yomi": "たんとうちょくにゅう",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_大胆不敵",
+"hyoki": "大胆不敵",
+"yomi": "だいたんふてき",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_大同小異",
+"hyoki": "大同小異",
+"yomi": "だいどうしょうい",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_大は小を兼ねる",
+"hyoki": "大は小を兼ねる",
+"yomi": "だいはしょうをかねる",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_蛇足",
+"hyoki": "蛇足",
+"yomi": "だそく",
+"kind": "故事成語",
+"grade": 4,
+"hint": "蛇の絵を早く描く競争で、勝った人が余分に足を描き足して負けた話（戦国策）",
+"yomi_by_machine": false
+},
+{
+"id": "z_断腸の思い",
+"hyoki": "断腸の思い",
+"yomi": "だんちょうのおもい",
+"kind": "故事成語",
+"grade": 4,
+"hint": "子猿をつかまえられた母猿が、悲しみのあまり腸がちぎれて死んだ話（世説新語）",
+"yomi_by_machine": false
+},
+{
+"id": "z_竹馬の友",
+"hyoki": "竹馬の友",
+"yomi": "ちくばのとも",
+"kind": "故事成語",
+"grade": 4,
+"hint": "子どものころ竹馬で一緒に遊んだ友だち、という晋書の言葉",
+"yomi_by_machine": false
+},
+{
+"id": "z_血の気が引く",
+"hyoki": "血の気が引く",
+"yomi": "ちのけがひく",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_血も涙もない",
+"hyoki": "血も涙もない",
+"yomi": "ちもなみだもない",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_朝三暮四",
+"hyoki": "朝三暮四",
+"yomi": "ちょうさんぼし",
+"kind": "故事成語",
+"grade": 4,
+"hint": "猿にとちの実を朝三つ夕方四つやると言ったら怒ったので、朝四つ夕方三つと言い直したら喜んだ話（列子）",
+"yomi_by_machine": false
+},
+{
+"id": "z_塵も積もれば山となる",
+"hyoki": "塵も積もれば山となる",
+"yomi": "ちりもつもればやまとなる",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_沈黙は金",
+"hyoki": "沈黙は金",
+"yomi": "ちんもくはきん",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_月とすっぽん",
+"hyoki": "月とすっぽん",
+"yomi": "つきとすっぽん",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_月夜に提灯",
+"hyoki": "月夜に提灯",
+"yomi": "つきよにちょうちん",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_爪の垢を煎じて飲む",
+"hyoki": "爪の垢を煎じて飲む",
+"yomi": "つめのあかをせんじてのむ",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_鶴の一声",
+"hyoki": "鶴の一声",
+"yomi": "つるのひとこえ",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_手が空く",
+"hyoki": "手が空く",
+"yomi": "てがあく",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_手がかかる",
+"hyoki": "手がかかる",
+"yomi": "てがかかる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_手が足りない",
+"hyoki": "手が足りない",
+"yomi": "てがたりない",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_適材適所",
+"hyoki": "適材適所",
+"yomi": "てきざいてきしょ",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_手塩にかける",
+"hyoki": "手塩にかける",
+"yomi": "てしおにかける",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_鉄は熱いうちに打て",
+"hyoki": "鉄は熱いうちに打て",
+"yomi": "てつはあついうちにうて",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_手に汗を握る",
+"hyoki": "手に汗を握る",
+"yomi": "てにあせをにぎる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_手のひらを返す",
+"hyoki": "手のひらを返す",
+"yomi": "てのひらをかえす",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_手も足も出ない",
+"hyoki": "手も足も出ない",
+"yomi": "てもあしもでない",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_手を打つ",
+"hyoki": "手を打つ",
+"yomi": "てをうつ",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_手を貸す",
+"hyoki": "手を貸す",
+"yomi": "てをかす",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_手を回す",
+"hyoki": "手を回す",
+"yomi": "てをまわす",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_手を焼く",
+"hyoki": "手を焼く",
+"yomi": "てをやく",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_天衣無縫",
+"hyoki": "天衣無縫",
+"yomi": "てんいむほう",
+"kind": "故事成語",
+"grade": 4,
+"hint": "天女の着物には縫い目がない、という霊怪録の話",
+"yomi_by_machine": false
+},
+{
+"id": "z_天狗になる",
+"hyoki": "天狗になる",
+"yomi": "てんぐになる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_天真爛漫",
+"hyoki": "天真爛漫",
+"yomi": "てんしんらんまん",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_天高く馬肥ゆる秋",
+"hyoki": "天高く馬肥ゆる秋",
+"yomi": "てんたかくうまこゆるあき",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_天は二物を与えず",
+"hyoki": "天は二物を与えず",
+"yomi": "てんはにぶつをあたえず",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_天変地異",
+"hyoki": "天変地異",
+"yomi": "てんぺんちい",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_出る杭は打たれる",
+"hyoki": "出る杭は打たれる",
+"yomi": "でるくいはうたれる",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_電光石火",
+"hyoki": "電光石火",
+"yomi": "でんこうせっか",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_当意即妙",
+"hyoki": "当意即妙",
+"yomi": "とういそくみょう",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_峠を越す",
+"hyoki": "峠を越す",
+"yomi": "とうげをこす",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_灯台下暗し",
+"hyoki": "灯台下暗し",
+"yomi": "とうだいもとくらし",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_東奔西走",
+"hyoki": "東奔西走",
+"yomi": "とうほんせいそう",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_登竜門",
+"hyoki": "登竜門",
+"yomi": "とうりゅうもん",
+"kind": "故事成語",
+"grade": 4,
+"hint": "黄河の急流「竜門」を登りきった鯉は竜になる、という言い伝え（後漢書）",
+"yomi_by_machine": false
+},
+{
+"id": "z_遠くの親戚より近くの他人",
+"hyoki": "遠くの親戚より近くの他人",
+"yomi": "とおくのしんせきよりちかくのたにん",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_時は金なり",
+"hyoki": "時は金なり",
+"yomi": "ときはかねなり",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_所変われば品変わる",
+"hyoki": "所変われば品変わる",
+"yomi": "ところかわればしなかわる",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_隣の芝生は青い",
+"hyoki": "隣の芝生は青い",
+"yomi": "となりのしばふはあおい",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_飛ぶ鳥を落とす勢い",
+"hyoki": "飛ぶ鳥を落とす勢い",
+"yomi": "とぶとりをおとすいきおい",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_途方に暮れる",
+"hyoki": "途方に暮れる",
+"yomi": "とほうにくれる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_取らぬ狸の皮算用",
+"hyoki": "取らぬ狸の皮算用",
+"yomi": "とらぬたぬきのかわざんよう",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_虎の威を借る狐",
+"hyoki": "虎の威を借る狐",
+"yomi": "とらのいをかるきつね",
+"kind": "故事成語",
+"grade": 4,
+"hint": "虎につかまった狐が「自分は神に選ばれた獣だ。ついてくれば動物がみな逃げる」と言い、動物たちは後ろの虎を恐れて逃げたのに、虎は狐を恐れたと思った話（戦国策）",
+"yomi_by_machine": false
+},
+{
+"id": "z_取り付く島もない",
+"hyoki": "取り付く島もない",
+"yomi": "とりつくしまもない",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_飛んで火に入る夏の虫",
+"hyoki": "飛んで火に入る夏の虫",
+"yomi": "とんでひにいるなつのむし",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_独立独歩",
+"hyoki": "独立独歩",
+"yomi": "どくりつどっぽ",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_泥棒を捕らえて縄をなう",
+"hyoki": "泥棒を捕らえて縄をなう",
+"yomi": "どろぼうをとらえてなわをなう",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_どんぐりの背比べ",
+"hyoki": "どんぐりの背比べ",
+"yomi": "どんぐりのせいくらべ",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_長い目で見る",
+"hyoki": "長い目で見る",
+"yomi": "ながいめでみる",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_長い物には巻かれろ",
+"hyoki": "長い物には巻かれろ",
+"yomi": "ながいものにはまかれろ",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_泣きっ面に蜂",
+"hyoki": "泣きっ面に蜂",
+"yomi": "なきっつらにはち",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_情けは人の為ならず",
+"hyoki": "情けは人の為ならず",
+"yomi": "なさけはひとのためならず",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_七転び八起き",
+"hyoki": "七転び八起き",
+"yomi": "ななころびやおき",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_生兵法は大怪我のもと",
+"hyoki": "生兵法は大怪我のもと",
+"yomi": "なまびょうほうはおおけがのもと",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_涙をのむ",
+"hyoki": "涙をのむ",
+"yomi": "なみだをのむ",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+},
+{
+"id": "z_習うより慣れろ",
+"hyoki": "習うより慣れろ",
+"yomi": "ならうよりなれろ",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_二階から目薬",
+"hyoki": "二階から目薬",
+"yomi": "にかいからめぐすり",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_逃がした魚は大きい",
+"hyoki": "逃がした魚は大きい",
+"yomi": "にがしたさかなはおおきい",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_憎まれっ子世に憚る",
+"hyoki": "憎まれっ子世に憚る",
+"yomi": "にくまれっこよにはばかる",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_二束三文",
+"hyoki": "二束三文",
+"yomi": "にそくさんもん",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_日進月歩",
+"hyoki": "日進月歩",
+"yomi": "にっしんげっぽ",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_二兎を追う者は一兎をも得ず",
+"hyoki": "二兎を追う者は一兎をも得ず",
+"yomi": "にとをおうものはいっとをもえず",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_二度あることは三度ある",
+"hyoki": "二度あることは三度ある",
+"yomi": "にどあることはさんどある",
+"kind": "ことわざ",
+"grade": 4,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_二人三脚",
+"hyoki": "二人三脚",
+"yomi": "ににんさんきゃく",
+"kind": "四字熟語",
+"grade": 5,
+"hint": "",
+"yomi_by_machine": false
+},
+{
+"id": "z_二の足を踏む",
+"hyoki": "二の足を踏む",
+"yomi": "にのあしをふむ",
+"kind": "慣用句",
+"grade": 3,
+"hint": "",
+"yomi_by_machine": true
+}
+]
