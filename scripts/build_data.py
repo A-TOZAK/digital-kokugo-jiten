@@ -136,10 +136,13 @@ for h in head['words']:
     # 例文・由来の中に見出しがそのまま入っていれば、そこも同じ読みにする（機械読みの取りちがえを防ぐ）
     hw_ruby = _align(h['hyoki'], to_hira(h['yomi'])) if re.search(r'[一-鿿々]', h['hyoki']) else None
     def ruby_text(s):
+        # 執筆者が 漢字{よみ} と書いた所はそのまま（機械が読みちがえる人名・古語のため）
+        if '{' in s:
+            return ''.join(p if re.fullmatch(r'[一-鿿々]+\{[^}]*\}', p) else ruby_text(p) for p in re.split(r'([一-鿿々]+\{[^}]*\})', s) if p)
         if hw_ruby and h['hyoki'] in s and len(h['hyoki']) >= 2:
             return hw_ruby.join(add_ruby(p) if p else '' for p in s.split(h['hyoki']))
         return add_ruby(s)
-    imi = [add_ruby(s) for s in e.get('imi', [])]
+    imi = [ruby_text(s) for s in e.get('imi', [])]
     rei = [ruby_text(s) for s in e.get('reibun', [])]
     kan = []
     for k in e.get('kanren', []):
