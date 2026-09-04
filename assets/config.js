@@ -3,11 +3,11 @@
    「viewform の URL」と「entry.〜 の番号」が出るので、その2つをここに写す。 */
 window.KOKUGO_CONFIG = {
   /* まちがい・追加してほしい言葉を送るフォーム（Google フォームの viewform の URL）。空なら導線を出さない */
-  formUrl: "",
+  formUrl: "https://docs.google.com/forms/d/e/1FAIpQLSc-96d9NGeZX9j5l0fe6kabngN-2O575Ai0YeQ1cPb99XG1DQ/viewform",
   /* 事前入力（あれば）。フォームの「言葉」の欄の entry 番号（例 "entry.123456789"）。空なら事前入力しない */
-  formWordEntry: "",
+  formWordEntry: "entry.1952951026",
   /* 「種類」の欄の entry 番号と、選択肢の文言（make_form.gs が作る選択肢と同じにする） */
-  formKindEntry: "",
+  formKindEntry: "entry.1625001947",
   kindFix: "意味・例文・読みがちがう",
   kindAdd: "足りない言葉がある",
 };
