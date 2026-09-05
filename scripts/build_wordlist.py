@@ -481,6 +481,24 @@ merge_tsv(WORK / 'gakushu_yogo.tsv', 'g')
 merge_tsv(WORK / 'tsuika.tsv', 't')
 merge_tsv(WORK / 'tsuika2.tsv', 'a')   # 追加（福岡県の市町村・地名／ICT・生成AI・学習活動）2026-09-03
 
+# ---------- 図鑑語彙（work/zukan_*.tsv）2026-09-04 ----------
+# Yahoo!きっず図鑑を「参考」に見出しだけ足す（意味・例文は自作、work/entries/zukan_*.jsonl）。
+# 列: 表記 / よみ / 学年 / 教科 / theme（この語だけは教科でなく直接テーマを指定する）
+for _p in sorted(WORK.glob('zukan_*.tsv')):
+    for row in csv.DictReader(open(_p, encoding='utf-8'), delimiter='\t'):
+        hy, yo, g = row['表記'], to_hira(row['よみ']), int(row['学年'])
+        subj, theme_id = row['教科'], row['theme']
+        hit = by_key.get((hy, yo)) or next((c for c in by_yomi.get(yo, []) if c['hyoki'] == hy), None)
+        if hit:
+            if subj and subj not in hit['tags']:
+                hit['tags'].append(subj)
+            continue
+        c = {'id': f'y_{hy}', 'hyoki': hy, 'yomi': yo, 'alt': '', 'pos': '名詞',
+             'grade': g, 'kgrade': kanji_grade(hy), 'gosyu': '', 'theme': theme_id,
+             'tags': [subj] if subj else [], 'score': 0, 'thinking': False, 'src': 'zukan', 'pmw': None,
+             'hint': ''}
+        cands.append(c); by_key[(hy, yo)] = c; by_yomi[yo].append(c)
+
 # ---------- ことわざ・故事成語・慣用句・四字熟語（work/kotowaza.tsv）2026-09-04 ----------
 # 列: 表記 / よみ（空なら機械読み。四字熟語は手で付けてある）/ 種類 / 学年 / hint（故事成語は由来のあらすじ）
 # すでに載っている語（推敲・起承転結など）は、種類のタグと hint を足すだけ（意味は執筆者が current を見て直す）

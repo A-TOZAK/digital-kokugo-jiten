@@ -633,6 +633,21 @@
 "kind": "ことわざ"
 },
 {
+"id": "y_あおのり",
+"hyoki": "あおのり",
+"yomi": "あおのり",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "あおのり",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
 "id": "z_青は藍より出でて藍より青し",
 "hyoki": "青は藍より出でて藍より青し",
 "yomi": "あおはあいよりいでてあいよりあおし",
@@ -679,6 +694,21 @@
 "sortKey": "あおむけ",
 "row": "あ",
 "note": "漢字では「仰向け」",
+"hint": ""
+},
+{
+"id": "y_あおむし",
+"hyoki": "あおむし",
+"yomi": "あおむし",
+"alt": "",
+"pos": "名詞",
+"grade": 2,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "あおむし",
+"row": "あ",
+"note": "",
 "hint": ""
 },
 {
@@ -1085,6 +1115,23 @@
 "note": "",
 "hint": "",
 "kind": "ことわざ"
+},
+{
+"id": "y_秋の四辺形",
+"hyoki": "秋の四辺形",
+"yomi": "あきのしへんけい",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 4,
+"theme": "shizen",
+"tags": [
+"理科"
+],
+"sortKey": "あきのしへんけい",
+"row": "あ",
+"note": "",
+"hint": ""
 },
 {
 "id": "z_秋の日は釣瓶落とし",
@@ -1777,6 +1824,21 @@
 "kind": "慣用句"
 },
 {
+"id": "y_あさり",
+"hyoki": "あさり",
+"yomi": "あさり",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "あさり",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
 "id": "k2960",
 "hyoki": "あざやか",
 "yomi": "あざやか",
@@ -1791,6 +1853,21 @@
 "sortKey": "あざやか",
 "row": "あ",
 "note": "漢字では「鮮やか」",
+"hint": ""
+},
+{
+"id": "y_あざらし",
+"hyoki": "あざらし",
+"yomi": "あざらし",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "あざらし",
+"row": "あ",
+"note": "",
 "hint": ""
 },
 {
@@ -2415,6 +2492,21 @@
 "kind": "ことわざ"
 },
 {
+"id": "y_アスパラガス",
+"hyoki": "アスパラガス",
+"yomi": "あすぱらがす",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "あすぱらがす",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
 "id": "k3380",
 "hyoki": "預かる",
 "yomi": "あずかる",
@@ -2425,6 +2517,21 @@
 "theme": "shakai",
 "tags": [],
 "sortKey": "あずかる",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_あずき",
+"hyoki": "あずき",
+"yomi": "あずき",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "あずき",
 "row": "あ",
 "note": "",
 "hint": ""
@@ -4157,6 +4264,21 @@
 "hint": ""
 },
 {
+"id": "y_アボカド",
+"hyoki": "アボカド",
+"yomi": "あぼかど",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "あぼかど",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
 "id": "k5340",
 "hyoki": "あまい",
 "yomi": "あまい",
@@ -4439,6 +4561,21 @@
 "hint": "同じ読みの別の語：雨"
 },
 {
+"id": "y_アメーバ",
+"hyoki": "アメーバ",
+"yomi": "あめーば",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "あめえば",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
 "id": "z_飴と鞭",
 "hyoki": "飴と鞭",
 "yomi": "あめとむち",
@@ -4487,6 +4624,21 @@
 "theme": "shizen",
 "tags": [],
 "sortKey": "あめふり",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_あめんぼ",
+"hyoki": "あめんぼ",
+"yomi": "あめんぼ",
+"alt": "",
+"pos": "名詞",
+"grade": 2,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "あめんぼ",
 "row": "あ",
 "note": "",
 "hint": ""
@@ -4567,6 +4719,36 @@
 "row": "あ",
 "note": "",
 "hint": "同じ読みの別の語：誤る"
+},
+{
+"id": "y_あやめ",
+"hyoki": "あやめ",
+"yomi": "あやめ",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "あやめ",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_あゆ",
+"hyoki": "あゆ",
+"yomi": "あゆ",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "あゆ",
+"row": "あ",
+"note": "",
+"hint": ""
 },
 {
 "id": "k6100",
@@ -5002,6 +5184,21 @@
 "sortKey": "ありがとう",
 "row": "あ",
 "note": "漢字では「有難う」",
+"hint": ""
+},
+{
+"id": "y_ありくい",
+"hyoki": "ありくい",
+"yomi": "ありくい",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "ありくい",
+"row": "あ",
+"note": "",
 "hint": ""
 },
 {
@@ -5559,6 +5756,21 @@
 "hint": ""
 },
 {
+"id": "y_あんず",
+"hyoki": "あんず",
+"yomi": "あんず",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "あんず",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
 "id": "z_案ずるより産むが易し",
 "hyoki": "案ずるより産むが易し",
 "yomi": "あんずるよりうむがやすし",
@@ -5675,6 +5887,23 @@
 "theme": "mono",
 "tags": [],
 "sortKey": "あんてな",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_アンドロメダ座",
+"hyoki": "アンドロメダ座",
+"yomi": "あんどろめだざ",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 6,
+"theme": "shizen",
+"tags": [
+"理科"
+],
+"sortKey": "あんどろめだざ",
 "row": "あ",
 "note": "",
 "hint": ""
@@ -6669,6 +6898,21 @@
 "hint": ""
 },
 {
+"id": "y_イグアナ",
+"hyoki": "イグアナ",
+"yomi": "いぐあな",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "いぐあな",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
 "id": "k10110",
 "hyoki": "池",
 "yomi": "いけ",
@@ -7203,6 +7447,21 @@
 "note": "",
 "hint": "",
 "kind": "ことわざ"
+},
+{
+"id": "y_いそぎんちゃく",
+"hyoki": "いそぎんちゃく",
+"yomi": "いそぎんちゃく",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "いそぎんちゃく",
+"row": "あ",
+"note": "",
+"hint": ""
 },
 {
 "id": "k11300",
@@ -9369,6 +9628,23 @@
 "hint": ""
 },
 {
+"id": "y_いて座",
+"hyoki": "いて座",
+"yomi": "いてざ",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 6,
+"theme": "shizen",
+"tags": [
+"理科"
+],
+"sortKey": "いてざ",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
 "id": "g_意図",
 "hyoki": "意図",
 "yomi": "いと",
@@ -9756,6 +10032,21 @@
 "hint": ""
 },
 {
+"id": "y_いのしし",
+"hyoki": "いのしし",
+"yomi": "いのしし",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "いのしし",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
 "id": "k13780",
 "hyoki": "命",
 "yomi": "いのち",
@@ -10052,6 +10343,36 @@
 "hint": ""
 },
 {
+"id": "y_いもむし",
+"hyoki": "いもむし",
+"yomi": "いもむし",
+"alt": "",
+"pos": "名詞",
+"grade": 2,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "いもむし",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_いもり",
+"hyoki": "いもり",
+"yomi": "いもり",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "いもり",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
 "id": "z_芋を洗うよう",
 "hyoki": "芋を洗うよう",
 "yomi": "いもをあらうよう",
@@ -10165,6 +10486,21 @@
 "hint": ""
 },
 {
+"id": "y_イラストレーター",
+"hyoki": "イラストレーター",
+"yomi": "いらすとれーたー",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "hito",
+"tags": [],
+"sortKey": "いらすとれえたあ",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
 "id": "k14650",
 "hyoki": "いらっしゃい",
 "yomi": "いらっしゃい",
@@ -10265,6 +10601,21 @@
 "theme": "ie",
 "tags": [],
 "sortKey": "いるい",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_いるか",
+"hyoki": "いるか",
+"yomi": "いるか",
+"alt": "",
+"pos": "名詞",
+"grade": 2,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "いるか",
 "row": "あ",
 "note": "",
 "hint": ""
@@ -10634,6 +10985,38 @@
 "hint": ""
 },
 {
+"id": "y_いんげん",
+"hyoki": "いんげん",
+"yomi": "いんげん",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [
+"理科"
+],
+"sortKey": "いんげん",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_インコ",
+"hyoki": "インコ",
+"yomi": "いんこ",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "いんこ",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
 "id": "k15600",
 "hyoki": "印刷",
 "yomi": "いんさつ",
@@ -10678,6 +11061,23 @@
 "情報"
 ],
 "sortKey": "いんすとおる",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_隕石",
+"hyoki": "隕石",
+"yomi": "いんせき",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 7,
+"theme": "shizen",
+"tags": [
+"理科"
+],
+"sortKey": "いんせき",
 "row": "あ",
 "note": "",
 "hint": ""
@@ -10968,6 +11368,23 @@
 "note": "",
 "hint": "",
 "kind": "ことわざ"
+},
+{
+"id": "y_うお座",
+"hyoki": "うお座",
+"yomi": "うおざ",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 6,
+"theme": "shizen",
+"tags": [
+"理科"
+],
+"sortKey": "うおざ",
+"row": "あ",
+"note": "",
+"hint": ""
 },
 {
 "id": "k16430",
@@ -11445,6 +11862,23 @@
 "theme": "ikimono",
 "tags": [],
 "sortKey": "うし",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_うしかい座",
+"hyoki": "うしかい座",
+"yomi": "うしかいざ",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 6,
+"theme": "shizen",
+"tags": [
+"理科"
+],
+"sortKey": "うしかいざ",
 "row": "あ",
 "note": "",
 "hint": ""
@@ -12138,6 +12572,21 @@
 "hint": ""
 },
 {
+"id": "y_宇宙飛行士",
+"hyoki": "宇宙飛行士",
+"yomi": "うちゅうひこうし",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 6,
+"theme": "hito",
+"tags": [],
+"sortKey": "うちゅうひこうし",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
 "id": "z_有頂天になる",
 "hyoki": "有頂天になる",
 "yomi": "うちょうてんになる",
@@ -12687,6 +13136,21 @@
 "kind": "ことわざ"
 },
 {
+"id": "y_うなぎ",
+"hyoki": "うなぎ",
+"yomi": "うなぎ",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "うなぎ",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
 "id": "z_うなぎ登り",
 "hyoki": "うなぎ登り",
 "yomi": "うなぎのぼり",
@@ -12733,6 +13197,21 @@
 "theme": "kokoro",
 "tags": [],
 "sortKey": "うなる",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_うに",
+"hyoki": "うに",
+"yomi": "うに",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "うに",
 "row": "あ",
 "note": "",
 "hint": ""
@@ -13690,6 +14169,21 @@
 "hint": ""
 },
 {
+"id": "y_運転士",
+"hyoki": "運転士",
+"yomi": "うんてんし",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 5,
+"theme": "hito",
+"tags": [],
+"sortKey": "うんてんし",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
 "id": "k21170",
 "hyoki": "運転手",
 "yomi": "うんてんしゅ",
@@ -13884,6 +14378,21 @@
 "hint": ""
 },
 {
+"id": "y_えい",
+"hyoki": "えい",
+"yomi": "えい",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "えい",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
 "id": "k21410",
 "hyoki": "永遠",
 "yomi": "えいえん",
@@ -14028,7 +14537,24 @@
 "sortKey": "えいせい",
 "row": "あ",
 "note": "",
-"hint": ""
+"hint": "同じ読みの別の語：衛星"
+},
+{
+"id": "y_衛星",
+"hyoki": "衛星",
+"yomi": "えいせい",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 5,
+"theme": "shizen",
+"tags": [
+"理科"
+],
+"sortKey": "えいせい",
+"row": "あ",
+"note": "",
+"hint": "同じ読みの別の語：衛生"
 },
 {
 "id": "k21870",
@@ -14060,6 +14586,21 @@
 "保健"
 ],
 "sortKey": "えいよう",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_栄養士",
+"hyoki": "栄養士",
+"yomi": "えいようし",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 5,
+"theme": "hito",
+"tags": [],
+"sortKey": "えいようし",
 "row": "あ",
 "note": "",
 "hint": ""
@@ -14319,6 +14860,21 @@
 "hint": ""
 },
 {
+"id": "y_えだまめ",
+"hyoki": "えだまめ",
+"yomi": "えだまめ",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "えだまめ",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
 "id": "z_得手に帆を揚げる",
 "hyoki": "得手に帆を揚げる",
 "yomi": "えてにほをあげる",
@@ -14437,6 +14993,23 @@
 "図工"
 ],
 "sortKey": "えのぐ",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_えのころぐさ",
+"hyoki": "えのころぐさ",
+"yomi": "えのころぐさ",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [
+"理科"
+],
+"sortKey": "えのころぐさ",
 "row": "あ",
 "note": "",
 "hint": ""
@@ -15006,6 +15579,21 @@
 "hint": ""
 },
 {
+"id": "y_えんどう",
+"hyoki": "えんどう",
+"yomi": "えんどう",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "えんどう",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
 "id": "z_縁の下の力持ち",
 "hyoki": "縁の下の力持ち",
 "yomi": "えんのしたのちからもち",
@@ -15385,6 +15973,23 @@
 "hint": ""
 },
 {
+"id": "y_おうし座",
+"hyoki": "おうし座",
+"yomi": "おうしざ",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 6,
+"theme": "shizen",
+"tags": [
+"理科"
+],
+"sortKey": "おうしざ",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
 "id": "k24880",
 "hyoki": "王子",
 "yomi": "おうじ",
@@ -15658,6 +16263,40 @@
 "hint": "都道府県。県庁所在地は大分市。九州地方。観光地：別府温泉・湯布院。"
 },
 {
+"id": "y_おおいぬ座",
+"hyoki": "おおいぬ座",
+"yomi": "おおいぬざ",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 6,
+"theme": "shizen",
+"tags": [
+"理科"
+],
+"sortKey": "おおいぬざ",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_おおいぬのふぐり",
+"hyoki": "おおいぬのふぐり",
+"yomi": "おおいぬのふぐり",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [
+"理科"
+],
+"sortKey": "おおいぬのふぐり",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
 "id": "k25450",
 "hyoki": "おおう",
 "yomi": "おおう",
@@ -15886,6 +16525,23 @@
 "kind": "慣用句"
 },
 {
+"id": "y_おおぐま座",
+"hyoki": "おおぐま座",
+"yomi": "おおぐまざ",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 6,
+"theme": "shizen",
+"tags": [
+"理科"
+],
+"sortKey": "おおぐまざ",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
 "id": "k25620",
 "hyoki": "おおげさ",
 "yomi": "おおげさ",
@@ -16112,6 +16768,23 @@
 "hint": ""
 },
 {
+"id": "y_おおばこ",
+"hyoki": "おおばこ",
+"yomi": "おおばこ",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [
+"理科"
+],
+"sortKey": "おおばこ",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
 "id": "z_大船に乗ったよう",
 "hyoki": "大船に乗ったよう",
 "yomi": "おおぶねにのったよう",
@@ -16292,6 +16965,23 @@
 "theme": "kokoro",
 "tags": [],
 "sortKey": "おおよろこび",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_オーロラ",
+"hyoki": "オーロラ",
+"yomi": "おーろら",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 0,
+"theme": "shizen",
+"tags": [
+"理科"
+],
+"sortKey": "おおろら",
 "row": "あ",
 "note": "",
 "hint": ""
@@ -16844,6 +17534,21 @@
 "theme": "kokoro",
 "tags": [],
 "sortKey": "おくびょう",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_オクラ",
+"hyoki": "オクラ",
+"yomi": "おくら",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "おくら",
 "row": "あ",
 "note": "",
 "hint": ""
@@ -17440,6 +18145,21 @@
 "hint": ""
 },
 {
+"id": "y_おしろいばな",
+"hyoki": "おしろいばな",
+"yomi": "おしろいばな",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "おしろいばな",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
 "id": "k27400",
 "hyoki": "おじ",
 "yomi": "おじ",
@@ -17497,6 +18217,23 @@
 "sortKey": "おじぎ",
 "row": "あ",
 "note": "漢字では「お辞儀」",
+"hint": ""
+},
+{
+"id": "y_おじぎそう",
+"hyoki": "おじぎそう",
+"yomi": "おじぎそう",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [
+"理科"
+],
+"sortKey": "おじぎそう",
+"row": "あ",
+"note": "",
 "hint": ""
 },
 {
@@ -17923,6 +18660,21 @@
 "hint": ""
 },
 {
+"id": "y_オットセイ",
+"hyoki": "オットセイ",
+"yomi": "おっとせい",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "おっとせい",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
 "id": "k28360",
 "hyoki": "お月様",
 "yomi": "おつきさま",
@@ -18211,6 +18963,23 @@
 "theme": "hito",
 "tags": [],
 "sortKey": "おとひめ",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_おとめ座",
+"hyoki": "おとめ座",
+"yomi": "おとめざ",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 6,
+"theme": "shizen",
+"tags": [
+"理科"
+],
+"sortKey": "おとめざ",
 "row": "あ",
 "note": "",
 "hint": ""
@@ -18769,6 +19538,23 @@
 "theme": "shizen",
 "tags": [],
 "sortKey": "おひさま",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_おひつじ座",
+"hyoki": "おひつじ座",
+"yomi": "おひつじざ",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 6,
+"theme": "shizen",
+"tags": [
+"理科"
+],
+"sortKey": "おひつじざ",
 "row": "あ",
 "note": "",
 "hint": ""
@@ -19940,6 +20726,23 @@
 "kind": "慣用句"
 },
 {
+"id": "y_オリオン座",
+"hyoki": "オリオン座",
+"yomi": "おりおんざ",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 6,
+"theme": "shizen",
+"tags": [
+"理科"
+],
+"sortKey": "おりおんざ",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
 "id": "k31160",
 "hyoki": "折り返し",
 "yomi": "おりかえし",
@@ -20174,6 +20977,21 @@
 "theme": "kotogara",
 "tags": [],
 "sortKey": "おれる",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_オレンジ",
+"hyoki": "オレンジ",
+"yomi": "おれんじ",
+"alt": "",
+"pos": "名詞",
+"grade": 2,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "おれんじ",
 "row": "あ",
 "note": "",
 "hint": ""
@@ -20809,6 +21627,21 @@
 "hint": ""
 },
 {
+"id": "y_カーネーション",
+"hyoki": "カーネーション",
+"yomi": "かーねーしょん",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "かあねえしょん",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
 "id": "k32490",
 "hyoki": "カーブ",
 "yomi": "かーぶ",
@@ -20928,6 +21761,23 @@
 "theme": "hito",
 "tags": [],
 "sortKey": "かいいん",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_海王星",
+"hyoki": "海王星",
+"yomi": "かいおうせい",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 2,
+"theme": "shizen",
+"tags": [
+"理科"
+],
+"sortKey": "かいおうせい",
 "row": "か",
 "note": "",
 "hint": ""
@@ -21312,7 +22162,22 @@
 "sortKey": "かいそう",
 "row": "か",
 "note": "",
-"hint": ""
+"hint": "同じ読みの別の語：海藻"
+},
+{
+"id": "y_海藻",
+"hyoki": "海藻",
+"yomi": "かいそう",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 7,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "かいそう",
+"row": "か",
+"note": "",
+"hint": "同じ読みの別の語：海草"
 },
 {
 "id": "k34290",
@@ -22745,6 +23610,21 @@
 "hint": ""
 },
 {
+"id": "y_かきつばた",
+"hyoki": "かきつばた",
+"yomi": "かきつばた",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "かきつばた",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
 "id": "k36800",
 "hyoki": "書き留める",
 "yomi": "かきとめる",
@@ -23920,6 +24800,23 @@
 "hint": "同じ読みの別の語：かし"
 },
 {
+"id": "y_カシオペヤ座",
+"hyoki": "カシオペヤ座",
+"yomi": "かしおぺやざ",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 6,
+"theme": "shizen",
+"tags": [
+"理科"
+],
+"sortKey": "かしおぺやざ",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
 "id": "k39590",
 "hyoki": "かしげる",
 "yomi": "かしげる",
@@ -23980,6 +24877,21 @@
 "hint": ""
 },
 {
+"id": "y_歌手",
+"hyoki": "歌手",
+"yomi": "かしゅ",
+"alt": "",
+"pos": "名詞",
+"grade": 2,
+"kgrade": 2,
+"theme": "hito",
+"tags": [],
+"sortKey": "かしゅ",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
 "id": "k40020",
 "hyoki": "頭",
 "yomi": "かしら",
@@ -23990,6 +24902,21 @@
 "theme": "kazu",
 "tags": [],
 "sortKey": "かしら",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_かしわ",
+"hyoki": "かしわ",
+"yomi": "かしわ",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "かしわ",
 "row": "か",
 "note": "",
 "hint": ""
@@ -24253,6 +25180,21 @@
 "hint": ""
 },
 {
+"id": "y_かすみそう",
+"hyoki": "かすみそう",
+"yomi": "かすみそう",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "かすみそう",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
 "id": "k40260",
 "hyoki": "かすむ",
 "yomi": "かすむ",
@@ -24312,6 +25254,23 @@
 "算数"
 ],
 "sortKey": "かず",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_火星",
+"hyoki": "火星",
+"yomi": "かせい",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 2,
+"theme": "shizen",
+"tags": [
+"理科"
+],
+"sortKey": "かせい",
 "row": "か",
 "note": "",
 "hint": ""
@@ -24854,6 +25813,23 @@
 "note": "",
 "hint": "",
 "kind": "慣用句"
+},
+{
+"id": "y_かたばみ",
+"hyoki": "かたばみ",
+"yomi": "かたばみ",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [
+"理科"
+],
+"sortKey": "かたばみ",
+"row": "か",
+"note": "",
+"hint": ""
 },
 {
 "id": "k41290",
@@ -25459,6 +26435,21 @@
 "hint": ""
 },
 {
+"id": "y_かつお",
+"hyoki": "かつお",
+"yomi": "かつお",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "かつお",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
 "id": "k42640",
 "hyoki": "活動",
 "yomi": "かつどう",
@@ -25520,6 +26511,21 @@
 "学校"
 ],
 "sortKey": "かていがくしゅう",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_家庭教師",
+"hyoki": "家庭教師",
+"yomi": "かていきょうし",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 5,
+"theme": "hito",
+"tags": [],
+"sortKey": "かていきょうし",
 "row": "か",
 "note": "",
 "hint": ""
@@ -25852,6 +26858,23 @@
 "hint": ""
 },
 {
+"id": "y_かに座",
+"hyoki": "かに座",
+"yomi": "かにざ",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 6,
+"theme": "shizen",
+"tags": [
+"理科"
+],
+"sortKey": "かにざ",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
 "id": "z_蟹の横這い",
 "hyoki": "蟹の横這い",
 "yomi": "かにのよこばい",
@@ -26023,6 +27046,21 @@
 "sortKey": "かねる",
 "row": "か",
 "note": "漢字では「兼ねる」",
+"hint": ""
+},
+{
+"id": "y_かば",
+"hyoki": "かば",
+"yomi": "かば",
+"alt": "",
+"pos": "名詞",
+"grade": 2,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "かば",
+"row": "か",
+"note": "",
 "hint": ""
 },
 {
@@ -26211,6 +27249,21 @@
 "theme": "kotogara",
 "tags": [],
 "sortKey": "かぶせる",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_かぶとむし",
+"hyoki": "かぶとむし",
+"yomi": "かぶとむし",
+"alt": "",
+"pos": "名詞",
+"grade": 1,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "かぶとむし",
 "row": "か",
 "note": "",
 "hint": ""
@@ -26854,6 +27907,36 @@
 "hint": ""
 },
 {
+"id": "y_カメラマン",
+"hyoki": "カメラマン",
+"yomi": "かめらまん",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 0,
+"theme": "hito",
+"tags": [],
+"sortKey": "かめらまん",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_カメレオン",
+"hyoki": "カメレオン",
+"yomi": "かめれおん",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "かめれおん",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
 "id": "k44970",
 "hyoki": "かも",
 "yomi": "かも",
@@ -27083,6 +28166,23 @@
 "hint": ""
 },
 {
+"id": "y_からすのえんどう",
+"hyoki": "からすのえんどう",
+"yomi": "からすのえんどう",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [
+"理科"
+],
+"sortKey": "からすのえんどう",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
 "id": "z_烏の行水",
 "hyoki": "烏の行水",
 "yomi": "からすのぎょうずい",
@@ -27259,6 +28359,21 @@
 "sortKey": "かりに",
 "row": "か",
 "note": "漢字では「仮に」",
+"hint": ""
+},
+{
+"id": "y_カリフラワー",
+"hyoki": "カリフラワー",
+"yomi": "かりふらわー",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "かりふらわあ",
+"row": "か",
+"note": "",
 "hint": ""
 },
 {
@@ -28879,7 +29994,22 @@
 "sortKey": "かんとく",
 "row": "か",
 "note": "漢字では「監督」",
-"hint": ""
+"hint": "同じ読みの別の語：監督"
+},
+{
+"id": "y_監督",
+"hyoki": "監督",
+"yomi": "かんとく",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 7,
+"theme": "hito",
+"tags": [],
+"sortKey": "かんとく",
+"row": "か",
+"note": "",
+"hint": "同じ読みの別の語：かんとく"
 },
 {
 "id": "k49360",
@@ -29315,6 +30445,21 @@
 "theme": "kazu",
 "tags": [],
 "sortKey": "がく",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_学芸員",
+"hyoki": "学芸員",
+"yomi": "がくげいいん",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 4,
+"theme": "hito",
+"tags": [],
+"sortKey": "がくげいいん",
 "row": "か",
 "note": "",
 "hint": ""
@@ -30333,6 +31478,21 @@
 "hint": ""
 },
 {
+"id": "y_キウイ",
+"hyoki": "キウイ",
+"yomi": "きうい",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "きうい",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
 "id": "k50740",
 "hyoki": "消える",
 "yomi": "きえる",
@@ -31339,7 +32499,22 @@
 "sortKey": "きしゃ",
 "row": "か",
 "note": "",
-"hint": ""
+"hint": "同じ読みの別の語：記者"
+},
+{
+"id": "y_記者",
+"hyoki": "記者",
+"yomi": "きしゃ",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 3,
+"theme": "hito",
+"tags": [],
+"sortKey": "きしゃ",
+"row": "か",
+"note": "",
+"hint": "同じ読みの別の語：汽車"
 },
 {
 "id": "k52810",
@@ -32376,6 +33551,21 @@
 "kind": "ことわざ"
 },
 {
+"id": "y_きのこ",
+"hyoki": "きのこ",
+"yomi": "きのこ",
+"alt": "",
+"pos": "名詞",
+"grade": 2,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "きのこ",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
 "id": "k54670",
 "hyoki": "気の毒",
 "yomi": "きのどく",
@@ -32792,6 +33982,21 @@
 "theme": "kazu",
 "tags": [],
 "sortKey": "きゃく",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_客室乗務員",
+"hyoki": "客室乗務員",
+"yomi": "きゃくしつじょうむいん",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 5,
+"theme": "hito",
+"tags": [],
+"sortKey": "きゃくしつじょうむいん",
 "row": "か",
 "note": "",
 "hint": ""
@@ -34761,6 +35966,23 @@
 "hint": ""
 },
 {
+"id": "y_金星",
+"hyoki": "金星",
+"yomi": "きんせい",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 2,
+"theme": "shizen",
+"tags": [
+"理科"
+],
+"sortKey": "きんせい",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
 "id": "z_琴線に触れる",
 "hyoki": "琴線に触れる",
 "yomi": "きんせんにふれる",
@@ -34826,6 +36048,21 @@
 "考える言葉"
 ],
 "sortKey": "きんむ",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_きんもくせい",
+"hyoki": "きんもくせい",
+"yomi": "きんもくせい",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "きんもくせい",
 "row": "か",
 "note": "",
 "hint": ""
@@ -35239,6 +36476,23 @@
 "hint": ""
 },
 {
+"id": "y_魚介",
+"hyoki": "魚介",
+"yomi": "ぎょかい",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 7,
+"theme": "ie",
+"tags": [
+"家庭"
+],
+"sortKey": "ぎょかい",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
 "id": "k59240",
 "hyoki": "漁業",
 "yomi": "ぎょぎょう",
@@ -35385,6 +36639,23 @@
 "theme": "shizen",
 "tags": [],
 "sortKey": "ぎんいろ",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_銀河",
+"hyoki": "銀河",
+"yomi": "ぎんが",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 5,
+"theme": "shizen",
+"tags": [
+"理科"
+],
+"sortKey": "ぎんが",
 "row": "か",
 "note": "",
 "hint": ""
@@ -36188,6 +37459,21 @@
 "hint": ""
 },
 {
+"id": "y_くすのき",
+"hyoki": "くすのき",
+"yomi": "くすのき",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "くすのき",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
 "id": "k64250",
 "hyoki": "くすぶる",
 "yomi": "くすぶる",
@@ -36754,6 +38040,21 @@
 "kind": "ことわざ"
 },
 {
+"id": "y_くちなし",
+"hyoki": "くちなし",
+"yomi": "くちなし",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "くちなし",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
 "id": "z_口に合う",
 "hyoki": "口に合う",
 "yomi": "くちにあう",
@@ -37276,6 +38577,21 @@
 "theme": "kotogara",
 "tags": [],
 "sortKey": "くにじゅう",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_くぬぎ",
+"hyoki": "くぬぎ",
+"yomi": "くぬぎ",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "くぬぎ",
 "row": "か",
 "note": "",
 "hint": ""
@@ -37946,6 +39262,21 @@
 "hint": ""
 },
 {
+"id": "y_くらげ",
+"hyoki": "くらげ",
+"yomi": "くらげ",
+"alt": "",
+"pos": "名詞",
+"grade": 2,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "くらげ",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
 "id": "k66610",
 "hyoki": "暮らし",
 "yomi": "くらし",
@@ -38327,6 +39658,21 @@
 "hint": ""
 },
 {
+"id": "y_くるみ",
+"hyoki": "くるみ",
+"yomi": "くるみ",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "くるみ",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
 "id": "k67320",
 "hyoki": "くるむ",
 "yomi": "くるむ",
@@ -38560,6 +39906,21 @@
 "hint": ""
 },
 {
+"id": "y_クロッカス",
+"hyoki": "クロッカス",
+"yomi": "くろっかす",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "くろっかす",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
 "id": "k67780",
 "hyoki": "くわ",
 "yomi": "くわ",
@@ -38620,6 +39981,21 @@
 "row": "か",
 "note": "",
 "hint": "同じ読みの別の語：加える"
+},
+{
+"id": "y_くわがた",
+"hyoki": "くわがた",
+"yomi": "くわがた",
+"alt": "",
+"pos": "名詞",
+"grade": 2,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "くわがた",
+"row": "か",
+"note": "",
+"hint": ""
 },
 {
 "id": "k67820",
@@ -38912,6 +40288,21 @@
 "hint": ""
 },
 {
+"id": "y_グッピー",
+"hyoki": "グッピー",
+"yomi": "ぐっぴー",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "ぐっぴい",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
 "id": "k66550",
 "hyoki": "グラウンド",
 "yomi": "ぐらうんど",
@@ -38988,6 +40379,21 @@
 "theme": "kotogara",
 "tags": [],
 "sortKey": "ぐるぐる",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_グレープフルーツ",
+"hyoki": "グレープフルーツ",
+"yomi": "ぐれーぷふるーつ",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "ぐれえぷふるうつ",
 "row": "か",
 "note": "",
 "hint": ""
@@ -39351,6 +40757,21 @@
 "theme": "shakai",
 "tags": [],
 "sortKey": "けいさつ",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_警察官",
+"hyoki": "警察官",
+"yomi": "けいさつかん",
+"alt": "",
+"pos": "名詞",
+"grade": 2,
+"kgrade": 6,
+"theme": "hito",
+"tags": [],
+"sortKey": "けいさつかん",
 "row": "か",
 "note": "",
 "hint": ""
@@ -40387,6 +41808,21 @@
 "hint": ""
 },
 {
+"id": "y_けむし",
+"hyoki": "けむし",
+"yomi": "けむし",
+"alt": "",
+"pos": "名詞",
+"grade": 2,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "けむし",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
 "id": "z_煙に巻く",
 "hyoki": "煙に巻く",
 "yomi": "けむにまく",
@@ -40783,6 +42219,21 @@
 "hint": ""
 },
 {
+"id": "y_検察官",
+"hyoki": "検察官",
+"yomi": "けんさつかん",
+"alt": "",
+"pos": "名詞",
+"grade": 6,
+"kgrade": 5,
+"theme": "hito",
+"tags": [],
+"sortKey": "けんさつかん",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
 "id": "g_検算",
 "hyoki": "検算",
 "yomi": "けんざん",
@@ -40859,6 +42310,21 @@
 "theme": "shakai",
 "tags": [],
 "sortKey": "けんちく",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_建築家",
+"hyoki": "建築家",
+"yomi": "けんちくか",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 5,
+"theme": "hito",
+"tags": [],
+"sortKey": "けんちくか",
 "row": "か",
 "note": "",
 "hint": ""
@@ -41340,6 +42806,23 @@
 "kind": "慣用句"
 },
 {
+"id": "y_月食",
+"hyoki": "月食",
+"yomi": "げっしょく",
+"alt": "",
+"pos": "名詞",
+"grade": 6,
+"kgrade": 2,
+"theme": "shizen",
+"tags": [
+"理科"
+],
+"sortKey": "げっしょく",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
 "id": "k71610",
 "hyoki": "月曜",
 "yomi": "げつよう",
@@ -41550,6 +43033,21 @@
 "hint": ""
 },
 {
+"id": "y_げんごろう",
+"hyoki": "げんごろう",
+"yomi": "げんごろう",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "げんごろう",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
 "id": "k72830",
 "hyoki": "原作",
 "yomi": "げんさく",
@@ -41738,6 +43236,21 @@
 "hint": ""
 },
 {
+"id": "y_コアラ",
+"hyoki": "コアラ",
+"yomi": "こあら",
+"alt": "",
+"pos": "名詞",
+"grade": 2,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "こあら",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
 "id": "k74560",
 "hyoki": "こい",
 "yomi": "こい",
@@ -41793,6 +43306,23 @@
 "theme": "ikimono",
 "tags": [],
 "sortKey": "こいぬ",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_こいぬ座",
+"hyoki": "こいぬ座",
+"yomi": "こいぬざ",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 6,
+"theme": "shizen",
+"tags": [
+"理科"
+],
+"sortKey": "こいぬざ",
 "row": "か",
 "note": "",
 "hint": ""
@@ -42570,7 +44100,7 @@
 "sortKey": "こうせい",
 "row": "か",
 "note": "",
-"hint": "同じ読みの別の語：構成"
+"hint": "同じ読みの別の語：構成／恒星"
 },
 {
 "id": "g_構成",
@@ -42587,7 +44117,24 @@
 "sortKey": "こうせい",
 "row": "か",
 "note": "",
-"hint": "同じ読みの別の語：公正"
+"hint": "同じ読みの別の語：公正／恒星"
+},
+{
+"id": "y_恒星",
+"hyoki": "恒星",
+"yomi": "こうせい",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 7,
+"theme": "shizen",
+"tags": [
+"理科"
+],
+"sortKey": "こうせい",
+"row": "か",
+"note": "",
+"hint": "同じ読みの別の語：構成／公正"
 },
 {
 "id": "k77220",
@@ -42966,6 +44513,23 @@
 "hint": "同じ読みの別の語：行動／こうどう"
 },
 {
+"id": "y_光年",
+"hyoki": "光年",
+"yomi": "こうねん",
+"alt": "",
+"pos": "名詞",
+"grade": 6,
+"kgrade": 2,
+"theme": "shizen",
+"tags": [
+"理科"
+],
+"sortKey": "こうねん",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
 "id": "k78300",
 "hyoki": "工場",
 "yomi": "こうば",
@@ -43161,6 +44725,21 @@
 "hint": ""
 },
 {
+"id": "y_公務員",
+"hyoki": "公務員",
+"yomi": "こうむいん",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 5,
+"theme": "hito",
+"tags": [],
+"sortKey": "こうむいん",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
 "id": "z_公明正大",
 "hyoki": "公明正大",
 "yomi": "こうめいせいだい",
@@ -43178,6 +44757,21 @@
 "note": "",
 "hint": "",
 "kind": "四字熟語"
+},
+{
+"id": "y_こうもり",
+"hyoki": "こうもり",
+"yomi": "こうもり",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "こうもり",
+"row": "か",
+"note": "",
+"hint": ""
 },
 {
 "id": "k79030",
@@ -43365,6 +44959,21 @@
 "hint": ""
 },
 {
+"id": "y_コーチ",
+"hyoki": "コーチ",
+"yomi": "こーち",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 0,
+"theme": "hito",
+"tags": [],
+"sortKey": "こおち",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
 "id": "k79750",
 "hyoki": "コート",
 "yomi": "こーと",
@@ -43529,6 +45138,21 @@
 "theme": "shizen",
 "tags": [],
 "sortKey": "こがね",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_こがねむし",
+"hyoki": "こがねむし",
+"yomi": "こがねむし",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "こがねむし",
 "row": "か",
 "note": "",
 "hint": ""
@@ -43769,6 +45393,23 @@
 "theme": "ikimono",
 "tags": [],
 "sortKey": "こぐま",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_こぐま座",
+"hyoki": "こぐま座",
+"yomi": "こぐまざ",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 6,
+"theme": "shizen",
+"tags": [
+"理科"
+],
+"sortKey": "こぐまざ",
 "row": "か",
 "note": "",
 "hint": ""
@@ -45103,6 +46744,23 @@
 "hint": ""
 },
 {
+"id": "y_こと座",
+"hyoki": "こと座",
+"yomi": "ことざ",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 6,
+"theme": "shizen",
+"tags": [
+"理科"
+],
+"sortKey": "ことざ",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
 "id": "k84060",
 "hyoki": "今年",
 "yomi": "ことし",
@@ -45421,6 +47079,21 @@
 "hint": ""
 },
 {
+"id": "y_こなら",
+"hyoki": "こなら",
+"yomi": "こなら",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "こなら",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
 "id": "k84450",
 "hyoki": "こねこ",
 "yomi": "こねこ",
@@ -45658,6 +47331,21 @@
 "hint": ""
 },
 {
+"id": "y_こぶし",
+"hyoki": "こぶし",
+"yomi": "こぶし",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "こぶし",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
 "id": "k84900",
 "hyoki": "こぶた",
 "yomi": "こぶた",
@@ -45765,6 +47453,21 @@
 "hint": ""
 },
 {
+"id": "y_小松菜",
+"hyoki": "小松菜",
+"yomi": "こまつな",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 4,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "こまつな",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
 "id": "k85310",
 "hyoki": "困る",
 "yomi": "こまる",
@@ -45811,6 +47514,21 @@
 "sortKey": "こむ",
 "row": "か",
 "note": "漢字では「込む」",
+"hint": ""
+},
+{
+"id": "y_小麦",
+"hyoki": "小麦",
+"yomi": "こむぎ",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 2,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "こむぎ",
+"row": "か",
+"note": "",
 "hint": ""
 },
 {
@@ -46675,6 +48393,21 @@
 "hint": ""
 },
 {
+"id": "y_こんにゃく",
+"hyoki": "こんにゃく",
+"yomi": "こんにゃく",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "こんにゃく",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
 "id": "k87410",
 "hyoki": "今晩",
 "yomi": "こんばん",
@@ -46717,6 +48450,21 @@
 "theme": "kurashi",
 "tags": [],
 "sortKey": "こんびに",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_こんぶ",
+"hyoki": "こんぶ",
+"yomi": "こんぶ",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "こんぶ",
 "row": "か",
 "note": "",
 "hint": ""
@@ -47089,6 +48837,21 @@
 "hint": ""
 },
 {
+"id": "y_ごきぶり",
+"hyoki": "ごきぶり",
+"yomi": "ごきぶり",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "ごきぶり",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
 "id": "k80430",
 "hyoki": "ごく",
 "yomi": "ごく",
@@ -47398,6 +49161,21 @@
 "hint": ""
 },
 {
+"id": "y_ごま",
+"hyoki": "ごま",
+"yomi": "ごま",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "ごま",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
 "id": "k85160",
 "hyoki": "ごまかす",
 "yomi": "ごまかす",
@@ -47556,6 +49334,21 @@
 "note": "",
 "hint": "五里四方に霧を起こす術を使った人の話（後漢書）",
 "kind": "故事成語"
+},
+{
+"id": "y_ゴリラ",
+"hyoki": "ゴリラ",
+"yomi": "ごりら",
+"alt": "",
+"pos": "名詞",
+"grade": 2,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "ごりら",
+"row": "か",
+"note": "",
+"hint": ""
 },
 {
 "id": "k86420",
@@ -48163,6 +49956,21 @@
 "hint": ""
 },
 {
+"id": "y_裁判官",
+"hyoki": "裁判官",
+"yomi": "さいばんかん",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 6,
+"theme": "hito",
+"tags": [],
+"sortKey": "さいばんかん",
+"row": "さ",
+"note": "",
+"hint": ""
+},
+{
 "id": "g_裁判所",
 "hyoki": "裁判所",
 "yomi": "さいばんしょ",
@@ -48729,6 +50537,21 @@
 "kind": "故事成語"
 },
 {
+"id": "y_さぎ",
+"hyoki": "さぎ",
+"yomi": "さぎ",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "さぎ",
+"row": "さ",
+"note": "",
+"hint": ""
+},
+{
 "id": "k90170",
 "hyoki": "作業",
 "yomi": "さぎょう",
@@ -49274,6 +51097,21 @@
 "hint": ""
 },
 {
+"id": "y_さざんか",
+"hyoki": "さざんか",
+"yomi": "さざんか",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "さざんか",
+"row": "さ",
+"note": "",
+"hint": ""
+},
+{
 "id": "k91110",
 "hyoki": "差し上げる",
 "yomi": "さしあげる",
@@ -49605,6 +51443,23 @@
 "hint": ""
 },
 {
+"id": "y_さそり座",
+"hyoki": "さそり座",
+"yomi": "さそりざ",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 6,
+"theme": "shizen",
+"tags": [
+"理科"
+],
+"sortKey": "さそりざ",
+"row": "さ",
+"note": "",
+"hint": ""
+},
+{
 "id": "k91900",
 "hyoki": "定める",
 "yomi": "さだめる",
@@ -49774,6 +51629,21 @@
 "hint": ""
 },
 {
+"id": "y_さつき",
+"hyoki": "さつき",
+"yomi": "さつき",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "さつき",
+"row": "さ",
+"note": "",
+"hint": ""
+},
+{
 "id": "k92490",
 "hyoki": "さつまいも",
 "yomi": "さつまいも",
@@ -49814,6 +51684,21 @@
 "theme": "hito",
 "tags": [],
 "sortKey": "さと",
+"row": "さ",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_さといも",
+"hyoki": "さといも",
+"yomi": "さといも",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "さといも",
 "row": "さ",
 "note": "",
 "hint": ""
@@ -49861,6 +51746,21 @@
 "理科"
 ],
 "sortKey": "さなぎ",
+"row": "さ",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_さば",
+"hyoki": "さば",
+"yomi": "さば",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "さば",
 "row": "さ",
 "note": "",
 "hint": ""
@@ -50101,6 +52001,21 @@
 "hint": ""
 },
 {
+"id": "y_さめ",
+"hyoki": "さめ",
+"yomi": "さめ",
+"alt": "",
+"pos": "名詞",
+"grade": 2,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "さめ",
+"row": "さ",
+"note": "",
+"hint": ""
+},
+{
 "id": "k93220",
 "hyoki": "冷める",
 "yomi": "さめる",
@@ -50330,6 +52245,21 @@
 "row": "さ",
 "note": "",
 "hint": "同じ読みの別の語：さる／去る"
+},
+{
+"id": "y_さるすべり",
+"hyoki": "さるすべり",
+"yomi": "さるすべり",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "さるすべり",
+"row": "さ",
+"note": "",
+"hint": ""
 },
 {
 "id": "z_猿に烏帽子",
@@ -50722,6 +52652,21 @@
 "kind": "故事成語"
 },
 {
+"id": "y_さんご",
+"hyoki": "さんご",
+"yomi": "さんご",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "さんご",
+"row": "さ",
+"note": "",
+"hint": ""
+},
+{
 "id": "z_三々五々",
 "hyoki": "三々五々",
 "yomi": "さんさんごご",
@@ -50773,6 +52718,21 @@
 "note": "",
 "hint": "",
 "kind": "四字熟語"
+},
+{
+"id": "y_さんしょううお",
+"hyoki": "さんしょううお",
+"yomi": "さんしょううお",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "さんしょううお",
+"row": "さ",
+"note": "",
+"hint": ""
 },
 {
 "id": "z_山椒は小粒でもぴりりと辛い",
@@ -51000,6 +52960,21 @@
 "hint": ""
 },
 {
+"id": "y_さんま",
+"hyoki": "さんま",
+"yomi": "さんま",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "さんま",
+"row": "さ",
+"note": "",
+"hint": ""
+},
+{
 "id": "k95370",
 "hyoki": "山脈",
 "yomi": "さんみゃく",
@@ -51093,6 +53068,21 @@
 "theme": "kotogara",
 "tags": [],
 "sortKey": "ざくざく",
+"row": "さ",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_ざくろ",
+"hyoki": "ざくろ",
+"yomi": "ざくろ",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "ざくろ",
 "row": "さ",
 "note": "",
 "hint": ""
@@ -51237,6 +53227,21 @@
 "note": "",
 "hint": "昔の中国で、いましめの言葉を自分の席の右がわに書いて置き、いつも見ていたことから。",
 "kind": "故事成語"
+},
+{
+"id": "y_ざりがに",
+"hyoki": "ざりがに",
+"yomi": "ざりがに",
+"alt": "",
+"pos": "名詞",
+"grade": 2,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "ざりがに",
+"row": "さ",
+"note": "",
+"hint": ""
 },
 {
 "id": "k93730",
@@ -51459,6 +53464,36 @@
 "hint": ""
 },
 {
+"id": "y_飼育員",
+"hyoki": "飼育員",
+"yomi": "しいくいん",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 5,
+"theme": "hito",
+"tags": [],
+"sortKey": "しいくいん",
+"row": "さ",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_しいたけ",
+"hyoki": "しいたけ",
+"yomi": "しいたけ",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "しいたけ",
+"row": "さ",
+"note": "",
+"hint": ""
+},
+{
 "id": "k96040",
 "hyoki": "しいて",
 "yomi": "しいて",
@@ -51473,6 +53508,21 @@
 "sortKey": "しいて",
 "row": "さ",
 "note": "漢字では「強いて」",
+"hint": ""
+},
+{
+"id": "y_シェフ",
+"hyoki": "シェフ",
+"yomi": "しぇふ",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "hito",
+"tags": [],
+"sortKey": "しぇふ",
+"row": "さ",
+"note": "",
 "hint": ""
 },
 {
@@ -52111,6 +54161,21 @@
 "hint": ""
 },
 {
+"id": "y_シクラメン",
+"hyoki": "シクラメン",
+"yomi": "しくらめん",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "しくらめん",
+"row": "さ",
+"note": "",
+"hint": ""
+},
+{
 "id": "k98030",
 "hyoki": "しけ",
 "yomi": "しけ",
@@ -52288,6 +54353,23 @@
 "考える言葉"
 ],
 "sortKey": "しさつ",
+"row": "さ",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_しし座",
+"hyoki": "しし座",
+"yomi": "ししざ",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 6,
+"theme": "shizen",
+"tags": [
+"理科"
+],
+"sortKey": "ししざ",
 "row": "さ",
 "note": "",
 "hint": ""
@@ -52646,6 +54728,21 @@
 "学校"
 ],
 "sortKey": "しぜんきょうしつ",
+"row": "さ",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_しそ",
+"hyoki": "しそ",
+"yomi": "しそ",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "しそ",
 "row": "さ",
 "note": "",
 "hint": ""
@@ -53594,6 +55691,21 @@
 "hint": ""
 },
 {
+"id": "y_しば犬",
+"hyoki": "しば犬",
+"yomi": "しばいぬ",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 1,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "しばいぬ",
+"row": "さ",
+"note": "",
+"hint": ""
+},
+{
 "id": "k103190",
 "hyoki": "しばしば",
 "yomi": "しばしば",
@@ -53902,6 +56014,21 @@
 "hint": ""
 },
 {
+"id": "y_しまうま",
+"hyoki": "しまうま",
+"yomi": "しまうま",
+"alt": "",
+"pos": "名詞",
+"grade": 2,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "しまうま",
+"row": "さ",
+"note": "",
+"hint": ""
+},
+{
 "id": "k104200",
 "hyoki": "しまった",
 "yomi": "しまった",
@@ -54131,6 +56258,21 @@
 "sortKey": "しめきる",
 "row": "さ",
 "note": "漢字では「締め切る」",
+"hint": ""
+},
+{
+"id": "y_しめじ",
+"hyoki": "しめじ",
+"yomi": "しめじ",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "しめじ",
+"row": "さ",
+"note": "",
 "hint": ""
 },
 {
@@ -55734,6 +57876,21 @@
 "hint": ""
 },
 {
+"id": "y_しゅんぎく",
+"hyoki": "しゅんぎく",
+"yomi": "しゅんぎく",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "しゅんぎく",
+"row": "さ",
+"note": "",
+"hint": ""
+},
+{
 "id": "k111960",
 "hyoki": "春分",
 "yomi": "しゅんぶん",
@@ -56673,6 +58830,21 @@
 "hint": ""
 },
 {
+"id": "y_消防士",
+"hyoki": "消防士",
+"yomi": "しょうぼうし",
+"alt": "",
+"pos": "名詞",
+"grade": 2,
+"kgrade": 5,
+"theme": "hito",
+"tags": [],
+"sortKey": "しょうぼうし",
+"row": "さ",
+"note": "",
+"hint": ""
+},
+{
 "id": "t_消防車",
 "hyoki": "消防車",
 "yomi": "しょうぼうしゃ",
@@ -56844,6 +59016,23 @@
 "社会"
 ],
 "sortKey": "しょうわ",
+"row": "さ",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_小惑星",
+"hyoki": "小惑星",
+"yomi": "しょうわくせい",
+"alt": "",
+"pos": "名詞",
+"grade": 6,
+"kgrade": 7,
+"theme": "shizen",
+"tags": [
+"理科"
+],
+"sortKey": "しょうわくせい",
 "row": "さ",
 "note": "",
 "hint": ""
@@ -57376,6 +59565,21 @@
 "row": "さ",
 "note": "",
 "hint": "同じ読みの別の語：子葉"
+},
+{
+"id": "y_しらかば",
+"hyoki": "しらかば",
+"yomi": "しらかば",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "しらかば",
+"row": "さ",
+"note": "",
+"hint": ""
 },
 {
 "id": "k118030",
@@ -57973,6 +60177,23 @@
 "theme": "kotogara",
 "tags": [],
 "sortKey": "しろぐみ",
+"row": "さ",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_しろつめくさ",
+"hyoki": "しろつめくさ",
+"yomi": "しろつめくさ",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [
+"理科"
+],
+"sortKey": "しろつめくさ",
 "row": "さ",
 "note": "",
 "hint": ""
@@ -58901,6 +61122,21 @@
 "theme": "mono",
 "tags": [],
 "sortKey": "じいぷ",
+"row": "さ",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_自衛官",
+"hyoki": "自衛官",
+"yomi": "じえいかん",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 5,
+"theme": "hito",
+"tags": [],
+"sortKey": "じえいかん",
 "row": "さ",
 "note": "",
 "hint": ""
@@ -60528,6 +62764,21 @@
 "hint": "同じ読みの別の語：十"
 },
 {
+"id": "y_獣医",
+"hyoki": "獣医",
+"yomi": "じゅうい",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 7,
+"theme": "hito",
+"tags": [],
+"sortKey": "じゅうい",
+"row": "さ",
+"note": "",
+"hint": ""
+},
+{
 "id": "k106950",
 "hyoki": "十一月",
 "yomi": "じゅういちがつ",
@@ -61183,6 +63434,23 @@
 "note": "",
 "hint": "",
 "kind": "四字熟語"
+},
+{
+"id": "y_準惑星",
+"hyoki": "準惑星",
+"yomi": "じゅんわくせい",
+"alt": "",
+"pos": "名詞",
+"grade": 6,
+"kgrade": 7,
+"theme": "shizen",
+"tags": [
+"理科"
+],
+"sortKey": "じゅんわくせい",
+"row": "さ",
+"note": "",
+"hint": ""
 },
 {
 "id": "k106830",
@@ -62092,6 +64360,21 @@
 "hint": ""
 },
 {
+"id": "y_すいか",
+"hyoki": "すいか",
+"yomi": "すいか",
+"alt": "",
+"pos": "名詞",
+"grade": 1,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "すいか",
+"row": "さ",
+"note": "",
+"hint": ""
+},
+{
 "id": "k122340",
 "hyoki": "水害",
 "yomi": "すいがい",
@@ -62222,6 +64505,40 @@
 "hint": ""
 },
 {
+"id": "y_彗星",
+"hyoki": "彗星",
+"yomi": "すいせい",
+"alt": "",
+"pos": "名詞",
+"grade": 6,
+"kgrade": 7,
+"theme": "shizen",
+"tags": [
+"理科"
+],
+"sortKey": "すいせい",
+"row": "さ",
+"note": "",
+"hint": "同じ読みの別の語：水星"
+},
+{
+"id": "y_水星",
+"hyoki": "水星",
+"yomi": "すいせい",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 2,
+"theme": "shizen",
+"tags": [
+"理科"
+],
+"sortKey": "すいせい",
+"row": "さ",
+"note": "",
+"hint": "同じ読みの別の語：彗星"
+},
+{
 "id": "g_推薦",
 "hyoki": "推薦",
 "yomi": "すいせん",
@@ -62266,6 +64583,21 @@
 "理科"
 ],
 "sortKey": "すいそう",
+"row": "さ",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_水族館",
+"hyoki": "水族館",
+"yomi": "すいぞくかん",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 3,
+"theme": "shakai",
+"tags": [],
+"sortKey": "すいぞくかん",
 "row": "さ",
 "note": "",
 "hint": ""
@@ -63510,6 +65842,21 @@
 "note": "",
 "hint": "",
 "kind": "ことわざ"
+},
+{
+"id": "y_すずらん",
+"hyoki": "すずらん",
+"yomi": "すずらん",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "すずらん",
+"row": "さ",
+"note": "",
+"hint": ""
 },
 {
 "id": "g_硯",
@@ -65038,6 +67385,21 @@
 "hint": ""
 },
 {
+"id": "y_セイウチ",
+"hyoki": "セイウチ",
+"yomi": "せいうち",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "せいうち",
+"row": "さ",
+"note": "",
+"hint": ""
+},
+{
 "id": "k128520",
 "hyoki": "正確",
 "yomi": "せいかく",
@@ -65923,6 +68285,21 @@
 "hint": "同じ読みの別の語：生命"
 },
 {
+"id": "y_声優",
+"hyoki": "声優",
+"yomi": "せいゆう",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 6,
+"theme": "hito",
+"tags": [],
+"sortKey": "せいゆう",
+"row": "さ",
+"note": "",
+"hint": ""
+},
+{
 "id": "k130570",
 "hyoki": "西洋",
 "yomi": "せいよう",
@@ -66791,6 +69168,21 @@
 "hint": "同じ読みの別の語：せめる"
 },
 {
+"id": "y_せり",
+"hyoki": "せり",
+"yomi": "せり",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "せり",
+"row": "さ",
+"note": "",
+"hint": ""
+},
+{
 "id": "k133240",
 "hyoki": "せりふ",
 "yomi": "せりふ",
@@ -66818,6 +69210,21 @@
 "学校"
 ],
 "sortKey": "せろはんてえぷ",
+"row": "さ",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_セロリ",
+"hyoki": "セロリ",
+"yomi": "せろり",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "せろり",
 "row": "さ",
 "note": "",
 "hint": ""
@@ -69549,6 +71956,21 @@
 "hint": ""
 },
 {
+"id": "y_そらまめ",
+"hyoki": "そらまめ",
+"yomi": "そらまめ",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "そらまめ",
+"row": "さ",
+"note": "",
+"hint": ""
+},
+{
 "id": "k141310",
 "hyoki": "そり",
 "yomi": "そり",
@@ -70145,6 +72567,21 @@
 "theme": "ie",
 "tags": [],
 "sortKey": "ぞうり",
+"row": "さ",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_ぞうりむし",
+"hyoki": "ぞうりむし",
+"yomi": "ぞうりむし",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "ぞうりむし",
 "row": "さ",
 "note": "",
 "hint": ""
@@ -71104,6 +73541,23 @@
 "hint": ""
 },
 {
+"id": "y_太陽系",
+"hyoki": "太陽系",
+"yomi": "たいようけい",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 6,
+"theme": "shizen",
+"tags": [
+"理科"
+],
+"sortKey": "たいようけい",
+"row": "た",
+"note": "",
+"hint": ""
+},
+{
 "id": "t_太陽光",
 "hyoki": "太陽光",
 "yomi": "たいようこう",
@@ -71334,6 +73788,21 @@
 "sortKey": "たおれる",
 "row": "た",
 "note": "漢字では「倒れる」",
+"hint": ""
+},
+{
+"id": "y_たか",
+"hyoki": "たか",
+"yomi": "たか",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "たか",
+"row": "た",
+"note": "",
 "hint": ""
 },
 {
@@ -71582,6 +74051,21 @@
 "note": "",
 "hint": "",
 "kind": "慣用句"
+},
+{
+"id": "y_たがめ",
+"hyoki": "たがめ",
+"yomi": "たがめ",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "たがめ",
+"row": "た",
+"note": "",
+"hint": ""
 },
 {
 "id": "k145870",
@@ -72755,6 +75239,21 @@
 "kind": "ことわざ"
 },
 {
+"id": "y_たつのおとしご",
+"hyoki": "たつのおとしご",
+"yomi": "たつのおとしご",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "たつのおとしご",
+"row": "た",
+"note": "",
+"hint": ""
+},
+{
 "id": "k148950",
 "hyoki": "縦",
 "yomi": "たて",
@@ -73743,6 +76242,21 @@
 "note": "",
 "hint": "",
 "kind": "ことわざ"
+},
+{
+"id": "y_たまねぎ",
+"hyoki": "たまねぎ",
+"yomi": "たまねぎ",
+"alt": "",
+"pos": "名詞",
+"grade": 2,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "たまねぎ",
+"row": "た",
+"note": "",
+"hint": ""
 },
 {
 "id": "z_玉磨かざれば器を成さず",
@@ -74773,6 +77287,23 @@
 "hint": ""
 },
 {
+"id": "y_大豆",
+"hyoki": "大豆",
+"yomi": "だいず",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 3,
+"theme": "ikimono",
+"tags": [
+"理科"
+],
+"sortKey": "だいず",
+"row": "た",
+"note": "",
+"hint": ""
+},
+{
 "id": "k144070",
 "hyoki": "大体",
 "yomi": "だいたい",
@@ -75312,6 +77843,36 @@
 "kind": "故事成語"
 },
 {
+"id": "y_ダチョウ",
+"hyoki": "ダチョウ",
+"yomi": "だちょう",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "だちょう",
+"row": "た",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_ダックスフンド",
+"hyoki": "ダックスフンド",
+"yomi": "だっくすふんど",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "だっくすふんど",
+"row": "た",
+"note": "",
+"hint": ""
+},
+{
 "id": "k148570",
 "hyoki": "だっこ",
 "yomi": "だっこ",
@@ -75557,6 +78118,36 @@
 "考える言葉"
 ],
 "sortKey": "だんけつ",
+"row": "た",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_だんごむし",
+"hyoki": "だんごむし",
+"yomi": "だんごむし",
+"alt": "",
+"pos": "名詞",
+"grade": 1,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "だんごむし",
+"row": "た",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_ダンサー",
+"hyoki": "ダンサー",
+"yomi": "だんさー",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 0,
+"theme": "hito",
+"tags": [],
+"sortKey": "だんさあ",
 "row": "た",
 "note": "",
 "hint": ""
@@ -75943,6 +78534,21 @@
 "theme": "ie",
 "tags": [],
 "sortKey": "ちいず",
+"row": "た",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_チーター",
+"hyoki": "チーター",
+"yomi": "ちーたー",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "ちいたあ",
 "row": "た",
 "note": "",
 "hint": ""
@@ -78543,6 +81149,51 @@
 "hint": ""
 },
 {
+"id": "y_チワワ",
+"hyoki": "チワワ",
+"yomi": "ちわわ",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "ちわわ",
+"row": "た",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_チンゲンサイ",
+"hyoki": "チンゲンサイ",
+"yomi": "ちんげんさい",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "ちんげんさい",
+"row": "た",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_チンパンジー",
+"hyoki": "チンパンジー",
+"yomi": "ちんぱんじー",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "ちんぱんじい",
+"row": "た",
+"note": "",
+"hint": ""
+},
+{
 "id": "k159180",
 "hyoki": "ちんぼつ",
 "yomi": "ちんぼつ",
@@ -79820,6 +82471,21 @@
 "kind": "慣用句"
 },
 {
+"id": "y_つた",
+"hyoki": "つた",
+"yomi": "つた",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "つた",
+"row": "た",
+"note": "",
+"hint": ""
+},
+{
 "id": "k161620",
 "hyoki": "伝う",
 "yomi": "つたう",
@@ -81040,6 +83706,23 @@
 "row": "た",
 "note": "漢字では「梅雨」",
 "hint": "同じ読みの別の語：つゆ"
+},
+{
+"id": "y_つゆくさ",
+"hyoki": "つゆくさ",
+"yomi": "つゆくさ",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [
+"理科"
+],
+"sortKey": "つゆくさ",
+"row": "た",
+"note": "",
+"hint": ""
 },
 {
 "id": "k163390",
@@ -83187,6 +85870,21 @@
 "kind": "故事成語"
 },
 {
+"id": "y_店員",
+"hyoki": "店員",
+"yomi": "てんいん",
+"alt": "",
+"pos": "名詞",
+"grade": 2,
+"kgrade": 3,
+"theme": "hito",
+"tags": [],
+"sortKey": "てんいん",
+"row": "た",
+"note": "",
+"hint": ""
+},
+{
 "id": "g_展開",
 "hyoki": "展開",
 "yomi": "てんかい",
@@ -83640,6 +86338,21 @@
 "hint": ""
 },
 {
+"id": "y_てんとうむし",
+"hyoki": "てんとうむし",
+"yomi": "てんとうむし",
+"alt": "",
+"pos": "名詞",
+"grade": 1,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "てんとうむし",
+"row": "た",
+"note": "",
+"hint": ""
+},
+{
 "id": "z_天に唾する",
 "hyoki": "天に唾する",
 "yomi": "てんにつばする",
@@ -83704,6 +86417,23 @@
 "hint": ""
 },
 {
+"id": "y_天王星",
+"hyoki": "天王星",
+"yomi": "てんのうせい",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 2,
+"theme": "shizen",
+"tags": [
+"理科"
+],
+"sortKey": "てんのうせい",
+"row": "た",
+"note": "",
+"hint": ""
+},
+{
 "id": "z_天は二物を与えず",
 "hyoki": "天は二物を与えず",
 "yomi": "てんはにぶつをあたえず",
@@ -83740,6 +86470,23 @@
 "note": "",
 "hint": "正しい意味＝人にたよらず努力する人を、天は助ける",
 "kind": "ことわざ"
+},
+{
+"id": "y_てんびん座",
+"hyoki": "てんびん座",
+"yomi": "てんびんざ",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 6,
+"theme": "shizen",
+"tags": [
+"理科"
+],
+"sortKey": "てんびんざ",
+"row": "た",
+"note": "",
+"hint": ""
 },
 {
 "id": "z_天秤にかける",
@@ -84012,6 +86759,21 @@
 "theme": "kotogara",
 "tags": [],
 "sortKey": "でこぼこ",
+"row": "た",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_デザイナー",
+"hyoki": "デザイナー",
+"yomi": "でざいなー",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "hito",
+"tags": [],
+"sortKey": "でざいなあ",
 "row": "た",
 "note": "",
 "hint": ""
@@ -84741,6 +87503,21 @@
 "kind": "慣用句"
 },
 {
+"id": "y_とうがらし",
+"hyoki": "とうがらし",
+"yomi": "とうがらし",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "とうがらし",
+"row": "た",
+"note": "",
+"hint": ""
+},
+{
 "id": "k171160",
 "hyoki": "とうき",
 "yomi": "とうき",
@@ -84820,6 +87597,21 @@
 "sortKey": "とうげ",
 "row": "た",
 "note": "漢字では「峠」",
+"hint": ""
+},
+{
+"id": "y_陶芸家",
+"hyoki": "陶芸家",
+"yomi": "とうげいか",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 7,
+"theme": "hito",
+"tags": [],
+"sortKey": "とうげいか",
+"row": "た",
+"note": "",
 "hint": ""
 },
 {
@@ -85638,6 +88430,21 @@
 "考える言葉"
 ],
 "sortKey": "とかく",
+"row": "た",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_とかげ",
+"hyoki": "とかげ",
+"yomi": "とかげ",
+"alt": "",
+"pos": "名詞",
+"grade": 2,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "とかげ",
 "row": "た",
 "note": "",
 "hint": ""
@@ -87968,6 +90775,21 @@
 "hint": ""
 },
 {
+"id": "y_トリマー",
+"hyoki": "トリマー",
+"yomi": "とりまー",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "hito",
+"tags": [],
+"sortKey": "とりまあ",
+"row": "た",
+"note": "",
+"hint": ""
+},
+{
 "id": "k179730",
 "hyoki": "取り巻く",
 "yomi": "とりまく",
@@ -88869,6 +91691,21 @@
 "kind": "故事成語"
 },
 {
+"id": "y_どくだみ",
+"hyoki": "どくだみ",
+"yomi": "どくだみ",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "どくだみ",
+"row": "た",
+"note": "",
+"hint": ""
+},
+{
 "id": "k175450",
 "hyoki": "独立",
 "yomi": "どくりつ",
@@ -88977,6 +91814,23 @@
 "算数"
 ],
 "sortKey": "どすうぶんぷひょう",
+"row": "た",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_土星",
+"hyoki": "土星",
+"yomi": "どせい",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 2,
+"theme": "shizen",
+"tags": [
+"理科"
+],
+"sortKey": "どせい",
 "row": "た",
 "note": "",
 "hint": ""
@@ -90249,6 +93103,23 @@
 "hint": ""
 },
 {
+"id": "y_流れ星",
+"hyoki": "流れ星",
+"yomi": "ながれぼし",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 3,
+"theme": "shizen",
+"tags": [
+"理科"
+],
+"sortKey": "ながれぼし",
+"row": "な",
+"note": "",
+"hint": ""
+},
+{
 "id": "k182000",
 "hyoki": "流れる",
 "yomi": "ながれる",
@@ -90695,6 +93566,36 @@
 "hint": ""
 },
 {
+"id": "y_なす",
+"hyoki": "なす",
+"yomi": "なす",
+"alt": "",
+"pos": "名詞",
+"grade": 2,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "なす",
+"row": "な",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_なずな",
+"hyoki": "なずな",
+"yomi": "なずな",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "なずな",
+"row": "な",
+"note": "",
+"hint": ""
+},
+{
 "id": "z_なせば成る",
 "hyoki": "なせば成る",
 "yomi": "なせばなる",
@@ -90850,6 +93751,23 @@
 "sortKey": "なつかしい",
 "row": "な",
 "note": "漢字では「懐かしい」",
+"hint": ""
+},
+{
+"id": "y_夏の大三角",
+"hyoki": "夏の大三角",
+"yomi": "なつのだいさんかく",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 2,
+"theme": "shizen",
+"tags": [
+"理科"
+],
+"sortKey": "なつのだいさんかく",
+"row": "な",
+"note": "",
 "hint": ""
 },
 {
@@ -91209,6 +94127,21 @@
 "sortKey": "なまける",
 "row": "な",
 "note": "漢字では「怠ける」",
+"hint": ""
+},
+{
+"id": "y_なまこ",
+"hyoki": "なまこ",
+"yomi": "なまこ",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "なまこ",
+"row": "な",
+"note": "",
 "hint": ""
 },
 {
@@ -91908,6 +94841,21 @@
 "sortKey": "なん",
 "row": "な",
 "note": "漢字では「何」",
+"hint": ""
+},
+{
+"id": "y_南極",
+"hyoki": "南極",
+"yomi": "なんきょく",
+"alt": "",
+"pos": "名詞",
+"grade": 6,
+"kgrade": 4,
+"theme": "shizen",
+"tags": [],
+"sortKey": "なんきょく",
+"row": "な",
+"note": "",
 "hint": ""
 },
 {
@@ -92999,6 +95947,23 @@
 "hint": ""
 },
 {
+"id": "y_日食",
+"hyoki": "日食",
+"yomi": "にっしょく",
+"alt": "",
+"pos": "名詞",
+"grade": 6,
+"kgrade": 2,
+"theme": "shizen",
+"tags": [
+"理科"
+],
+"sortKey": "にっしょく",
+"row": "な",
+"note": "",
+"hint": ""
+},
+{
 "id": "z_日進月歩",
 "hyoki": "日進月歩",
 "yomi": "にっしんげっぽ",
@@ -93413,6 +96378,23 @@
 "hint": ""
 },
 {
+"id": "y_乳製品",
+"hyoki": "乳製品",
+"yomi": "にゅうせいひん",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 6,
+"theme": "ie",
+"tags": [
+"家庭"
+],
+"sortKey": "にゅうせいひん",
+"row": "な",
+"note": "",
+"hint": ""
+},
+{
 "id": "k188030",
 "hyoki": "入道雲",
 "yomi": "にゅうどうぐも",
@@ -93746,6 +96728,21 @@
 "theme": "kazu",
 "tags": [],
 "sortKey": "にんずう",
+"row": "な",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_にんにく",
+"hyoki": "にんにく",
+"yomi": "にんにく",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "にんにく",
 "row": "な",
 "note": "",
 "hint": ""
@@ -94636,6 +97633,21 @@
 "kind": "慣用句"
 },
 {
+"id": "y_ねこやなぎ",
+"hyoki": "ねこやなぎ",
+"yomi": "ねこやなぎ",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "ねこやなぎ",
+"row": "な",
+"note": "",
+"hint": ""
+},
+{
 "id": "k190230",
 "hyoki": "ねころぶ",
 "yomi": "ねころぶ",
@@ -94866,6 +97878,21 @@
 "theme": "shizen",
 "tags": [],
 "sortKey": "ねったい",
+"row": "な",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_熱帯魚",
+"hyoki": "熱帯魚",
+"yomi": "ねったいぎょ",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 4,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "ねったいぎょ",
 "row": "な",
 "note": "",
 "hint": ""
@@ -96889,6 +99916,21 @@
 "hint": ""
 },
 {
+"id": "y_歯医者",
+"hyoki": "歯医者",
+"yomi": "はいしゃ",
+"alt": "",
+"pos": "名詞",
+"grade": 2,
+"kgrade": 3,
+"theme": "hito",
+"tags": [],
+"sortKey": "はいしゃ",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
 "id": "g_排出",
 "hyoki": "排出",
 "yomi": "はいしゅつ",
@@ -96952,6 +99994,21 @@
 "theme": "hito",
 "tags": [],
 "sortKey": "はいたつ",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_俳優",
+"hyoki": "俳優",
+"yomi": "はいゆう",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 6,
+"theme": "hito",
+"tags": [],
+"sortKey": "はいゆう",
 "row": "は",
 "note": "",
 "hint": ""
@@ -97422,6 +100479,21 @@
 "hint": "同じ読みの別の語：はく／はく／拍"
 },
 {
+"id": "y_白菜",
+"hyoki": "白菜",
+"yomi": "はくさい",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 4,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "はくさい",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
 "id": "z_白紙に戻す",
 "hyoki": "白紙に戻す",
 "yomi": "はくしにもどす",
@@ -97504,6 +100576,23 @@
 "theme": "ikimono",
 "tags": [],
 "sortKey": "はくちょう",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_はくちょう座",
+"hyoki": "はくちょう座",
+"yomi": "はくちょうざ",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 6,
+"theme": "shizen",
+"tags": [
+"理科"
+],
+"sortKey": "はくちょうざ",
 "row": "は",
 "note": "",
 "hint": ""
@@ -97739,6 +100828,21 @@
 "theme": "kotogara",
 "tags": [],
 "sortKey": "はこぶ",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_はこべ",
+"hyoki": "はこべ",
+"yomi": "はこべ",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "はこべ",
 "row": "は",
 "note": "",
 "hint": ""
@@ -100299,6 +103403,21 @@
 "hint": ""
 },
 {
+"id": "y_ハムスター",
+"hyoki": "ハムスター",
+"yomi": "はむすたー",
+"alt": "",
+"pos": "名詞",
+"grade": 2,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "はむすたあ",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
 "id": "k202310",
 "hyoki": "はめる",
 "yomi": "はめる",
@@ -101058,6 +104177,21 @@
 "hint": ""
 },
 {
+"id": "y_はりねずみ",
+"hyoki": "はりねずみ",
+"yomi": "はりねずみ",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "はりねずみ",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
 "id": "z_針の穴から天を覗く",
 "hyoki": "針の穴から天を覗く",
 "yomi": "はりのあなからてんをのぞく",
@@ -101185,6 +104319,23 @@
 "theme": "jikan",
 "tags": [],
 "sortKey": "はるさき",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_春の大三角",
+"hyoki": "春の大三角",
+"yomi": "はるのだいさんかく",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 2,
+"theme": "shizen",
+"tags": [
+"理科"
+],
+"sortKey": "はるのだいさんかく",
 "row": "は",
 "note": "",
 "hint": ""
@@ -102098,6 +105249,21 @@
 "hint": ""
 },
 {
+"id": "y_バスガイド",
+"hyoki": "バスガイド",
+"yomi": "ばすがいど",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "hito",
+"tags": [],
+"sortKey": "ばすがいど",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
 "id": "g_バスケットボール",
 "hyoki": "バスケットボール",
 "yomi": "ばすけっとぼーる",
@@ -102157,6 +105323,21 @@
 "theme": "kotogara",
 "tags": [],
 "sortKey": "ばたばた",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_ばった",
+"hyoki": "ばった",
+"yomi": "ばった",
+"alt": "",
+"pos": "名詞",
+"grade": 1,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "ばった",
 "row": "は",
 "note": "",
 "hint": ""
@@ -102559,6 +105740,36 @@
 "hint": ""
 },
 {
+"id": "y_パイナップル",
+"hyoki": "パイナップル",
+"yomi": "ぱいなっぷる",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "ぱいなっぷる",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_パイロット",
+"hyoki": "パイロット",
+"yomi": "ぱいろっと",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 0,
+"theme": "hito",
+"tags": [],
+"sortKey": "ぱいろっと",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
 "id": "g_パス",
 "hyoki": "パス",
 "yomi": "ぱす",
@@ -102589,6 +105800,21 @@
 "情報"
 ],
 "sortKey": "ぱすわあど",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_パセリ",
+"hyoki": "パセリ",
+"yomi": "ぱせり",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "ぱせり",
 "row": "は",
 "note": "",
 "hint": ""
@@ -102641,6 +105867,21 @@
 "hint": ""
 },
 {
+"id": "y_パティシエ",
+"hyoki": "パティシエ",
+"yomi": "ぱてぃしえ",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "hito",
+"tags": [],
+"sortKey": "ぱてぃしえ",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
 "id": "k203300",
 "hyoki": "ぱらぱら",
 "yomi": "ぱらぱら",
@@ -102683,6 +105924,51 @@
 "theme": "ie",
 "tags": [],
 "sortKey": "ぱん",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_パン職人",
+"hyoki": "パン職人",
+"yomi": "ぱんしょくにん",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 5,
+"theme": "hito",
+"tags": [],
+"sortKey": "ぱんしょくにん",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_パンジー",
+"hyoki": "パンジー",
+"yomi": "ぱんじー",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "ぱんじい",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_パンダ",
+"hyoki": "パンダ",
+"yomi": "ぱんだ",
+"alt": "",
+"pos": "名詞",
+"grade": 2,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "ぱんだ",
 "row": "は",
 "note": "",
 "hint": ""
@@ -102926,6 +106212,21 @@
 "theme": "basho",
 "tags": [],
 "sortKey": "ひがし",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_ひがんばな",
+"hyoki": "ひがんばな",
+"yomi": "ひがんばな",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "ひがんばな",
 "row": "は",
 "note": "",
 "hint": ""
@@ -104280,6 +107581,21 @@
 "hint": ""
 },
 {
+"id": "y_ひとで",
+"hyoki": "ひとで",
+"yomi": "ひとで",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "ひとで",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
 "id": "k210790",
 "hyoki": "一通り",
 "yomi": "ひととおり",
@@ -105361,6 +108677,21 @@
 "hint": ""
 },
 {
+"id": "y_ヒヤシンス",
+"hyoki": "ヒヤシンス",
+"yomi": "ひやしんす",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "ひやしんす",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
 "id": "k212440",
 "hyoki": "冷やす",
 "yomi": "ひやす",
@@ -105873,6 +109204,21 @@
 "theme": "kotogara",
 "tags": [],
 "sortKey": "ひらひら",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_ひらめ",
+"hyoki": "ひらめ",
+"yomi": "ひらめ",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "ひらめ",
 "row": "は",
 "note": "",
 "hint": ""
@@ -106532,6 +109878,21 @@
 "hint": ""
 },
 {
+"id": "y_美容師",
+"hyoki": "美容師",
+"yomi": "びようし",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 5,
+"theme": "hito",
+"tags": [],
+"sortKey": "びようし",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
 "id": "k213890",
 "hyoki": "びりびり",
 "yomi": "びりびり",
@@ -106696,6 +110057,21 @@
 "theme": "shakai",
 "tags": [],
 "sortKey": "ぴいぴい",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_ピーマン",
+"hyoki": "ピーマン",
+"yomi": "ぴーまん",
+"alt": "",
+"pos": "名詞",
+"grade": 2,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "ぴいまん",
 "row": "は",
 "note": "",
 "hint": ""
@@ -107111,6 +110487,21 @@
 "hint": ""
 },
 {
+"id": "y_フェレット",
+"hyoki": "フェレット",
+"yomi": "ふぇれっと",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "ふぇれっと",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
 "id": "k216010",
 "hyoki": "笛",
 "yomi": "ふえ",
@@ -107268,6 +110659,21 @@
 "theme": "shizen",
 "tags": [],
 "sortKey": "ふかふか",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_ふき",
+"hyoki": "ふき",
+"yomi": "ふき",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "ふき",
 "row": "は",
 "note": "",
 "hint": ""
@@ -107589,6 +110995,21 @@
 "hint": ""
 },
 {
+"id": "y_ふくじゅそう",
+"hyoki": "ふくじゅそう",
+"yomi": "ふくじゅそう",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "ふくじゅそう",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
 "id": "z_覆水盆に返らず",
 "hyoki": "覆水盆に返らず",
 "yomi": "ふくすいぼんにかえらず",
@@ -107742,6 +111163,21 @@
 "theme": "ikimono",
 "tags": [],
 "sortKey": "ふくろう",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_ふぐ",
+"hyoki": "ふぐ",
+"yomi": "ふぐ",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "ふぐ",
 "row": "は",
 "note": "",
 "hint": ""
@@ -108059,6 +111495,21 @@
 "hint": ""
 },
 {
+"id": "y_ふじ",
+"hyoki": "ふじ",
+"yomi": "ふじ",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "ふじ",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
 "id": "k218410",
 "hyoki": "不十分",
 "yomi": "ふじゅうぶん",
@@ -108225,6 +111676,23 @@
 "theme": "mono",
 "tags": [],
 "sortKey": "ふた",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_ふたご座",
+"hyoki": "ふたご座",
+"yomi": "ふたござ",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 6,
+"theme": "shizen",
+"tags": [
+"理科"
+],
+"sortKey": "ふたござ",
 "row": "は",
 "note": "",
 "hint": ""
@@ -108981,6 +112449,23 @@
 "hint": ""
 },
 {
+"id": "y_冬の大三角",
+"hyoki": "冬の大三角",
+"yomi": "ふゆのだいさんかく",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 2,
+"theme": "shizen",
+"tags": [
+"理科"
+],
+"sortKey": "ふゆのだいさんかく",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
 "id": "k221260",
 "hyoki": "冬休み",
 "yomi": "ふゆやすみ",
@@ -109030,6 +112515,21 @@
 "note": "",
 "hint": "",
 "kind": "四字熟語"
+},
+{
+"id": "y_フラミンゴ",
+"hyoki": "フラミンゴ",
+"yomi": "ふらみんご",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "ふらみんご",
+"row": "は",
+"note": "",
+"hint": ""
 },
 {
 "id": "k221650",
@@ -110044,6 +113544,23 @@
 "hint": ""
 },
 {
+"id": "y_ブラックホール",
+"hyoki": "ブラックホール",
+"yomi": "ぶらっくほーる",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 0,
+"theme": "shizen",
+"tags": [
+"理科"
+],
+"sortKey": "ぶらっくほおる",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
 "id": "k221580",
 "hyoki": "ぶらぶら",
 "yomi": "ぶらぶら",
@@ -110074,6 +113591,21 @@
 "hint": ""
 },
 {
+"id": "y_ぶり",
+"hyoki": "ぶり",
+"yomi": "ぶり",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "ぶり",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
 "id": "k221830",
 "hyoki": "ブリキ",
 "yomi": "ぶりき",
@@ -110084,6 +113616,21 @@
 "theme": "mono",
 "tags": [],
 "sortKey": "ぶりき",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_ブルドッグ",
+"hyoki": "ブルドッグ",
+"yomi": "ぶるどっぐ",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "ぶるどっぐ",
 "row": "は",
 "note": "",
 "hint": ""
@@ -110131,6 +113678,21 @@
 "音楽"
 ],
 "sortKey": "ぶれす",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_ブロッコリー",
+"hyoki": "ブロッコリー",
+"yomi": "ぶろっこりー",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "ぶろっこりい",
 "row": "は",
 "note": "",
 "hint": ""
@@ -110385,6 +113947,21 @@
 "hint": ""
 },
 {
+"id": "y_文鳥",
+"hyoki": "文鳥",
+"yomi": "ぶんちょう",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 2,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "ぶんちょう",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
 "id": "g_文鎮",
 "hyoki": "文鎮",
 "yomi": "ぶんちん",
@@ -110584,6 +114161,21 @@
 "考える言葉"
 ],
 "sortKey": "ぶんるい",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_プードル",
+"hyoki": "プードル",
+"yomi": "ぷーどる",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "ぷうどる",
 "row": "は",
 "note": "",
 "hint": ""
@@ -111358,6 +114950,23 @@
 "hint": ""
 },
 {
+"id": "y_へちま",
+"hyoki": "へちま",
+"yomi": "へちま",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [
+"理科"
+],
+"sortKey": "へちま",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
 "id": "k225520",
 "hyoki": "へび",
 "yomi": "へび",
@@ -111587,6 +115196,21 @@
 "hint": ""
 },
 {
+"id": "y_編集者",
+"hyoki": "編集者",
+"yomi": "へんしゅうしゃ",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 5,
+"theme": "hito",
+"tags": [],
+"sortKey": "へんしゅうしゃ",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
 "id": "k226200",
 "hyoki": "返事",
 "yomi": "へんじ",
@@ -111709,6 +115333,21 @@
 "hint": ""
 },
 {
+"id": "y_弁護士",
+"hyoki": "弁護士",
+"yomi": "べんごし",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 5,
+"theme": "hito",
+"tags": [],
+"sortKey": "べんごし",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
 "id": "k226280",
 "hyoki": "便所",
 "yomi": "べんじょ",
@@ -111803,6 +115442,23 @@
 "hint": ""
 },
 {
+"id": "y_ペガスス座",
+"hyoki": "ペガスス座",
+"yomi": "ぺがすすざ",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 6,
+"theme": "shizen",
+"tags": [
+"理科"
+],
+"sortKey": "ぺがすすざ",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
 "id": "k225060",
 "hyoki": "ペダル",
 "yomi": "ぺだる",
@@ -111818,6 +115474,21 @@
 "hint": ""
 },
 {
+"id": "y_ペット",
+"hyoki": "ペット",
+"yomi": "ぺっと",
+"alt": "",
+"pos": "名詞",
+"grade": 2,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "ぺっと",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
 "id": "t_ペットボトル",
 "hyoki": "ペットボトル",
 "yomi": "ぺっとぼとる",
@@ -111828,6 +115499,23 @@
 "theme": "kurashi",
 "tags": [],
 "sortKey": "ぺっとぼとる",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_ペルセウス座",
+"hyoki": "ペルセウス座",
+"yomi": "ぺるせうすざ",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 6,
+"theme": "shizen",
+"tags": [
+"理科"
+],
+"sortKey": "ぺるせうすざ",
 "row": "は",
 "note": "",
 "hint": ""
@@ -111858,6 +115546,21 @@
 "theme": "mono",
 "tags": [],
 "sortKey": "ぺんき",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_ペンギン",
+"hyoki": "ペンギン",
+"yomi": "ぺんぎん",
+"alt": "",
+"pos": "名詞",
+"grade": 2,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "ぺんぎん",
 "row": "は",
 "note": "",
 "hint": ""
@@ -112185,6 +115888,23 @@
 "theme": "ie",
 "tags": [],
 "sortKey": "ほうせき",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_ほうせんか",
+"hyoki": "ほうせんか",
+"yomi": "ほうせんか",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [
+"理科"
+],
+"sortKey": "ほうせんか",
 "row": "は",
 "note": "",
 "hint": ""
@@ -112670,6 +116390,23 @@
 "hint": ""
 },
 {
+"id": "y_北斗七星",
+"hyoki": "北斗七星",
+"yomi": "ほくとしちせい",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 7,
+"theme": "shizen",
+"tags": [
+"理科"
+],
+"sortKey": "ほくとしちせい",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
 "id": "k230090",
 "hyoki": "ほくほく",
 "yomi": "ほくほく",
@@ -112728,6 +116465,21 @@
 "row": "は",
 "note": "",
 "hint": "同じ読みの別の語：保健"
+},
+{
+"id": "y_保健師",
+"hyoki": "保健師",
+"yomi": "ほけんし",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 5,
+"theme": "hito",
+"tags": [],
+"sortKey": "ほけんし",
+"row": "は",
+"note": "",
+"hint": ""
 },
 {
 "id": "g_保健室",
@@ -113177,6 +116929,21 @@
 "note": "",
 "hint": "",
 "kind": "ことわざ"
+},
+{
+"id": "y_ほとけのざ",
+"hyoki": "ほとけのざ",
+"yomi": "ほとけのざ",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "ほとけのざ",
+"row": "は",
+"note": "",
+"hint": ""
 },
 {
 "id": "k231790",
@@ -113859,6 +117626,21 @@
 "theme": "shakai",
 "tags": [],
 "sortKey": "ほんや",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_翻訳家",
+"hyoki": "翻訳家",
+"yomi": "ほんやくか",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 7,
+"theme": "hito",
+"tags": [],
+"sortKey": "ほんやくか",
 "row": "は",
 "note": "",
 "hint": ""
@@ -115713,7 +119495,22 @@
 "sortKey": "ます",
 "row": "ま",
 "note": "",
-"hint": ""
+"hint": "同じ読みの別の語：ます"
+},
+{
+"id": "y_ます",
+"hyoki": "ます",
+"yomi": "ます",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "ます",
+"row": "ま",
+"note": "",
+"hint": "同じ読みの別の語：増す"
 },
 {
 "id": "t_マスク",
@@ -116289,6 +120086,21 @@
 "hint": ""
 },
 {
+"id": "y_マッシュルーム",
+"hyoki": "マッシュルーム",
+"yomi": "まっしゅるーむ",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "まっしゅるうむ",
+"row": "ま",
+"note": "",
+"hint": ""
+},
+{
 "id": "k236340",
 "hyoki": "真っ白",
 "yomi": "まっしろ",
@@ -116430,6 +120242,21 @@
 "row": "ま",
 "note": "",
 "hint": "同じ読みの別の語：待つ"
+},
+{
+"id": "y_まつたけ",
+"hyoki": "まつたけ",
+"yomi": "まつたけ",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "まつたけ",
+"row": "ま",
+"note": "",
+"hint": ""
 },
 {
 "id": "k236510",
@@ -117085,6 +120912,21 @@
 "hint": ""
 },
 {
+"id": "y_まむし",
+"hyoki": "まむし",
+"yomi": "まむし",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "まむし",
+"row": "ま",
+"note": "",
+"hint": ""
+},
+{
 "id": "k237480",
 "hyoki": "豆",
 "yomi": "まめ",
@@ -117530,6 +121372,21 @@
 "hint": ""
 },
 {
+"id": "y_漫画家",
+"hyoki": "漫画家",
+"yomi": "まんがか",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 7,
+"theme": "hito",
+"tags": [],
+"sortKey": "まんがか",
+"row": "ま",
+"note": "",
+"hint": ""
+},
+{
 "id": "g_満月",
 "hyoki": "満月",
 "yomi": "まんげつ",
@@ -117542,6 +121399,21 @@
 "理科"
 ],
 "sortKey": "まんげつ",
+"row": "ま",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_マンゴー",
+"hyoki": "マンゴー",
+"yomi": "まんごー",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "まんごお",
 "row": "ま",
 "note": "",
 "hint": ""
@@ -117653,6 +121525,21 @@
 "theme": "mono",
 "tags": [],
 "sortKey": "まんねんひつ",
+"row": "ま",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_まんぼう",
+"hyoki": "まんぼう",
+"yomi": "まんぼう",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "まんぼう",
 "row": "ま",
 "note": "",
 "hint": ""
@@ -118463,6 +122350,23 @@
 "hint": ""
 },
 {
+"id": "y_みずがめ座",
+"hyoki": "みずがめ座",
+"yomi": "みずがめざ",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 6,
+"theme": "shizen",
+"tags": [
+"理科"
+],
+"sortKey": "みずがめざ",
+"row": "ま",
+"note": "",
+"hint": ""
+},
+{
 "id": "z_水清ければ魚棲まず",
 "hyoki": "水清ければ魚棲まず",
 "yomi": "みずきよければうおすまず",
@@ -118635,6 +122539,21 @@
 "note": "",
 "hint": "",
 "kind": "ことわざ"
+},
+{
+"id": "y_みずばしょう",
+"hyoki": "みずばしょう",
+"yomi": "みずばしょう",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "みずばしょう",
+"row": "ま",
+"note": "",
+"hint": ""
 },
 {
 "id": "k240470",
@@ -119274,6 +123193,21 @@
 "kind": "ことわざ"
 },
 {
+"id": "y_みつば",
+"hyoki": "みつば",
+"yomi": "みつば",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "みつば",
+"row": "ま",
+"note": "",
+"hint": ""
+},
+{
 "id": "k241530",
 "hyoki": "みつばち",
 "yomi": "みつばち",
@@ -119429,6 +123363,21 @@
 "theme": "shizen",
 "tags": [],
 "sortKey": "みどりいろ",
+"row": "ま",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_みどりむし",
+"hyoki": "みどりむし",
+"yomi": "みどりむし",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "みどりむし",
 "row": "ま",
 "note": "",
 "hint": ""
@@ -119769,6 +123718,21 @@
 "hint": ""
 },
 {
+"id": "y_みのむし",
+"hyoki": "みのむし",
+"yomi": "みのむし",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "みのむし",
+"row": "ま",
+"note": "",
+"hint": ""
+},
+{
 "id": "k242170",
 "hyoki": "実り",
 "yomi": "みのり",
@@ -120095,6 +124059,21 @@
 "note": "",
 "hint": "",
 "kind": "慣用句"
+},
+{
+"id": "y_みみず",
+"hyoki": "みみず",
+"yomi": "みみず",
+"alt": "",
+"pos": "名詞",
+"grade": 2,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "みみず",
+"row": "ま",
+"note": "",
+"hint": ""
 },
 {
 "id": "z_耳にする",
@@ -120443,6 +124422,21 @@
 "row": "ま",
 "note": "",
 "hint": "福岡県の市。筑豊地域。筑豊地域。"
+},
+{
+"id": "y_ミュージシャン",
+"hyoki": "ミュージシャン",
+"yomi": "みゅーじしゃん",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "hito",
+"tags": [],
+"sortKey": "みゅうじしゃん",
+"row": "ま",
+"note": "",
+"hint": ""
 },
 {
 "id": "a_ミュート",
@@ -120906,6 +124900,21 @@
 "国語"
 ],
 "sortKey": "むかしばなし",
+"row": "ま",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_むかで",
+"hyoki": "むかで",
+"yomi": "むかで",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "むかで",
 "row": "ま",
 "note": "",
 "hint": ""
@@ -122116,6 +126125,23 @@
 "hint": ""
 },
 {
+"id": "y_むらさきつゆくさ",
+"hyoki": "むらさきつゆくさ",
+"yomi": "むらさきつゆくさ",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [
+"理科"
+],
+"sortKey": "むらさきつゆくさ",
+"row": "ま",
+"note": "",
+"hint": ""
+},
+{
 "id": "k245850",
 "hyoki": "村外れ",
 "yomi": "むらはずれ",
@@ -122308,6 +126334,23 @@
 "row": "ま",
 "note": "",
 "hint": "同じ読みの別の語：名"
+},
+{
+"id": "y_冥王星",
+"hyoki": "冥王星",
+"yomi": "めいおうせい",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 7,
+"theme": "shizen",
+"tags": [
+"理科"
+],
+"sortKey": "めいおうせい",
+"row": "ま",
+"note": "",
+"hint": ""
 },
 {
 "id": "z_明鏡止水",
@@ -123688,6 +127731,21 @@
 "hint": ""
 },
 {
+"id": "y_メロン",
+"hyoki": "メロン",
+"yomi": "めろん",
+"alt": "",
+"pos": "名詞",
+"grade": 2,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "めろん",
+"row": "ま",
+"note": "",
+"hint": ""
+},
+{
 "id": "z_目を疑う",
 "hyoki": "目を疑う",
 "yomi": "めをうたがう",
@@ -124345,6 +128403,23 @@
 "hint": ""
 },
 {
+"id": "y_木星",
+"hyoki": "木星",
+"yomi": "もくせい",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 2,
+"theme": "shizen",
+"tags": [
+"理科"
+],
+"sortKey": "もくせい",
+"row": "ま",
+"note": "",
+"hint": ""
+},
+{
 "id": "k249580",
 "hyoki": "目的",
 "yomi": "もくてき",
@@ -124442,6 +128517,21 @@
 "hint": ""
 },
 {
+"id": "y_もくれん",
+"hyoki": "もくれん",
+"yomi": "もくれん",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "もくれん",
+"row": "ま",
+"note": "",
+"hint": ""
+},
+{
 "id": "k249770",
 "hyoki": "目録",
 "yomi": "もくろく",
@@ -124467,6 +128557,21 @@
 "theme": "kurashi",
 "tags": [],
 "sortKey": "もぐもぐ",
+"row": "ま",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_もぐら",
+"hyoki": "もぐら",
+"yomi": "もぐら",
+"alt": "",
+"pos": "名詞",
+"grade": 2,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "もぐら",
 "row": "ま",
 "note": "",
 "hint": ""
@@ -125705,6 +129810,21 @@
 "hint": "同じ読みの別の語：盛る"
 },
 {
+"id": "y_モルモット",
+"hyoki": "モルモット",
+"yomi": "もるもっと",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "もるもっと",
+"row": "ま",
+"note": "",
+"hint": ""
+},
+{
 "id": "k251830",
 "hyoki": "もれる",
 "yomi": "もれる",
@@ -126036,6 +130156,23 @@
 "hint": ""
 },
 {
+"id": "y_やぎ座",
+"hyoki": "やぎ座",
+"yomi": "やぎざ",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 6,
+"theme": "shizen",
+"tags": [
+"理科"
+],
+"sortKey": "やぎざ",
+"row": "や",
+"note": "",
+"hint": ""
+},
+{
 "id": "k252770",
 "hyoki": "焼く",
 "yomi": "やく",
@@ -126095,6 +130232,21 @@
 "theme": "hito",
 "tags": [],
 "sortKey": "やくいん",
+"row": "や",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_薬剤師",
+"hyoki": "薬剤師",
+"yomi": "やくざいし",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 7,
+"theme": "hito",
+"tags": [],
+"sortKey": "やくざいし",
 "row": "や",
 "note": "",
 "hint": ""
@@ -126770,6 +130922,21 @@
 "hint": ""
 },
 {
+"id": "y_やどかり",
+"hyoki": "やどかり",
+"yomi": "やどかり",
+"alt": "",
+"pos": "名詞",
+"grade": 2,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "やどかり",
+"row": "や",
+"note": "",
+"hint": ""
+},
+{
 "id": "k254130",
 "hyoki": "宿屋",
 "yomi": "やどや",
@@ -127236,6 +131403,21 @@
 "hint": ""
 },
 {
+"id": "y_やまぶき",
+"hyoki": "やまぶき",
+"yomi": "やまぶき",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "やまぶき",
+"row": "や",
+"note": "",
+"hint": ""
+},
+{
 "id": "k254870",
 "hyoki": "山道",
 "yomi": "やまみち",
@@ -127382,6 +131564,21 @@
 "theme": "kotogara",
 "tags": [],
 "sortKey": "やめる",
+"row": "や",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_やもり",
+"hyoki": "やもり",
+"yomi": "やもり",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "やもり",
 "row": "や",
 "note": "",
 "hint": ""
@@ -128341,6 +132538,21 @@
 "hint": ""
 },
 {
+"id": "y_ゆきやなぎ",
+"hyoki": "ゆきやなぎ",
+"yomi": "ゆきやなぎ",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "ゆきやなぎ",
+"row": "や",
+"note": "",
+"hint": ""
+},
+{
 "id": "k257500",
 "hyoki": "ゆく",
 "yomi": "ゆく",
@@ -128492,6 +132704,21 @@
 "sortKey": "ゆする",
 "row": "や",
 "note": "漢字では「揺する」",
+"hint": ""
+},
+{
+"id": "y_ゆず",
+"hyoki": "ゆず",
+"yomi": "ゆず",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "ゆず",
+"row": "や",
+"note": "",
 "hint": ""
 },
 {
@@ -130621,6 +134848,21 @@
 "hint": ""
 },
 {
+"id": "y_よもぎ",
+"hyoki": "よもぎ",
+"yomi": "よもぎ",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "よもぎ",
+"row": "や",
+"note": "",
+"hint": ""
+},
+{
 "id": "k262480",
 "hyoki": "予約",
 "yomi": "よやく",
@@ -131065,6 +135307,21 @@
 "kind": "ことわざ"
 },
 {
+"id": "y_落語家",
+"hyoki": "落語家",
+"yomi": "らくごか",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 3,
+"theme": "hito",
+"tags": [],
+"sortKey": "らくごか",
+"row": "ら",
+"note": "",
+"hint": ""
+},
+{
 "id": "k263580",
 "hyoki": "らくだ",
 "yomi": "らくだ",
@@ -131146,6 +135403,36 @@
 "note": "",
 "hint": "",
 "kind": "慣用句"
+},
+{
+"id": "y_らっかせい",
+"hyoki": "らっかせい",
+"yomi": "らっかせい",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "らっかせい",
+"row": "ら",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_ラッコ",
+"hyoki": "ラッコ",
+"yomi": "らっこ",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "らっこ",
+"row": "ら",
+"note": "",
+"hint": ""
 },
 {
 "id": "k263940",
@@ -131794,6 +136081,23 @@
 "hint": ""
 },
 {
+"id": "y_流星群",
+"hyoki": "流星群",
+"yomi": "りゅうせいぐん",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 4,
+"theme": "shizen",
+"tags": [
+"理科"
+],
+"sortKey": "りゅうせいぐん",
+"row": "ら",
+"note": "",
+"hint": ""
+},
+{
 "id": "z_竜頭蛇尾",
 "hyoki": "竜頭蛇尾",
 "yomi": "りゅうとうだび",
@@ -132115,6 +136419,21 @@
 "hint": ""
 },
 {
+"id": "y_料理人",
+"hyoki": "料理人",
+"yomi": "りょうりにん",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 4,
+"theme": "hito",
+"tags": [],
+"sortKey": "りょうりにん",
+"row": "ら",
+"note": "",
+"hint": ""
+},
+{
 "id": "k266690",
 "hyoki": "旅館",
 "yomi": "りょかん",
@@ -132192,6 +136511,21 @@
 "hint": ""
 },
 {
+"id": "y_理容師",
+"hyoki": "理容師",
+"yomi": "りようし",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 5,
+"theme": "hito",
+"tags": [],
+"sortKey": "りようし",
+"row": "ら",
+"note": "",
+"hint": ""
+},
+{
 "id": "k266860",
 "hyoki": "リレー",
 "yomi": "りれー",
@@ -132262,6 +136596,23 @@
 "note": "",
 "hint": "",
 "kind": "四字熟語"
+},
+{
+"id": "y_林業",
+"hyoki": "林業",
+"yomi": "りんぎょう",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 3,
+"theme": "shakai",
+"tags": [
+"社会"
+],
+"sortKey": "りんぎょう",
+"row": "ら",
+"note": "",
+"hint": ""
 },
 {
 "id": "a_リンク",
@@ -132728,6 +137079,21 @@
 "hint": ""
 },
 {
+"id": "y_レタス",
+"hyoki": "レタス",
+"yomi": "れたす",
+"alt": "",
+"pos": "名詞",
+"grade": 3,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "れたす",
+"row": "ら",
+"note": "",
+"hint": ""
+},
+{
 "id": "k268250",
 "hyoki": "列車",
 "yomi": "れっしゃ",
@@ -132758,6 +137124,21 @@
 "hint": ""
 },
 {
+"id": "y_レモン",
+"hyoki": "レモン",
+"yomi": "れもん",
+"alt": "",
+"pos": "名詞",
+"grade": 2,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "れもん",
+"row": "ら",
+"note": "",
+"hint": ""
+},
+{
 "id": "k268470",
 "hyoki": "れんが",
 "yomi": "れんが",
@@ -132783,6 +137164,21 @@
 "theme": "ikimono",
 "tags": [],
 "sortKey": "れんげ",
+"row": "ら",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_れんこん",
+"hyoki": "れんこん",
+"yomi": "れんこん",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "れんこん",
 "row": "ら",
 "note": "",
 "hint": ""
@@ -133862,6 +138258,23 @@
 "hint": "同じ読みの別の語：わく／わく"
 },
 {
+"id": "y_惑星",
+"hyoki": "惑星",
+"yomi": "わくせい",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 7,
+"theme": "shizen",
+"tags": [
+"理科"
+],
+"sortKey": "わくせい",
+"row": "わ",
+"note": "",
+"hint": ""
+},
+{
 "id": "t_ワクチン",
 "hyoki": "ワクチン",
 "yomi": "わくちん",
@@ -133961,6 +138374,21 @@
 "hint": ""
 },
 {
+"id": "y_わさび",
+"hyoki": "わさび",
+"yomi": "わさび",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "わさび",
+"row": "わ",
+"note": "",
+"hint": ""
+},
+{
 "id": "k271000",
 "hyoki": "わざと",
 "yomi": "わざと",
@@ -134023,6 +138451,23 @@
 "row": "わ",
 "note": "",
 "hint": "同じ読みの別の語：わし"
+},
+{
+"id": "y_わし座",
+"hyoki": "わし座",
+"yomi": "わしざ",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 6,
+"theme": "shizen",
+"tags": [
+"理科"
+],
+"sortKey": "わしざ",
+"row": "わ",
+"note": "",
+"hint": ""
 },
 {
 "id": "z_和して同ぜず",
@@ -134259,6 +138704,21 @@
 "theme": "kokoro",
 "tags": [],
 "sortKey": "わな",
+"row": "わ",
+"note": "",
+"hint": ""
+},
+{
+"id": "y_わに",
+"hyoki": "わに",
+"yomi": "わに",
+"alt": "",
+"pos": "名詞",
+"grade": 2,
+"kgrade": 0,
+"theme": "ikimono",
+"tags": [],
+"sortKey": "わに",
 "row": "わ",
 "note": "",
 "hint": ""

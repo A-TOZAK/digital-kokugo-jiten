@@ -34,14 +34,10 @@
   width: 42px; height: 42px; border-radius: 50%; font-size: 1.4rem; color: var(--ink-soft);
 }
 .clear:hover { background: var(--paper); color: var(--ink); }
-.hint { margin-top: 16px; font-size: 0.92rem; color: var(--ink-soft); word-break: auto-phrase; text-wrap: balance; }
-.tries { margin-top: 10px; font-size: 0.9rem; color: var(--ink-soft); }
-.tries button { color: var(--ai); text-decoration: underline; text-underline-offset: 3px; margin: 0 6px; }
 
 /* 打ちはじめたら、題を小さくして上へ */
 .search-page.has-query .hero { padding-top: 10px; text-align: left; }
 .search-page.has-query .title { font-size: 1.05rem; letter-spacing: 0.1em; margin-bottom: 10px; }
-.search-page.has-query .hint, .search-page.has-query .tries { display: none; }
 .search-page.has-query #q { height: 50px; font-size: 1.1rem; }
 
 /* 結果 */

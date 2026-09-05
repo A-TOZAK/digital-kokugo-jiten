@@ -318,9 +318,6 @@ function init() {
     input.blur();
   });
   document.querySelector("#clearQuery").addEventListener("click", () => setQuery("", { focus: true }));
-  document.querySelector("#tries").addEventListener("click", (e) => {
-    const b = e.target.closest("[data-try]"); if (b) setQuery(b.dataset.try);
-  });
   document.querySelector("#more").addEventListener("click", () => { state.shown += PAGE * 2; render(); });
   const enToggle = document.querySelector("#enToggle");
   enToggle.addEventListener("change", (e) => {
