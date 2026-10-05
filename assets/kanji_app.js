@@ -43,22 +43,24 @@ function render() {
   }).join("");
 }
 
-function wordsUsing(k) {
-  const W = window.KOKUGO_WORDS;
-  if (!W) return [];
-  const hits = [];
-  for (const r of W.words) {
-    if (r[1].includes(k)) hits.push({ id: r[0], hyoki: r[1], yomi: r[2], grade: r[5], hyokiRuby: r[13], sortKey: r[3] });
-  }
-  hits.sort((a, b) => (a.grade - b.grade) || (a.sortKey < b.sortKey ? -1 : 1));
-  return hits;
+const MEXT_HAITO = "https://www.mext.go.jp/content/20230120-mxt_kyoiku02-100002604_01.pdf#page=44";
+const MEXT_ONKUN = "https://www.mext.go.jp/a_menu/shotou/new-cs/1385768.htm";
+const WORD_BY_ID = new Map(((window.KOKUGO_WORDS && window.KOKUGO_WORDS.words) || []).map((r) => [r[0], { id: r[0], hyoki: r[1], hyokiRuby: r[13] }]));
+
+/* 読みごとに、その読みを使う言葉（辞典へのリンク）。言葉の学年の目安は出さない（漢字の学年と取りちがえるため） */
+function readingList(e, list) {
+  if (!list.length) return "—";
+  return list.map((r) => {
+    const ids = ((e.ex || {})[r] || []).filter((id) => WORD_BY_ID.has(id));
+    const rest = ((e.exn || {})[r] || 0) - ids.length;
+    return `<span class="reading-item"><span class="yomi">${escapeHtml(r)}</span>${ids.length ? `<span class="reading-words">${ids.map((id) => `<a href="./#w=${encodeURIComponent(id)}">${rubyHtml(WORD_BY_ID.get(id).hyokiRuby)}</a>`).join("")}${rest > 0 ? `<span class="rest">ほか${rest}語</span>` : ""}</span>` : ""}</span>`;
+  }).join("");
 }
 
 function openKanji(k, pushHash = true) {
   const e = KD.kanji[k];
   if (!e) return;
-  const uses = wordsUsing(k);
-  const shown = uses.slice(0, 30);
+  const hi = [...e.onHi, ...e.kunHi];
   document.querySelector("#kanjiDialogContent").innerHTML = `
     <div class="dialog-title" style="--grade-color:${GRADE_COLORS[e.g]}">
       <p class="dialog-meta">${e.g}年で習う漢字</p>
@@ -66,19 +68,18 @@ function openKanji(k, pushHash = true) {
     <div class="kanji-hero">
       <div class="big">${k}</div>
       <div class="facts">
-        <p><span class="label">音読み</span><span class="yomi">${e.on.length ? escapeHtml(e.on.join("・")) : "—"}</span></p>
-        <p><span class="label">訓読み</span><span class="yomi">${e.kun.length ? escapeHtml(e.kun.join("・")) : "—"}</span></p>
-        ${(e.onHi.length || e.kunHi.length) ? `<p class="hi"><span class="label">中学校・高校で習う読み</span>${escapeHtml([...e.onHi, ...e.kunHi].join("・"))}</p>` : ""}
-        ${(e.tk && e.tk.length) ? `<p class="hi"><span class="label">とくべつな読み方</span>${e.tk.map((t) => `<ruby>${escapeHtml(t.w)}<rt>${escapeHtml(t.r)}</rt></ruby>`).join("　")}</p>` : ""}
         <p><span class="label">画数</span>${e.s}画　<span class="label">部首</span>${escapeHtml(e.rad)}（${escapeHtml(e.radName)}）</p>
       </div>
     </div>
-    <dl class="term-detail">
-      <dt>この漢字を使う言葉</dt>
-      <dd>${shown.length ? `<span class="related-buttons">${shown.map((w) => `<a class="kanji-chip" href="./#w=${encodeURIComponent(w.id)}"><span>${rubyHtml(w.hyokiRuby)}</span><span class="g">${w.grade}年</span></a>`).join("")}</span>${uses.length > shown.length ? `<p style="font-size:.85rem;color:var(--ink-soft);margin-top:6px">ほか${uses.length - shown.length}語（<a href="./#q=${encodeURIComponent(k)}">辞典でさがす</a>）</p>` : ""}` : `<span style="color:var(--ink-soft)">辞典にはまだ載っていません。</span>`}</dd>
+    <dl class="term-detail readings">
+      <dt>音読み</dt><dd>${readingList(e, e.on)}</dd>
+      <dt>訓読み</dt><dd>${readingList(e, e.kun)}</dd>
+      ${(e.tk && e.tk.length) ? `<dt>とくべつな読み方</dt><dd>${e.tk.map((t) => `<ruby>${escapeHtml(t.w)}<rt>${escapeHtml(t.r)}</rt></ruby>`).join("　")}</dd>` : ""}
+      ${hi.length ? `<dt>中学校以上で習う読み</dt><dd class="hi">${readingList(e, hi)}</dd>` : ""}
     </dl>
+    <p style="margin-top:10px"><a href="./#q=${encodeURIComponent(k)}">この漢字を使う言葉を辞典でさがす</a></p>
     <div class="dialog-foot">
-      <span>読み方は文科省の割り振り表・画数と部首はKANJIDIC2による</span>
+      <span>学年と読み方は文部科学省の<a href="${MEXT_HAITO}" target="_blank" rel="noopener">学年別漢字配当表</a>と<a href="${MEXT_ONKUN}" target="_blank" rel="noopener">音訓の割り振り表</a>による。画数と部首はKANJIDIC2による</span>
     </div>
   `;
   const dialog = document.querySelector("#kanjiDialog");

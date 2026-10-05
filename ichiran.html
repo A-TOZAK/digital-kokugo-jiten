@@ -8,7 +8,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Klee+One:wght@400;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="assets/styles.css?v=4">
+    <link rel="stylesheet" href="assets/styles.css?v=5">
   </head>
   <body>
     <header class="site-header">
@@ -32,7 +32,8 @@
           <span class="visually-hidden">調べたい言葉</span>
           <input id="searchInput" type="search" placeholder="例: しゅご、観察、うれしい" autocomplete="off">
         </label>
-        <div class="grade-chips" role="group" aria-label="学年でしぼりこむ">
+        <div class="grade-chips" role="group" aria-label="ことばの学年の目安でしぼりこむ">
+          <span class="chips-label">ことばの学年（目安）</span>
           <button class="chip active" data-filter-kind="grade" data-filter-value="all">すべて</button>
           <button class="chip" data-filter-kind="grade" data-filter-value="1">1年</button>
           <button class="chip" data-filter-kind="grade" data-filter-value="2">2年</button>
@@ -80,7 +81,7 @@
       <div class="teacher-inner">
         <h2>先生・おうちの方へ</h2>
         <div>
-          <p class="ja-phrase">意味と例文はすべて自作です。辞典や教科書の本文は写していません。見出し語は、国立国語研究所「教育基本語彙データベース」（CC BY 4.0）に載る語から小学校段階のものを選び、学習指導要領の学習用語と今の学校生活の言葉を足しました。学年は目安です。</p>
+          <p class="ja-phrase">意味と例文はすべて自作です。辞典や教科書の本文は写していません。見出し語は、国立国語研究所「教育基本語彙データベース」（CC BY 4.0）に載る語から小学校段階のものを選び、学習指導要領の学習用語と今の学校生活の言葉を足しました。学年は、その言葉に出会うおおよその学年の目安です（漢字の学年とは別です。漢字の学年は学年別漢字表を見てください）。</p>
           <p class="ja-phrase">ふりがなは機械で付けています。読みがちがうところや、意味の直したいところがあれば、フォームから教えてください。</p>
           <div class="form-links">
             <a data-form="add" href="#">追加してほしい言葉を送る</a>
@@ -105,8 +106,8 @@
     </footer>
 
     <script src="assets/config.js?v=2"></script>
-    <script src="data/kanji.js?v=1"></script>
-    <script src="data/words.js?v=1"></script>
-    <script src="assets/app.js?v=3"></script>
+    <script src="data/kanji.js?v=2"></script>
+    <script src="data/words.js?v=2"></script>
+    <script src="assets/app.js?v=4"></script>
   </body>
 </html>

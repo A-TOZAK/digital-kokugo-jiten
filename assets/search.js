@@ -1,7 +1,10 @@
 /* デジタル国語辞典 — 検索が主役の画面。箱に入れると候補の言葉が並び、選ぶと意味と例文 */
 const DATA = window.KOKUGO_WORDS;
 const KANJI = (window.KOKUGO_KANJI && window.KOKUGO_KANJI.kanji) || {};
-const GRADE_COLORS = { 1: "var(--g1)", 2: "var(--g2)", 3: "var(--g3)", 4: "var(--g4)", 5: "var(--g5)", 6: "var(--g6)" };
+const CHU = (window.KOKUGO_KANJI && window.KOKUGO_KANJI.chu) || {};   /* 小学校で習わない常用漢字（中学校で習う） */
+/* 文部科学省の元の表 */
+const MEXT_HAITO = "https://www.mext.go.jp/content/20230120-mxt_kyoiku02-100002604_01.pdf#page=44";
+const MEXT_ONKUN = "https://www.mext.go.jp/a_menu/shotou/new-cs/1385768.htm";
 const PAGE = 30;
 const GEMINI_URL = "https://gemini.google.com/app";
 
@@ -26,6 +29,13 @@ function rubyReadings(s) { const o = []; String(s || "").replace(/\{([^}]*)\}/g,
 const KIND_TAGS = ["ことわざ", "故事成語", "慣用句", "四字熟語"];
 function noteKanji(w) { const m = /「(.+?)」/.exec(w.note || ""); return m ? m[1] : ""; }
 function hasKanji(s) { return /[一-鿿]/.test(s); }
+function isKanjiChar(ch) { return /^[一-鿿々〆\u{20000}-\u{2FFFF}]$/u.test(ch); }
+/* 言葉の学年の目安と、見出しに使っている小学校の漢字の学年の、大きいほう（Geminiへの質問に使う） */
+function readGrade(w) {
+  let g = w.grade;
+  for (const ch of w.hyoki) if (KANJI[ch] && KANJI[ch].g > g) g = KANJI[ch].g;
+  return g;
+}
 
 for (const w of words) {
   w.head = norm(w.hyoki + "|" + w.yomi + "|" + noteKanji(w));
@@ -64,13 +74,46 @@ function search(rawQuery) {
   }
   const byGrade = (a, b) => a.grade - b.grade || (a.sortKey < b.sortKey ? -1 : 1);
   exact.sort(byGrade); prefix.sort(byGrade); inHead.sort(byGrade); inBody.sort(byGrade);
-  const kanji = (term.length === 1 && KANJI[term]) ? term : null;
+  const chars = Array.from(term);
+  const kanji = (chars.length === 1 && (KANJI[term] || CHU[term])) ? term : null;
+  const yomi = /^[ぁ-ゖー]+$/.test(q) ? yomiKanji(q) : null;
   let hits = exact.concat(prefix, inHead, inBody);
   let loose = false;
   if (!hits.length && hasKanji(term) && term.length >= 4) {
     hits = looseSearch(term); loose = hits.length > 0;
   }
-  return { term, mode, hits, kanji, loose };
+  return { term, mode, hits, kanji, loose, yomi };
+}
+
+/* 読みから漢字：打った読みと同じ音読み・訓読みをもつ漢字。小学校で習う読みと、中学校以上で習う読みに分ける */
+const YOMI_INDEX = (() => {
+  const idx = new Map();
+  const add = (r, ch, lv) => {
+    const key = toHira(r);
+    if (!idx.has(key)) idx.set(key, []);
+    idx.get(key).push({ ch, lv });
+  };
+  for (let g = 1; g <= 6; g++) {
+    for (const ch of (window.KOKUGO_KANJI ? window.KOKUGO_KANJI.grades[String(g)] : [])) {
+      const k = KANJI[ch];
+      k.on.concat(k.kun).forEach((r) => add(r, ch, "sho"));
+      k.onHi.concat(k.kunHi).forEach((r) => add(r, ch, "hi"));
+    }
+  }
+  for (const [ch, k] of Object.entries(CHU)) k.on.concat(k.kun, k.onHi, k.kunHi).forEach((r) => add(r, ch, "hi"));
+  return idx;
+})();
+function yomiKanji(q) {
+  const list = YOMI_INDEX.get(q) || [];
+  const seen = new Set();
+  const sho = [], hi = [];
+  for (const x of list) {
+    if (x.lv === "sho") { if (!seen.has(x.ch)) { seen.add(x.ch); sho.push(x.ch); } }
+  }
+  for (const x of list) {
+    if (x.lv === "hi" && !seen.has(x.ch)) { seen.add(x.ch); hi.push(x.ch); }
+  }
+  return (sho.length || hi.length) ? { q, sho, hi } : null;
 }
 
 /* 漢字が1字ちがう・送りがながちがう（笑う角には福きたる／笑う門には福来たる）ときの、近い形の言葉さがし。
@@ -102,10 +145,15 @@ function kanjiChips(hyoki) {
   for (const ch of hyoki) {
     if (!hasKanji(ch) || seen.has(ch)) continue;
     seen.add(ch);
-    const k = KANJI[ch];
-    out.push(`<button type="button" data-q="${ch}">${ch}<span class="g">${k ? `${k.g}年` : "中学校以上"}</span></button>`);
+    out.push(`<button type="button" data-q="${ch}">${ch}<span class="g">${kanjiLevel(ch)}</span></button>`);
   }
   return out.join("");
+}
+
+function kanjiLevel(ch) {
+  if (KANJI[ch]) return `${KANJI[ch].g}年`;
+  if (CHU[ch]) return "中学校";
+  return "常用漢字外";
 }
 
 const ASK_KINDS = [
@@ -114,7 +162,7 @@ const ASK_KINDS = [
   { id: "chigai", label: "にた言葉とのちがい" },
 ];
 function askText(w, kind) {
-  const g = w.grade, name = `${w.hyoki}（${w.yomi}）`;
+  const g = readGrade(w), name = `${w.hyoki}（${w.yomi}）`;
   const imi = stripRuby(w.imi[0] || "");
   const tail = document.body.classList.contains("show-en") ? "\nわたしは日本語がまだあまり分かりません。やさしい日本語と、かんたんな英語の両方で答えてください。" : "";
   return askBody(w, kind, g, name, imi) + tail;
@@ -144,11 +192,10 @@ function entryHtml(w) {
   const kind = state.askKind.get(w.id) || "kuwashiku";
   const tags = w.tags.filter((t) => t !== "とくべつな読み方");
   return `
-  <article class="hit open entry" data-id="${w.id}" style="--grade-color:${GRADE_COLORS[w.grade]}">
+  <article class="hit open entry" data-id="${w.id}">
     <div class="hit-head">
       <span class="word">${rubyHtml(w.hyokiRuby)}</span>
       ${!hasKanji(w.hyoki) && toHira(w.hyoki) !== w.yomi ? `<span class="yomi">${esc(w.yomi)}</span>` : ""}
-      <span class="grade">${w.grade}年</span>
       <span class="pos">${esc(w.pos)}</span>
       ${w.note ? `<span class="note">${rubyHtml(w.note)}</span>` : ""}
     </div>
@@ -178,11 +225,10 @@ function entryHtml(w) {
 function candHtml(w) {
   const snip = stripRuby(w.imi[0] || "");
   return `
-  <li class="cand" style="--grade-color:${GRADE_COLORS[w.grade]}">
+  <li class="cand">
     <button type="button" data-open="${w.id}">
       <span class="word">${rubyHtml(w.hyokiRuby)}</span>
       ${!hasKanji(w.hyoki) && toHira(w.hyoki) !== w.yomi ? `<span class="yomi">${esc(w.yomi)}</span>` : ""}
-      <span class="grade">${w.grade}年</span>
       ${w.note ? `<span class="note">${rubyHtml(w.note)}</span>` : ""}
       <span class="snip${w.en[0] ? "" : " keep"}">${esc(snip.length > 38 ? snip.slice(0, 38) + "…" : snip)}</span>
       ${w.en[0] ? `<span class="snip-en">${esc(w.en[0])}</span>` : ""}
@@ -190,20 +236,45 @@ function candHtml(w) {
   </li>`;
 }
 
+/* 漢字カード：読みごとに、その読みを使う言葉を並べる */
+function readingRows(k, list, label, hi) {
+  if (!list.length) return "";
+  const ex = k.ex || {}, exn = k.exn || {};
+  return `<div class="yrow${hi ? " hi" : ""}"><span class="lab">${label}</span><div class="ylist">${list.map((r) => {
+    const ids = (ex[r] || []).filter((id) => byId.has(id));
+    const rest = (exn[r] || 0) - ids.length;
+    return `<div class="yitem"><button type="button" class="yomi-btn" data-q="${esc(toHira(r))}" title="「${esc(r)}」と読む漢字">${esc(r)}</button>${ids.length ? `<span class="ex">${ids.map((id) => `<button type="button" data-open="${id}">${rubyHtml(byId.get(id).hyokiRuby)}</button>`).join("")}${rest > 0 ? `<span class="rest">ほか${rest}語</span>` : ""}</span>` : ""}</div>`;
+  }).join("")}</div></div>`;
+}
 function kanjiCardHtml(ch) {
-  const k = KANJI[ch];
-  const uses = words.filter((w) => w.hyoki.includes(ch)).sort((a, b) => a.grade - b.grade).slice(0, 12);
-  const on = k.on.concat(k.onHi.map((x) => `${x}（中学校以上）`)).join("・") || "—";
-  const kun = k.kun.concat(k.kunHi.map((x) => `${x}（中学校以上）`)).join("・") || "—";
+  const k = KANJI[ch] || CHU[ch];
+  const sho = !!KANJI[ch];
+  const head = sho
+    ? `<div class="kg">${k.g}年で習う漢字<span class="kmeta">${k.s}画・部首 ${esc(k.rad)}（${esc(k.radName || "")}）</span></div>`
+    : `<div class="kg">中学校で習う漢字</div>`;
+  const tk = (k.tk || []).map((t) => `<ruby>${esc(t.w)}<rt>${esc(t.r)}</rt></ruby>`).join("　");
   return `
   <div class="kanji-card">
     <div class="glyph">${ch}</div>
     <div class="kdata">
-      <div class="kg">${k.g}年で習う漢字</div>
-      <div><span class="lab">音読み</span><b>${esc(on)}</b>　<span class="lab">訓読み</span><b>${esc(kun)}</b></div>
-      <div><span class="lab">画数</span><b>${k.s}画</b>　<span class="lab">部首</span><b>${esc(k.rad)}（${esc(k.radName || "")}）</b>　<a href="kanji.html#${encodeURIComponent(ch)}">漢字表で見る</a></div>
-      ${uses.length ? `<div class="chips" style="margin-top:6px">${uses.map((w) => `<button type="button" data-open="${w.id}">${esc(w.hyoki)}<span class="g">${w.grade}年</span></button>`).join("")}</div>` : ""}
+      ${head}
+      ${readingRows(k, k.on, "音読み")}
+      ${readingRows(k, k.kun, "訓読み")}
+      ${tk ? `<div class="yrow"><span class="lab">とくべつな読み方</span><div class="ylist"><div class="yitem tk">${tk}</div></div></div>` : ""}
+      ${readingRows(k, k.onHi.concat(k.kunHi), sho ? "中学校以上で習う読み" : "高校で習う読み", true)}
+      <p class="ksrc">${sho ? `<a href="kanji.html#${encodeURIComponent(ch)}">漢字表で見る</a>　` : ""}もとの表：<a href="${MEXT_HAITO}" target="_blank" rel="noopener">学年別漢字配当表</a>・<a href="${MEXT_ONKUN}" target="_blank" rel="noopener">音訓の割り振り表</a>（文部科学省）</p>
     </div>
+  </div>`;
+}
+
+/* 読みから漢字 */
+function yomiKanjiHtml(y) {
+  const chip = (ch) => `<button type="button" data-q="${ch}">${ch}<span class="g">${kanjiLevel(ch)}</span></button>`;
+  return `
+  <div class="yomi-kanji">
+    <p class="lab">「${esc(y.q)}」と読む漢字</p>
+    ${y.sho.length ? `<div class="chips">${y.sho.map(chip).join("")}</div>` : ""}
+    ${y.hi.length ? `<p class="lab sub">中学校以上で習う読み</p><div class="chips hi">${y.hi.map(chip).join("")}</div>` : ""}
   </div>`;
 }
 
@@ -233,7 +304,7 @@ function render() {
   if (r.loose) parts.push("その形の言葉はないので、近い形の言葉を出しています");
   parts.push(r.hits.length ? `候補 ${r.hits.length.toLocaleString("ja-JP")}語` : "");
   document.querySelector("#resultLine").innerHTML = parts.filter(Boolean).join("　");
-  document.querySelector("#kanjiSlot").innerHTML = r.kanji ? kanjiCardHtml(r.kanji) : "";
+  document.querySelector("#kanjiSlot").innerHTML = r.kanji ? kanjiCardHtml(r.kanji) : (r.yomi ? yomiKanjiHtml(r.yomi) : "");
 
   const sel = state.selected ? byId.get(state.selected) : null;
   document.querySelector("#entrySlot").innerHTML = sel ? entryHtml(sel) : "";
@@ -246,7 +317,7 @@ function render() {
   const more = document.querySelector("#more");
   more.hidden = rest <= 0;
   if (rest > 0) more.textContent = `つづきを見る（あと${rest.toLocaleString("ja-JP")}語）`;
-  document.querySelector("#none").hidden = r.hits.length > 0 || !!r.kanji;
+  document.querySelector("#none").hidden = r.hits.length > 0 || !!r.kanji || !!r.yomi;
 }
 
 function setQuery(raw, { pushHash = true, focus = false } = {}) {

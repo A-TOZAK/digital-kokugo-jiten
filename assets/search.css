@@ -126,11 +126,33 @@ body.show-en .cand .snip:not(.keep) { display: none; }   /* 英語がまだ無�
   background-image: linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px);
   background-size: 50% 50%; background-position: -1px -1px;
 }
-.kanji-card .kdata { font-size: 0.95rem; line-height: 1.9; }
-.kanji-card .kdata .kg { font-size: 0.8rem; color: var(--ai); letter-spacing: 0.08em; }
-.kanji-card .kdata b { font-weight: 600; }
-.kanji-card .kdata .lab { color: var(--ink-soft); font-size: 0.82rem; margin-right: 6px; }
+.kanji-card .kdata { font-size: 0.95rem; line-height: 1.8; min-width: 0; }
+.kanji-card .kdata .kg { font-size: 0.85rem; color: var(--ai); letter-spacing: 0.08em; margin-bottom: 4px; }
+.kanji-card .kdata .kmeta { color: var(--ink-soft); letter-spacing: 0.02em; margin-left: 12px; }
 .kanji-card .kdata a { font-size: 0.85rem; }
+/* 読みの行：左に「音読み」「訓読み」、右に読みと、その読みを使う言葉 */
+.yrow { display: grid; grid-template-columns: 7.5em 1fr; gap: 4px 10px; padding: 6px 0; border-top: 1px dashed var(--line); }
+.yrow .lab { font-size: 0.8rem; color: var(--ink-soft); letter-spacing: 0.06em; padding-top: 5px; word-break: auto-phrase; }
+.ylist { display: grid; gap: 4px; }
+.yitem { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
+.yomi-btn { font-size: 1.15rem; font-weight: 600; color: var(--ink); padding: 0 2px; border-bottom: 1px dotted var(--line-dark); line-height: 1.6; }
+.yomi-btn:hover { color: var(--ai); border-bottom-color: var(--ai); }
+.yitem .ex { display: flex; flex-wrap: wrap; gap: 2px 10px; font-size: 0.92rem; }
+.yitem .ex button { color: var(--ai); text-decoration: underline; text-underline-offset: 3px; text-decoration-color: rgba(41, 82, 122, 0.3); line-height: 1.9; }
+.yitem .ex button ruby rt { font-size: 0.55em; }
+.yitem .ex button:hover { text-decoration-color: var(--ai); }
+.yitem .rest { font-size: 0.8rem; color: var(--ink-soft); }
+.yitem.tk { font-size: 1.05rem; }
+.yrow.hi .yomi-btn { font-size: 1rem; font-weight: 400; color: var(--ink-soft); }
+.ksrc { margin-top: 8px; font-size: 0.78rem; color: var(--ink-soft); }
+.ksrc a { color: var(--ink-soft); }
+
+/* 読みから漢字 */
+.yomi-kanji { padding: 14px 4px; border-bottom: 1px solid var(--line); }
+.yomi-kanji .lab { font-size: 0.85rem; color: var(--ai); letter-spacing: 0.08em; margin-bottom: 6px; }
+.yomi-kanji .lab.sub { color: var(--ink-soft); margin: 10px 0 6px; font-size: 0.8rem; }
+.yomi-kanji .chips button { font-size: 1.2rem; padding: 2px 10px; }
+.yomi-kanji .chips.hi button { font-size: 1rem; color: var(--ink-soft); }
 
 .more { display: block; width: 100%; margin-top: 14px; padding: 10px; border: 1px solid var(--line-dark); font-size: 0.95rem; background: var(--white); }
 .more:hover { border-color: var(--ink); }
@@ -154,8 +176,10 @@ body.show-en .cand .snip:not(.keep) { display: none; }   /* 英語がまだ無�
   .title { margin-bottom: 20px; }
   #q { height: 54px; font-size: 1.1rem; padding-left: 18px; }
   .row { grid-template-columns: 1fr; gap: 4px; }
-  .kanji-card { grid-template-columns: 80px 1fr; }
-  .kanji-card .glyph { width: 80px; height: 80px; font-size: 52px; }
+  .kanji-card { grid-template-columns: 64px 1fr; gap: 12px; }
+  .kanji-card .glyph { width: 64px; height: 64px; font-size: 42px; }
+  .yrow { grid-template-columns: 1fr; gap: 2px; }
+  .kanji-card .kdata .kmeta { display: block; margin-left: 0; }
   .hit.open .hit-head .word { font-size: 1.45rem; }
 }
 

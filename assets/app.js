@@ -1,6 +1,7 @@
 /* デジタル国語辞典 — 一覧・検索・しぼりこみ・詳細ダイアログ */
 const DATA = window.KOKUGO_WORDS;
 const KANJI = (window.KOKUGO_KANJI && window.KOKUGO_KANJI.kanji) || {};
+const KANJI_CHU = (window.KOKUGO_KANJI && window.KOKUGO_KANJI.chu) || {};
 const GRADE_COLORS = { 1: "var(--g1)", 2: "var(--g2)", 3: "var(--g3)", 4: "var(--g4)", 5: "var(--g5)", 6: "var(--g6)" };
 const THEME_LABEL = Object.fromEntries(DATA.themes.map((t) => [t.id, t.label]));
 const PAGE_SIZE = 60;
@@ -98,7 +99,7 @@ function renderCards() {
   const rest = filtered.length - visible.length;
   grid.innerHTML = visible.map((w) => `
     <button class="term-card" data-term-id="${w.id}" type="button" style="--grade-color:${GRADE_COLORS[w.grade]}">
-      <span class="grade-label">${w.grade}年</span>
+      <span class="grade-label" title="ことばの学年の目安（漢字の学年ではありません）">ことば${w.grade}年</span>
       <span class="term-name">${rubyHtml(w.hyokiRuby)}</span>
       ${(toHira(w.hyoki) !== w.yomi || w.note) ? `<span class="reading">${toHira(w.hyoki) !== w.yomi ? escapeHtml(w.yomi) : ""}${w.note ? (toHira(w.hyoki) !== w.yomi ? "　" : "") + escapeHtml(stripRuby(w.note)) : ""}</span>` : ""}
       <span class="meaning">${escapeHtml(stripRuby(w.imi[0] || ""))}</span>
@@ -118,7 +119,7 @@ function kanjiChips(hyoki) {
     seen.add(ch);
     const k = KANJI[ch];
     if (k) chips.push(`<a class="kanji-chip" href="kanji.html#${encodeURIComponent(ch)}"><span class="k">${ch}</span><span class="g">${k.g}年</span></a>`);
-    else chips.push(`<span class="kanji-chip"><span class="k">${ch}</span><span class="g">中学校以上</span></span>`);
+    else chips.push(`<a class="kanji-chip" href="./#q=${encodeURIComponent(ch)}"><span class="k">${ch}</span><span class="g">${KANJI_CHU[ch] ? "中学校" : "常用漢字外"}</span></a>`);
   }
   return chips.join("");
 }
@@ -130,7 +131,7 @@ function openTerm(termId, pushHash = true) {
   const tags = w.tags.filter((t) => t !== "考える言葉" && t !== "とくべつな読み方");
   document.querySelector("#dialogContent").innerHTML = `
     <div class="dialog-title" style="--grade-color:${GRADE_COLORS[w.grade]}">
-      <p class="dialog-meta">${w.grade}年 ／ ${escapeHtml(w.pos)} ／ ${escapeHtml(THEME_LABEL[w.theme] || "")}</p>
+      <p class="dialog-meta">ことばの学年の目安 ${w.grade}年 ／ ${escapeHtml(w.pos)} ／ ${escapeHtml(THEME_LABEL[w.theme] || "")}</p>
       <h2>${rubyHtml(w.hyokiRuby)}</h2>
       ${(toHira(w.hyoki) !== w.yomi || w.note) ? `<p class="reading">${toHira(w.hyoki) !== w.yomi ? escapeHtml(w.yomi) : ""}${w.note ? `<span class="note">${rubyHtml(w.note)}</span>` : ""}</p>` : ""}
     </div>
