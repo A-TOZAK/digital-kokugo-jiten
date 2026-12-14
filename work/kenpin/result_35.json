@@ -1,0 +1,803 @@
+{
+ "summary": {
+  "total": 104,
+  "ok": 98,
+  "flag_A": 5,
+  "flag_B": 0,
+  "flag_C": 0,
+  "flag_D": 3,
+  "comment": "考えを表す言葉と、性格・気持ちを表す言葉の104語。全体の作りはよく、学年より難しい言葉で説明しているものや、AIっぽい言い回しは見つからなかった。直したのは6語で、どれも意味の中身か、意味と例文の場面のずれである。「そぼく」は意味に「人のよさ」が入り、人にしか使えない説明になっていた。「断定」は「決めつける」で悪い意味がつき、文末の言い方としての断定に使えなかった。「〜と見られる」は「そうだと決めている」で、おしはかる言い方と逆になっていた。「抽象」「冷やあせをかく」「知的」は、意味が指す場面と例文の場面が合わなかった。"
+ },
+ "items": [
+  {
+   "id": "m_そう明",
+   "hyoki": "そう明",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_そのため",
+   "hyoki": "そのため",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_そぼく",
+   "hyoki": "そぼく",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「人のよさが出ている」は素朴の意味にない。人にしか使えない説明になり、「そぼくな味」「そぼくな疑問」が読めなくなる。",
+   "suggest": {
+    "imi": [
+     "かざりけがなく、自然のままのようす。"
+    ],
+    "reibun": [
+     "そぼくな村の人たちが、笑顔でむかえてくれた。"
+    ]
+   }
+  },
+  {
+   "id": "m_それどころか",
+   "hyoki": "それどころか",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_ただし",
+   "hyoki": "ただし",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_立ち向かう",
+   "hyoki": "立ち向かう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_〜ために",
+   "hyoki": "〜ために",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_ためらう",
+   "hyoki": "ためらう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_〜だろう",
+   "hyoki": "〜だろう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_断言",
+   "hyoki": "断言",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_断定",
+   "hyoki": "断定",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「決めつける」は、よく考えずに一方的に決める悪い意味がつく。断定は文末の「〜だ」のように、はっきり決める言い方そのものにも使う。",
+   "suggest": {
+    "imi": [
+     "まちがいなくこうだと、はっきり決めること。"
+    ],
+    "reibun": [
+     "弟がやったと断定するのは、まだ早い。"
+    ]
+   }
+  },
+  {
+   "id": "m_知的",
+   "hyoki": "知的",
+   "verdict": "fix",
+   "flags": [
+    "D"
+   ],
+   "reason": "意味は人のようすなのに、例文は「クイズ番組」で、意味と例文の場面が合わない。",
+   "suggest": {
+    "imi": [
+     "知識が多く、物事をよく考えるようす。"
+    ],
+    "reibun": [
+     "いとこのお兄さんは物知りで、話し方も知的だ。"
+    ]
+   }
+  },
+  {
+   "id": "m_抽象",
+   "hyoki": "抽象",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "意味はまとめる「やり方」だけなのに、例文は「抽象的で例がほしい」という、形がなく分かりにくい側の使い方で、つながらない。形のない考えであることを意味に入れる。",
+   "suggest": {
+    "imi": [
+     "いくつかのものから同じところをぬき出して、一つにまとめた、形のない考え。"
+    ],
+    "reibun": [
+     "先生の話は抽象的で、例がほしくなった。"
+    ]
+   }
+  },
+  {
+   "id": "m_ちょう戦",
+   "hyoki": "ちょう戦",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_強気",
+   "hyoki": "強気",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_適切",
+   "hyoki": "適切",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_照れくさい",
+   "hyoki": "照れくさい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_〜であろう",
+   "hyoki": "〜であろう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_〜といえる",
+   "hyoki": "〜といえる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_〜と思われる",
+   "hyoki": "〜と思われる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_〜と期待される",
+   "hyoki": "〜と期待される",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_ときめく",
+   "hyoki": "ときめく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_とまどう",
+   "hyoki": "とまどう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_〜と見こまれる",
+   "hyoki": "〜と見こまれる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_〜と見られる",
+   "hyoki": "〜と見られる",
+   "verdict": "fix",
+   "flags": [
+    "A"
+   ],
+   "reason": "「そうだと決めている」は言い切りで、おしはかる言い方の「と見られる」と逆になる。「見た様子から」だけにしぼるのも狭い。",
+   "suggest": {
+    "imi": [
+     "文の終わりにつけて、分かっていることから考えて、たぶんそうだと言うときに使う。"
+    ],
+    "reibun": [
+     "花だんをあらしたのは、ねこと見られる。"
+    ]
+   }
+  },
+  {
+   "id": "m_なごりおしい",
+   "hyoki": "なごりおしい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_情け深い",
+   "hyoki": "情け深い",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_なぜなら",
+   "hyoki": "なぜなら",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_なやましい",
+   "hyoki": "なやましい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_〜にくらべて",
+   "hyoki": "〜にくらべて",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_二番目",
+   "hyoki": "二番目",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_にもかかわらず",
+   "hyoki": "にもかかわらず",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_にゅう和",
+   "hyoki": "にゅう和",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_〜によって",
+   "hyoki": "〜によって",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_〜により",
+   "hyoki": "〜により",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_認識",
+   "hyoki": "認識",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_〜のではないか",
+   "hyoki": "〜のではないか",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_〜のような",
+   "hyoki": "〜のような",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_〜の例として",
+   "hyoki": "〜の例として",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_はあく",
+   "hyoki": "はあく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_はく情",
+   "hyoki": "はく情",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_〜はずだ",
+   "hyoki": "〜はずだ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_はっとする",
+   "hyoki": "はっとする",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_鼻につく",
+   "hyoki": "鼻につく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_はらはらする",
+   "hyoki": "はらはらする",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_晴れやか",
+   "hyoki": "晴れやか",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_判定",
+   "hyoki": "判定",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_ひかえめ",
+   "hyoki": "ひかえめ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_悲観的",
+   "hyoki": "悲観的",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_引きつけられる",
+   "hyoki": "引きつけられる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_引っこみ思案",
+   "hyoki": "引っこみ思案",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_冷やあせをかく",
+   "hyoki": "冷やあせをかく",
+   "verdict": "fix",
+   "flags": [
+    "A",
+    "D"
+   ],
+   "reason": "意味は「こわいことやあぶないこと」だけなのに、例文は原こうをわすれた失敗の場面で合わない。失敗に気づいてひやりとする場面も意味に入れる。",
+   "suggest": {
+    "imi": [
+     "こわい目にあったり、失敗に気づいたりして、ひやりとする。"
+    ],
+    "reibun": [
+     "発表の原こうをわすれて、冷やあせをかいた。"
+    ]
+   }
+  },
+  {
+   "id": "m_表明",
+   "hyoki": "表明",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_不きげん",
+   "hyoki": "不きげん",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_不誠実",
+   "hyoki": "不誠実",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_ふてくされる",
+   "hyoki": "ふてくされる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_ふてぶてしい",
+   "hyoki": "ふてぶてしい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_不満足",
+   "hyoki": "不満足",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_無愛想",
+   "hyoki": "無愛想",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_分析",
+   "hyoki": "分析",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_べそをかく",
+   "hyoki": "べそをかく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_〜ほうが",
+   "hyoki": "〜ほうが",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_ほこらしい",
+   "hyoki": "ほこらしい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_ほほえましい",
+   "hyoki": "ほほえましい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_ほほえむ",
+   "hyoki": "ほほえむ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_ほれぼれする",
+   "hyoki": "ほれぼれする",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_ほん放",
+   "hyoki": "ほん放",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_負けずぎらい",
+   "hyoki": "負けずぎらい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_負けん気が強い",
+   "hyoki": "負けん気が強い",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_待ち望む",
+   "hyoki": "待ち望む",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_まめ",
+   "hyoki": "まめ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_〜見こみだ",
+   "hyoki": "〜見こみだ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_満ち足りる",
+   "hyoki": "満ち足りる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_〜見通しだ",
+   "hyoki": "〜見通しだ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_むかつく",
+   "hyoki": "むかつく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_むきになる",
+   "hyoki": "むきになる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_向こう見ず",
+   "hyoki": "向こう見ず",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_夢中になる",
+   "hyoki": "夢中になる",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_むっとする",
+   "hyoki": "むっとする",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_無てっぽう",
+   "hyoki": "無てっぽう",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_胸が高鳴る",
+   "hyoki": "胸が高鳴る",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_胸がはずむ",
+   "hyoki": "胸がはずむ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_胸にひびく",
+   "hyoki": "胸にひびく",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_明言",
+   "hyoki": "明言",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_もどかしい",
+   "hyoki": "もどかしい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_物悲しい",
+   "hyoki": "物悲しい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_物静か",
+   "hyoki": "物静か",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_やるせない",
+   "hyoki": "やるせない",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_ゆううつ",
+   "hyoki": "ゆううつ",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_要因",
+   "hyoki": "要因",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_陽気",
+   "hyoki": "陽気",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_用心深い",
+   "hyoki": "用心深い",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_要するに",
+   "hyoki": "要するに",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_要領がいい",
+   "hyoki": "要領がいい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_予測",
+   "hyoki": "予測",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_〜よりも",
+   "hyoki": "〜よりも",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_弱気",
+   "hyoki": "弱気",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_楽天的",
+   "hyoki": "楽天的",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_楽観的",
+   "hyoki": "楽観的",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_利点",
+   "hyoki": "利点",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_冷静",
+   "hyoki": "冷静",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_論理",
+   "hyoki": "論理",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_論理的",
+   "hyoki": "論理的",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  },
+  {
+   "id": "m_わずらわしい",
+   "hyoki": "わずらわしい",
+   "verdict": "ok",
+   "flags": [],
+   "reason": ""
+  }
+ ]
+}

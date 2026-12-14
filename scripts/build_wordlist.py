@@ -557,6 +557,27 @@ for f in FUHYO:
          'gosyu': 'W', 'theme': '', 'tags': ['とくべつな読み方'], 'score': 0, 'thinking': False, 'src': 'fuhyo', 'pmw': None}
     cands.append(c); by_key[(hy, yo)] = c; by_yomi[yo].append(c)
 
+# ---------- 国語の学習で使う言葉（work/manabi_kotoba.tsv）2026-12-14 ----------
+# 考えを表す言葉（例を示す・関係・思考・くらべる・原因と結果・つなぐ）と、人物の性格・行動・気持ちを表す言葉。
+# id がある行は、すでにある語にタグだけ足す（見出し・学年は変えない）。id が空の行は新しく立てる。
+# 列: id / 表記 / よみ / 学年 / 品詞 / theme / タグ（カンマ区切り）/ 漢字では
+_by_id = {c['id']: c for c in cands}
+for row in csv.DictReader(open(WORK / 'manabi_kotoba.tsv', encoding='utf-8'), delimiter='\t'):
+    tags = [t for t in row['タグ'].split(',') if t]
+    if row['id']:
+        c = _by_id[row['id']]
+        c['tags'] += [t for t in tags if t not in c['tags']]
+        continue
+    hy, yo = row['表記'], to_hira(row['よみ'])
+    if (hy, yo) in by_key:
+        c = by_key[(hy, yo)]
+        c['tags'] += [t for t in tags if t not in c['tags']]
+        continue
+    c = {'id': f'm_{hy}', 'hyoki': hy, 'yomi': yo, 'alt': row['漢字では'], 'pos': row['品詞'],
+         'grade': int(row['学年']), 'kgrade': kanji_grade(hy), 'gosyu': '', 'theme': row['theme'],
+         'tags': tags, 'score': 0, 'thinking': False, 'src': 'manabi', 'pmw': None, 'hint': ''}
+    cands.append(c); by_key[(hy, yo)] = c; by_yomi[yo].append(c)
+
 # ---------- 仕上げ ----------
 for c in cands:
     if c['thinking']:

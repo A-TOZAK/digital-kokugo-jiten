@@ -175,6 +175,23 @@
 "hint": ""
 },
 {
+"id": "m_あいきょうがある",
+"hyoki": "あいきょうがある",
+"yomi": "あいきょうがある",
+"alt": "",
+"pos": "連語",
+"grade": 4,
+"kgrade": 0,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "あいきょうがある",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
 "id": "k270",
 "hyoki": "あいこ",
 "yomi": "あいこ",
@@ -247,7 +264,9 @@
 "grade": 5,
 "kgrade": 4,
 "theme": "kokoro",
-"tags": [],
+"tags": [
+"国語"
+],
 "sortKey": "あいする",
 "row": "あ",
 "note": "",
@@ -266,6 +285,23 @@
 "考える言葉"
 ],
 "sortKey": "あいず",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_愛想がいい",
+"hyoki": "愛想がいい",
+"yomi": "あいそがいい",
+"alt": "",
+"pos": "連語",
+"grade": 4,
+"kgrade": 4,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "あいそがいい",
 "row": "あ",
 "note": "",
 "hint": ""
@@ -1208,7 +1244,9 @@
 "grade": 4,
 "kgrade": 0,
 "theme": "kokoro",
-"tags": [],
+"tags": [
+"国語"
+],
 "sortKey": "あきれる",
 "row": "あ",
 "note": "",
@@ -2348,6 +2386,23 @@
 "hint": ""
 },
 {
+"id": "m_味気ない",
+"hyoki": "味気ない",
+"yomi": "あじけない",
+"alt": "",
+"pos": "形容詞",
+"grade": 6,
+"kgrade": 3,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "あじけない",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
 "id": "k3150",
 "hyoki": "あじさい",
 "yomi": "あじさい",
@@ -2648,6 +2703,23 @@
 "hint": ""
 },
 {
+"id": "m_あぜんとする",
+"hyoki": "あぜんとする",
+"yomi": "あぜんとする",
+"alt": "",
+"pos": "動詞",
+"grade": 5,
+"kgrade": 0,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "あぜんとする",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
 "id": "k3610",
 "hyoki": "あそこ",
 "yomi": "あそこ",
@@ -2690,6 +2762,23 @@
 "theme": "shakai",
 "tags": [],
 "sortKey": "あそびば",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_遊びほうける",
+"hyoki": "遊びほうける",
+"yomi": "あそびほうける",
+"alt": "",
+"pos": "動詞",
+"grade": 4,
+"kgrade": 3,
+"theme": "kurashi",
+"tags": [
+"国語"
+],
+"sortKey": "あそびほうける",
 "row": "あ",
 "note": "",
 "hint": ""
@@ -3643,7 +3732,10 @@
 "grade": 5,
 "kgrade": 0,
 "theme": "kotogara",
-"tags": [],
+"tags": [
+"国語",
+"考える言葉"
+],
 "sortKey": "あてはまる",
 "row": "あ",
 "note": "",
@@ -5311,6 +5403,7 @@
 "kgrade": 0,
 "theme": "sonota",
 "tags": [
+"国語",
 "考える言葉"
 ],
 "sortKey": "あるいは",
@@ -5520,6 +5613,24 @@
 "hint": ""
 },
 {
+"id": "m_あわせて",
+"hyoki": "あわせて",
+"yomi": "あわせて",
+"alt": "",
+"pos": "接続詞",
+"grade": 6,
+"kgrade": 0,
+"theme": "sonota",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "あわせて",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
 "id": "k7120",
 "hyoki": "合わせる",
 "yomi": "あわせる",
@@ -5618,6 +5729,23 @@
 "note": "",
 "hint": "",
 "kind": "ことわざ"
+},
+{
+"id": "m_あわれ",
+"hyoki": "あわれ",
+"yomi": "あわれ",
+"alt": "",
+"pos": "名詞・形容動詞",
+"grade": 5,
+"kgrade": 0,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "あわれ",
+"row": "あ",
+"note": "",
+"hint": ""
 },
 {
 "id": "k7280",
@@ -5748,6 +5876,7 @@
 "kgrade": 3,
 "theme": "kokoro",
 "tags": [
+"国語",
 "考える言葉"
 ],
 "sortKey": "あんしん",
@@ -6350,6 +6479,7 @@
 "kgrade": 1,
 "theme": "kotogara",
 "tags": [
+"国語",
 "考える言葉"
 ],
 "sortKey": "いかす",
@@ -6677,6 +6807,23 @@
 "kind": "四字熟語"
 },
 {
+"id": "m_いきどおる",
+"hyoki": "いきどおる",
+"yomi": "いきどおる",
+"alt": "",
+"pos": "動詞",
+"grade": 5,
+"kgrade": 0,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "いきどおる",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
 "id": "k9700",
 "hyoki": "いきなり",
 "yomi": "いきなり",
@@ -6831,6 +6978,23 @@
 "sortKey": "いく",
 "row": "あ",
 "note": "漢字では「行く」",
+"hint": ""
+},
+{
+"id": "m_いくじがない",
+"hyoki": "いくじがない",
+"yomi": "いくじがない",
+"alt": "",
+"pos": "連語",
+"grade": 4,
+"kgrade": 0,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "いくじがない",
+"row": "あ",
+"note": "",
 "hint": ""
 },
 {
@@ -7523,6 +7687,23 @@
 "theme": "kokoro",
 "tags": [],
 "sortKey": "いたい",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_痛々しい",
+"hyoki": "痛々しい",
+"yomi": "いたいたしい",
+"alt": "",
+"pos": "形容詞",
+"grade": 6,
+"kgrade": 6,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "いたいたしい",
 "row": "あ",
 "note": "",
 "hint": ""
@@ -8389,6 +8570,24 @@
 "hint": ""
 },
 {
+"id": "m_一番目",
+"hyoki": "一番目",
+"yomi": "いちばんめ",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 2,
+"theme": "kotoba",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "いちばんめ",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
 "id": "k12100",
 "hyoki": "一部",
 "yomi": "いちぶ",
@@ -8398,6 +8597,7 @@
 "kgrade": 3,
 "theme": "kazu",
 "tags": [
+"国語",
 "考える言葉"
 ],
 "sortKey": "いちぶ",
@@ -9478,7 +9678,10 @@
 "grade": 3,
 "kgrade": 2,
 "theme": "basho",
-"tags": [],
+"tags": [
+"国語",
+"考える言葉"
+],
 "sortKey": "いっぽう",
 "row": "あ",
 "note": "",
@@ -9654,7 +9857,8 @@
 "kgrade": 3,
 "theme": "kotoba",
 "tags": [
-"国語"
+"国語",
+"考える言葉"
 ],
 "sortKey": "いと",
 "row": "あ",
@@ -9691,6 +9895,23 @@
 "sortKey": "いとこ",
 "row": "あ",
 "note": "漢字では「従兄弟」",
+"hint": ""
+},
+{
+"id": "m_いとしい",
+"hyoki": "いとしい",
+"yomi": "いとしい",
+"alt": "",
+"pos": "形容詞",
+"grade": 6,
+"kgrade": 0,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "いとしい",
+"row": "あ",
+"note": "",
 "hint": ""
 },
 {
@@ -10183,6 +10404,23 @@
 "hint": ""
 },
 {
+"id": "m_いまいましい",
+"hyoki": "いまいましい",
+"yomi": "いまいましい",
+"alt": "",
+"pos": "形容詞",
+"grade": 6,
+"kgrade": 0,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "いまいましい",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
 "id": "k14110",
 "hyoki": "いまごろ",
 "yomi": "いまごろ",
@@ -10437,6 +10675,24 @@
 "hint": ""
 },
 {
+"id": "m_いや気が差す",
+"hyoki": "いや気が差す",
+"yomi": "いやけがさす",
+"alt": "嫌気が差す",
+"pos": "慣用句",
+"grade": 6,
+"kgrade": 4,
+"theme": "kokoro",
+"tags": [
+"国語",
+"慣用句"
+],
+"sortKey": "いやけがさす",
+"row": "あ",
+"note": "漢字では「嫌気が差す」",
+"hint": ""
+},
+{
 "id": "k14550",
 "hyoki": "いよいよ",
 "yomi": "いよいよ",
@@ -10498,6 +10754,23 @@
 "sortKey": "いらすとれえたあ",
 "row": "あ",
 "note": "",
+"hint": ""
+},
+{
+"id": "m_いら立つ",
+"hyoki": "いら立つ",
+"yomi": "いらだつ",
+"alt": "苛立つ",
+"pos": "動詞",
+"grade": 5,
+"kgrade": 1,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "いらだつ",
+"row": "あ",
+"note": "漢字では「苛立つ」",
 "hint": ""
 },
 {
@@ -10968,6 +11241,23 @@
 "note": "",
 "hint": "",
 "kind": "四字熟語"
+},
+{
+"id": "m_いん気",
+"hyoki": "いん気",
+"yomi": "いんき",
+"alt": "陰気",
+"pos": "名詞・形容動詞",
+"grade": 4,
+"kgrade": 1,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "いんき",
+"row": "あ",
+"note": "漢字では「陰気」",
+"hint": ""
 },
 {
 "id": "k15550",
@@ -11590,6 +11880,23 @@
 "hint": ""
 },
 {
+"id": "m_受けつぐ",
+"hyoki": "受けつぐ",
+"yomi": "うけつぐ",
+"alt": "受け継ぐ",
+"pos": "動詞",
+"grade": 4,
+"kgrade": 3,
+"theme": "kurashi",
+"tags": [
+"国語"
+],
+"sortKey": "うけつぐ",
+"row": "あ",
+"note": "漢字では「受け継ぐ」",
+"hint": ""
+},
+{
 "id": "k16910",
 "hyoki": "受付",
 "yomi": "うけつけ",
@@ -12005,6 +12312,23 @@
 "kind": "慣用句"
 },
 {
+"id": "m_後ろめたい",
+"hyoki": "後ろめたい",
+"yomi": "うしろめたい",
+"alt": "",
+"pos": "形容詞",
+"grade": 5,
+"kgrade": 2,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "うしろめたい",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
 "id": "z_後ろ指をさされる",
 "hyoki": "後ろ指をさされる",
 "yomi": "うしろゆびをさされる",
@@ -12333,6 +12657,23 @@
 "hint": ""
 },
 {
+"id": "m_うたぐり深い",
+"hyoki": "うたぐり深い",
+"yomi": "うたぐりぶかい",
+"alt": "",
+"pos": "形容詞",
+"grade": 4,
+"kgrade": 3,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "うたぐりぶかい",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
 "id": "k17810",
 "hyoki": "歌声",
 "yomi": "うたごえ",
@@ -12582,6 +12923,23 @@
 "theme": "hito",
 "tags": [],
 "sortKey": "うちゅうひこうし",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_有頂天",
+"hyoki": "有頂天",
+"yomi": "うちょうてん",
+"alt": "",
+"pos": "名詞・形容動詞",
+"grade": 5,
+"kgrade": 6,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "うちょうてん",
 "row": "あ",
 "note": "",
 "hint": ""
@@ -13660,6 +14018,7 @@
 "kgrade": 6,
 "theme": "kokoro",
 "tags": [
+"国語",
 "考える言葉"
 ],
 "sortKey": "うやまう",
@@ -13677,6 +14036,7 @@
 "kgrade": 6,
 "theme": "basho",
 "tags": [
+"国語",
 "考える言葉"
 ],
 "sortKey": "うら",
@@ -13708,7 +14068,9 @@
 "grade": 6,
 "kgrade": 6,
 "theme": "kurashi",
-"tags": [],
+"tags": [
+"国語"
+],
 "sortKey": "うらぎる",
 "row": "あ",
 "note": "",
@@ -13774,6 +14136,23 @@
 "theme": "kotogara",
 "tags": [],
 "sortKey": "うらやましい",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_うらやむ",
+"hyoki": "うらやむ",
+"yomi": "うらやむ",
+"alt": "",
+"pos": "動詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "うらやむ",
 "row": "あ",
 "note": "",
 "hint": ""
@@ -13971,6 +14350,23 @@
 "hint": ""
 },
 {
+"id": "m_うろたえる",
+"hyoki": "うろたえる",
+"yomi": "うろたえる",
+"alt": "",
+"pos": "動詞",
+"grade": 5,
+"kgrade": 0,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "うろたえる",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
 "id": "a_上書き保存",
 "hyoki": "上書き保存",
 "yomi": "うわがきほぞん",
@@ -14132,7 +14528,9 @@
 "grade": 5,
 "kgrade": 0,
 "theme": "kokoro",
-"tags": [],
+"tags": [
+"国語"
+],
 "sortKey": "うんざり",
 "row": "あ",
 "note": "",
@@ -15666,6 +16064,40 @@
 "hint": ""
 },
 {
+"id": "m_えんりょがち",
+"hyoki": "えんりょがち",
+"yomi": "えんりょがち",
+"alt": "遠慮がち",
+"pos": "形容動詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "えんりょがち",
+"row": "あ",
+"note": "漢字では「遠慮がち」",
+"hint": ""
+},
+{
+"id": "m_えんりょ深い",
+"hyoki": "えんりょ深い",
+"yomi": "えんりょぶかい",
+"alt": "遠慮深い",
+"pos": "形容詞",
+"grade": 4,
+"kgrade": 3,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "えんりょぶかい",
+"row": "あ",
+"note": "漢字では「遠慮深い」",
+"hint": ""
+},
+{
 "id": "z_縁を切る",
 "hyoki": "縁を切る",
 "yomi": "えんをきる",
@@ -16131,6 +16563,7 @@
 "kgrade": 5,
 "theme": "shakai",
 "tags": [
+"国語",
 "考える言葉"
 ],
 "sortKey": "おうよう",
@@ -16604,6 +17037,23 @@
 "hint": ""
 },
 {
+"id": "m_大ざっぱ",
+"hyoki": "大ざっぱ",
+"yomi": "おおざっぱ",
+"alt": "",
+"pos": "形容動詞",
+"grade": 4,
+"kgrade": 1,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "おおざっぱ",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
 "id": "k25730",
 "hyoki": "大勢",
 "yomi": "おおぜい",
@@ -17074,6 +17524,24 @@
 "theme": "kotogara",
 "tags": [],
 "sortKey": "おかげ",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_〜おかげで",
+"hyoki": "〜おかげで",
+"yomi": "おかげで",
+"alt": "",
+"pos": "連語",
+"grade": 6,
+"kgrade": 0,
+"theme": "kotoba",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "おかげで",
 "row": "あ",
 "note": "",
 "hint": ""
@@ -18630,6 +19098,23 @@
 "hint": ""
 },
 {
+"id": "m_おっくう",
+"hyoki": "おっくう",
+"yomi": "おっくう",
+"alt": "億劫",
+"pos": "名詞・形容動詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "おっくう",
+"row": "あ",
+"note": "漢字では「億劫」",
+"hint": ""
+},
+{
 "id": "k28400",
 "hyoki": "おっしゃる",
 "yomi": "おっしゃる",
@@ -19009,6 +19494,7 @@
 "kgrade": 0,
 "theme": "kotogara",
 "tags": [
+"国語",
 "考える言葉"
 ],
 "sortKey": "おとる",
@@ -20040,6 +20526,23 @@
 "hint": ""
 },
 {
+"id": "m_思いやりがある",
+"hyoki": "思いやりがある",
+"yomi": "おもいやりがある",
+"alt": "",
+"pos": "連語",
+"grade": 4,
+"kgrade": 2,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "おもいやりがある",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
 "id": "k30370",
 "hyoki": "思う",
 "yomi": "おもう",
@@ -20167,7 +20670,10 @@
 "grade": 4,
 "kgrade": 3,
 "theme": "basho",
-"tags": [],
+"tags": [
+"国語",
+"考える言葉"
+],
 "sortKey": "おもて",
 "row": "あ",
 "note": "",
@@ -21246,6 +21752,23 @@
 "hint": "福岡県の町。北九州地域。遠賀郡。"
 },
 {
+"id": "m_温厚",
+"hyoki": "温厚",
+"yomi": "おんこう",
+"alt": "",
+"pos": "名詞・形容動詞",
+"grade": 5,
+"kgrade": 5,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "おんこう",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
 "id": "z_温故知新",
 "hyoki": "温故知新",
 "yomi": "おんこちしん",
@@ -21526,6 +22049,23 @@
 "情報"
 ],
 "sortKey": "おんらいん",
+"row": "あ",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_温和",
+"hyoki": "温和",
+"yomi": "おんわ",
+"alt": "",
+"pos": "名詞・形容動詞",
+"grade": 5,
+"kgrade": 3,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "おんわ",
 "row": "あ",
 "note": "",
 "hint": ""
@@ -21933,6 +22473,7 @@
 "kgrade": 5,
 "theme": "kokoro",
 "tags": [
+"国語",
 "考える言葉"
 ],
 "sortKey": "かいけつ",
@@ -22048,11 +22589,29 @@
 "kgrade": 0,
 "theme": "kokoro",
 "tags": [
+"国語",
 "考える言葉"
 ],
 "sortKey": "かいしゃく",
 "row": "か",
 "note": "漢字では「解釈」",
+"hint": ""
+},
+{
+"id": "m_会心",
+"hyoki": "会心",
+"yomi": "かいしん",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 2,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "かいしん",
+"row": "か",
+"note": "",
 "hint": ""
 },
 {
@@ -24006,6 +24565,24 @@
 "hint": ""
 },
 {
+"id": "m_確認",
+"hyoki": "確認",
+"yomi": "かくにん",
+"alt": "",
+"pos": "名詞・する",
+"grade": 5,
+"kgrade": 6,
+"theme": "kotoba",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "かくにん",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
 "id": "k38040",
 "hyoki": "格別",
 "yomi": "かくべつ",
@@ -24840,7 +25417,9 @@
 "grade": 3,
 "kgrade": 0,
 "theme": "kurashi",
-"tags": [],
+"tags": [
+"国語"
+],
 "sortKey": "かしこい",
 "row": "か",
 "note": "漢字では「賢い」",
@@ -25840,7 +26419,10 @@
 "grade": 3,
 "kgrade": 6,
 "theme": "kazu",
-"tags": [],
+"tags": [
+"国語",
+"考える言葉"
+],
 "sortKey": "かたほう",
 "row": "か",
 "note": "",
@@ -25992,6 +26574,23 @@
 "hint": ""
 },
 {
+"id": "m_語りつぐ",
+"hyoki": "語りつぐ",
+"yomi": "かたりつぐ",
+"alt": "語り継ぐ",
+"pos": "動詞",
+"grade": 4,
+"kgrade": 2,
+"theme": "kurashi",
+"tags": [
+"国語"
+],
+"sortKey": "かたりつぐ",
+"row": "か",
+"note": "漢字では「語り継ぐ」",
+"hint": ""
+},
+{
 "id": "k41470",
 "hyoki": "語る",
 "yomi": "かたる",
@@ -26126,7 +26725,9 @@
 "kgrade": 4,
 "theme": "kotoba",
 "tags": [
-"学び"
+"学び",
+"国語",
+"考える言葉"
 ],
 "sortKey": "かだい",
 "row": "か",
@@ -26189,6 +26790,23 @@
 "theme": "shizen",
 "tags": [],
 "sortKey": "かちかち",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_勝ち気",
+"hyoki": "勝ち気",
+"yomi": "かちき",
+"alt": "",
+"pos": "名詞・形容動詞",
+"grade": 4,
+"kgrade": 3,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "かちき",
 "row": "か",
 "note": "",
 "hint": ""
@@ -26374,6 +26992,7 @@
 "kgrade": 3,
 "theme": "kotogara",
 "tags": [
+"国語",
 "考える言葉"
 ],
 "sortKey": "かっぱつ",
@@ -26479,7 +27098,25 @@
 "sortKey": "かてい",
 "row": "か",
 "note": "",
-"hint": ""
+"hint": "同じ読みの別の語：仮定"
+},
+{
+"id": "m_仮定",
+"hyoki": "仮定",
+"yomi": "かてい",
+"alt": "",
+"pos": "名詞・する",
+"grade": 6,
+"kgrade": 5,
+"theme": "kotoba",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "かてい",
+"row": "か",
+"note": "",
+"hint": "同じ読みの別の語：家庭"
 },
 {
 "id": "g_家庭科室",
@@ -27049,6 +27686,24 @@
 "hint": ""
 },
 {
+"id": "m_〜可能性が高い",
+"hyoki": "〜可能性が高い",
+"yomi": "かのうせいがたかい",
+"alt": "",
+"pos": "連語",
+"grade": 5,
+"kgrade": 5,
+"theme": "kotoba",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "かのうせいがたかい",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
 "id": "y_かば",
 "hyoki": "かば",
 "yomi": "かば",
@@ -27087,7 +27742,9 @@
 "grade": 4,
 "kgrade": 0,
 "theme": "kotogara",
-"tags": [],
+"tags": [
+"国語"
+],
 "sortKey": "かばう",
 "row": "か",
 "note": "",
@@ -27952,6 +28609,41 @@
 "hint": ""
 },
 {
+"id": "m_かもく",
+"hyoki": "かもく",
+"yomi": "かもく",
+"alt": "寡黙",
+"pos": "名詞・形容動詞",
+"grade": 6,
+"kgrade": 0,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "かもく",
+"row": "か",
+"note": "漢字では「寡黙」",
+"hint": ""
+},
+{
+"id": "m_〜かもしれない",
+"hyoki": "〜かもしれない",
+"yomi": "かもしれない",
+"alt": "",
+"pos": "連語",
+"grade": 5,
+"kgrade": 0,
+"theme": "kotoba",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "かもしれない",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
 "id": "k45020",
 "hyoki": "貨物",
 "yomi": "かもつ",
@@ -28103,7 +28795,7 @@
 "sortKey": "から",
 "row": "か",
 "note": "",
-"hint": "同じ読みの別の語：から"
+"hint": "同じ読みの別の語：から／〜から"
 },
 {
 "id": "k45250",
@@ -28118,7 +28810,25 @@
 "sortKey": "から",
 "row": "か",
 "note": "漢字では「殻」",
-"hint": "同じ読みの別の語：空"
+"hint": "同じ読みの別の語：空／〜から"
+},
+{
+"id": "m_〜から",
+"hyoki": "〜から",
+"yomi": "から",
+"alt": "",
+"pos": "連語",
+"grade": 6,
+"kgrade": 0,
+"theme": "kotoba",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "から",
+"row": "か",
+"note": "",
+"hint": "同じ読みの別の語：空／から"
 },
 {
 "id": "k45300",
@@ -28479,6 +29189,23 @@
 "theme": "kurashi",
 "tags": [],
 "sortKey": "かるた",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_軽はずみ",
+"hyoki": "軽はずみ",
+"yomi": "かるはずみ",
+"alt": "",
+"pos": "名詞・形容動詞",
+"grade": 6,
+"kgrade": 3,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "かるはずみ",
 "row": "か",
 "note": "",
 "hint": ""
@@ -29287,7 +30014,9 @@
 "grade": 5,
 "kgrade": 6,
 "theme": "kokoro",
-"tags": [],
+"tags": [
+"国語"
+],
 "sortKey": "かんげき",
 "row": "か",
 "note": "",
@@ -29405,6 +30134,7 @@
 "theme": "kokoro",
 "tags": [
 "道徳",
+"国語",
 "考える言葉"
 ],
 "sortKey": "かんしゃ",
@@ -29459,7 +30189,25 @@
 "sortKey": "かんしん",
 "row": "か",
 "note": "",
-"hint": ""
+"hint": "同じ読みの別の語：関心"
+},
+{
+"id": "m_関心",
+"hyoki": "関心",
+"yomi": "かんしん",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 4,
+"theme": "kotoba",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "かんしん",
+"row": "か",
+"note": "",
+"hint": "同じ読みの別の語：感心"
 },
 {
 "id": "z_韓信の股くぐり",
@@ -29611,6 +30359,23 @@
 "note": "",
 "hint": "",
 "kind": "ことわざ"
+},
+{
+"id": "m_感情的",
+"hyoki": "感情的",
+"yomi": "かんじょうてき",
+"alt": "",
+"pos": "形容動詞",
+"grade": 6,
+"kgrade": 5,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "かんじょうてき",
+"row": "か",
+"note": "",
+"hint": ""
 },
 {
 "id": "k48590",
@@ -29860,7 +30625,24 @@
 "sortKey": "かんたん",
 "row": "か",
 "note": "",
-"hint": ""
+"hint": "同じ読みの別の語：感たん"
+},
+{
+"id": "m_感たん",
+"hyoki": "感たん",
+"yomi": "かんたん",
+"alt": "感嘆",
+"pos": "名詞・する",
+"grade": 5,
+"kgrade": 3,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "かんたん",
+"row": "か",
+"note": "漢字では「感嘆」",
+"hint": "同じ読みの別の語：簡単"
 },
 {
 "id": "z_邯鄲の夢",
@@ -29880,6 +30662,23 @@
 "note": "",
 "hint": "中国の邯鄲という町で、若者が不思議な枕を借りて眠り、出世して一生を終える夢を見たが、目がさめるとご飯もまだたけていなかったという話（枕中記）。",
 "kind": "故事成語"
+},
+{
+"id": "m_かん大",
+"hyoki": "かん大",
+"yomi": "かんだい",
+"alt": "寛大",
+"pos": "名詞・形容動詞",
+"grade": 6,
+"kgrade": 1,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "かんだい",
+"row": "か",
+"note": "漢字では「寛大」",
+"hint": ""
 },
 {
 "id": "a_苅田町",
@@ -30151,6 +30950,23 @@
 "hint": ""
 },
 {
+"id": "m_感めい",
+"hyoki": "感めい",
+"yomi": "かんめい",
+"alt": "感銘",
+"pos": "名詞・する",
+"grade": 5,
+"kgrade": 3,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "かんめい",
+"row": "か",
+"note": "漢字では「感銘」",
+"hint": ""
+},
+{
 "id": "a_関門海峡",
 "hyoki": "関門海峡",
 "yomi": "かんもんかいきょう",
@@ -30177,7 +30993,8 @@
 "kgrade": 7,
 "theme": "kokoro",
 "tags": [
-"道徳"
+"道徳",
+"国語"
 ],
 "sortKey": "かんよう",
 "row": "か",
@@ -30197,6 +31014,24 @@
 "国語"
 ],
 "sortKey": "かんようく",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_が",
+"hyoki": "が",
+"yomi": "が",
+"alt": "",
+"pos": "接続詞",
+"grade": 6,
+"kgrade": 0,
+"theme": "sonota",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "が",
 "row": "か",
 "note": "",
 "hint": ""
@@ -30381,7 +31216,10 @@
 "grade": 6,
 "kgrade": 3,
 "theme": "basho",
-"tags": [],
+"tags": [
+"国語",
+"考える言葉"
+],
 "sortKey": "がいぶ",
 "row": "か",
 "note": "",
@@ -31731,7 +32569,9 @@
 "grade": 5,
 "kgrade": 0,
 "theme": "kokoro",
-"tags": [],
+"tags": [
+"国語"
+],
 "sortKey": "きがかり",
 "row": "か",
 "note": "漢字では「気掛かり」",
@@ -31947,6 +32787,24 @@
 "kind": "慣用句"
 },
 {
+"id": "m_気がふさぐ",
+"hyoki": "気がふさぐ",
+"yomi": "きがふさぐ",
+"alt": "",
+"pos": "慣用句",
+"grade": 6,
+"kgrade": 1,
+"theme": "kokoro",
+"tags": [
+"国語",
+"慣用句"
+],
+"sortKey": "きがふさぐ",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
 "id": "z_気が短い",
 "hyoki": "気が短い",
 "yomi": "きがみじかい",
@@ -31983,6 +32841,24 @@
 "note": "",
 "hint": "",
 "kind": "慣用句"
+},
+{
+"id": "m_気がめいる",
+"hyoki": "気がめいる",
+"yomi": "きがめいる",
+"alt": "",
+"pos": "慣用句",
+"grade": 5,
+"kgrade": 1,
+"theme": "kokoro",
+"tags": [
+"国語",
+"慣用句"
+],
+"sortKey": "きがめいる",
+"row": "か",
+"note": "",
+"hint": ""
 },
 {
 "id": "k51120",
@@ -32406,6 +33282,23 @@
 "hint": ""
 },
 {
+"id": "m_気さく",
+"hyoki": "気さく",
+"yomi": "きさく",
+"alt": "",
+"pos": "形容動詞",
+"grade": 5,
+"kgrade": 1,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "きさく",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
 "id": "k52420",
 "hyoki": "刻む",
 "yomi": "きざむ",
@@ -32659,6 +33552,7 @@
 "kgrade": 5,
 "theme": "kotogara",
 "tags": [
+"国語",
 "考える言葉"
 ],
 "sortKey": "きじゅん",
@@ -33002,7 +33896,9 @@
 "grade": 6,
 "kgrade": 0,
 "theme": "kokoro",
-"tags": [],
+"tags": [
+"国語"
+],
 "sortKey": "きちょうめん",
 "row": "か",
 "note": "",
@@ -33574,7 +34470,9 @@
 "grade": 3,
 "kgrade": 5,
 "theme": "kokoro",
-"tags": [],
+"tags": [
+"国語"
+],
 "sortKey": "きのどく",
 "row": "か",
 "note": "",
@@ -33613,6 +34511,23 @@
 "note": "",
 "hint": "",
 "kind": "ことわざ"
+},
+{
+"id": "m_気はずかしい",
+"hyoki": "気はずかしい",
+"yomi": "きはずかしい",
+"alt": "気恥ずかしい",
+"pos": "形容詞",
+"grade": 4,
+"kgrade": 1,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "きはずかしい",
+"row": "か",
+"note": "漢字では「気恥ずかしい」",
+"hint": ""
 },
 {
 "id": "k54730",
@@ -33818,6 +34733,23 @@
 "sortKey": "きみょう",
 "row": "か",
 "note": "漢字では「奇妙」",
+"hint": ""
+},
+{
+"id": "m_気難しい",
+"hyoki": "気難しい",
+"yomi": "きむずかしい",
+"alt": "",
+"pos": "形容詞",
+"grade": 6,
+"kgrade": 6,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "きむずかしい",
+"row": "か",
+"note": "",
 "hint": ""
 },
 {
@@ -34628,6 +35560,23 @@
 "hint": ""
 },
 {
+"id": "m_共感",
+"hyoki": "共感",
+"yomi": "きょうかん",
+"alt": "",
+"pos": "名詞・する",
+"grade": 4,
+"kgrade": 4,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "きょうかん",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
 "id": "k57910",
 "hyoki": "競技",
 "yomi": "きょうぎ",
@@ -34996,6 +35945,24 @@
 "note": "",
 "hint": "",
 "kind": "ことわざ"
+},
+{
+"id": "m_興味",
+"hyoki": "興味",
+"yomi": "きょうみ",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 5,
+"theme": "kotoba",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "きょうみ",
+"row": "か",
+"note": "",
+"hint": ""
 },
 {
 "id": "z_興味津々",
@@ -35732,6 +36699,23 @@
 "kind": "慣用句"
 },
 {
+"id": "m_気を静める",
+"hyoki": "気を静める",
+"yomi": "きをしずめる",
+"alt": "",
+"pos": "連語",
+"grade": 5,
+"kgrade": 4,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "きをしずめる",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
 "id": "z_気を取り直す",
 "hyoki": "気を取り直す",
 "yomi": "きをとりなおす",
@@ -36344,6 +37328,7 @@
 "kgrade": 6,
 "theme": "kokoro",
 "tags": [
+"国語",
 "考える言葉"
 ],
 "sortKey": "ぎもん",
@@ -37377,7 +38362,9 @@
 "grade": 6,
 "kgrade": 0,
 "theme": "kokoro",
-"tags": [],
+"tags": [
+"国語"
+],
 "sortKey": "くじける",
 "row": "か",
 "note": "",
@@ -38469,6 +39456,23 @@
 "hint": ""
 },
 {
+"id": "m_くつろぐ",
+"hyoki": "くつろぐ",
+"yomi": "くつろぐ",
+"alt": "",
+"pos": "動詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "くつろぐ",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
 "id": "k65440",
 "hyoki": "くつわむし",
 "yomi": "くつわむし",
@@ -38821,6 +39825,7 @@
 "kgrade": 4,
 "theme": "kotogara",
 "tags": [
+"国語",
 "考える言葉"
 ],
 "sortKey": "くべつ",
@@ -39016,6 +40021,24 @@
 "theme": "kotogara",
 "tags": [],
 "sortKey": "くみたてる",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_くみ取る",
+"hyoki": "くみ取る",
+"yomi": "くみとる",
+"alt": "",
+"pos": "動詞",
+"grade": 6,
+"kgrade": 3,
+"theme": "kotoba",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "くみとる",
 "row": "か",
 "note": "",
 "hint": ""
@@ -39368,6 +40391,7 @@
 "theme": "kotogara",
 "tags": [
 "学び",
+"国語",
 "考える言葉"
 ],
 "sortKey": "くらべる",
@@ -39951,6 +40975,24 @@
 "hint": "同じ読みの別の語：くわ"
 },
 {
+"id": "m_加えて",
+"hyoki": "加えて",
+"yomi": "くわえて",
+"alt": "",
+"pos": "接続詞",
+"grade": 6,
+"kgrade": 4,
+"theme": "sonota",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "くわえて",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
 "id": "k67800",
 "hyoki": "加える",
 "yomi": "くわえる",
@@ -40240,6 +41282,42 @@
 "sortKey": "ぐずぐず",
 "row": "か",
 "note": "漢字では「愚図愚図」",
+"hint": ""
+},
+{
+"id": "m_具体",
+"hyoki": "具体",
+"yomi": "ぐたい",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 3,
+"theme": "kotogara",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "ぐたい",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_具体的に",
+"hyoki": "具体的に",
+"yomi": "ぐたいてきに",
+"alt": "",
+"pos": "副詞",
+"grade": 5,
+"kgrade": 4,
+"theme": "kotoba",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "ぐたいてきに",
+"row": "か",
+"note": "",
 "hint": ""
 },
 {
@@ -40637,6 +41715,7 @@
 "theme": "kokoro",
 "tags": [
 "学び",
+"国語",
 "考える言葉"
 ],
 "sortKey": "けいかく",
@@ -40872,6 +41951,7 @@
 "kgrade": 3,
 "theme": "kotogara",
 "tags": [
+"国語",
 "考える言葉"
 ],
 "sortKey": "けいしき",
@@ -41420,6 +42500,24 @@
 "hint": ""
 },
 {
+"id": "m_〜結果として",
+"hyoki": "〜結果として",
+"yomi": "けっかとして",
+"alt": "",
+"pos": "連語",
+"grade": 6,
+"kgrade": 4,
+"theme": "kotoba",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "けっかとして",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
 "id": "k70930",
 "hyoki": "血管",
 "yomi": "けっかん",
@@ -41603,6 +42701,7 @@
 "kgrade": 4,
 "theme": "kotogara",
 "tags": [
+"国語",
 "考える言葉"
 ],
 "sortKey": "けってん",
@@ -41726,6 +42825,24 @@
 "考える言葉"
 ],
 "sortKey": "けつろん",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_結論づける",
+"hyoki": "結論づける",
+"yomi": "けつろんづける",
+"alt": "",
+"pos": "動詞",
+"grade": 6,
+"kgrade": 6,
+"theme": "kotoba",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "けつろんづける",
 "row": "か",
 "note": "",
 "hint": ""
@@ -41963,7 +43080,10 @@
 "grade": 1,
 "kgrade": 0,
 "theme": "sonota",
-"tags": [],
+"tags": [
+"国語",
+"考える言葉"
+],
 "sortKey": "けれど",
 "row": "か",
 "note": "",
@@ -41978,7 +43098,10 @@
 "grade": 1,
 "kgrade": 0,
 "theme": "sonota",
-"tags": [],
+"tags": [
+"国語",
+"考える言葉"
+],
 "sortKey": "けれども",
 "row": "か",
 "note": "",
@@ -42145,11 +43268,29 @@
 "kgrade": 3,
 "theme": "kokoro",
 "tags": [
+"国語",
 "考える言葉"
 ],
 "sortKey": "けんきゅう",
 "row": "か",
 "note": "",
+"hint": ""
+},
+{
+"id": "m_けんきょ",
+"hyoki": "けんきょ",
+"yomi": "けんきょ",
+"alt": "謙虚",
+"pos": "名詞・形容動詞",
+"grade": 6,
+"kgrade": 0,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "けんきょ",
+"row": "か",
+"note": "漢字では「謙虚」",
 "hint": ""
 },
 {
@@ -42251,6 +43392,23 @@
 "hint": ""
 },
 {
+"id": "m_けん実",
+"hyoki": "けん実",
+"yomi": "けんじつ",
+"alt": "堅実",
+"pos": "名詞・形容動詞",
+"grade": 6,
+"kgrade": 3,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "けんじつ",
+"row": "か",
+"note": "漢字では「堅実」",
+"hint": ""
+},
+{
 "id": "g_謙譲語",
 "hyoki": "謙譲語",
 "yomi": "けんじょうご",
@@ -42338,8 +43496,47 @@
 "grade": 4,
 "kgrade": 2,
 "theme": "kokoro",
-"tags": [],
+"tags": [
+"国語",
+"考える言葉"
+],
 "sortKey": "けんとう",
+"row": "か",
+"note": "",
+"hint": "同じ読みの別の語：検討"
+},
+{
+"id": "m_検討",
+"hyoki": "検討",
+"yomi": "けんとう",
+"alt": "",
+"pos": "名詞・する",
+"grade": 5,
+"kgrade": 6,
+"theme": "kotoba",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "けんとう",
+"row": "か",
+"note": "",
+"hint": "同じ読みの別の語：見当"
+},
+{
+"id": "m_見当をつける",
+"hyoki": "見当をつける",
+"yomi": "けんとうをつける",
+"alt": "",
+"pos": "連語",
+"grade": 6,
+"kgrade": 2,
+"theme": "kotoba",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "けんとうをつける",
 "row": "か",
 "note": "",
 "hint": ""
@@ -42676,6 +43873,23 @@
 "hint": ""
 },
 {
+"id": "m_げきど",
+"hyoki": "げきど",
+"yomi": "げきど",
+"alt": "激怒",
+"pos": "名詞・する",
+"grade": 5,
+"kgrade": 0,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "げきど",
+"row": "か",
+"note": "漢字では「激怒」",
+"hint": ""
+},
+{
 "id": "z_逆鱗に触れる",
 "hyoki": "逆鱗に触れる",
 "yomi": "げきりんにふれる",
@@ -42922,6 +44136,23 @@
 "hint": "福岡県の北に広がる海。"
 },
 {
+"id": "m_厳格",
+"hyoki": "厳格",
+"yomi": "げんかく",
+"alt": "",
+"pos": "名詞・形容動詞",
+"grade": 6,
+"kgrade": 6,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "げんかく",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
 "id": "k72500",
 "hyoki": "げんかん",
 "yomi": "げんかん",
@@ -43105,7 +44336,10 @@
 "grade": 6,
 "kgrade": 5,
 "theme": "kotogara",
-"tags": [],
+"tags": [
+"国語",
+"考える言葉"
+],
 "sortKey": "げんしょう",
 "row": "か",
 "note": "",
@@ -43122,6 +44356,24 @@
 "theme": "shizen",
 "tags": [],
 "sortKey": "げんしりん",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_現実",
+"hyoki": "現実",
+"yomi": "げんじつ",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 5,
+"theme": "kotogara",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "げんじつ",
 "row": "か",
 "note": "",
 "hint": ""
@@ -43590,6 +44842,23 @@
 "kind": "ことわざ"
 },
 {
+"id": "m_好感をいだく",
+"hyoki": "好感をいだく",
+"yomi": "こうかんをいだく",
+"alt": "好感を抱く",
+"pos": "連語",
+"grade": 5,
+"kgrade": 4,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "こうかんをいだく",
+"row": "か",
+"note": "漢字では「好感を抱く」",
+"hint": ""
+},
+{
 "id": "k75350",
 "hyoki": "公害",
 "yomi": "こうがい",
@@ -43888,7 +45157,9 @@
 "kgrade": 4,
 "theme": "shizen",
 "tags": [
-"理科"
+"理科",
+"国語",
+"考える言葉"
 ],
 "sortKey": "こうさつ",
 "row": "か",
@@ -44617,8 +45888,27 @@
 "grade": 5,
 "kgrade": 3,
 "theme": "kurashi",
-"tags": [],
+"tags": [
+"国語"
+],
 "sortKey": "こうふく",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_興奮",
+"hyoki": "興奮",
+"yomi": "こうふん",
+"alt": "",
+"pos": "名詞・する",
+"grade": 4,
+"kgrade": 6,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "こうふん",
 "row": "か",
 "note": "",
 "hint": ""
@@ -45641,6 +46931,24 @@
 "kind": "慣用句"
 },
 {
+"id": "m_心にひびく",
+"hyoki": "心にひびく",
+"yomi": "こころにひびく",
+"alt": "",
+"pos": "慣用句",
+"grade": 4,
+"kgrade": 2,
+"theme": "kokoro",
+"tags": [
+"国語",
+"慣用句"
+],
+"sortKey": "こころにひびく",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
 "id": "z_心にもない",
 "hyoki": "心にもない",
 "yomi": "こころにもない",
@@ -45745,6 +47053,23 @@
 "hint": ""
 },
 {
+"id": "m_心もとない",
+"hyoki": "心もとない",
+"yomi": "こころもとない",
+"alt": "",
+"pos": "形容詞",
+"grade": 6,
+"kgrade": 2,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "こころもとない",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
 "id": "k82020",
 "hyoki": "快い",
 "yomi": "こころよい",
@@ -45753,7 +47078,9 @@
 "grade": 6,
 "kgrade": 5,
 "theme": "kokoro",
-"tags": [],
+"tags": [
+"国語"
+],
 "sortKey": "こころよい",
 "row": "か",
 "note": "",
@@ -46336,7 +47663,8 @@
 "kgrade": 2,
 "theme": "kotoba",
 "tags": [
-"国語"
+"国語",
+"考える言葉"
 ],
 "sortKey": "こたえ",
 "row": "か",
@@ -47690,7 +49018,9 @@
 "grade": 4,
 "kgrade": 0,
 "theme": "kokoro",
-"tags": [],
+"tags": [
+"国語"
+],
 "sortKey": "こらえる",
 "row": "か",
 "note": "",
@@ -48117,6 +49447,23 @@
 "theme": "kokoro",
 "tags": [],
 "sortKey": "こんき",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_根気強い",
+"hyoki": "根気強い",
+"yomi": "こんきづよい",
+"alt": "",
+"pos": "形容詞",
+"grade": 4,
+"kgrade": 3,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "こんきづよい",
 "row": "か",
 "note": "",
 "hint": ""
@@ -48609,6 +49956,23 @@
 "hint": ""
 },
 {
+"id": "m_ごう快",
+"hyoki": "ごう快",
+"yomi": "ごうかい",
+"alt": "豪快",
+"pos": "形容動詞",
+"grade": 6,
+"kgrade": 5,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "ごうかい",
+"row": "か",
+"note": "漢字では「豪快」",
+"hint": ""
+},
+{
 "id": "k75440",
 "hyoki": "合格",
 "yomi": "ごうかく",
@@ -48662,7 +50026,9 @@
 "grade": 5,
 "kgrade": 5,
 "theme": "kokoro",
-"tags": [],
+"tags": [
+"国語"
+],
 "sortKey": "ごうじょう",
 "row": "か",
 "note": "",
@@ -48703,6 +50069,23 @@
 "note": "",
 "hint": "",
 "kind": "ことわざ"
+},
+{
+"id": "m_ごうまん",
+"hyoki": "ごうまん",
+"yomi": "ごうまん",
+"alt": "傲慢",
+"pos": "名詞・形容動詞",
+"grade": 6,
+"kgrade": 0,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "ごうまん",
+"row": "か",
+"note": "漢字では「傲慢」",
+"hint": ""
 },
 {
 "id": "k79500",
@@ -49097,6 +50480,23 @@
 "hint": ""
 },
 {
+"id": "m_ごねる",
+"hyoki": "ごねる",
+"yomi": "ごねる",
+"alt": "",
+"pos": "動詞",
+"grade": 5,
+"kgrade": 0,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "ごねる",
+"row": "か",
+"note": "",
+"hint": ""
+},
+{
 "id": "k84710",
 "hyoki": "ご飯",
 "yomi": "ごはん",
@@ -49184,7 +50584,9 @@
 "grade": 4,
 "kgrade": 0,
 "theme": "kokoro",
-"tags": [],
+"tags": [
+"国語"
+],
 "sortKey": "ごまかす",
 "row": "か",
 "note": "",
@@ -50387,7 +51789,9 @@
 "grade": 6,
 "kgrade": 5,
 "theme": "kurashi",
-"tags": [],
+"tags": [
+"国語"
+],
 "sortKey": "さからう",
 "row": "さ",
 "note": "",
@@ -51554,6 +52958,24 @@
 "hint": ""
 },
 {
+"id": "m_察する",
+"hyoki": "察する",
+"yomi": "さっする",
+"alt": "",
+"pos": "動詞",
+"grade": 6,
+"kgrade": 4,
+"theme": "kotoba",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "さっする",
+"row": "さ",
+"note": "",
+"hint": ""
+},
+{
 "id": "k92340",
 "hyoki": "早速",
 "yomi": "さっそく",
@@ -51667,7 +53089,10 @@
 "grade": 4,
 "kgrade": 0,
 "theme": "sonota",
-"tags": [],
+"tags": [
+"国語",
+"考える言葉"
+],
 "sortKey": "さて",
 "row": "さ",
 "note": "",
@@ -51727,7 +53152,10 @@
 "grade": 6,
 "kgrade": 0,
 "theme": "kokoro",
-"tags": [],
+"tags": [
+"国語",
+"考える言葉"
+],
 "sortKey": "さとる",
 "row": "さ",
 "note": "漢字では「悟る」",
@@ -51778,6 +53206,23 @@
 "sortKey": "さばく",
 "row": "さ",
 "note": "漢字では「砂漠」",
+"hint": ""
+},
+{
+"id": "m_さばさば",
+"hyoki": "さばさば",
+"yomi": "さばさば",
+"alt": "",
+"pos": "副詞・する",
+"grade": 5,
+"kgrade": 0,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "さばさば",
+"row": "さ",
+"note": "",
 "hint": ""
 },
 {
@@ -52194,6 +53639,7 @@
 "kgrade": 0,
 "theme": "jikan",
 "tags": [
+"国語",
 "考える言葉"
 ],
 "sortKey": "さらに",
@@ -53749,7 +55195,10 @@
 "grade": 1,
 "kgrade": 0,
 "theme": "sonota",
-"tags": [],
+"tags": [
+"国語",
+"考える言葉"
+],
 "sortKey": "しかし",
 "row": "さ",
 "note": "",
@@ -53797,6 +55246,7 @@
 "kgrade": 0,
 "theme": "sonota",
 "tags": [
+"国語",
 "考える言葉"
 ],
 "sortKey": "しかも",
@@ -54118,7 +55568,9 @@
 "grade": 4,
 "kgrade": 0,
 "theme": "kurashi",
-"tags": [],
+"tags": [
+"国語"
+],
 "sortKey": "しくじる",
 "row": "さ",
 "note": "",
@@ -54266,6 +55718,24 @@
 "考える言葉"
 ],
 "sortKey": "しげん",
+"row": "さ",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_思考",
+"hyoki": "思考",
+"yomi": "しこう",
+"alt": "",
+"pos": "名詞・する",
+"grade": 5,
+"kgrade": 2,
+"theme": "kotoba",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "しこう",
 "row": "さ",
 "note": "",
 "hint": ""
@@ -54801,7 +56271,9 @@
 "grade": 6,
 "kgrade": 0,
 "theme": "kokoro",
-"tags": [],
+"tags": [
+"国語"
+],
 "sortKey": "したう",
 "row": "さ",
 "note": "漢字では「慕う」",
@@ -54833,7 +56305,9 @@
 "grade": 4,
 "kgrade": 6,
 "theme": "kotogara",
-"tags": [],
+"tags": [
+"国語"
+],
 "sortKey": "したがう",
 "row": "さ",
 "note": "",
@@ -54865,7 +56339,10 @@
 "grade": 6,
 "kgrade": 0,
 "theme": "sonota",
-"tags": [],
+"tags": [
+"国語",
+"考える言葉"
+],
 "sortKey": "したがって",
 "row": "さ",
 "note": "漢字では「従って」",
@@ -55448,7 +56925,9 @@
 "grade": 6,
 "kgrade": 4,
 "theme": "kokoro",
-"tags": [],
+"tags": [
+"国語"
+],
 "sortKey": "しつぼう",
 "row": "さ",
 "note": "",
@@ -56961,6 +58440,24 @@
 "kind": "四字熟語"
 },
 {
+"id": "m_収集",
+"hyoki": "収集",
+"yomi": "しゅうしゅう",
+"alt": "",
+"pos": "名詞・する",
+"grade": 5,
+"kgrade": 6,
+"theme": "kotoba",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "しゅうしゅう",
+"row": "さ",
+"note": "",
+"hint": ""
+},
+{
 "id": "k107880",
 "hyoki": "就職",
 "yomi": "しゅうしょく",
@@ -57133,6 +58630,24 @@
 "theme": "jikan",
 "tags": [],
 "sortKey": "しゅうぶん",
+"row": "さ",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_周辺",
+"hyoki": "周辺",
+"yomi": "しゅうへん",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 4,
+"theme": "kotogara",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "しゅうへん",
 "row": "さ",
 "note": "",
 "hint": ""
@@ -57462,6 +58977,7 @@
 "kgrade": 6,
 "theme": "kotogara",
 "tags": [
+"国語",
 "考える言葉"
 ],
 "sortKey": "しゅだん",
@@ -58170,6 +59686,7 @@
 "kgrade": 0,
 "theme": "kotogara",
 "tags": [
+"国語",
 "考える言葉"
 ],
 "sortKey": "しょうこ",
@@ -58205,6 +59722,23 @@
 "theme": "jikan",
 "tags": [],
 "sortKey": "しょうご",
+"row": "さ",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_小心",
+"hyoki": "小心",
+"yomi": "しょうしん",
+"alt": "",
+"pos": "名詞・形容動詞",
+"grade": 4,
+"kgrade": 2,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "しょうしん",
 "row": "さ",
 "note": "",
 "hint": ""
@@ -58933,6 +60467,7 @@
 "kgrade": 5,
 "theme": "kotogara",
 "tags": [
+"国語",
 "考える言葉"
 ],
 "sortKey": "しょうめい",
@@ -60327,6 +61862,23 @@
 "hint": ""
 },
 {
+"id": "m_神経質",
+"hyoki": "神経質",
+"yomi": "しんけいしつ",
+"alt": "",
+"pos": "名詞・形容動詞",
+"grade": 4,
+"kgrade": 5,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "しんけいしつ",
+"row": "さ",
+"note": "",
+"hint": ""
+},
+{
 "id": "k119790",
 "hyoki": "しんけん",
 "yomi": "しんけん",
@@ -60786,6 +62338,23 @@
 "hint": ""
 },
 {
+"id": "m_心配性",
+"hyoki": "心配性",
+"yomi": "しんぱいしょう",
+"alt": "",
+"pos": "名詞・形容動詞",
+"grade": 6,
+"kgrade": 5,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "しんぱいしょう",
+"row": "さ",
+"note": "",
+"hint": ""
+},
+{
 "id": "k121360",
 "hyoki": "審判",
 "yomi": "しんぱん",
@@ -60897,6 +62466,23 @@
 "note": "",
 "hint": "",
 "kind": "ことわざ"
+},
+{
+"id": "m_しんぼう強い",
+"hyoki": "しんぼう強い",
+"yomi": "しんぼうづよい",
+"alt": "辛抱強い",
+"pos": "形容詞",
+"grade": 4,
+"kgrade": 2,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "しんぼうづよい",
+"row": "さ",
+"note": "漢字では「辛抱強い」",
+"hint": ""
 },
 {
 "id": "k121540",
@@ -61166,6 +62752,7 @@
 "kgrade": 4,
 "theme": "kokoro",
 "tags": [
+"国語",
 "考える言葉"
 ],
 "sortKey": "じかく",
@@ -61979,6 +63566,24 @@
 "hint": ""
 },
 {
+"id": "m_実感",
+"hyoki": "実感",
+"yomi": "じっかん",
+"alt": "",
+"pos": "名詞・する",
+"grade": 6,
+"kgrade": 3,
+"theme": "kotoba",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "じっかん",
+"row": "さ",
+"note": "",
+"hint": ""
+},
+{
 "id": "k101350",
 "hyoki": "実験",
 "yomi": "じっけん",
@@ -62064,6 +63669,23 @@
 "note": "",
 "hint": "",
 "kind": "四字熟語"
+},
+{
+"id": "m_実直",
+"hyoki": "実直",
+"yomi": "じっちょく",
+"alt": "",
+"pos": "名詞・形容動詞",
+"grade": 6,
+"kgrade": 3,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "じっちょく",
+"row": "さ",
+"note": "",
+"hint": ""
 },
 {
 "id": "k101830",
@@ -63300,6 +64922,40 @@
 "hint": ""
 },
 {
+"id": "m_純情",
+"hyoki": "純情",
+"yomi": "じゅんじょう",
+"alt": "",
+"pos": "名詞・形容動詞",
+"grade": 6,
+"kgrade": 6,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "じゅんじょう",
+"row": "さ",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_純すい",
+"hyoki": "純すい",
+"yomi": "じゅんすい",
+"alt": "純粋",
+"pos": "名詞・形容動詞",
+"grade": 6,
+"kgrade": 6,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "じゅんすい",
+"row": "さ",
+"note": "漢字では「純粋」",
+"hint": ""
+},
+{
 "id": "k111870",
 "hyoki": "順調",
 "yomi": "じゅんちょう",
@@ -63373,7 +65029,9 @@
 "kgrade": 5,
 "theme": "kokoro",
 "tags": [
-"学び"
+"学び",
+"国語",
+"考える言葉"
 ],
 "sortKey": "じゅんび",
 "row": "さ",
@@ -63466,6 +65124,23 @@
 "考える言葉"
 ],
 "sortKey": "じゆう",
+"row": "さ",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_自由気まま",
+"hyoki": "自由気まま",
+"yomi": "じゆうきまま",
+"alt": "",
+"pos": "名詞・形容動詞",
+"grade": 4,
+"kgrade": 3,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "じゆうきまま",
 "row": "さ",
 "note": "",
 "hint": ""
@@ -63644,6 +65319,7 @@
 "theme": "kotogara",
 "tags": [
 "情報",
+"国語",
 "考える言葉"
 ],
 "sortKey": "じょうけん",
@@ -63826,6 +65502,23 @@
 "theme": "kotogara",
 "tags": [],
 "sortKey": "じょうとう",
+"row": "さ",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_情熱的",
+"hyoki": "情熱的",
+"yomi": "じょうねつてき",
+"alt": "",
+"pos": "形容動詞",
+"grade": 5,
+"kgrade": 5,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "じょうねつてき",
 "row": "さ",
 "note": "",
 "hint": ""
@@ -64129,7 +65822,9 @@
 "grade": 5,
 "kgrade": 0,
 "theme": "kokoro",
-"tags": [],
+"tags": [
+"国語"
+],
 "sortKey": "じれったい",
 "row": "さ",
 "note": "",
@@ -64443,6 +66138,24 @@
 "hint": ""
 },
 {
+"id": "m_推察",
+"hyoki": "推察",
+"yomi": "すいさつ",
+"alt": "",
+"pos": "名詞・する",
+"grade": 6,
+"kgrade": 6,
+"theme": "kotoba",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "すいさつ",
+"row": "さ",
+"note": "",
+"hint": ""
+},
+{
 "id": "k122540",
 "hyoki": "水車",
 "yomi": "すいしゃ",
@@ -64588,6 +66301,24 @@
 "hint": ""
 },
 {
+"id": "m_推測",
+"hyoki": "推測",
+"yomi": "すいそく",
+"alt": "",
+"pos": "名詞・する",
+"grade": 6,
+"kgrade": 6,
+"theme": "kotoba",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "すいそく",
+"row": "さ",
+"note": "",
+"hint": ""
+},
+{
 "id": "y_水族館",
 "hyoki": "水族館",
 "yomi": "すいぞくかん",
@@ -64645,6 +66376,24 @@
 "theme": "kotogara",
 "tags": [],
 "sortKey": "すいつく",
+"row": "さ",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_推定",
+"hyoki": "推定",
+"yomi": "すいてい",
+"alt": "",
+"pos": "名詞・する",
+"grade": 6,
+"kgrade": 6,
+"theme": "kotoba",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "すいてい",
 "row": "さ",
 "note": "",
 "hint": ""
@@ -64818,6 +66567,24 @@
 "理科"
 ],
 "sortKey": "すいようえき",
+"row": "さ",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_推理",
+"hyoki": "推理",
+"yomi": "すいり",
+"alt": "",
+"pos": "名詞・する",
+"grade": 6,
+"kgrade": 6,
+"theme": "kotoba",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "すいり",
 "row": "さ",
 "note": "",
 "hint": ""
@@ -65614,6 +67381,7 @@
 "kgrade": 6,
 "theme": "kotogara",
 "tags": [
+"国語",
 "考える言葉"
 ],
 "sortKey": "すじみち",
@@ -66839,7 +68607,10 @@
 "grade": 1,
 "kgrade": 0,
 "theme": "sonota",
-"tags": [],
+"tags": [
+"国語",
+"考える言葉"
+],
 "sortKey": "すると",
 "row": "さ",
 "note": "",
@@ -66854,7 +68625,9 @@
 "grade": 4,
 "kgrade": 0,
 "theme": "katachi",
-"tags": [],
+"tags": [
+"国語"
+],
 "sortKey": "するどい",
 "row": "さ",
 "note": "漢字では「鋭い」",
@@ -67216,6 +68989,23 @@
 "note": "",
 "hint": "",
 "kind": "慣用句"
+},
+{
+"id": "m_ずぼら",
+"hyoki": "ずぼら",
+"yomi": "ずぼら",
+"alt": "",
+"pos": "名詞・形容動詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "ずぼら",
+"row": "さ",
+"note": "",
+"hint": ""
 },
 {
 "id": "k126820",
@@ -67799,7 +69589,8 @@
 "kgrade": 6,
 "theme": "kokoro",
 "tags": [
-"道徳"
+"道徳",
+"国語"
 ],
 "sortKey": "せいじつ",
 "row": "さ",
@@ -67839,6 +69630,23 @@
 "row": "さ",
 "note": "",
 "hint": "文や絵を作り出すAI。"
+},
+{
+"id": "m_せいせいする",
+"hyoki": "せいせいする",
+"yomi": "せいせいする",
+"alt": "",
+"pos": "動詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "せいせいする",
+"row": "さ",
+"note": "",
+"hint": ""
 },
 {
 "id": "z_正々堂々",
@@ -68026,6 +69834,24 @@
 "note": "",
 "hint": "中国の南宋の詩人・陸游が、病の床から急に筆を取ったようすを「青空に急に雷が鳴るようだ」と詩に書いたことから。",
 "kind": "故事成語"
+},
+{
+"id": "m_〜せいで",
+"hyoki": "〜せいで",
+"yomi": "せいで",
+"alt": "",
+"pos": "連語",
+"grade": 6,
+"kgrade": 0,
+"theme": "kotoba",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "せいで",
+"row": "さ",
+"note": "",
+"hint": ""
 },
 {
 "id": "k129900",
@@ -68340,6 +70166,7 @@
 "theme": "kotogara",
 "tags": [
 "学び",
+"国語",
 "考える言葉"
 ],
 "sortKey": "せいり",
@@ -68609,6 +70436,23 @@
 "hint": ""
 },
 {
+"id": "m_責任感",
+"hyoki": "責任感",
+"yomi": "せきにんかん",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 5,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "せきにんかん",
+"row": "さ",
+"note": "",
+"hint": ""
+},
+{
 "id": "z_責任転嫁",
 "hyoki": "責任転嫁",
 "yomi": "せきにんてんか",
@@ -68732,6 +70576,23 @@
 "hint": ""
 },
 {
+"id": "m_せっかち",
+"hyoki": "せっかち",
+"yomi": "せっかち",
+"alt": "",
+"pos": "名詞・形容動詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "せっかち",
+"row": "さ",
+"note": "",
+"hint": ""
+},
+{
 "id": "k131910",
 "hyoki": "設計図",
 "yomi": "せっけいず",
@@ -68843,6 +70704,24 @@
 "hint": ""
 },
 {
+"id": "m_説",
+"hyoki": "説",
+"yomi": "せつ",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 4,
+"theme": "kotoba",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "せつ",
+"row": "さ",
+"note": "",
+"hint": ""
+},
+{
 "id": "k132260",
 "hyoki": "接続",
 "yomi": "せつぞく",
@@ -68894,6 +70773,23 @@
 "hint": ""
 },
 {
+"id": "m_切ない",
+"hyoki": "切ない",
+"yomi": "せつない",
+"alt": "",
+"pos": "形容詞",
+"grade": 4,
+"kgrade": 2,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "せつない",
+"row": "さ",
+"note": "",
+"hint": ""
+},
+{
 "id": "k132500",
 "hyoki": "設備",
 "yomi": "せつび",
@@ -68921,6 +70817,7 @@
 "theme": "kotoba",
 "tags": [
 "学び",
+"国語",
 "考える言葉"
 ],
 "sortKey": "せつめい",
@@ -69470,6 +71367,23 @@
 "sortKey": "せんさあ",
 "row": "さ",
 "note": "",
+"hint": ""
+},
+{
+"id": "m_せん細",
+"hyoki": "せん細",
+"yomi": "せんさい",
+"alt": "繊細",
+"pos": "形容動詞",
+"grade": 4,
+"kgrade": 2,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "せんさい",
+"row": "さ",
+"note": "漢字では「繊細」",
 "hint": ""
 },
 {
@@ -70389,6 +72303,7 @@
 "kgrade": 3,
 "theme": "kazu",
 "tags": [
+"国語",
 "考える言葉"
 ],
 "sortKey": "ぜんたい",
@@ -70516,6 +72431,7 @@
 "kgrade": 3,
 "theme": "kazu",
 "tags": [
+"国語",
 "考える言葉"
 ],
 "sortKey": "ぜんぶ",
@@ -70808,6 +72724,7 @@
 "kgrade": 5,
 "theme": "kokoro",
 "tags": [
+"国語",
 "考える言葉"
 ],
 "sortKey": "そうぞう",
@@ -70878,6 +72795,24 @@
 "hint": ""
 },
 {
+"id": "m_想定",
+"hyoki": "想定",
+"yomi": "そうてい",
+"alt": "",
+"pos": "名詞・する",
+"grade": 6,
+"kgrade": 3,
+"theme": "kotoba",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "そうてい",
+"row": "さ",
+"note": "",
+"hint": ""
+},
+{
 "id": "k138260",
 "hyoki": "送電線",
 "yomi": "そうでんせん",
@@ -70943,6 +72878,23 @@
 "sortKey": "そうひつ",
 "row": "さ",
 "note": "",
+"hint": ""
+},
+{
+"id": "m_そう明",
+"hyoki": "そう明",
+"yomi": "そうめい",
+"alt": "聡明",
+"pos": "名詞・形容動詞",
+"grade": 6,
+"kgrade": 2,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "そうめい",
+"row": "さ",
+"note": "漢字では「聡明」",
 "hint": ""
 },
 {
@@ -71297,7 +73249,10 @@
 "grade": 1,
 "kgrade": 0,
 "theme": "sonota",
-"tags": [],
+"tags": [
+"国語",
+"考える言葉"
+],
 "sortKey": "そして",
 "row": "さ",
 "note": "",
@@ -71692,7 +73647,10 @@
 "grade": 4,
 "kgrade": 0,
 "theme": "sonota",
-"tags": [],
+"tags": [
+"国語",
+"考える言葉"
+],
 "sortKey": "そのうえ",
 "row": "さ",
 "note": "",
@@ -71739,6 +73697,24 @@
 "theme": "kotogara",
 "tags": [],
 "sortKey": "そのた",
+"row": "さ",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_そのため",
+"hyoki": "そのため",
+"yomi": "そのため",
+"alt": "",
+"pos": "接続詞",
+"grade": 6,
+"kgrade": 0,
+"theme": "sonota",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "そのため",
 "row": "さ",
 "note": "",
 "hint": ""
@@ -71818,6 +73794,23 @@
 "sortKey": "そぼ",
 "row": "さ",
 "note": "",
+"hint": ""
+},
+{
+"id": "m_そぼく",
+"hyoki": "そぼく",
+"yomi": "そぼく",
+"alt": "素朴",
+"pos": "名詞・形容動詞",
+"grade": 5,
+"kgrade": 0,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "そぼく",
+"row": "さ",
+"note": "漢字では「素朴」",
 "hint": ""
 },
 {
@@ -72058,7 +74051,10 @@
 "grade": 2,
 "kgrade": 0,
 "theme": "sonota",
-"tags": [],
+"tags": [
+"国語",
+"考える言葉"
+],
 "sortKey": "それから",
 "row": "さ",
 "note": "",
@@ -72105,7 +74101,10 @@
 "grade": 1,
 "kgrade": 0,
 "theme": "sonota",
-"tags": [],
+"tags": [
+"国語",
+"考える言葉"
+],
 "sortKey": "それで",
 "row": "さ",
 "note": "",
@@ -72157,6 +74156,24 @@
 "hint": ""
 },
 {
+"id": "m_それどころか",
+"hyoki": "それどころか",
+"yomi": "それどころか",
+"alt": "",
+"pos": "接続詞",
+"grade": 6,
+"kgrade": 0,
+"theme": "sonota",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "それどころか",
+"row": "さ",
+"note": "",
+"hint": ""
+},
+{
 "id": "k141570",
 "hyoki": "それなら",
 "yomi": "それなら",
@@ -72180,7 +74197,10 @@
 "grade": 2,
 "kgrade": 0,
 "theme": "sonota",
-"tags": [],
+"tags": [
+"国語",
+"考える言葉"
+],
 "sortKey": "それに",
 "row": "さ",
 "note": "",
@@ -72305,6 +74325,7 @@
 "kgrade": 6,
 "theme": "kokoro",
 "tags": [
+"国語",
 "考える言葉"
 ],
 "sortKey": "そんけい",
@@ -72451,6 +74472,7 @@
 "kgrade": 5,
 "theme": "kotogara",
 "tags": [
+"国語",
 "考える言葉"
 ],
 "sortKey": "ぞうか",
@@ -73723,6 +75745,7 @@
 "kgrade": 0,
 "theme": "kokoro",
 "tags": [
+"国語",
 "考える言葉"
 ],
 "sortKey": "たえる",
@@ -74489,7 +76512,9 @@
 "kgrade": 5,
 "theme": "kokoro",
 "tags": [
-"学び"
+"学び",
+"国語",
+"考える言葉"
 ],
 "sortKey": "たしかめる",
 "row": "た",
@@ -74862,6 +76887,24 @@
 "hint": ""
 },
 {
+"id": "m_ただし",
+"hyoki": "ただし",
+"yomi": "ただし",
+"alt": "",
+"pos": "接続詞",
+"grade": 6,
+"kgrade": 0,
+"theme": "sonota",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "ただし",
+"row": "た",
+"note": "",
+"hint": ""
+},
+{
 "id": "k147600",
 "hyoki": "正しい",
 "yomi": "ただしい",
@@ -75068,6 +77111,23 @@
 "theme": "jikan",
 "tags": [],
 "sortKey": "たちまち",
+"row": "た",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_立ち向かう",
+"hyoki": "立ち向かう",
+"yomi": "たちむかう",
+"alt": "",
+"pos": "動詞",
+"grade": 4,
+"kgrade": 3,
+"theme": "kurashi",
+"tags": [
+"国語"
+],
+"sortKey": "たちむかう",
 "row": "た",
 "note": "",
 "hint": ""
@@ -75440,6 +77500,7 @@
 "kgrade": 0,
 "theme": "sonota",
 "tags": [
+"国語",
 "考える言葉"
 ],
 "sortKey": "たとえば",
@@ -76389,6 +78450,41 @@
 "hint": ""
 },
 {
+"id": "m_〜ために",
+"hyoki": "〜ために",
+"yomi": "ために",
+"alt": "",
+"pos": "連語",
+"grade": 6,
+"kgrade": 0,
+"theme": "kotoba",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "ために",
+"row": "た",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_ためらう",
+"hyoki": "ためらう",
+"yomi": "ためらう",
+"alt": "",
+"pos": "動詞",
+"grade": 6,
+"kgrade": 0,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "ためらう",
+"row": "た",
+"note": "",
+"hint": ""
+},
+{
 "id": "k150610",
 "hyoki": "ためる",
 "yomi": "ためる",
@@ -76719,7 +78815,9 @@
 "grade": 6,
 "kgrade": 6,
 "theme": "kokoro",
-"tags": [],
+"tags": [
+"国語"
+],
 "sortKey": "たんけん",
 "row": "た",
 "note": "",
@@ -76784,6 +78882,7 @@
 "kgrade": 3,
 "theme": "kotogara",
 "tags": [
+"国語",
 "考える言葉"
 ],
 "sortKey": "たんしょ",
@@ -77675,6 +79774,7 @@
 "kgrade": 0,
 "theme": "sonota",
 "tags": [
+"国語",
 "考える言葉"
 ],
 "sortKey": "だから",
@@ -77691,7 +79791,10 @@
 "grade": 2,
 "kgrade": 0,
 "theme": "sonota",
-"tags": [],
+"tags": [
+"国語",
+"考える言葉"
+],
 "sortKey": "だが",
 "row": "た",
 "note": "",
@@ -77768,7 +79871,10 @@
 "grade": 3,
 "kgrade": 0,
 "theme": "sonota",
-"tags": [],
+"tags": [
+"国語",
+"考える言葉"
+],
 "sortKey": "だけど",
 "row": "た",
 "note": "",
@@ -78057,6 +80163,24 @@
 "hint": ""
 },
 {
+"id": "m_〜だろう",
+"hyoki": "〜だろう",
+"yomi": "だろう",
+"alt": "",
+"pos": "連語",
+"grade": 5,
+"kgrade": 0,
+"theme": "kotoba",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "だろう",
+"row": "た",
+"note": "",
+"hint": ""
+},
+{
 "id": "k151350",
 "hyoki": "段",
 "yomi": "だん",
@@ -78118,6 +80242,24 @@
 "考える言葉"
 ],
 "sortKey": "だんけつ",
+"row": "た",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_断言",
+"hyoki": "断言",
+"yomi": "だんげん",
+"alt": "",
+"pos": "名詞・する",
+"grade": 6,
+"kgrade": 5,
+"theme": "kotoba",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "だんげん",
 "row": "た",
 "note": "",
 "hint": ""
@@ -78307,6 +80449,24 @@
 "note": "",
 "hint": "子猿をつかまえられた母猿が、悲しみのあまり腸がちぎれて死んだ話（世説新語）",
 "kind": "故事成語"
+},
+{
+"id": "m_断定",
+"hyoki": "断定",
+"yomi": "だんてい",
+"alt": "",
+"pos": "名詞・する",
+"grade": 6,
+"kgrade": 5,
+"theme": "kotoba",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "だんてい",
+"row": "た",
+"note": "",
+"hint": ""
 },
 {
 "id": "k152840",
@@ -78827,7 +80987,10 @@
 "grade": 5,
 "kgrade": 0,
 "theme": "kotogara",
-"tags": [],
+"tags": [
+"国語",
+"考える言葉"
+],
 "sortKey": "ちがいない",
 "row": "た",
 "note": "漢字では「違いない」",
@@ -79381,6 +81544,23 @@
 "theme": "kazu",
 "tags": [],
 "sortKey": "ちっとも",
+"row": "た",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_知的",
+"hyoki": "知的",
+"yomi": "ちてき",
+"alt": "",
+"pos": "形容動詞",
+"grade": 4,
+"kgrade": 4,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "ちてき",
 "row": "た",
 "note": "",
 "hint": ""
@@ -79954,6 +82134,24 @@
 "hint": ""
 },
 {
+"id": "m_抽象",
+"hyoki": "抽象",
+"yomi": "ちゅうしょう",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 7,
+"theme": "kotogara",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "ちゅうしょう",
+"row": "た",
+"note": "",
+"hint": ""
+},
+{
 "id": "k156220",
 "hyoki": "昼食",
 "yomi": "ちゅうしょく",
@@ -79979,7 +82177,8 @@
 "theme": "basho",
 "tags": [
 "国語",
-"算数"
+"算数",
+"考える言葉"
 ],
 "sortKey": "ちゅうしん",
 "row": "た",
@@ -80448,6 +82647,7 @@
 "kgrade": 3,
 "theme": "kotogara",
 "tags": [
+"国語",
 "考える言葉"
 ],
 "sortKey": "ちょうしょ",
@@ -80502,6 +82702,23 @@
 "sortKey": "ちょうじょう",
 "row": "た",
 "note": "",
+"hint": ""
+},
+{
+"id": "m_ちょう戦",
+"hyoki": "ちょう戦",
+"yomi": "ちょうせん",
+"alt": "挑戦",
+"pos": "名詞・する",
+"grade": 4,
+"kgrade": 4,
+"theme": "kurashi",
+"tags": [
+"国語"
+],
+"sortKey": "ちょうせん",
+"row": "た",
+"note": "漢字では「挑戦」",
 "hint": ""
 },
 {
@@ -83316,6 +85533,7 @@
 "kgrade": 0,
 "theme": "jikan",
 "tags": [
+"国語",
 "考える言葉"
 ],
 "sortKey": "つまり",
@@ -83735,6 +85953,23 @@
 "theme": "kotogara",
 "tags": [],
 "sortKey": "つよい",
+"row": "た",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_強気",
+"hyoki": "強気",
+"yomi": "つよき",
+"alt": "",
+"pos": "名詞・形容動詞",
+"grade": 4,
+"kgrade": 2,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "つよき",
 "row": "た",
 "note": "",
 "hint": ""
@@ -84663,8 +86898,29 @@
 "grade": 6,
 "kgrade": 5,
 "theme": "kotogara",
-"tags": [],
+"tags": [
+"国語",
+"考える言葉"
+],
 "sortKey": "てきする",
+"row": "た",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_適切",
+"hyoki": "適切",
+"yomi": "てきせつ",
+"alt": "",
+"pos": "名詞・形容動詞",
+"grade": 5,
+"kgrade": 5,
+"theme": "kotoba",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "てきせつ",
 "row": "た",
 "note": "",
 "hint": ""
@@ -85564,6 +87820,23 @@
 "sortKey": "てるてるぼうず",
 "row": "た",
 "note": "漢字では「照る照る坊主」",
+"hint": ""
+},
+{
+"id": "m_照れくさい",
+"hyoki": "照れくさい",
+"yomi": "てれくさい",
+"alt": "照れ臭い",
+"pos": "形容詞",
+"grade": 4,
+"kgrade": 4,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "てれくさい",
+"row": "た",
+"note": "漢字では「照れ臭い」",
 "hint": ""
 },
 {
@@ -86608,6 +88881,24 @@
 "hint": ""
 },
 {
+"id": "m_〜であろう",
+"hyoki": "〜であろう",
+"yomi": "であろう",
+"alt": "",
+"pos": "連語",
+"grade": 5,
+"kgrade": 0,
+"theme": "kotoba",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "であろう",
+"row": "た",
+"note": "",
+"hint": ""
+},
+{
 "id": "g_泥岩",
 "hyoki": "泥岩",
 "yomi": "でいがん",
@@ -86881,7 +89172,10 @@
 "grade": 2,
 "kgrade": 0,
 "theme": "sonota",
-"tags": [],
+"tags": [
+"国語",
+"考える言葉"
+],
 "sortKey": "では",
 "row": "た",
 "note": "",
@@ -86926,7 +89220,10 @@
 "grade": 1,
 "kgrade": 0,
 "theme": "sonota",
-"tags": [],
+"tags": [
+"国語",
+"考える言葉"
+],
 "sortKey": "でも",
 "row": "た",
 "note": "",
@@ -87378,7 +89675,9 @@
 "kgrade": 3,
 "theme": "kotoba",
 "tags": [
-"学び"
+"学び",
+"国語",
+"考える言葉"
 ],
 "sortKey": "とい",
 "row": "た",
@@ -87398,6 +89697,24 @@
 "考える言葉"
 ],
 "sortKey": "といあわせる",
+"row": "た",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_〜といえる",
+"hyoki": "〜といえる",
+"yomi": "といえる",
+"alt": "",
+"pos": "連語",
+"grade": 5,
+"kgrade": 0,
+"theme": "kotoba",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "といえる",
 "row": "た",
 "note": "",
 "hint": ""
@@ -88311,6 +90628,24 @@
 "hint": ""
 },
 {
+"id": "m_〜と思われる",
+"hyoki": "〜と思われる",
+"yomi": "とおもわれる",
+"alt": "",
+"pos": "連語",
+"grade": 5,
+"kgrade": 2,
+"theme": "kotoba",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "とおもわれる",
+"row": "た",
+"note": "",
+"hint": ""
+},
+{
 "id": "k173980",
 "hyoki": "通り",
 "yomi": "とおり",
@@ -88527,6 +90862,24 @@
 "hint": ""
 },
 {
+"id": "m_〜と期待される",
+"hyoki": "〜と期待される",
+"yomi": "ときたいされる",
+"alt": "",
+"pos": "連語",
+"grade": 5,
+"kgrade": 3,
+"theme": "kotoba",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "ときたいされる",
+"row": "た",
+"note": "",
+"hint": ""
+},
+{
 "id": "k174390",
 "hyoki": "時々",
 "yomi": "ときどき",
@@ -88559,6 +90912,23 @@
 "note": "",
 "hint": "",
 "kind": "ことわざ"
+},
+{
+"id": "m_ときめく",
+"hyoki": "ときめく",
+"yomi": "ときめく",
+"alt": "",
+"pos": "動詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "ときめく",
+"row": "た",
+"note": "",
+"hint": ""
 },
 {
 "id": "k174560",
@@ -88767,6 +91137,7 @@
 "kgrade": 4,
 "theme": "kotogara",
 "tags": [
+"国語",
 "考える言葉"
 ],
 "sortKey": "とくべつ",
@@ -88985,7 +91356,10 @@
 "grade": 2,
 "kgrade": 0,
 "theme": "sonota",
-"tags": [],
+"tags": [
+"国語",
+"考える言葉"
+],
 "sortKey": "ところが",
 "row": "た",
 "note": "",
@@ -89000,7 +91374,10 @@
 "grade": 3,
 "kgrade": 0,
 "theme": "sonota",
-"tags": [],
+"tags": [
+"国語",
+"考える言葉"
+],
 "sortKey": "ところで",
 "row": "た",
 "note": "",
@@ -90041,6 +92418,23 @@
 "hint": ""
 },
 {
+"id": "m_とまどう",
+"hyoki": "とまどう",
+"yomi": "とまどう",
+"alt": "戸惑う",
+"pos": "動詞",
+"grade": 5,
+"kgrade": 0,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "とまどう",
+"row": "た",
+"note": "漢字では「戸惑う」",
+"hint": ""
+},
+{
 "id": "k178030",
 "hyoki": "止まる",
 "yomi": "とまる",
@@ -90051,6 +92445,42 @@
 "theme": "kotogara",
 "tags": [],
 "sortKey": "とまる",
+"row": "た",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_〜と見こまれる",
+"hyoki": "〜と見こまれる",
+"yomi": "とみこまれる",
+"alt": "",
+"pos": "連語",
+"grade": 5,
+"kgrade": 1,
+"theme": "kotoba",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "とみこまれる",
+"row": "た",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_〜と見られる",
+"hyoki": "〜と見られる",
+"yomi": "とみられる",
+"alt": "",
+"pos": "連語",
+"grade": 5,
+"kgrade": 1,
+"theme": "kotoba",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "とみられる",
 "row": "た",
 "note": "",
 "hint": ""
@@ -91352,6 +93782,7 @@
 "kgrade": 5,
 "theme": "kokoro",
 "tags": [
+"国語",
 "考える言葉"
 ],
 "sortKey": "どうじょう",
@@ -91603,7 +94034,9 @@
 "grade": 5,
 "kgrade": 6,
 "theme": "kokoro",
-"tags": [],
+"tags": [
+"国語"
+],
 "sortKey": "どきょう",
 "row": "た",
 "note": "",
@@ -92156,6 +94589,7 @@
 "theme": "kokoro",
 "tags": [
 "道徳",
+"国語",
 "考える言葉"
 ],
 "sortKey": "どりょく",
@@ -92570,6 +95004,7 @@
 "kgrade": 3,
 "theme": "basho",
 "tags": [
+"国語",
 "考える言葉"
 ],
 "sortKey": "ないぶ",
@@ -92587,6 +95022,7 @@
 "kgrade": 5,
 "theme": "kotogara",
 "tags": [
+"国語",
 "考える言葉"
 ],
 "sortKey": "ないよう",
@@ -92618,7 +95054,10 @@
 "grade": 2,
 "kgrade": 0,
 "theme": "jikan",
-"tags": [],
+"tags": [
+"国語",
+"考える言葉"
+],
 "sortKey": "なお",
 "row": "な",
 "note": "",
@@ -93468,6 +95907,23 @@
 "hint": ""
 },
 {
+"id": "m_なごりおしい",
+"hyoki": "なごりおしい",
+"yomi": "なごりおしい",
+"alt": "名残惜しい",
+"pos": "形容詞",
+"grade": 5,
+"kgrade": 0,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "なごりおしい",
+"row": "な",
+"note": "漢字では「名残惜しい」",
+"hint": ""
+},
+{
 "id": "k182680",
 "hyoki": "情け",
 "yomi": "なさけ",
@@ -93536,6 +95992,23 @@
 "kind": "ことわざ"
 },
 {
+"id": "m_情け深い",
+"hyoki": "情け深い",
+"yomi": "なさけぶかい",
+"alt": "",
+"pos": "形容詞",
+"grade": 4,
+"kgrade": 5,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "なさけぶかい",
+"row": "な",
+"note": "",
+"hint": ""
+},
+{
 "id": "k182740",
 "hyoki": "なし",
 "yomi": "なし",
@@ -93559,7 +96032,9 @@
 "grade": 5,
 "kgrade": 0,
 "theme": "kurashi",
-"tags": [],
+"tags": [
+"国語"
+],
 "sortKey": "なしとげる",
 "row": "な",
 "note": "漢字では「成し遂げる」",
@@ -93629,6 +96104,24 @@
 "sortKey": "なぜ",
 "row": "な",
 "note": "漢字では「何故」",
+"hint": ""
+},
+{
+"id": "m_なぜなら",
+"hyoki": "なぜなら",
+"yomi": "なぜなら",
+"alt": "",
+"pos": "接続詞",
+"grade": 6,
+"kgrade": 0,
+"theme": "sonota",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "なぜなら",
+"row": "な",
+"note": "",
 "hint": ""
 },
 {
@@ -94059,7 +96552,9 @@
 "grade": 3,
 "kgrade": 3,
 "theme": "kurashi",
-"tags": [],
+"tags": [
+"国語"
+],
 "sortKey": "なまいき",
 "row": "な",
 "note": "",
@@ -94123,7 +96618,9 @@
 "grade": 5,
 "kgrade": 0,
 "theme": "kokoro",
-"tags": [],
+"tags": [
+"国語"
+],
 "sortKey": "なまける",
 "row": "な",
 "note": "漢字では「怠ける」",
@@ -94387,6 +96884,23 @@
 "theme": "ie",
 "tags": [],
 "sortKey": "なや",
+"row": "な",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_なやましい",
+"hyoki": "なやましい",
+"yomi": "なやましい",
+"alt": "",
+"pos": "形容詞",
+"grade": 6,
+"kgrade": 0,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "なやましい",
 "row": "な",
 "note": "",
 "hint": ""
@@ -95567,6 +98081,24 @@
 "hint": ""
 },
 {
+"id": "m_〜にくらべて",
+"hyoki": "〜にくらべて",
+"yomi": "にくらべて",
+"alt": "",
+"pos": "連語",
+"grade": 4,
+"kgrade": 0,
+"theme": "kotoba",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "にくらべて",
+"row": "な",
+"note": "",
+"hint": ""
+},
+{
 "id": "k186350",
 "hyoki": "荷車",
 "yomi": "にぐるま",
@@ -96188,6 +98720,24 @@
 "kind": "慣用句"
 },
 {
+"id": "m_二番目",
+"hyoki": "二番目",
+"yomi": "にばんめ",
+"alt": "",
+"pos": "名詞",
+"grade": 4,
+"kgrade": 2,
+"theme": "kotoba",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "にばんめ",
+"row": "な",
+"note": "",
+"hint": ""
+},
+{
 "id": "k187470",
 "hyoki": "にぶい",
 "yomi": "にぶい",
@@ -96269,6 +98819,24 @@
 "note": "",
 "hint": "",
 "kind": "慣用句"
+},
+{
+"id": "m_にもかかわらず",
+"hyoki": "にもかかわらず",
+"yomi": "にもかかわらず",
+"alt": "",
+"pos": "接続詞",
+"grade": 6,
+"kgrade": 0,
+"theme": "sonota",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "にもかかわらず",
+"row": "な",
+"note": "",
+"hint": ""
 },
 {
 "id": "k187660",
@@ -96442,6 +99010,23 @@
 "hint": ""
 },
 {
+"id": "m_にゅう和",
+"hyoki": "にゅう和",
+"yomi": "にゅうわ",
+"alt": "柔和",
+"pos": "名詞・形容動詞",
+"grade": 6,
+"kgrade": 3,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "にゅうわ",
+"row": "な",
+"note": "漢字では「柔和」",
+"hint": ""
+},
+{
 "id": "g_にょう",
 "hyoki": "にょう",
 "yomi": "にょう",
@@ -96454,6 +99039,42 @@
 "国語"
 ],
 "sortKey": "にょう",
+"row": "な",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_〜によって",
+"hyoki": "〜によって",
+"yomi": "によって",
+"alt": "",
+"pos": "連語",
+"grade": 6,
+"kgrade": 0,
+"theme": "kotoba",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "によって",
+"row": "な",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_〜により",
+"hyoki": "〜により",
+"yomi": "により",
+"alt": "",
+"pos": "連語",
+"grade": 6,
+"kgrade": 0,
+"theme": "kotoba",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "により",
 "row": "な",
 "note": "",
 "hint": ""
@@ -96681,6 +99302,24 @@
 "考える言葉"
 ],
 "sortKey": "にんげん",
+"row": "な",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_認識",
+"hyoki": "認識",
+"yomi": "にんしき",
+"alt": "",
+"pos": "名詞・する",
+"grade": 6,
+"kgrade": 6,
+"theme": "kotoba",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "にんしき",
 "row": "な",
 "note": "",
 "hint": ""
@@ -98205,6 +100844,7 @@
 "kgrade": 0,
 "theme": "kokoro",
 "tags": [
+"国語",
 "考える言葉"
 ],
 "sortKey": "ねらい",
@@ -99114,7 +101754,9 @@
 "grade": 4,
 "kgrade": 4,
 "theme": "kokoro",
-"tags": [],
+"tags": [
+"国語"
+],
 "sortKey": "のぞむ",
 "row": "な",
 "note": "",
@@ -99146,6 +101788,24 @@
 "theme": "kurashi",
 "tags": [],
 "sortKey": "のっそり",
+"row": "な",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_〜のではないか",
+"hyoki": "〜のではないか",
+"yomi": "のではないか",
+"alt": "",
+"pos": "連語",
+"grade": 5,
+"kgrade": 0,
+"theme": "kotoba",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "のではないか",
 "row": "な",
 "note": "",
 "hint": ""
@@ -99448,6 +102108,24 @@
 "hint": ""
 },
 {
+"id": "m_〜のような",
+"hyoki": "〜のような",
+"yomi": "のような",
+"alt": "",
+"pos": "連語",
+"grade": 5,
+"kgrade": 0,
+"theme": "kotoba",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "のような",
+"row": "な",
+"note": "",
+"hint": ""
+},
+{
 "id": "k193630",
 "hyoki": "のり",
 "yomi": "のり",
@@ -99565,6 +102243,24 @@
 "theme": "kotogara",
 "tags": [],
 "sortKey": "のる",
+"row": "な",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_〜の例として",
+"hyoki": "〜の例として",
+"yomi": "のれいとして",
+"alt": "",
+"pos": "連語",
+"grade": 5,
+"kgrade": 4,
+"theme": "kotoba",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "のれいとして",
 "row": "な",
 "note": "",
 "hint": ""
@@ -99723,6 +102419,24 @@
 "sortKey": "はあ",
 "row": "は",
 "note": "",
+"hint": ""
+},
+{
+"id": "m_はあく",
+"hyoki": "はあく",
+"yomi": "はあく",
+"alt": "把握",
+"pos": "名詞・する",
+"grade": 6,
+"kgrade": 0,
+"theme": "kotoba",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "はあく",
+"row": "は",
+"note": "漢字では「把握」",
 "hint": ""
 },
 {
@@ -100566,6 +103280,23 @@
 "kind": "四字熟語"
 },
 {
+"id": "m_はく情",
+"hyoki": "はく情",
+"yomi": "はくじょう",
+"alt": "薄情",
+"pos": "名詞・形容動詞",
+"grade": 6,
+"kgrade": 5,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "はくじょう",
+"row": "は",
+"note": "漢字では「薄情」",
+"hint": ""
+},
+{
 "id": "k197220",
 "hyoki": "白鳥",
 "yomi": "はくちょう",
@@ -100749,7 +103480,9 @@
 "grade": 6,
 "kgrade": 0,
 "theme": "kokoro",
-"tags": [],
+"tags": [
+"国語"
+],
 "sortKey": "はげむ",
 "row": "は",
 "note": "漢字では「励む」",
@@ -101326,6 +104059,24 @@
 "theme": "kotogara",
 "tags": [],
 "sortKey": "はずす",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_〜はずだ",
+"hyoki": "〜はずだ",
+"yomi": "はずだ",
+"alt": "",
+"pos": "連語",
+"grade": 5,
+"kgrade": 0,
+"theme": "kotoba",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "はずだ",
 "row": "は",
 "note": "",
 "hint": ""
@@ -101989,6 +104740,23 @@
 "theme": "kokoro",
 "tags": [],
 "sortKey": "はっと",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_はっとする",
+"hyoki": "はっとする",
+"yomi": "はっとする",
+"alt": "",
+"pos": "動詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "はっとする",
 "row": "は",
 "note": "",
 "hint": ""
@@ -102772,6 +105540,24 @@
 "note": "",
 "hint": "",
 "kind": "慣用句"
+},
+{
+"id": "m_鼻につく",
+"hyoki": "鼻につく",
+"yomi": "はなにつく",
+"alt": "",
+"pos": "慣用句",
+"grade": 6,
+"kgrade": 3,
+"theme": "kokoro",
+"tags": [
+"国語",
+"慣用句"
+],
+"sortKey": "はなにつく",
+"row": "は",
+"note": "",
+"hint": ""
 },
 {
 "id": "z_花は折りたし梢は高し",
@@ -103937,6 +106723,23 @@
 "hint": ""
 },
 {
+"id": "m_はらはらする",
+"hyoki": "はらはらする",
+"yomi": "はらはらする",
+"alt": "",
+"pos": "動詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "はらはらする",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
 "id": "z_腹も身のうち",
 "hyoki": "腹も身のうち",
 "yomi": "はらもみのうち",
@@ -104170,7 +106973,9 @@
 "grade": 6,
 "kgrade": 0,
 "theme": "kotogara",
-"tags": [],
+"tags": [
+"国語"
+],
 "sortKey": "はりつめる",
 "row": "は",
 "note": "漢字では「張り詰める」",
@@ -104368,6 +107173,23 @@
 "sortKey": "はればれ",
 "row": "は",
 "note": "漢字では「晴れ晴れ」",
+"hint": ""
+},
+{
+"id": "m_晴れやか",
+"hyoki": "晴れやか",
+"yomi": "はれやか",
+"alt": "",
+"pos": "形容動詞",
+"grade": 4,
+"kgrade": 2,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "はれやか",
+"row": "は",
+"note": "",
 "hint": ""
 },
 {
@@ -104671,6 +107493,7 @@
 "theme": "kokoro",
 "tags": [
 "学び",
+"国語",
 "考える言葉"
 ],
 "sortKey": "はんせい",
@@ -104740,6 +107563,7 @@
 "theme": "kokoro",
 "tags": [
 "学び",
+"国語",
 "考える言葉"
 ],
 "sortKey": "はんだん",
@@ -104760,6 +107584,24 @@
 "学校"
 ],
 "sortKey": "はんちょう",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_判定",
+"hyoki": "判定",
+"yomi": "はんてい",
+"alt": "",
+"pos": "名詞・する",
+"grade": 6,
+"kgrade": 5,
+"theme": "kotoba",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "はんてい",
 "row": "は",
 "note": "",
 "hint": ""
@@ -106085,6 +108927,23 @@
 "hint": ""
 },
 {
+"id": "m_ひかえめ",
+"hyoki": "ひかえめ",
+"yomi": "ひかえめ",
+"alt": "控えめ",
+"pos": "名詞・形容動詞",
+"grade": 6,
+"kgrade": 0,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "ひかえめ",
+"row": "は",
+"note": "漢字では「控えめ」",
+"hint": ""
+},
+{
 "id": "k206770",
 "hyoki": "ひかえる",
 "yomi": "ひかえる",
@@ -106109,7 +108968,9 @@
 "kgrade": 7,
 "theme": "kotoba",
 "tags": [
-"学び"
+"学び",
+"国語",
+"考える言葉"
 ],
 "sortKey": "ひかく",
 "row": "は",
@@ -106178,6 +109039,23 @@
 "theme": "shizen",
 "tags": [],
 "sortKey": "ひかる",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_悲観的",
+"hyoki": "悲観的",
+"yomi": "ひかんてき",
+"alt": "",
+"pos": "形容動詞",
+"grade": 5,
+"kgrade": 4,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "ひかんてき",
 "row": "は",
 "note": "",
 "hint": ""
@@ -106383,6 +109261,23 @@
 "theme": "kotogara",
 "tags": [],
 "sortKey": "ひきだす",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_引きつけられる",
+"hyoki": "引きつけられる",
+"yomi": "ひきつけられる",
+"alt": "",
+"pos": "動詞",
+"grade": 4,
+"kgrade": 2,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "ひきつけられる",
 "row": "は",
 "note": "",
 "hint": ""
@@ -107060,6 +109955,23 @@
 "sortKey": "ひっこす",
 "row": "は",
 "note": "漢字では「引っ越す」",
+"hint": ""
+},
+{
+"id": "m_引っこみ思案",
+"hyoki": "引っこみ思案",
+"yomi": "ひっこみじあん",
+"alt": "引っ込み思案",
+"pos": "名詞・形容動詞",
+"grade": 4,
+"kgrade": 4,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "ひっこみじあん",
+"row": "は",
+"note": "漢字では「引っ込み思案」",
 "hint": ""
 },
 {
@@ -108662,6 +111574,24 @@
 "kind": "四字熟語"
 },
 {
+"id": "m_冷やあせをかく",
+"hyoki": "冷やあせをかく",
+"yomi": "ひやあせをかく",
+"alt": "冷や汗をかく",
+"pos": "慣用句",
+"grade": 5,
+"kgrade": 4,
+"theme": "kokoro",
+"tags": [
+"国語",
+"慣用句"
+],
+"sortKey": "ひやあせをかく",
+"row": "は",
+"note": "漢字では「冷や汗をかく」",
+"hint": ""
+},
+{
 "id": "k212310",
 "hyoki": "冷やかす",
 "yomi": "ひやかす",
@@ -109061,6 +111991,24 @@
 "theme": "kotogara",
 "tags": [],
 "sortKey": "ひょうほん",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_表明",
+"hyoki": "表明",
+"yomi": "ひょうめい",
+"alt": "",
+"pos": "名詞・する",
+"grade": 6,
+"kgrade": 3,
+"theme": "kotoba",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "ひょうめい",
 "row": "は",
 "note": "",
 "hint": ""
@@ -110255,6 +113203,7 @@
 "kgrade": 4,
 "theme": "kokoro",
 "tags": [
+"国語",
 "考える言葉"
 ],
 "sortKey": "ふあん",
@@ -110676,6 +113625,23 @@
 "sortKey": "ふき",
 "row": "は",
 "note": "",
+"hint": ""
+},
+{
+"id": "m_不きげん",
+"hyoki": "不きげん",
+"yomi": "ふきげん",
+"alt": "不機嫌",
+"pos": "名詞・形容動詞",
+"grade": 4,
+"kgrade": 4,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "ふきげん",
+"row": "は",
+"note": "漢字では「不機嫌」",
 "hint": ""
 },
 {
@@ -111259,7 +114225,9 @@
 "grade": 6,
 "kgrade": 4,
 "theme": "kurashi",
-"tags": [],
+"tags": [
+"国語"
+],
 "sortKey": "ふこう",
 "row": "は",
 "note": "",
@@ -111585,6 +114553,23 @@
 "hint": ""
 },
 {
+"id": "m_不誠実",
+"hyoki": "不誠実",
+"yomi": "ふせいじつ",
+"alt": "",
+"pos": "名詞・形容動詞",
+"grade": 5,
+"kgrade": 6,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "ふせいじつ",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
 "id": "z_布石を打つ",
 "hyoki": "布石を打つ",
 "yomi": "ふせきをうつ",
@@ -111895,6 +114880,7 @@
 "kgrade": 0,
 "theme": "kotogara",
 "tags": [
+"国語",
 "考える言葉"
 ],
 "sortKey": "ふつう",
@@ -111915,6 +114901,40 @@
 "とくべつな読み方"
 ],
 "sortKey": "ふつか",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_ふてくされる",
+"hyoki": "ふてくされる",
+"yomi": "ふてくされる",
+"alt": "",
+"pos": "動詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "ふてくされる",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_ふてぶてしい",
+"hyoki": "ふてぶてしい",
+"yomi": "ふてぶてしい",
+"alt": "",
+"pos": "形容詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "ふてぶてしい",
 "row": "は",
 "note": "",
 "hint": ""
@@ -112239,7 +115259,9 @@
 "grade": 5,
 "kgrade": 0,
 "theme": "kurashi",
-"tags": [],
+"tags": [
+"国語"
+],
 "sortKey": "ふまじめ",
 "row": "は",
 "note": "漢字では「不真面目」",
@@ -112256,6 +115278,23 @@
 "theme": "kokoro",
 "tags": [],
 "sortKey": "ふまん",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_不満足",
+"hyoki": "不満足",
+"yomi": "ふまんぞく",
+"alt": "",
+"pos": "名詞・形容動詞",
+"grade": 4,
+"kgrade": 4,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "ふまんぞく",
 "row": "は",
 "note": "",
 "hint": ""
@@ -113132,6 +116171,23 @@
 "hint": ""
 },
 {
+"id": "m_無愛想",
+"hyoki": "無愛想",
+"yomi": "ぶあいそう",
+"alt": "",
+"pos": "名詞・形容動詞",
+"grade": 4,
+"kgrade": 4,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "ぶあいそう",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
 "id": "k215460",
 "hyoki": "ぶう",
 "yomi": "ぶう",
@@ -113255,7 +116311,9 @@
 "grade": 4,
 "kgrade": 5,
 "theme": "kokoro",
-"tags": [],
+"tags": [
+"国語"
+],
 "sortKey": "ぶしょう",
 "row": "は",
 "note": "",
@@ -113474,6 +116532,7 @@
 "kgrade": 3,
 "theme": "kazu",
 "tags": [
+"国語",
 "考える言葉"
 ],
 "sortKey": "ぶぶん",
@@ -113930,6 +116989,24 @@
 "hint": ""
 },
 {
+"id": "m_分析",
+"hyoki": "分析",
+"yomi": "ぶんせき",
+"alt": "",
+"pos": "名詞・する",
+"grade": 5,
+"kgrade": 7,
+"theme": "kotoba",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "ぶんせき",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
 "id": "g_文体",
 "hyoki": "文体",
 "yomi": "ぶんたい",
@@ -114158,6 +117235,7 @@
 "kgrade": 4,
 "theme": "kokoro",
 "tags": [
+"国語",
 "考える言葉"
 ],
 "sortKey": "ぶんるい",
@@ -115226,6 +118304,24 @@
 "hint": ""
 },
 {
+"id": "m_べそをかく",
+"hyoki": "べそをかく",
+"yomi": "べそをかく",
+"alt": "",
+"pos": "慣用句",
+"grade": 4,
+"kgrade": 0,
+"theme": "kokoro",
+"tags": [
+"国語",
+"慣用句"
+],
+"sortKey": "べそをかく",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
 "id": "k225300",
 "hyoki": "ベッド",
 "yomi": "べっど",
@@ -115704,6 +118800,24 @@
 "学校"
 ],
 "sortKey": "ほうかご",
+"row": "は",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_〜ほうが",
+"hyoki": "〜ほうが",
+"yomi": "ほうが",
+"alt": "",
+"pos": "連語",
+"grade": 4,
+"kgrade": 0,
+"theme": "kotoba",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "ほうが",
 "row": "は",
 "note": "",
 "hint": ""
@@ -116383,7 +119497,9 @@
 "grade": 4,
 "kgrade": 6,
 "theme": "kokoro",
-"tags": [],
+"tags": [
+"国語"
+],
 "sortKey": "ほがらか",
 "row": "は",
 "note": "",
@@ -116496,6 +119612,23 @@
 "sortKey": "ほけんしつ",
 "row": "は",
 "note": "",
+"hint": ""
+},
+{
+"id": "m_ほこらしい",
+"hyoki": "ほこらしい",
+"yomi": "ほこらしい",
+"alt": "誇らしい",
+"pos": "形容詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "ほこらしい",
+"row": "は",
+"note": "漢字では「誇らしい」",
 "hint": ""
 },
 {
@@ -117227,6 +120360,23 @@
 "hint": ""
 },
 {
+"id": "m_ほほえましい",
+"hyoki": "ほほえましい",
+"yomi": "ほほえましい",
+"alt": "微笑ましい",
+"pos": "形容詞",
+"grade": 5,
+"kgrade": 0,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "ほほえましい",
+"row": "は",
+"note": "漢字では「微笑ましい」",
+"hint": ""
+},
+{
 "id": "k232160",
 "hyoki": "ほほえみ",
 "yomi": "ほほえみ",
@@ -117239,6 +120389,23 @@
 "sortKey": "ほほえみ",
 "row": "は",
 "note": "",
+"hint": ""
+},
+{
+"id": "m_ほほえむ",
+"hyoki": "ほほえむ",
+"yomi": "ほほえむ",
+"alt": "微笑む",
+"pos": "動詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "kurashi",
+"tags": [
+"国語"
+],
+"sortKey": "ほほえむ",
+"row": "は",
+"note": "漢字では「微笑む」",
 "hint": ""
 },
 {
@@ -117330,6 +120497,23 @@
 "row": "は",
 "note": "漢字では「彫る」",
 "hint": "同じ読みの別の語：ほる"
+},
+{
+"id": "m_ほれぼれする",
+"hyoki": "ほれぼれする",
+"yomi": "ほれぼれする",
+"alt": "",
+"pos": "動詞",
+"grade": 5,
+"kgrade": 0,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "ほれぼれする",
+"row": "は",
+"note": "",
+"hint": ""
 },
 {
 "id": "k232660",
@@ -117582,6 +120766,23 @@
 "hint": ""
 },
 {
+"id": "m_ほん放",
+"hyoki": "ほん放",
+"yomi": "ほんぽう",
+"alt": "奔放",
+"pos": "名詞・形容動詞",
+"grade": 6,
+"kgrade": 3,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "ほんぽう",
+"row": "は",
+"note": "漢字では「奔放」",
+"hint": ""
+},
+{
 "id": "z_本末転倒",
 "hyoki": "本末転倒",
 "yomi": "ほんまつてんとう",
@@ -117788,7 +120989,9 @@
 "grade": 4,
 "kgrade": 0,
 "theme": "kurashi",
-"tags": [],
+"tags": [
+"国語"
+],
 "sortKey": "ぼうけん",
 "row": "は",
 "note": "漢字では「冒険」",
@@ -118468,7 +121671,9 @@
 "grade": 4,
 "kgrade": 0,
 "theme": "kotogara",
-"tags": [],
+"tags": [
+"国語"
+],
 "sortKey": "まいあがる",
 "row": "ま",
 "note": "漢字では「舞い上がる」",
@@ -119120,6 +122325,23 @@
 "kind": "慣用句"
 },
 {
+"id": "m_負けずぎらい",
+"hyoki": "負けずぎらい",
+"yomi": "まけずぎらい",
+"alt": "負けず嫌い",
+"pos": "名詞・形容動詞",
+"grade": 4,
+"kgrade": 3,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "まけずぎらい",
+"row": "ま",
+"note": "漢字では「負けず嫌い」",
+"hint": ""
+},
+{
 "id": "k234990",
 "hyoki": "負ける",
 "yomi": "まける",
@@ -119152,6 +122374,23 @@
 "note": "",
 "hint": "",
 "kind": "ことわざ"
+},
+{
+"id": "m_負けん気が強い",
+"hyoki": "負けん気が強い",
+"yomi": "まけんきがつよい",
+"alt": "",
+"pos": "連語",
+"grade": 4,
+"kgrade": 3,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "まけんきがつよい",
+"row": "ま",
+"note": "",
+"hint": ""
 },
 {
 "id": "k235000",
@@ -119239,7 +122478,9 @@
 "grade": 4,
 "kgrade": 0,
 "theme": "jikan",
-"tags": [],
+"tags": [
+"国語"
+],
 "sortKey": "まごつく",
 "row": "ま",
 "note": "",
@@ -119354,7 +122595,10 @@
 "grade": 6,
 "kgrade": 3,
 "theme": "kotogara",
-"tags": [],
+"tags": [
+"国語",
+"考える言葉"
+],
 "sortKey": "まさる",
 "row": "ま",
 "note": "",
@@ -119445,7 +122689,8 @@
 "kgrade": 3,
 "theme": "kurashi",
 "tags": [
-"とくべつな読み方"
+"とくべつな読み方",
+"国語"
 ],
 "sortKey": "まじめ",
 "row": "ま",
@@ -119645,7 +122890,10 @@
 "grade": 1,
 "kgrade": 0,
 "theme": "kotogara",
-"tags": [],
+"tags": [
+"国語",
+"考える言葉"
+],
 "sortKey": "また",
 "row": "ま",
 "note": "漢字では「又」",
@@ -119720,7 +122968,10 @@
 "grade": 5,
 "kgrade": 0,
 "theme": "sonota",
-"tags": [],
+"tags": [
+"国語",
+"考える言葉"
+],
 "sortKey": "または",
 "row": "ま",
 "note": "漢字では「又は」",
@@ -119908,6 +123159,23 @@
 "theme": "kokoro",
 "tags": [],
 "sortKey": "まちどおしい",
+"row": "ま",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_待ち望む",
+"hyoki": "待ち望む",
+"yomi": "まちのぞむ",
+"alt": "",
+"pos": "動詞",
+"grade": 6,
+"kgrade": 4,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "まちのぞむ",
 "row": "ま",
 "note": "",
 "hint": ""
@@ -120939,7 +124207,24 @@
 "sortKey": "まめ",
 "row": "ま",
 "note": "",
-"hint": ""
+"hint": "同じ読みの別の語：まめ"
+},
+{
+"id": "m_まめ",
+"hyoki": "まめ",
+"yomi": "まめ",
+"alt": "",
+"pos": "名詞・形容動詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "まめ",
+"row": "ま",
+"note": "",
+"hint": "同じ読みの別の語：豆"
 },
 {
 "id": "k237540",
@@ -121462,6 +124747,7 @@
 "kgrade": 4,
 "theme": "kazu",
 "tags": [
+"国語",
 "考える言葉"
 ],
 "sortKey": "まんぞく",
@@ -122136,10 +125422,31 @@
 "grade": 5,
 "kgrade": 0,
 "theme": "kokoro",
-"tags": [],
+"tags": [
+"国語",
+"考える言葉"
+],
 "sortKey": "みこみ",
 "row": "ま",
 "note": "漢字では「見込み」",
+"hint": ""
+},
+{
+"id": "m_〜見こみだ",
+"hyoki": "〜見こみだ",
+"yomi": "みこみだ",
+"alt": "",
+"pos": "連語",
+"grade": 5,
+"kgrade": 1,
+"theme": "kotoba",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "みこみだ",
+"row": "ま",
+"note": "",
 "hint": ""
 },
 {
@@ -122982,6 +126289,23 @@
 "hint": ""
 },
 {
+"id": "m_満ち足りる",
+"hyoki": "満ち足りる",
+"yomi": "みちたりる",
+"alt": "",
+"pos": "動詞",
+"grade": 5,
+"kgrade": 4,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "みちたりる",
+"row": "ま",
+"note": "",
+"hint": ""
+},
+{
 "id": "g_道のり",
 "hyoki": "道のり",
 "yomi": "みちのり",
@@ -123263,8 +126587,29 @@
 "grade": 5,
 "kgrade": 2,
 "theme": "kokoro",
-"tags": [],
+"tags": [
+"国語",
+"考える言葉"
+],
 "sortKey": "みとおし",
+"row": "ま",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_〜見通しだ",
+"hyoki": "〜見通しだ",
+"yomi": "みとおしだ",
+"alt": "",
+"pos": "連語",
+"grade": 5,
+"kgrade": 2,
+"theme": "kotoba",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "みとおしだ",
 "row": "ま",
 "note": "",
 "hint": ""
@@ -123279,6 +126624,7 @@
 "kgrade": 6,
 "theme": "kokoro",
 "tags": [
+"国語",
 "考える言葉"
 ],
 "sortKey": "みとめる",
@@ -123498,7 +126844,9 @@
 "grade": 4,
 "kgrade": 3,
 "theme": "kokoro",
-"tags": [],
+"tags": [
+"国語"
+],
 "sortKey": "みならう",
 "row": "ま",
 "note": "",
@@ -124622,7 +127970,9 @@
 "grade": 3,
 "kgrade": 0,
 "theme": "kokoro",
-"tags": [],
+"tags": [
+"国語"
+],
 "sortKey": "みわたす",
 "row": "ま",
 "note": "漢字では「見渡す」",
@@ -124905,6 +128255,23 @@
 "hint": ""
 },
 {
+"id": "m_むかつく",
+"hyoki": "むかつく",
+"yomi": "むかつく",
+"alt": "",
+"pos": "動詞",
+"grade": 5,
+"kgrade": 0,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "むかつく",
+"row": "ま",
+"note": "",
+"hint": ""
+},
+{
 "id": "y_むかで",
 "hyoki": "むかで",
 "yomi": "むかで",
@@ -124998,6 +128365,24 @@
 "家庭"
 ],
 "sortKey": "むきしつ",
+"row": "ま",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_むきになる",
+"hyoki": "むきになる",
+"yomi": "むきになる",
+"alt": "",
+"pos": "慣用句",
+"grade": 4,
+"kgrade": 0,
+"theme": "kokoro",
+"tags": [
+"国語",
+"慣用句"
+],
+"sortKey": "むきになる",
 "row": "ま",
 "note": "",
 "hint": ""
@@ -125264,6 +128649,23 @@
 "hint": ""
 },
 {
+"id": "m_向こう見ず",
+"hyoki": "向こう見ず",
+"yomi": "むこうみず",
+"alt": "",
+"pos": "名詞・形容動詞",
+"grade": 5,
+"kgrade": 3,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "むこうみず",
+"row": "ま",
+"note": "",
+"hint": ""
+},
+{
 "id": "k244390",
 "hyoki": "無言",
 "yomi": "むごん",
@@ -125440,7 +128842,9 @@
 "grade": 6,
 "kgrade": 0,
 "theme": "kurashi",
-"tags": [],
+"tags": [
+"国語"
+],
 "sortKey": "むじゃき",
 "row": "ま",
 "note": "漢字では「無邪気」",
@@ -125617,7 +129021,9 @@
 "grade": 6,
 "kgrade": 5,
 "theme": "kurashi",
-"tags": [],
+"tags": [
+"国語"
+],
 "sortKey": "むせきにん",
 "row": "ま",
 "note": "",
@@ -125720,6 +129126,23 @@
 "hint": ""
 },
 {
+"id": "m_夢中になる",
+"hyoki": "夢中になる",
+"yomi": "むちゅうになる",
+"alt": "",
+"pos": "連語",
+"grade": 4,
+"kgrade": 5,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "むちゅうになる",
+"row": "ま",
+"note": "",
+"hint": ""
+},
+{
 "id": "k245390",
 "hyoki": "むっくり",
 "yomi": "むっくり",
@@ -125747,6 +129170,40 @@
 "sortKey": "むっつ",
 "row": "ま",
 "note": "",
+"hint": ""
+},
+{
+"id": "m_むっとする",
+"hyoki": "むっとする",
+"yomi": "むっとする",
+"alt": "",
+"pos": "動詞",
+"grade": 5,
+"kgrade": 0,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "むっとする",
+"row": "ま",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_無てっぽう",
+"hyoki": "無てっぽう",
+"yomi": "むてっぽう",
+"alt": "無鉄砲",
+"pos": "名詞・形容動詞",
+"grade": 5,
+"kgrade": 4,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "むてっぽう",
+"row": "ま",
+"note": "漢字では「無鉄砲」",
 "hint": ""
 },
 {
@@ -125858,6 +129315,42 @@
 "kind": "慣用句"
 },
 {
+"id": "m_胸が高鳴る",
+"hyoki": "胸が高鳴る",
+"yomi": "むねがたかなる",
+"alt": "",
+"pos": "慣用句",
+"grade": 6,
+"kgrade": 6,
+"theme": "kokoro",
+"tags": [
+"国語",
+"慣用句"
+],
+"sortKey": "むねがたかなる",
+"row": "ま",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_胸がはずむ",
+"hyoki": "胸がはずむ",
+"yomi": "むねがはずむ",
+"alt": "",
+"pos": "慣用句",
+"grade": 4,
+"kgrade": 6,
+"theme": "kokoro",
+"tags": [
+"国語",
+"慣用句"
+],
+"sortKey": "むねがはずむ",
+"row": "ま",
+"note": "",
+"hint": ""
+},
+{
 "id": "z_胸に刻む",
 "hyoki": "胸に刻む",
 "yomi": "むねにきざむ",
@@ -125894,6 +129387,24 @@
 "note": "",
 "hint": "",
 "kind": "慣用句"
+},
+{
+"id": "m_胸にひびく",
+"hyoki": "胸にひびく",
+"yomi": "むねにひびく",
+"alt": "",
+"pos": "慣用句",
+"grade": 6,
+"kgrade": 6,
+"theme": "kokoro",
+"tags": [
+"国語",
+"慣用句"
+],
+"sortKey": "むねにひびく",
+"row": "ま",
+"note": "",
+"hint": ""
 },
 {
 "id": "z_胸を打つ",
@@ -126370,6 +129881,24 @@
 "note": "",
 "hint": "くもりのない鏡と止まった水のように静かな心、という荘子の言葉",
 "kind": "故事成語"
+},
+{
+"id": "m_明言",
+"hyoki": "明言",
+"yomi": "めいげん",
+"alt": "",
+"pos": "名詞・する",
+"grade": 6,
+"kgrade": 2,
+"theme": "kotoba",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "めいげん",
+"row": "ま",
+"note": "",
+"hint": ""
 },
 {
 "id": "k246380",
@@ -128429,6 +131958,7 @@
 "kgrade": 4,
 "theme": "kotogara",
 "tags": [
+"国語",
 "考える言葉"
 ],
 "sortKey": "もくてき",
@@ -128960,6 +132490,7 @@
 "kgrade": 0,
 "theme": "kazu",
 "tags": [
+"国語",
 "考える言葉"
 ],
 "sortKey": "もっとも",
@@ -129134,6 +132665,23 @@
 "hint": ""
 },
 {
+"id": "m_もどかしい",
+"hyoki": "もどかしい",
+"yomi": "もどかしい",
+"alt": "",
+"pos": "形容詞",
+"grade": 5,
+"kgrade": 0,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "もどかしい",
+"row": "ま",
+"note": "",
+"hint": ""
+},
+{
 "id": "k250850",
 "hyoki": "もどす",
 "yomi": "もどす",
@@ -129275,6 +132823,23 @@
 "hint": ""
 },
 {
+"id": "m_物悲しい",
+"hyoki": "物悲しい",
+"yomi": "ものがなしい",
+"alt": "",
+"pos": "形容詞",
+"grade": 5,
+"kgrade": 3,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "ものがなしい",
+"row": "ま",
+"note": "",
+"hint": ""
+},
+{
 "id": "k251160",
 "hyoki": "物事",
 "yomi": "ものごと",
@@ -129307,6 +132872,23 @@
 "row": "ま",
 "note": "",
 "hint": "同じ読みの別の語：物差し"
+},
+{
+"id": "m_物静か",
+"hyoki": "物静か",
+"yomi": "ものしずか",
+"alt": "",
+"pos": "形容動詞",
+"grade": 4,
+"kgrade": 4,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "ものしずか",
+"row": "ま",
+"note": "",
+"hint": ""
 },
 {
 "id": "k251190",
@@ -129347,7 +132929,9 @@
 "grade": 5,
 "kgrade": 3,
 "theme": "kokoro",
-"tags": [],
+"tags": [
+"国語"
+],
 "sortKey": "ものたりない",
 "row": "ま",
 "note": "",
@@ -129990,6 +133574,7 @@
 "theme": "kokoro",
 "tags": [
 "算数",
+"国語",
 "考える言葉"
 ],
 "sortKey": "もんだい",
@@ -131713,6 +135298,23 @@
 "hint": ""
 },
 {
+"id": "m_やるせない",
+"hyoki": "やるせない",
+"yomi": "やるせない",
+"alt": "",
+"pos": "形容詞",
+"grade": 6,
+"kgrade": 0,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "やるせない",
+"row": "や",
+"note": "",
+"hint": ""
+},
+{
 "id": "k255340",
 "hyoki": "やれやれ",
 "yomi": "やれやれ",
@@ -131790,6 +135392,23 @@
 "note": "",
 "hint": "",
 "kind": "四字熟語"
+},
+{
+"id": "m_ゆううつ",
+"hyoki": "ゆううつ",
+"yomi": "ゆううつ",
+"alt": "憂鬱",
+"pos": "名詞・形容動詞",
+"grade": 4,
+"kgrade": 0,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "ゆううつ",
+"row": "や",
+"note": "漢字では「憂鬱」",
+"hint": ""
 },
 {
 "id": "k255650",
@@ -132777,7 +136396,9 @@
 "grade": 3,
 "kgrade": 5,
 "theme": "kokoro",
-"tags": [],
+"tags": [
+"国語"
+],
 "sortKey": "ゆだん",
 "row": "や",
 "note": "",
@@ -133407,6 +137028,24 @@
 "kind": "四字熟語"
 },
 {
+"id": "m_要因",
+"hyoki": "要因",
+"yomi": "よういん",
+"alt": "",
+"pos": "名詞",
+"grade": 6,
+"kgrade": 5,
+"theme": "kotoba",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "よういん",
+"row": "や",
+"note": "",
+"hint": ""
+},
+{
 "id": "g_拗音",
 "hyoki": "拗音",
 "yomi": "ようおん",
@@ -133451,6 +137090,23 @@
 "理科"
 ],
 "sortKey": "ようがん",
+"row": "や",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_陽気",
+"hyoki": "陽気",
+"yomi": "ようき",
+"alt": "",
+"pos": "名詞・形容動詞",
+"grade": 4,
+"kgrade": 3,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "ようき",
 "row": "や",
 "note": "",
 "hint": ""
@@ -133559,6 +137215,7 @@
 "kgrade": 2,
 "theme": "kokoro",
 "tags": [
+"国語",
 "考える言葉"
 ],
 "sortKey": "ようじん",
@@ -133584,6 +137241,23 @@
 "note": "",
 "hint": "",
 "kind": "ことわざ"
+},
+{
+"id": "m_用心深い",
+"hyoki": "用心深い",
+"yomi": "ようじんぶかい",
+"alt": "",
+"pos": "形容詞",
+"grade": 4,
+"kgrade": 3,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "ようじんぶかい",
+"row": "や",
+"note": "",
+"hint": ""
 },
 {
 "id": "k259400",
@@ -133615,6 +137289,24 @@
 "理科"
 ],
 "sortKey": "ようすい",
+"row": "や",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_要するに",
+"hyoki": "要するに",
+"yomi": "ようするに",
+"alt": "",
+"pos": "接続詞",
+"grade": 6,
+"kgrade": 4,
+"theme": "sonota",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "ようするに",
 "row": "や",
 "note": "",
 "hint": ""
@@ -133851,6 +137543,23 @@
 "hint": "同じ読みの別の語：要約"
 },
 {
+"id": "m_要領がいい",
+"hyoki": "要領がいい",
+"yomi": "ようりょうがいい",
+"alt": "",
+"pos": "連語",
+"grade": 4,
+"kgrade": 5,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "ようりょうがいい",
+"row": "や",
+"note": "",
+"hint": ""
+},
+{
 "id": "k260190",
 "hyoki": "預金",
 "yomi": "よきん",
@@ -133953,7 +137662,9 @@
 "grade": 3,
 "kgrade": 6,
 "theme": "kokoro",
-"tags": [],
+"tags": [
+"国語"
+],
 "sortKey": "よくばる",
 "row": "や",
 "note": "",
@@ -134420,9 +138131,28 @@
 "theme": "kokoro",
 "tags": [
 "理科",
+"国語",
 "考える言葉"
 ],
 "sortKey": "よそう",
+"row": "や",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_予測",
+"hyoki": "予測",
+"yomi": "よそく",
+"alt": "",
+"pos": "名詞・する",
+"grade": 6,
+"kgrade": 5,
+"theme": "kotoba",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "よそく",
 "row": "や",
 "note": "",
 "hint": ""
@@ -134912,6 +138642,24 @@
 "hint": ""
 },
 {
+"id": "m_〜よりも",
+"hyoki": "〜よりも",
+"yomi": "よりも",
+"alt": "",
+"pos": "連語",
+"grade": 4,
+"kgrade": 0,
+"theme": "kotoba",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "よりも",
+"row": "や",
+"note": "",
+"hint": ""
+},
+{
 "id": "k262690",
 "hyoki": "よる",
 "yomi": "よる",
@@ -135072,6 +138820,23 @@
 "theme": "kotogara",
 "tags": [],
 "sortKey": "よわい",
+"row": "や",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_弱気",
+"hyoki": "弱気",
+"yomi": "よわき",
+"alt": "",
+"pos": "名詞・形容動詞",
+"grade": 4,
+"kgrade": 2,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "よわき",
 "row": "や",
 "note": "",
 "hint": ""
@@ -135337,6 +139102,23 @@
 "hint": ""
 },
 {
+"id": "m_楽天的",
+"hyoki": "楽天的",
+"yomi": "らくてんてき",
+"alt": "",
+"pos": "形容動詞",
+"grade": 5,
+"kgrade": 4,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "らくてんてき",
+"row": "ら",
+"note": "",
+"hint": ""
+},
+{
 "id": "z_楽は苦の種苦は楽の種",
 "hyoki": "楽は苦の種苦は楽の種",
 "yomi": "らくはくのたねくはらくのたね",
@@ -135415,6 +139197,23 @@
 "theme": "ikimono",
 "tags": [],
 "sortKey": "らっかせい",
+"row": "ら",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_楽観的",
+"hyoki": "楽観的",
+"yomi": "らっかんてき",
+"alt": "",
+"pos": "形容動詞",
+"grade": 5,
+"kgrade": 4,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "らっかんてき",
 "row": "ら",
 "note": "",
 "hint": ""
@@ -135584,6 +139383,7 @@
 "theme": "kokoro",
 "tags": [
 "学び",
+"国語",
 "考える言葉"
 ],
 "sortKey": "りかい",
@@ -135736,7 +139536,9 @@
 "grade": 3,
 "kgrade": 4,
 "theme": "kurashi",
-"tags": [],
+"tags": [
+"国語"
+],
 "sortKey": "りこう",
 "row": "ら",
 "note": "",
@@ -135819,6 +139621,7 @@
 "kgrade": 3,
 "theme": "kokoro",
 "tags": [
+"国語",
 "考える言葉"
 ],
 "sortKey": "りそう",
@@ -135935,6 +139738,24 @@
 "theme": "kazu",
 "tags": [],
 "sortKey": "りつ",
+"row": "ら",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_利点",
+"hyoki": "利点",
+"yomi": "りてん",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 4,
+"theme": "kotogara",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "りてん",
 "row": "ら",
 "note": "",
 "hint": ""
@@ -136359,7 +140180,10 @@
 "grade": 4,
 "kgrade": 3,
 "theme": "basho",
-"tags": [],
+"tags": [
+"国語",
+"考える言葉"
+],
 "sortKey": "りょうほう",
 "row": "ら",
 "note": "",
@@ -136890,6 +140714,23 @@
 "道徳"
 ],
 "sortKey": "れいぎ",
+"row": "ら",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_冷静",
+"hyoki": "冷静",
+"yomi": "れいせい",
+"alt": "",
+"pos": "名詞・形容動詞",
+"grade": 4,
+"kgrade": 4,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "れいせい",
 "row": "ら",
 "note": "",
 "hint": ""
@@ -137776,6 +141617,41 @@
 "kind": "ことわざ"
 },
 {
+"id": "m_論理",
+"hyoki": "論理",
+"yomi": "ろんり",
+"alt": "",
+"pos": "名詞",
+"grade": 5,
+"kgrade": 6,
+"theme": "kotoba",
+"tags": [
+"国語",
+"考える言葉"
+],
+"sortKey": "ろんり",
+"row": "ら",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_論理的",
+"hyoki": "論理的",
+"yomi": "ろんりてき",
+"alt": "",
+"pos": "形容動詞",
+"grade": 6,
+"kgrade": 6,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "ろんりてき",
+"row": "ら",
+"note": "",
+"hint": ""
+},
+{
 "id": "g_和",
 "hyoki": "和",
 "yomi": "わ",
@@ -138529,6 +142405,23 @@
 "theme": "kazu",
 "tags": [],
 "sortKey": "わずか",
+"row": "わ",
+"note": "",
+"hint": ""
+},
+{
+"id": "m_わずらわしい",
+"hyoki": "わずらわしい",
+"yomi": "わずらわしい",
+"alt": "",
+"pos": "形容詞",
+"grade": 6,
+"kgrade": 0,
+"theme": "kokoro",
+"tags": [
+"国語"
+],
+"sortKey": "わずらわしい",
 "row": "わ",
 "note": "",
 "hint": ""

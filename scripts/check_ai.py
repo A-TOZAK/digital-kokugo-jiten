@@ -42,6 +42,11 @@ def scan_text(text, headword=''):
 
 def check_entry(e, headword=None):
     problems = []
+    # 「〜だろう」「〜によって」のような言い方の見出しは、〜を外して見る。
+    # 意味の中には「から」「だろう」が入ってよいので、循環定義（C1）は見ない（2026-12-14）
+    pattern = bool(headword) and headword.startswith('〜')
+    if pattern:
+        headword = headword.lstrip('〜')
     imi = e.get('imi') or []
     rei = e.get('reibun') or []
     if not imi:
@@ -57,14 +62,14 @@ def check_entry(e, headword=None):
             problems.append(('E3', s[:20], f'意味が長い（{len(s)}字）'))
         if not s.endswith('。'):
             problems.append(('E4', s[-5:], '意味が「。」で終わらない'))
-        if headword and len(headword) >= 2 and headword in s:
+        if headword and not pattern and len(headword) >= 2 and headword in s:
             problems.append(('C1', headword, '意味の中に見出し語（循環定義の疑い）'))
     stem = ''
     pos = e.get('pos') or HEAD.get(e.get('id', ''), {}).get('pos', '')
     if headword:
         # 慣用句・ことわざは活用して使う（腹を割って話す）ので、最後の1字を落とした形で見る
-        stem = headword[:-1] if pos.startswith(('動詞', '形容詞', '慣用句', 'ことわざ', '故事成語')) else headword
-        if pos.startswith(('慣用句', 'ことわざ', '故事成語')) and headword.endswith('する'):
+        stem = headword[:-1] if pos.startswith(('動詞', '形容詞', '慣用句', 'ことわざ', '故事成語', '連語')) else headword
+        if pos.startswith(('動詞', '連語', '慣用句', 'ことわざ', '故事成語')) and headword.endswith('する'):
             stem = headword[:-2]   # 首を長くする → 首を長くして待つ
     for s in rei:
         for h in scan_text(s, headword or ''):
